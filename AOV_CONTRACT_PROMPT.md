@@ -1,6 +1,9 @@
-# Film304 — Arnold AOV contract for the TouchDesigner post pipeline
+# Film304 — experimental VFX AOV contract for the TouchDesigner post pipeline
 
 ## Context
+
+**Status:** experimental VFX augmentation. This does **not** supersede the team's `Render Layer Settings + READ ME.pdf` production pipeline. The team baseline remains GPU, Merge AOVs, ray depth 3, max subdivisions 5, Maya legacy AOVs disabled, production render layers, and contour background rendering. The extra Z/N/Cryptomatte contract below must be made to work on top of that baseline; at the time of writing GPU + contour + this extra AOV stack is still an open bug.
+
 TD post effects need auxiliary data beyond the RGBA beauty. Everything below
 rides inside the SAME render pass as the beauty — no extra render layers, no
 re-render cost beyond trivial buffer write time. Do NOT create separate render

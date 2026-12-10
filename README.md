@@ -2,14 +2,15 @@
 
 Public working snapshot of the Film 304 Maya/Arnold render-farm staging project.
 
-The useful production project is `converged/`: a Maya workspace containing the shot scenes, lighting scenes, references, textures, render-queue commands, smoke-test harnesses, and TouchDesigner EXR/AOV utilities.
+The useful production project is `converged/`: a Maya workspace containing the shot scenes, lighting scenes, references, textures, canonical team render-layer documents, experimental render-queue automation, smoke-test harnesses, and TouchDesigner EXR/AOV utilities.
 
 ## Important before you clone
 
 - This is a **large production repository**: about **2.6 GB** in the current snapshot.
 - Large scenes, textures, images, and renders use **Git LFS**. Install Git LFS before cloning.
 - The project is Windows-centric and expects **Maya 2027 + Arnold for Maya (MtoA)**.
-- This is a working production snapshot, not a cleaned asset-store package. Some legacy audit scripts still reference external drives that are not part of the repository; the operational render path documented below is self-contained apart from Maya/Arnold.
+- This is a working production snapshot, not a cleaned asset-store package. Some legacy audit scripts still reference external drives that are not part of the repository.
+- **Canonical final-render pipeline:** the team's `Render Layer Settings + READ ME.pdf` and its accompanying `Render_Layers_Base.json`. The automated 23-channel single-pass/hybrid work in this repository is a VFX augmentation layer, not a replacement for that baseline.
 
 ## Start here — clone the repository
 
@@ -64,7 +65,7 @@ git lfs pull
 | Git LFS | large assets | run `git lfs install` once per machine |
 | Maya 2027 | opening scenes/rendering | default path: `C:\Program Files\Autodesk\Maya2027\bin` |
 | Arnold for Maya 2027 | rendering + `oiiotool.exe` | default path: `C:\Program Files\Autodesk\Arnold\Maya2027\bin` |
-| NVIDIA GPU + current driver | optional GPU rendering | CPU rendering is the safe default |
+| NVIDIA GPU + current driver | team final rendering | the PDF explicitly says GPU, not CPU |
 | TouchDesigner 2025.32460+ | optional post/VFX lane | only needed for the TD workflow |
 | Python with numpy + cv2 | optional TD unpacker tools | system Python is enough for those tools |
 
@@ -85,37 +86,45 @@ overnight_readiness\tools\render_node_preflight.bat
 
 This checks disk space, verifies `Render.exe` can write a real OpenEXR, and fails on license/watermark problems.
 
-Then dry-run the production queue:
+Then inspect the experimental queue dry run only if you are working on the VFX automation lane:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File converged\pipeline\render_farm_commands.ps1 -DryRun
 ```
 
-The dry run should list the stamped shot queue and print the render commands without rendering frames.
+**Do not treat that automated queue as the team final-render pipeline yet.** It currently targets the experimental `BG_Set`/`CHR_Beauty` split and the 23-channel VFX EXR contract, not the PDF's production render-layer stack.
 
-## Rendering one shot
+## Canonical team final-render pipeline
 
-Start with one shot, CPU, dry run:
+The authoritative instructions are:
 
-```powershell
-powershell -ExecutionPolicy Bypass -File converged\pipeline\render_farm_commands.ps1 -ShotFilter "C_Scene35_PMB_002" -Device cpu -Threads 16 -DryRun
-```
+- `converged/docs/onedrive_vfx_postproduction/Render Layer Settings + READ ME.pdf`
+- `converged/docs/onedrive_vfx_postproduction/Render_Layers/Render_Layers_Base.json`
 
-If the command looks correct, remove `-DryRun` to render:
+In short, the PDF pipeline is:
 
-```powershell
-powershell -ExecutionPolicy Bypass -File converged\pipeline\render_farm_commands.ps1 -ShotFilter "C_Scene35_PMB_002" -Device cpu -Threads 16
-```
+1. Set Maya's project to the render project root (`converged` in this repository).
+2. Open the correct scene from `scenes/Spline animation`.
+3. Reference the approved aiToon Breakroom set and `C_Guy` as directed by the PDF; do not add duplicate props unless instructed.
+4. Use the File Path Editor to repath textures into `sourceimages` and verify them in Arnold RenderView.
+5. Render at 1080p with `Name#.EXT`, **Merge AOVs enabled**, the correct shot camera, and the correct frame range.
+6. Arnold Renderer settings: disconnect the environment, set total ray depth to **3**, maximum subdivisions to **5**, disable Maya legacy AOVs, and render on **GPU**.
+7. Import the render-layer JSON, then validate and populate the production layers:
+   - `AO_RLayer`
+   - `Characters_Rlayer`
+   - `Shadow_Rlayer`
+   - `Background_Rlayer`
+8. Enable only the master/AO/character/shadow layers for the first render sequence as described in the PDF.
+9. Then disable those, enable only `Background_Rlayer`, switch the Arnold filter to **Contour**, and render the background frame or sequence.
+10. Upload final output to the team's OneDrive `Finals` location and update the spreadsheet.
 
-Outputs are written under:
+Layer membership is scene-dependent. The PDF requires visible geometry and shadow-catcher assignments to be checked in Maya RenderView; do not assume the automated queue can infer them correctly.
 
-```text
-converged/images/
-```
+## Experimental VFX automation lane
 
-Use `-ShotFilter "*"` or omit `ShotFilter` only when you intentionally want the full queue.
+The scripts under `converged/pipeline/` are being adapted to add the VFX data stream on top of the team baseline. The target VFX EXR is one multichannel file containing RGBA plus Z depth, N normals, and object Cryptomatte channels. That target is real, but **GPU + contour + those additional AOVs is still an open compatibility bug** in this snapshot. Beauty-only GPU contour frames render; the full VFX AOV stack is not yet proven on GPU.
 
-For GPU rendering, use `-Device gpu`. GPU Arnold toon rendering is a fast/direct-lighting path; validate it against CPU before using it for finals.
+Until that bug is fixed and verified end-to-end, use the PDF workflow above for team final deliverables. Use `render_farm_commands.ps1` only for controlled experiments in the VFX lane, not as the authoritative final-render instructions.
 
 ## Opening the Maya project manually
 
@@ -127,23 +136,17 @@ For GPU rendering, use `-Device gpu`. GPU Arnold toon rendering is a fast/direct
 
 `Refrences` is intentionally spelled that way because existing scene data uses that path. Do not rename it casually.
 
-## Render output contract
+## Render output contracts — do not mix these up
 
-Read `AOV_CONTRACT_PROMPT.md` before changing render settings.
+### Team final baseline
 
-The intended TouchDesigner-ready contract is one multichannel half-float EXR per frame containing:
+For final team deliverables, follow the PDF pipeline above: production render layers, Merge AOVs, GPU, contour background pass, 1080p, ray depth 3, max subdivisions 5, and Maya legacy AOVs disabled.
 
-- RGBA beauty
-- `Z` depth
-- `N` normals
-- `crypto_object` Cryptomatte data
+### VFX data contract being built on top
 
-The pipeline uses two shot modes:
+`AOV_CONTRACT_PROMPT.md` describes the additional VFX data target: one multichannel half-float EXR per frame containing RGBA beauty, `Z`, `N`, and `crypto_object` Cryptomatte data. That file is intended to feed TouchDesigner/post without extra render passes.
 
-- **Locked-camera shots:** one static multichannel `BG_Set` frame plus animated `CHR_Beauty` frames.
-- **Moving-camera shots:** one combined multichannel pass per frame.
-
-Frame output normally uses `<shot>.####.exr`, 4-digit padding, on-2s stepping where specified in `converged/pipeline/stamped_shots_summary.json`.
+This VFX target is **not yet a proven replacement** for the team baseline because Arnold GPU currently crashes or fails when contour rendering is combined with the extra AOV stack in the tested scenes. Treat `BG_Set`/`CHR_Beauty` and single-pass 23-channel output as experimental until the GPU compatibility bug is isolated, fixed, and verified on full frames.
 
 ## TouchDesigner / post lane
 
@@ -166,7 +169,7 @@ python converged\td\exr_aov_unpacker.py unpack <path-to-exr> --cache <cache-fold
 | Path | Purpose |
 |---|---|
 | `converged/` | operational Maya project: scenes, references, textures, pipeline, TD utilities |
-| `converged/pipeline/` | shot stamping, render queue, render verification, EXR audit tools |
+| `converged/pipeline/` | experimental VFX stamping/queueing plus render verification and EXR audit tools |
 | `overnight_readiness/` | render-node preflight and overnight proof/audit utilities |
 | `smoke_test/` | small focused validation renders and test harnesses |
 | `logs/` | convergence, validation, and render-verification reports |
@@ -175,7 +178,7 @@ python converged\td\exr_aov_unpacker.py unpack <path-to-exr> --cache <cache-fold
 | `probe_farm_deps.py` | Maya dependency probe for the converged project |
 | `repath_set_masters.py` | repair/repath the two set-master files inside `converged` |
 | `clean_set_master_aovs.py` | remove/reset AOV bloat on set masters |
-| `AOV_CONTRACT_PROMPT.md` | required EXR/AOV output contract |
+| `AOV_CONTRACT_PROMPT.md` | experimental VFX EXR/AOV target; does not supersede the team PDF baseline |
 
 ## Intentionally not included
 
