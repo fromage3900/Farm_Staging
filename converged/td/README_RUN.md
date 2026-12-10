@@ -99,13 +99,13 @@ python F:/film-304-toon-spine/Tools/td_film304/setup_priority1_td.py
 
 ## Priority 2 additions
 
-- `shotfx_shaders.py` / `build_film304_shot_fx.py` — Shot FX shader chain upgraded:
+- `shotfx_shaders.py` / `build_film304_shot_fx.py` â€” Shot FX shader chain upgraded:
   `pass_spider_fx` input 3 is now the Cryptomatte **ID matte** (`in_id_matte`).
   Spider rim/gloss/hatch/eye-throb are gated by the character bucket (`idSamp.g`)
   with an eroded-silhouette rim; frosted glass uses the glass bucket (`idSamp.r`)
   with a Sobel cryptomatte frame edge; floor-chase micro-contrast boosts
   floor/props (`idSamp.b`) while protecting characters.
-- `presets/17..26_*.json` — storyboard-aligned shot presets (all `Toonenable: 0`,
+- `presets/17..26_*.json` â€” storyboard-aligned shot presets (all `Toonenable: 0`,
   exposure-centered, `Shotfxenable: 1`). New: `25_Shot48_Daylight_Backsplash`,
   `26_Shot55_Spider_Macro_Escalation`.
 - Shot state persists across DAT recompiles / `.toe` reloads via COMP storage
