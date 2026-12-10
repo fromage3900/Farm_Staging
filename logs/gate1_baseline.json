@@ -1,0 +1,14 @@
+{
+  "baseline_root": "X:\\Farm_Staging\\baseline",
+  "converged_root": "X:\\Farm_Staging\\converged",
+  "converged_workspace_mel_exists": true,
+  "baseline_scenes_exists": true,
+  "baseline_sourceimages_exists": true,
+  "baseline_cache_exists": true,
+  "baseline_file_count": 1454,
+  "baseline_bytes": 1508502929,
+  "baseline_gb": 1.4049,
+  "converged_file_count": 1454,
+  "converged_bytes": 1508502929,
+  "converged_gb": 1.4049
+}

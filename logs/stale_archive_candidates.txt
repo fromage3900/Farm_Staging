@@ -1,0 +1,53 @@
+STATUS: READ-ONLY LIST ONLY -- ZERO FILES MOVED OR DELETED
+
+Film 304 Stale Work Archive Candidates (Read-Only Inventory from 2026-12-10)
+=========================================================================
+
+1. Explicitly Preserved Active Targets (DO NOT ARCHIVE)
+------------------------------------------------------
+- F:\MelodiaTouchDesigner_Film304_Readiness_20261209  (774.1 MB, 3,422 files) [Active TouchDesigner pipeline]
+- F:\ToonSpine                                        (186.7 MB,   950 files) [Unreal Engine ToonProject]
+- X:\Farm_Staging                                     [Canonical converged render-farm staging root]
+- X:\EnvironmentPortfolio                             [Canonical portfolio & Unreal project workspace]
+- C:\Users\froma\Downloads\Render_Farm_Proyect.zip    (0.901 GB) [Original untouched source archive]
+
+2. Bucket A -- Scratch & Test Runs on F:\ (~3.04 GB / 7,738 files)
+------------------------------------------------------------------
+- F:\F304RD                          |   617.5 MB |  1,122 files | git=False
+- F:\F304_MOVE_TEST_MOVED            |    11.9 MB |      3 files | git=False
+- F:\F304_REL_TEST_COPY              |     0.0 MB |      2 files | git=False
+- F:\F304_SPIDER_WORK                |   547.4 MB |  2,318 files | git=False
+- F:\Film304_CONVERGENCE_WORK        |   332.0 MB |    700 files | git=False
+- F:\film304_neutral_test            |    74.3 MB |    150 files | git=False
+- F:\Film304_SPIDER_COPY_TEST        |   466.7 MB |    402 files | git=False
+- F:\film304_team_machine_simulation |   879.1 MB |  1,440 files | git=False
+- F:\film304_zip_team_test           |   899.8 MB |  1,576 files | git=False
+- F:\Office_AiToonShaded             |     0.0 MB |      1 file  | git=False
+
+3. Bucket B -- Superseded Render Packages on F:\ (~6.34 GB / 4,369 items)
+-------------------------------------------------------------------------
+- F:\Film304_CONVERGED_RENDER_SAFE                                    | 1,356.9 MB | 1,259 files | git=False
+- F:\Film304_DIST                                                     |   270.8 MB |     1 file  | git=False
+- F:\Film304_RENDER_SAFE                                              |   203.8 MB |   389 files | git=False
+- F:\Film304_SPIDER_RENDER_SAFE                                       |   503.2 MB |   428 files | git=False
+- F:\Render_Farm_Proyect_TakeHome_20261209                            | 3,779.3 MB | 2,292 files | git=False
+- F:\Film304_Breakroom_AiToonShaded_v002_TEAM_PORTABLE_2026-12-03.zip |   224.2 MB |     1 file  | git=False
+
+4. Bucket C -- Legacy Monorepo & OneDrive Snapshot on F:\ (~56.14 GB / 49,820 files)
+------------------------------------------------------------------------------------
+- F:\film-304-canon-onedrive |  8,404.2 MB |  2,442 files | git=False
+- F:\film-304-toon-spine     | 47,735.5 MB | 47,378 files | git=True (origin: https://github.com/fromage3900/film-304-toon-spine.git)
+
+5. Bucket D -- Old Loose Test Renders on F:\ (~233.8 MB / 59 files)
+-------------------------------------------------------------------
+- F:\Background_Rlayer |  22.2 MB |  3 files | git=False
+- F:\Object_Rlayer     |  76.9 MB |  3 files | git=False
+- F:\Shadow_RLayer     |   4.1 MB |  3 files | git=False
+- F:\masterLayer       |  28.2 MB |  3 files | git=False
+- F:\final renders     |   1.4 MB |  2 files | git=False
+- F:\dana              |  43.4 MB | 20 files | git=False
+- F:\david             |  57.6 MB | 25 files | git=False
+
+6. Legacy Project Folder on X:\ (Not Touched)
+---------------------------------------------
+- X:\S_OfficeScene01_AiToonShaded.mb (LastWrite: 2026-11-24, Maya project directory)

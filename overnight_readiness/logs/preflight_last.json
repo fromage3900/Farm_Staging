@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "free_gb": 610.88,
+  "render_exit_code": 0,
+  "bad_license_tokens": [],
+  "exrs": [
+    {
+      "path": "C:/Users/froma/AppData/Local/Temp/film304_preflight/preflight.0001.exr",
+      "size_bytes": 19001,
+      "magic_ok": true
+    }
+  ],
+  "log_file": "X:/Farm_Staging/overnight_readiness/logs/preflight_last.log"
+}

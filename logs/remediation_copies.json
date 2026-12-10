@@ -1,0 +1,121 @@
+{
+  "copied": [
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/scenes/Refrences/canonical/Sam_Rig_v1.2.mb",
+      "dst": "X:/Farm_Staging/converged/scenes/Refrences/Sam_Rig_v1.2.mb",
+      "size_bytes": 38666556,
+      "category": "rig"
+    },
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/scenes/Refrences/canonical/FlySwatter_KMP.mb",
+      "dst": "X:/Farm_Staging/converged/scenes/Refrences/FlySwatter_KMP.mb",
+      "size_bytes": 249676,
+      "category": "rig"
+    },
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/references/Film304_MasterLightRig_v01.ma",
+      "dst": "X:/Farm_Staging/converged/references/Film304_MasterLightRig_v01.ma",
+      "size_bytes": 33351,
+      "category": "light_rig"
+    },
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/references/BreakroomLighting_ZMJ.mb",
+      "dst": "X:/Farm_Staging/converged/references/BreakroomLighting_ZMJ.mb",
+      "size_bytes": 17948,
+      "category": "light_rig"
+    },
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_BaseColor.1031.png",
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_BaseColor.1031.png",
+      "size_bytes": 913487,
+      "category": "office_texture"
+    },
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Height.1031.png",
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Height.1031.png",
+      "size_bytes": 182056,
+      "category": "office_texture"
+    },
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Metallic.1031.png",
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Metallic.1031.png",
+      "size_bytes": 1118,
+      "category": "office_texture"
+    },
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/S_Printer_KS (1)_DefaultMaterial_Height_Utility - Raw.1001.png",
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/S_Printer_KS (1)_DefaultMaterial_Height_Utility - Raw.1001.png",
+      "size_bytes": 15896,
+      "category": "office_texture"
+    },
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/S_Printer_KS (1)_DefaultMaterial_Metallic_Utility - Raw.1001.png",
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/S_Printer_KS (1)_DefaultMaterial_Metallic_Utility - Raw.1001.png",
+      "size_bytes": 32115,
+      "category": "office_texture"
+    },
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/S_Printer_KS (1)_DefaultMaterial_Normal_Utility - Raw.1001.png",
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/S_Printer_KS (1)_DefaultMaterial_Normal_Utility - Raw.1001.png",
+      "size_bytes": 56475,
+      "category": "office_texture"
+    },
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/T_Cactus_BC_EF.jpg",
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/T_Cactus_BC_EF.jpg",
+      "size_bytes": 104133,
+      "category": "office_texture"
+    },
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/T_Cactus_H_EF.jpg",
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/T_Cactus_H_EF.jpg",
+      "size_bytes": 22787,
+      "category": "office_texture"
+    },
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/T_Cactus_M_EF.jpg",
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/T_Cactus_M_EF.jpg",
+      "size_bytes": 12620,
+      "category": "office_texture"
+    },
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/T_Cactus_N_EF.jpg",
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/T_Cactus_N_EF.jpg",
+      "size_bytes": 279331,
+      "category": "office_texture"
+    },
+    {
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/T_Cactus_R_EF.jpg",
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/T_Cactus_R_EF.jpg",
+      "size_bytes": 97340,
+      "category": "office_texture"
+    }
+  ],
+  "skipped_existing": [
+    {
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_BaseColor.1031_sRGB_ACEScg.png.tx",
+      "category": "office_texture_tx"
+    },
+    {
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Height.1031_Raw_ACEScg.png.tx",
+      "category": "office_texture_tx"
+    },
+    {
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Metallic.1031_Raw_ACEScg.png.tx",
+      "category": "office_texture_tx"
+    }
+  ],
+  "missing_source": [],
+  "sc012_assets_added": [
+    {
+      "file": "scenes/Refrences/S_Breakroom_AiToonShaded_GoldenFlat.mb",
+      "repathed": 128,
+      "size_mb": 17.69
+    },
+    {
+      "file": "scenes/Refrences/C_Spider.mb",
+      "repathed": 7,
+      "size_mb": 7.02
+    }
+  ]
+}

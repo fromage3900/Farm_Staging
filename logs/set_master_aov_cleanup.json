@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-12-10T13:23:06",
+  "masters": [
+    {
+      "path": "scenes/Refrences/S_OfficeScene01_AiToonShaded.mb",
+      "size_mb": 16.52,
+      "total_aovs": 0,
+      "disabled_now": [],
+      "already_disabled": [],
+      "aovMode": 1,
+      "ignoreDisplacement": true,
+      "autoTx": null
+    },
+    {
+      "path": "scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb",
+      "size_mb": 18.94,
+      "total_aovs": 5,
+      "disabled_now": [],
+      "already_disabled": [
+        "aiAOV_RGBA",
+        "aiAOV_Z",
+        "aiAOV_crypto_material",
+        "aiAOV_crypto_object",
+        "aiAOV_emission"
+      ],
+      "aovMode": 1,
+      "ignoreDisplacement": true,
+      "autoTx": null
+    }
+  ]
+}

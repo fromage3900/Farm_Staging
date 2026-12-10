@@ -1,0 +1,821 @@
+{
+  "renderSetup": {
+    "name": "renderSetup",
+    "renderLayers": [
+      {
+        "renderSetupLayer": {
+          "name": "BG_Set",
+          "notes": "STATIC_BG_1FRAME_MULTICHANNEL_AOV",
+          "renderable": true,
+          "collections": [
+            {
+              "collection": {
+                "name": "set_geo",
+                "selfEnabled": true,
+                "isolateSelected": false,
+                "selector": {
+                  "simpleSelector": {
+                    "pattern": "SET_*:* S_*:* *Breakroom* *BreakRoom* *Office* *Set* *set*",
+                    "staticSelection": "",
+                    "typeFilter": 1,
+                    "customFilterValue": "",
+                    "previousPattern": ""
+                  }
+                },
+                "children": []
+              }
+            }
+          ]
+        }
+      },
+      {
+        "renderSetupLayer": {
+          "name": "CHR_Beauty",
+          "renderable": true,
+          "collections": [
+            {
+              "renderSettingsCollection": {
+                "name": "RenderSettingsCollection",
+                "selfEnabled": true,
+                "isolateSelected": false,
+                "selector": {
+                  "simpleSelector": {
+                    "pattern": "",
+                    "staticSelection": "defaultResolution\ndefaultArnoldRenderOptions\ndefaultArnoldFilter\ndefaultArnoldDriver\ndefaultRenderQuality\ndefaultRenderGlobals",
+                    "typeFilter": 0,
+                    "customFilterValue": "",
+                    "previousPattern": ""
+                  }
+                },
+                "children": [
+                  {
+                    "absUniqueOverride": {
+                      "name": "aovMode",
+                      "selfEnabled": true,
+                      "attribute": "aovMode",
+                      "localRender": false,
+                      "targetNodeName": "defaultArnoldRenderOptions",
+                      "attrValue": {
+                        "type": "Enum",
+                        "connectable": true,
+                        "value": 0,
+                        "enum": {
+                          "0": "disabled",
+                          "1": "enabled",
+                          "2": "batch_only"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "collection": {
+                "name": "chr_geo",
+                "selfEnabled": true,
+                "isolateSelected": false,
+                "selector": {
+                  "simpleSelector": {
+                    "pattern": "CHR_*:* C_*:* *Dana*:* *Albert*:* *Sam_Rig*:* *David_Rig*:* *FlySwatter*:* *P_RigMop*:* *P_Swatter*:* *Spider*:* *spider*:*",
+                    "staticSelection": "",
+                    "typeFilter": 1,
+                    "customFilterValue": "",
+                    "previousPattern": ""
+                  }
+                },
+                "children": []
+              }
+            },
+            {
+              "collection": {
+                "name": "set_holdout",
+                "selfEnabled": true,
+                "isolateSelected": false,
+                "selector": {
+                  "simpleSelector": {
+                    "pattern": "SET_*:* S_*:* *Breakroom* *BreakRoom* *Office* *Set* *set*",
+                    "staticSelection": "",
+                    "typeFilter": 2,
+                    "customFilterValue": "",
+                    "previousPattern": ""
+                  }
+                },
+                "children": [
+                  {
+                    "absOverride": {
+                      "name": "primaryVisibility",
+                      "selfEnabled": true,
+                      "attribute": "primaryVisibility",
+                      "localRender": false,
+                      "attrValue": {
+                        "type": "Bool",
+                        "connectable": true,
+                        "value": false
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "collection": {
+                "name": "contact_shadow_matte",
+                "selfEnabled": true,
+                "isolateSelected": false,
+                "selector": {
+                  "simpleSelector": {
+                    "pattern": "*Floor* *floor* *Ground* *ground* *Desk* *Table* *Counter* *pPlane*",
+                    "staticSelection": "",
+                    "typeFilter": 1,
+                    "customFilterValue": "",
+                    "previousPattern": ""
+                  }
+                },
+                "children": [
+                  {
+                    "materialOverride": {
+                      "name": "contact_aiShadowMatte",
+                      "selfEnabled": true,
+                      "attribute": "",
+                      "localRender": false,
+                      "connectionStr": "film304_aiShadowMatteSG.message"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "collection": {
+                "name": "contact_shadow_pv",
+                "selfEnabled": true,
+                "isolateSelected": false,
+                "selector": {
+                  "simpleSelector": {
+                    "pattern": "*Floor* *floor* *Ground* *ground* *Desk* *Table* *Counter* *pPlane*",
+                    "staticSelection": "",
+                    "typeFilter": 2,
+                    "customFilterValue": "",
+                    "previousPattern": ""
+                  }
+                },
+                "children": [
+                  {
+                    "absOverride": {
+                      "name": "primaryVisibility1",
+                      "selfEnabled": true,
+                      "attribute": "primaryVisibility",
+                      "localRender": false,
+                      "attrValue": {
+                        "type": "Bool",
+                        "connectable": true,
+                        "value": true
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sceneSettings": {
+    "arnold": {
+      "defaultNodes": {
+        "defaultRenderQuality.message": null,
+        "defaultRenderQuality.caching": false,
+        "defaultRenderQuality.frozen": false,
+        "defaultRenderQuality.isHistoricallyInteresting": 2,
+        "defaultRenderQuality.nodeState": 0,
+        "defaultRenderQuality.binMembership": "",
+        "defaultRenderQuality.reflections": 1,
+        "defaultRenderQuality.refractions": 6,
+        "defaultRenderQuality.shadows": 2,
+        "defaultRenderQuality.rayTraceBias": 0.0,
+        "defaultRenderQuality.edgeAntiAliasing": 3,
+        "defaultRenderQuality.renderSample": false,
+        "defaultRenderQuality.useMultiPixelFilter": false,
+        "defaultRenderQuality.pixelFilterType": 2,
+        "defaultRenderQuality.pixelFilterWidthX": 2.200000047683716,
+        "defaultRenderQuality.pixelFilterWidthY": 2.200000047683716,
+        "defaultRenderQuality.plugInFilterWeight": 1.0,
+        "defaultRenderQuality.shadingSamples": 1,
+        "defaultRenderQuality.maxShadingSamples": 8,
+        "defaultRenderQuality.visibilitySamples": 1,
+        "defaultRenderQuality.maxVisibilitySamples": 4,
+        "defaultRenderQuality.volumeSamples": 1,
+        "defaultRenderQuality.particleSamples": 1,
+        "defaultRenderQuality.enableRaytracing": false,
+        "defaultRenderQuality.redThreshold": 0.4000000059604645,
+        "defaultRenderQuality.greenThreshold": 0.30000001192092896,
+        "defaultRenderQuality.blueThreshold": 0.6000000238418579,
+        "defaultRenderQuality.coverageThreshold": 0.125,
+        "defaultRenderGlobals.message": null,
+        "defaultRenderGlobals.caching": false,
+        "defaultRenderGlobals.frozen": false,
+        "defaultRenderGlobals.isHistoricallyInteresting": 2,
+        "defaultRenderGlobals.nodeState": 0,
+        "defaultRenderGlobals.binMembership": "",
+        "defaultRenderGlobals.macCodec": 1919706400,
+        "defaultRenderGlobals.macDepth": 32,
+        "defaultRenderGlobals.macQual": 1024,
+        "defaultRenderGlobals.comFrrt": 24,
+        "defaultRenderGlobals.renderAll": true,
+        "defaultRenderGlobals.ignoreFilmGate": true,
+        "defaultRenderGlobals.quality": null,
+        "defaultRenderGlobals.resolution": null,
+        "defaultRenderGlobals.clipFinalShadedColor": true,
+        "defaultRenderGlobals.enableDepthMaps": true,
+        "defaultRenderGlobals.enableDefaultLight": true,
+        "defaultRenderGlobals.currentRenderer": "arnold",
+        "defaultRenderGlobals.enableStrokeRender": true,
+        "defaultRenderGlobals.onlyRenderStrokes": false,
+        "defaultRenderGlobals.strokesDepthFile": "",
+        "defaultRenderGlobals.imageFormat": 51,
+        "defaultRenderGlobals.imfPluginKey": "exr",
+        "defaultRenderGlobals.gammaCorrection": 1.0,
+        "defaultRenderGlobals.bitDepth": 0,
+        "defaultRenderGlobals.tiffCompression": 0,
+        "defaultRenderGlobals.exrCompression": 0,
+        "defaultRenderGlobals.exrPixelType": 0,
+        "defaultRenderGlobals.topRegion": 256,
+        "defaultRenderGlobals.leftRegion": 0,
+        "defaultRenderGlobals.bottomRegion": 0,
+        "defaultRenderGlobals.rightRegion": 256,
+        "defaultRenderGlobals.useRenderRegion": false,
+        "defaultRenderGlobals.animation": true,
+        "defaultRenderGlobals.animationRange": 1,
+        "defaultRenderGlobals.byFrameStep": 2.0,
+        "defaultRenderGlobals.skipExistingFrames": false,
+        "defaultRenderGlobals.extensionPadding": 4,
+        "defaultRenderGlobals.fieldExtControl": 0,
+        "defaultRenderGlobals.outFormatControl": 0,
+        "defaultRenderGlobals.oddFieldExt": "",
+        "defaultRenderGlobals.evenFieldExt": "",
+        "defaultRenderGlobals.outFormatExt": "",
+        "defaultRenderGlobals.useMayaFileName": true,
+        "defaultRenderGlobals.useFrameExt": false,
+        "defaultRenderGlobals.putFrameBeforeExt": true,
+        "defaultRenderGlobals.periodInExt": 1,
+        "defaultRenderGlobals.imageFilePrefix": "<Scene>/<RenderLayer>/<Scene>_<RenderLayer>",
+        "defaultRenderGlobals.renderVersion": "",
+        "defaultRenderGlobals.bufferName": "<RenderPassType>:<RenderPass>.<Camera>",
+        "defaultRenderGlobals.multiCamNamingMode": 0,
+        "defaultRenderGlobals.composite": false,
+        "defaultRenderGlobals.compositeThreshold": 0.0,
+        "defaultRenderGlobals.shadowsObeyLightLinking": true,
+        "defaultRenderGlobals.shadowsObeyShadowLinking": false,
+        "defaultRenderGlobals.recursionDepth": 2,
+        "defaultRenderGlobals.leafPrimitives": 200,
+        "defaultRenderGlobals.subdivisionPower": 0.25,
+        "defaultRenderGlobals.subdivisionHashSize": 5,
+        "defaultRenderGlobals.logRenderPerformance": false,
+        "defaultRenderGlobals.geometryVector": 20,
+        "defaultRenderGlobals.shadingVector": 60,
+        "defaultRenderGlobals.maximumMemory": 48,
+        "defaultRenderGlobals.numCpusToUse": 0,
+        "defaultRenderGlobals.interruptFrequency": 1,
+        "defaultRenderGlobals.shadowPass": false,
+        "defaultRenderGlobals.iprShadowPass": false,
+        "defaultRenderGlobals.useFileCache": true,
+        "defaultRenderGlobals.optimizeInstances": true,
+        "defaultRenderGlobals.reuseTessellations": true,
+        "defaultRenderGlobals.matteOpacityUsesTransparency": true,
+        "defaultRenderGlobals.motionBlur": false,
+        "defaultRenderGlobals.motionBlurByFrame": 1.0,
+        "defaultRenderGlobals.motionBlurUseShutter": false,
+        "defaultRenderGlobals.motionBlurShutterOpen": -0.5,
+        "defaultRenderGlobals.motionBlurShutterClose": 0.5,
+        "defaultRenderGlobals.fogGeometry": null,
+        "defaultRenderGlobals.applyFogInPost": false,
+        "defaultRenderGlobals.postFogBlur": 1,
+        "defaultRenderGlobals.preMel": "",
+        "defaultRenderGlobals.postMel": "",
+        "defaultRenderGlobals.preRenderLayerMel": "",
+        "defaultRenderGlobals.postRenderLayerMel": "",
+        "defaultRenderGlobals.preRenderMel": "",
+        "defaultRenderGlobals.postRenderMel": "",
+        "defaultRenderGlobals.preFurRenderMel": "",
+        "defaultRenderGlobals.postFurRenderMel": "",
+        "defaultRenderGlobals.createIprFile": false,
+        "defaultRenderGlobals.blurLength": 1.0,
+        "defaultRenderGlobals.blurSharpness": 1.0,
+        "defaultRenderGlobals.smoothValue": 2,
+        "defaultRenderGlobals.useBlur2DMemoryCap": true,
+        "defaultRenderGlobals.blur2DMemoryCap": 200.0,
+        "defaultRenderGlobals.motionBlurType": 1,
+        "defaultRenderGlobals.useDisplacementBoundingBox": true,
+        "defaultRenderGlobals.smoothColor": false,
+        "defaultRenderGlobals.keepMotionVector": false,
+        "defaultRenderGlobals.iprRenderShading": true,
+        "defaultRenderGlobals.iprRenderShadowMaps": true,
+        "defaultRenderGlobals.iprRenderMotionBlur": true,
+        "defaultRenderGlobals.rendercallback": null,
+        "defaultRenderGlobals.renderLayerEnable": false,
+        "defaultRenderGlobals.forceTileSize": false,
+        "defaultRenderGlobals.tileWidth": 64,
+        "defaultRenderGlobals.tileHeight": 64,
+        "defaultRenderGlobals.jitterFinalColor": true,
+        "defaultRenderGlobals.raysSeeBackground": true,
+        "defaultRenderGlobals.oversamplePaintEffects": false,
+        "defaultRenderGlobals.oversamplePfxPostFilter": false,
+        "defaultRenderGlobals.colorProfileEnabled": false,
+        "defaultRenderGlobals.renderingColorProfile": 2,
+        "defaultRenderGlobals.inputColorProfile": 3,
+        "defaultRenderGlobals.outputColorProfile": 2,
+        "defaultRenderGlobals.hyperShadeBinList": "",
+        "defaultRenderGlobals.swatchCamera": null,
+        "defaultRenderGlobals.renderedOutput": 0,
+        "defaultRenderGlobals.defaultTraversalSet": "null",
+        "defaultRenderGlobals.defaultSurfaceShader": "openPBR_shader1",
+        "defaultResolution.message": null,
+        "defaultResolution.caching": false,
+        "defaultResolution.frozen": false,
+        "defaultResolution.isHistoricallyInteresting": 2,
+        "defaultResolution.nodeState": 0,
+        "defaultResolution.binMembership": "",
+        "defaultResolution.width": 1920,
+        "defaultResolution.height": 1080,
+        "defaultResolution.pixelAspect": 1.0,
+        "defaultResolution.aspectLock": false,
+        "defaultResolution.deviceAspectRatio": 1.7777777910232544,
+        "defaultResolution.lockDeviceAspectRatio": false,
+        "defaultResolution.dotsPerInch": 72.0,
+        "defaultResolution.oddFieldFirst": true,
+        "defaultResolution.fields": 0,
+        "defaultResolution.zerothScanline": 0,
+        "defaultResolution.imageSizeUnits": 0,
+        "defaultResolution.pixelDensityUnits": 0
+      },
+      "defaultRendererNodes": {
+        "defaultArnoldFilter.message": null,
+        "defaultArnoldFilter.caching": false,
+        "defaultArnoldFilter.frozen": false,
+        "defaultArnoldFilter.isHistoricallyInteresting": 2,
+        "defaultArnoldFilter.nodeState": 0,
+        "defaultArnoldFilter.binMembership": "",
+        "defaultArnoldFilter.aiTranslator": "contour",
+        "defaultArnoldFilter.aiUserOptions": "",
+        "defaultArnoldFilter.width": 1.649999976158142,
+        "defaultArnoldFilter.domain": 0,
+        "defaultArnoldFilter.scalarMode": false,
+        "defaultArnoldFilter.filterWeights": 1,
+        "defaultArnoldFilter.minimum": 0.0,
+        "defaultArnoldFilter.maximum": 1.0,
+        "defaultArnoldFilter.aiWidth": 2.0,
+        "defaultArnoldFilter.aiFilterWeights": 1,
+        "defaultArnoldRenderOptions.message": null,
+        "defaultArnoldRenderOptions.caching": false,
+        "defaultArnoldRenderOptions.frozen": false,
+        "defaultArnoldRenderOptions.isHistoricallyInteresting": 2,
+        "defaultArnoldRenderOptions.nodeState": 0,
+        "defaultArnoldRenderOptions.binMembership": "",
+        "defaultArnoldRenderOptions.renderGlobals": "defaultRenderGlobals",
+        "defaultArnoldRenderOptions.imageFormat": "",
+        "defaultArnoldRenderOptions.aovMode": 1,
+        "defaultArnoldRenderOptions.denoiseBeauty": false,
+        "defaultArnoldRenderOptions.outputVarianceAOVs": false,
+        "defaultArnoldRenderOptions.renderType": 0,
+        "defaultArnoldRenderOptions.outputAssBoundingBox": false,
+        "defaultArnoldRenderOptions.preserve_scene_data": true,
+        "defaultArnoldRenderOptions.progressive_rendering": true,
+        "defaultArnoldRenderOptions.progressive_initial_level": -3,
+        "defaultArnoldRenderOptions.threads_autodetect": true,
+        "defaultArnoldRenderOptions.threads": 1,
+        "defaultArnoldRenderOptions.bucketScanning": 3,
+        "defaultArnoldRenderOptions.bucketSize": 64,
+        "defaultArnoldRenderOptions.clear_before_render": true,
+        "defaultArnoldRenderOptions.force_scene_update_before_IPR_refresh": false,
+        "defaultArnoldRenderOptions.force_texture_cache_flush_after_render": false,
+        "defaultArnoldRenderOptions.abortOnError": true,
+        "defaultArnoldRenderOptions.errorColorBadTexture": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "defaultArnoldRenderOptions.errorColorBadTextureR": 1.0,
+        "defaultArnoldRenderOptions.errorColorBadTextureG": 0.0,
+        "defaultArnoldRenderOptions.errorColorBadTextureB": 0.0,
+        "defaultArnoldRenderOptions.errorColorBadPixel": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "defaultArnoldRenderOptions.errorColorBadPixelR": 0.0,
+        "defaultArnoldRenderOptions.errorColorBadPixelG": 0.0,
+        "defaultArnoldRenderOptions.errorColorBadPixelB": 1.0,
+        "defaultArnoldRenderOptions.abortOnLicenseFail": true,
+        "defaultArnoldRenderOptions.skipLicenseCheck": false,
+        "defaultArnoldRenderOptions.plugins_path": "$ARNOLD_PLUGIN_PATH",
+        "defaultArnoldRenderOptions.AASamples": 3,
+        "defaultArnoldRenderOptions.GIDiffuseSamples": 0,
+        "defaultArnoldRenderOptions.GISpecularSamples": 0,
+        "defaultArnoldRenderOptions.GITransmissionSamples": 0,
+        "defaultArnoldRenderOptions.GISssSamples": 0,
+        "defaultArnoldRenderOptions.GIVolumeSamples": 0,
+        "defaultArnoldRenderOptions.enableAdaptiveSampling": true,
+        "defaultArnoldRenderOptions.AASamplesMax": 12,
+        "defaultArnoldRenderOptions.AAAdaptiveThreshold": 0.019999999552965164,
+        "defaultArnoldRenderOptions.enableProgressiveRender": false,
+        "defaultArnoldRenderOptions.regionMinX": -2147483648,
+        "defaultArnoldRenderOptions.regionMaxX": -2147483648,
+        "defaultArnoldRenderOptions.regionMinY": -2147483648,
+        "defaultArnoldRenderOptions.regionMaxY": -2147483648,
+        "defaultArnoldRenderOptions.use_sample_clamp": false,
+        "defaultArnoldRenderOptions.use_sample_clamp_AOVs": false,
+        "defaultArnoldRenderOptions.AASampleClamp": 10.0,
+        "defaultArnoldRenderOptions.indirectSampleClamp": 10.0,
+        "defaultArnoldRenderOptions.lock_sampling_noise": false,
+        "defaultArnoldRenderOptions.indirectSpecularBlur": 1.0,
+        "defaultArnoldRenderOptions.dielectricPriorities": true,
+        "defaultArnoldRenderOptions.stochasticVolumeInterpolation": true,
+        "defaultArnoldRenderOptions.AA_seed": 0.0,
+        "defaultArnoldRenderOptions.filterType": "",
+        "defaultArnoldRenderOptions.GIDiffuseDepth": 0,
+        "defaultArnoldRenderOptions.GISpecularDepth": 1,
+        "defaultArnoldRenderOptions.GITransmissionDepth": 8,
+        "defaultArnoldRenderOptions.GIVolumeDepth": 0,
+        "defaultArnoldRenderOptions.GITotalDepth": 2,
+        "defaultArnoldRenderOptions.autoTransparencyDepth": 10,
+        "defaultArnoldRenderOptions.nitsPerUnit": 1000.0,
+        "defaultArnoldRenderOptions.lightLinking": 1,
+        "defaultArnoldRenderOptions.shadowLinking": 1,
+        "defaultArnoldRenderOptions.globalLightSamplesEnabled": false,
+        "defaultArnoldRenderOptions.lightSamples": 4,
+        "defaultArnoldRenderOptions.lowLightThreshold": 0.0010000000474974513,
+        "defaultArnoldRenderOptions.proceduralInstancingOptimization": 1,
+        "defaultArnoldRenderOptions.motion_blur_enable": false,
+        "defaultArnoldRenderOptions.mb_lights_enable": true,
+        "defaultArnoldRenderOptions.mb_camera_enable": true,
+        "defaultArnoldRenderOptions.mb_objects_enable": true,
+        "defaultArnoldRenderOptions.mb_object_deform_enable": true,
+        "defaultArnoldRenderOptions.mb_shader_enable": false,
+        "defaultArnoldRenderOptions.motion_steps": 2,
+        "defaultArnoldRenderOptions.range_type": 1,
+        "defaultArnoldRenderOptions.motion_frames": 0.5,
+        "defaultArnoldRenderOptions.motion_start": -0.25,
+        "defaultArnoldRenderOptions.motion_end": 0.25,
+        "defaultArnoldRenderOptions.maxSubdivisions": -1,
+        "defaultArnoldRenderOptions.subdivFrustumCulling": false,
+        "defaultArnoldRenderOptions.subdivFrustumPadding": 0.0,
+        "defaultArnoldRenderOptions.subdivDicingCamera": null,
+        "defaultArnoldRenderOptions.textureAutotile": 0,
+        "defaultArnoldRenderOptions.textureMaxMemoryMB": 4096.0,
+        "defaultArnoldRenderOptions.textureMaxOpenFiles": 0,
+        "defaultArnoldRenderOptions.textureAcceptUntiled": true,
+        "defaultArnoldRenderOptions.textureAcceptUnmipped": true,
+        "defaultArnoldRenderOptions.textureConservativeLookups": true,
+        "defaultArnoldRenderOptions.textureAutoTxPath": "",
+        "defaultArnoldRenderOptions.autotile": true,
+        "defaultArnoldRenderOptions.use_existing_tiled_textures": true,
+        "defaultArnoldRenderOptions.autotx": true,
+        "defaultArnoldRenderOptions.renderDevice": 0,
+        "defaultArnoldRenderOptions.render_device_fallback": 0,
+        "defaultArnoldRenderOptions.manual_gpu_devices": false,
+        "defaultArnoldRenderOptions.gpu_max_texture_resolution": 0,
+        "defaultArnoldRenderOptions.gpuDefaultNames": "*",
+        "defaultArnoldRenderOptions.gpuDefaultMinMemoryMB": 512,
+        "defaultArnoldRenderOptions.ignoreTextures": false,
+        "defaultArnoldRenderOptions.ignoreShaders": false,
+        "defaultArnoldRenderOptions.ignoreAtmosphere": false,
+        "defaultArnoldRenderOptions.ignoreLights": false,
+        "defaultArnoldRenderOptions.ignoreShadows": false,
+        "defaultArnoldRenderOptions.ignoreSubdivision": false,
+        "defaultArnoldRenderOptions.ignoreDisplacement": true,
+        "defaultArnoldRenderOptions.ignoreBump": false,
+        "defaultArnoldRenderOptions.ignoreSmoothing": false,
+        "defaultArnoldRenderOptions.ignoreMotionBlur": false,
+        "defaultArnoldRenderOptions.ignoreMotion": false,
+        "defaultArnoldRenderOptions.ignoreMotionTransform": false,
+        "defaultArnoldRenderOptions.ignoreMotionDeform": false,
+        "defaultArnoldRenderOptions.ignoreSss": false,
+        "defaultArnoldRenderOptions.ignoreDof": false,
+        "defaultArnoldRenderOptions.ignoreOperators": false,
+        "defaultArnoldRenderOptions.ignoreImagers": false,
+        "defaultArnoldRenderOptions.ignore_list": "",
+        "defaultArnoldRenderOptions.output_ass_filename": "",
+        "defaultArnoldRenderOptions.output_ass_compressed": false,
+        "defaultArnoldRenderOptions.output_ass_mask": 65535,
+        "defaultArnoldRenderOptions.log_to_file": false,
+        "defaultArnoldRenderOptions.log_to_console": true,
+        "defaultArnoldRenderOptions.log_filename": "$MTOA_LOG_PATH/arnold.<f>.log",
+        "defaultArnoldRenderOptions.log_max_warnings": 5,
+        "defaultArnoldRenderOptions.log_verbosity": 1,
+        "defaultArnoldRenderOptions.stats_enable": false,
+        "defaultArnoldRenderOptions.stats_file": "$MTOA_LOG_PATH/arnold_stats.<f>.json",
+        "defaultArnoldRenderOptions.stats_mode": 0,
+        "defaultArnoldRenderOptions.report_enable": false,
+        "defaultArnoldRenderOptions.report_file": "$MTOA_LOG_PATH/arnold_stats.<f>.html",
+        "defaultArnoldRenderOptions.profile_enable": false,
+        "defaultArnoldRenderOptions.profile_file": "$MTOA_LOG_PATH/arnold_profile.<f>.json",
+        "defaultArnoldRenderOptions.mtoa_translation_info": false,
+        "defaultArnoldRenderOptions.background": null,
+        "defaultArnoldRenderOptions.atmosphere": null,
+        "defaultArnoldRenderOptions.operator": null,
+        "defaultArnoldRenderOptions.displayAOV": "beauty",
+        "defaultArnoldRenderOptions.binaryAss": true,
+        "defaultArnoldRenderOptions.referenceTime": 0.0,
+        "defaultArnoldRenderOptions.enable_swatch_render": true,
+        "defaultArnoldRenderOptions.asset_searchpath": "",
+        "defaultArnoldRenderOptions.procedural_searchpath": "",
+        "defaultArnoldRenderOptions.plugin_searchpath": "",
+        "defaultArnoldRenderOptions.texture_searchpath": "",
+        "defaultArnoldRenderOptions.driver": null,
+        "defaultArnoldRenderOptions.filter": null,
+        "defaultArnoldRenderOptions.aiUserOptions": "",
+        "defaultArnoldRenderOptions.expandProcedurals": false,
+        "defaultArnoldRenderOptions.kickRenderFlags": "",
+        "defaultArnoldRenderOptions.absoluteAssetPaths": true,
+        "defaultArnoldRenderOptions.absoluteTexturePaths": true,
+        "defaultArnoldRenderOptions.absoluteProceduralPaths": true,
+        "defaultArnoldRenderOptions.forceTranslateShadingEngines": false,
+        "defaultArnoldRenderOptions.exportAllShadingGroups": false,
+        "defaultArnoldRenderOptions.exportFullPaths": true,
+        "defaultArnoldRenderOptions.exportSeparator": 1,
+        "defaultArnoldRenderOptions.exportNamespace": 1,
+        "defaultArnoldRenderOptions.exportDagName": 0,
+        "defaultArnoldRenderOptions.exportPrefix": "",
+        "defaultArnoldRenderOptions.exportRelativeOutputPaths": false,
+        "defaultArnoldRenderOptions.exportShadingEngine": false,
+        "defaultArnoldRenderOptions.version": "5.5.3",
+        "defaultArnoldRenderOptions.standinDrawOverride": 0,
+        "defaultArnoldRenderOptions.PostTranslation": "",
+        "defaultArnoldRenderOptions.IPRRefinementStarted": "",
+        "defaultArnoldRenderOptions.IPRRefinementFinished": "",
+        "defaultArnoldRenderOptions.IPRStepStarted": "",
+        "defaultArnoldRenderOptions.IPRStepFinished": "",
+        "defaultArnoldRenderOptions.outputOverscan": "",
+        "defaultArnoldRenderOptions.offsetOrigin": false,
+        "defaultArnoldRenderOptions.origin": null,
+        "defaultArnoldRenderOptions.GI_glossy_samples": 1,
+        "defaultArnoldRenderOptions.GI_refraction_samples": 1,
+        "defaultArnoldRenderOptions.textureDiffuseBlur": 0.0,
+        "defaultArnoldRenderOptions.textureSpecularBlur": 0.0,
+        "defaultArnoldRenderOptions.exportMayaUsd": false,
+        "defaultArnoldRenderOptions.avpRegionLeft": 0,
+        "defaultArnoldRenderOptions.avpRegionRight": 0,
+        "defaultArnoldRenderOptions.avpRegionBottom": 0,
+        "defaultArnoldRenderOptions.avpRegionTop": 0,
+        "defaultArnoldDriver.message": null,
+        "defaultArnoldDriver.caching": false,
+        "defaultArnoldDriver.frozen": false,
+        "defaultArnoldDriver.isHistoricallyInteresting": 2,
+        "defaultArnoldDriver.nodeState": 0,
+        "defaultArnoldDriver.binMembership": "",
+        "defaultArnoldDriver.mergeAOVs": true,
+        "defaultArnoldDriver.aiTranslator": "exr",
+        "defaultArnoldDriver.prefix": "",
+        "defaultArnoldDriver.outputMode": 2,
+        "defaultArnoldDriver.colorManagement": 0,
+        "defaultArnoldDriver.aiUserOptions": "",
+        "defaultArnoldDriver.quality": 100,
+        "defaultArnoldDriver.outputPadded": false,
+        "defaultArnoldDriver.dither": true,
+        "defaultArnoldDriver.pngFormat": 0,
+        "defaultArnoldDriver.pngUnpremultAlpha": false,
+        "defaultArnoldDriver.pngSkipAlpha": true,
+        "defaultArnoldDriver.tiffCompression": 1,
+        "defaultArnoldDriver.tiffFormat": 0,
+        "defaultArnoldDriver.tiffTiled": false,
+        "defaultArnoldDriver.unpremultAlpha": false,
+        "defaultArnoldDriver.skipAlpha": false,
+        "defaultArnoldDriver.append": false,
+        "defaultArnoldDriver.deepexrTiled": false,
+        "defaultArnoldDriver.subpixelMerge": true,
+        "defaultArnoldDriver.useRGBOpacity": false,
+        "defaultArnoldDriver.alphaTolerance": 0.009999999776482582,
+        "defaultArnoldDriver.depthTolerance": 0.009999999776482582,
+        "defaultArnoldDriver.alphaHalfPrecision": false,
+        "defaultArnoldDriver.depthHalfPrecision": false,
+        "defaultArnoldDriver.exrCompression": 2,
+        "defaultArnoldDriver.halfPrecision": true,
+        "defaultArnoldDriver.exrTiled": true,
+        "defaultArnoldDriver.multipart": false,
+        "defaultArnoldDriver.preserveLayerName": false,
+        "defaultArnoldDriver.autocrop": false
+      },
+      "userData": {}
+    }
+  },
+  "sceneAOVs": {
+    "arnold": {
+      "aovs": [
+        {
+          "aiAOV_N": {
+            "aiAOV_N.message": null,
+            "aiAOV_N.caching": false,
+            "aiAOV_N.frozen": false,
+            "aiAOV_N.isHistoricallyInteresting": 2,
+            "aiAOV_N.nodeState": 0,
+            "aiAOV_N.binMembership": "",
+            "aiAOV_N.enabled": true,
+            "aiAOV_N.name": "N",
+            "aiAOV_N.type": 7,
+            "aiAOV_N.defaultValue": "",
+            "aiAOV_N.prefix": "",
+            "aiAOV_N.layerName": "",
+            "aiAOV_N.lightPathExpression": "",
+            "aiAOV_N.lightGroups": false,
+            "aiAOV_N.globalAov": true,
+            "aiAOV_N.lightGroupsList": "",
+            "aiAOV_N.camera": "",
+            "aiAOV_N.denoise": false
+          }
+        },
+        {
+          "aiAOV_Z": {
+            "aiAOV_Z.message": null,
+            "aiAOV_Z.caching": false,
+            "aiAOV_Z.frozen": false,
+            "aiAOV_Z.isHistoricallyInteresting": 2,
+            "aiAOV_Z.nodeState": 0,
+            "aiAOV_Z.binMembership": "",
+            "aiAOV_Z.enabled": true,
+            "aiAOV_Z.name": "Z",
+            "aiAOV_Z.type": 4,
+            "aiAOV_Z.defaultValue": "",
+            "aiAOV_Z.prefix": "",
+            "aiAOV_Z.layerName": "",
+            "aiAOV_Z.lightPathExpression": "",
+            "aiAOV_Z.lightGroups": false,
+            "aiAOV_Z.globalAov": true,
+            "aiAOV_Z.lightGroupsList": "",
+            "aiAOV_Z.camera": "",
+            "aiAOV_Z.denoise": false
+          }
+        },
+        {
+          "aiAOV_crypto_object": {
+            "aiAOV_crypto_object.message": null,
+            "aiAOV_crypto_object.caching": false,
+            "aiAOV_crypto_object.frozen": false,
+            "aiAOV_crypto_object.isHistoricallyInteresting": 2,
+            "aiAOV_crypto_object.nodeState": 0,
+            "aiAOV_crypto_object.binMembership": "",
+            "aiAOV_crypto_object.enabled": true,
+            "aiAOV_crypto_object.name": "crypto_object",
+            "aiAOV_crypto_object.type": 5,
+            "aiAOV_crypto_object.defaultValue": "_aov_cryptomatte.outColor",
+            "aiAOV_crypto_object.prefix": "",
+            "aiAOV_crypto_object.layerName": "",
+            "aiAOV_crypto_object.lightPathExpression": "",
+            "aiAOV_crypto_object.lightGroups": false,
+            "aiAOV_crypto_object.globalAov": true,
+            "aiAOV_crypto_object.lightGroupsList": "",
+            "aiAOV_crypto_object.camera": "",
+            "aiAOV_crypto_object.denoise": false
+          }
+        }
+      ],
+      "filters": [
+        {
+          "film304_N_closest_filter": {
+            "film304_N_closest_filter.message": null,
+            "film304_N_closest_filter.caching": false,
+            "film304_N_closest_filter.frozen": false,
+            "film304_N_closest_filter.isHistoricallyInteresting": 2,
+            "film304_N_closest_filter.nodeState": 0,
+            "film304_N_closest_filter.binMembership": "",
+            "film304_N_closest_filter.aiTranslator": "closest",
+            "film304_N_closest_filter.aiUserOptions": "",
+            "film304_N_closest_filter.width": 2.0,
+            "film304_N_closest_filter.domain": 0,
+            "film304_N_closest_filter.scalarMode": false,
+            "film304_N_closest_filter.filterWeights": 1,
+            "film304_N_closest_filter.minimum": 0.0,
+            "film304_N_closest_filter.maximum": 1.0,
+            "film304_N_closest_filter.aiWidth": 2.0,
+            "film304_N_closest_filter.aiFilterWeights": 1
+          }
+        },
+        {
+          "aiAOVFilter1": {
+            "aiAOVFilter1.message": null,
+            "aiAOVFilter1.caching": false,
+            "aiAOVFilter1.frozen": false,
+            "aiAOVFilter1.isHistoricallyInteresting": 2,
+            "aiAOVFilter1.nodeState": 0,
+            "aiAOVFilter1.binMembership": "",
+            "aiAOVFilter1.aiTranslator": "closest",
+            "aiAOVFilter1.aiUserOptions": "",
+            "aiAOVFilter1.width": 2.0,
+            "aiAOVFilter1.domain": 0,
+            "aiAOVFilter1.scalarMode": false,
+            "aiAOVFilter1.filterWeights": 1,
+            "aiAOVFilter1.minimum": 0.0,
+            "aiAOVFilter1.maximum": 1.0,
+            "aiAOVFilter1.aiWidth": 2.0,
+            "aiAOVFilter1.aiFilterWeights": 1
+          }
+        },
+        {
+          "film304_crypto_gaussian_filter": {
+            "film304_crypto_gaussian_filter.message": null,
+            "film304_crypto_gaussian_filter.caching": false,
+            "film304_crypto_gaussian_filter.frozen": false,
+            "film304_crypto_gaussian_filter.isHistoricallyInteresting": 2,
+            "film304_crypto_gaussian_filter.nodeState": 0,
+            "film304_crypto_gaussian_filter.binMembership": "",
+            "film304_crypto_gaussian_filter.aiTranslator": "gaussian",
+            "film304_crypto_gaussian_filter.aiUserOptions": "",
+            "film304_crypto_gaussian_filter.width": 2.0,
+            "film304_crypto_gaussian_filter.domain": 0,
+            "film304_crypto_gaussian_filter.scalarMode": false,
+            "film304_crypto_gaussian_filter.filterWeights": 1,
+            "film304_crypto_gaussian_filter.minimum": 0.0,
+            "film304_crypto_gaussian_filter.maximum": 1.0,
+            "film304_crypto_gaussian_filter.aiWidth": 2.0,
+            "film304_crypto_gaussian_filter.aiFilterWeights": 1
+          }
+        }
+      ],
+      "drivers": [
+        {
+          "defaultArnoldDriver": {
+            "defaultArnoldDriver.message": null,
+            "defaultArnoldDriver.caching": false,
+            "defaultArnoldDriver.frozen": false,
+            "defaultArnoldDriver.isHistoricallyInteresting": 2,
+            "defaultArnoldDriver.nodeState": 0,
+            "defaultArnoldDriver.binMembership": "",
+            "defaultArnoldDriver.mergeAOVs": true,
+            "defaultArnoldDriver.aiTranslator": "exr",
+            "defaultArnoldDriver.prefix": "",
+            "defaultArnoldDriver.outputMode": 2,
+            "defaultArnoldDriver.colorManagement": 0,
+            "defaultArnoldDriver.aiUserOptions": "",
+            "defaultArnoldDriver.quality": 100,
+            "defaultArnoldDriver.outputPadded": false,
+            "defaultArnoldDriver.dither": true,
+            "defaultArnoldDriver.pngFormat": 0,
+            "defaultArnoldDriver.pngUnpremultAlpha": false,
+            "defaultArnoldDriver.pngSkipAlpha": true,
+            "defaultArnoldDriver.tiffCompression": 1,
+            "defaultArnoldDriver.tiffFormat": 0,
+            "defaultArnoldDriver.tiffTiled": false,
+            "defaultArnoldDriver.unpremultAlpha": false,
+            "defaultArnoldDriver.skipAlpha": false,
+            "defaultArnoldDriver.append": false,
+            "defaultArnoldDriver.deepexrTiled": false,
+            "defaultArnoldDriver.subpixelMerge": true,
+            "defaultArnoldDriver.useRGBOpacity": false,
+            "defaultArnoldDriver.alphaTolerance": 0.009999999776482582,
+            "defaultArnoldDriver.depthTolerance": 0.009999999776482582,
+            "defaultArnoldDriver.alphaHalfPrecision": false,
+            "defaultArnoldDriver.depthHalfPrecision": false,
+            "defaultArnoldDriver.exrCompression": 2,
+            "defaultArnoldDriver.halfPrecision": true,
+            "defaultArnoldDriver.exrTiled": true,
+            "defaultArnoldDriver.multipart": false,
+            "defaultArnoldDriver.preserveLayerName": false,
+            "defaultArnoldDriver.autocrop": false
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "aiAOV_N": [
+            {
+              "driver": "defaultArnoldDriver",
+              "filter": "film304_N_closest_filter"
+            }
+          ]
+        },
+        {
+          "aiAOV_Z": [
+            {
+              "driver": "defaultArnoldDriver",
+              "filter": "aiAOVFilter1"
+            }
+          ]
+        },
+        {
+          "aiAOV_crypto_object": [
+            {
+              "driver": "defaultArnoldDriver",
+              "filter": "film304_crypto_gaussian_filter"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sceneLightEditor": {
+    "lightEditor": {
+      "name": "lightEditor"
+    },
+    "lightGroupToChildren": {
+      "lightEditor": []
+    },
+    "lightItemToParent": {},
+    "lightGroupProperties": {
+      "lightEditor": [
+        true,
+        false,
+        "None"
+      ]
+    }
+  }
+}

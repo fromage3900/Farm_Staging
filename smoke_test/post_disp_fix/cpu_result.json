@@ -1,0 +1,32 @@
+{
+  "device": "cpu",
+  "resolution": "1920x1080",
+  "ignoreDisplacement": 1,
+  "disabled_ref_aovs": 0,
+  "vram_samples_used_free_total_mib": [
+    "5657, 6341, 12282",
+    "5655, 6343, 12282",
+    "5777, 6221, 12282"
+  ],
+  "ok": true,
+  "renders": {
+    "BG_Set": {
+      "path": "X:/Farm_Staging/smoke_test/post_disp_fix/cpu/tmp/BG_Set/S_Scene1_JCF_BG_Set.0001.exr",
+      "exists": true,
+      "size_bytes": 7127764,
+      "magic_ok": true,
+      "oiiotool_exit": 0,
+      "oiiotool_summary": "X:\\Farm_Staging\\smoke_test\\post_disp_fix\\cpu\\tmp\\BG_Set\\S_Scene1_JCF_BG_Set.0001.exr : 1920 x 1080, 4 channel, half openexr",
+      "sec_per_frame": 640.997
+    },
+    "CHR_Beauty": {
+      "path": "X:/Farm_Staging/smoke_test/post_disp_fix/cpu/tmp/CHR_Beauty/S_Scene1_JCF_CHR_Beauty.0001.exr",
+      "exists": true,
+      "size_bytes": 253719,
+      "magic_ok": true,
+      "oiiotool_exit": 0,
+      "oiiotool_summary": "X:\\Farm_Staging\\smoke_test\\post_disp_fix\\cpu\\tmp\\CHR_Beauty\\S_Scene1_JCF_CHR_Beauty.0001.exr : 1920 x 1080, 4 channel, half openexr",
+      "sec_per_frame": 23.521
+    }
+  }
+}

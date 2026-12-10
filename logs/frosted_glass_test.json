@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-10T13:42:41",
+  "shot_tested": "C_Scene41_PMB",
+  "frame": 340,
+  "camera": "|Scene41_CAM_PMB|Scene41_CAM_PMB",
+  "render_exit": 0,
+  "render_wall_sec": 263.444,
+  "arnold_render_sec": 224.005,
+  "peak_ram_log_mb": 18399,
+  "exr_path": "X:/Farm_Staging/smoke_test/frosted_glass_test/C_Scene41_PMB_glasstest/C_Scene41_PMB_glasstest.0340.exr",
+  "exr_size_mb": 15.47,
+  "beauty_png": "X:/Farm_Staging/smoke_test/frosted_glass_test/glass_beauty_preview.png",
+  "crypto_png": "X:/Farm_Staging/smoke_test/frosted_glass_test/glass_crypto00_preview.png",
+  "glass_door_window_manifest_entries": [
+    "S_BreakRoom:BR_DoorHeaderShape",
+    "S_BreakRoom:BR_DoorJamb_NorthShape",
+    "S_BreakRoom:BR_DoorJamb_SouthShape",
+    "S_BreakRoom:O_CabinetDoor2_ZMJShape",
+    "S_BreakRoom:O_CabinetDoor3_ZMJShape",
+    "S_BreakRoom:O_CabinetDoor4_ZMJShape",
+    "S_BreakRoom:O_CabinetDoor5_ZMJShape",
+    "S_BreakRoom:O_CabinetDoor6_ZMJShape",
+    "S_BreakRoom:O_CabnetDoor_ZMJShape",
+    "S_BreakRoom:O_DoorHinge_KSShape",
+    "S_BreakRoom:O_Door_KSShape",
+    "S_BreakRoom:O_WallWindow_ZMJ1Shape",
+    "S_BreakRoom:O_WallWindow_ZMJShape",
+    "S_BreakRoom:O_Window_ZMJ1Shape",
+    "S_BreakRoom:O_Window_ZMJShape"
+  ],
+  "oiiotool_stats_excerpt": "X:\\Farm_Staging\\smoke_test\\frosted_glass_test\\C_Scene41_PMB_glasstest\\C_Scene41_PMB_glasstest.0340.exr : 1920 x 1080, 23 channel, half/half/half/half/half/half/half/half/half/half/half/float/float/float/float/float/float/float/float/float/float/float/float openexr\n    Stats Min: 0.000000 0.000000 0.000000 0.000000 35.781250 -0.998047 -1.000000 -0.682617 0.000000 0.000000 0.000000 -26807365533696.000000 0.341776 -26807365533696.000000 0.000000 -26807365533696.000000 0.000000 -26807365533696.000000 0.000000 0.000000 0.000000 0.000000 0.000000 (float)\n    Stats Max: 8.570312 6.593750 5.152344 1.000000 853.500000 1.000000 0.964355 1.000000 0.000000 0.000000 0.000000 7875654578495542712701111687547191296.000000 1.000000 7875654578495542712701111687547191296.000000 0.500000 1175855187347789940409733720093753344.000000 0.324787 142960624811026464873906176.000000 0.169482 142960624811026464873906176.000000 0.000838 0.000000 0.000000 (float)\n    Stats Avg: 0.135744 0.116616 0.118927 0.039690 202.488892 0.042817 -0.007777 0.077929 0.000000 0.000000 0.000000 18967383038119989519330158596587520.000000 0.980136 771102560094286813511129380159488.000000 0.019079 7989382124906054470972066496512.000000 0.000776 20064957225617995071488.000000 0.000009 206829607289966559232.000000 0.000000 0.000000 0.000000 (float)\n    Stats StdDev: 0.216260 0.190947 0.184587 0.173327 144.210205 0.202882 0.083044 0.265406 0.000000 0.000000 0.000000 147884643909201898979841953167835136.000000 0.071641 45614292447625735583349337141280768.000000 0.068256 2789758847076539254463715220652032.000000 0.009568 1693441081925656616370176.000000 0.000526 171954783647597405929472.000000 0.000005 0.000000 0.000000 (float)\n    Stats NanCount: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 \n    Stats InfCount: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 \n    Stats FiniteCount: 2073600 2073600 2073600 2073600 2073600 2073600 2073600 2073600 2073600 2073600 2073600 2073600 2073600 2073600 2073600 2073600 2073600 20736"
+}

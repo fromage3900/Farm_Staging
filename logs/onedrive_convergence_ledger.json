@@ -1,0 +1,721 @@
+{
+  "generated_at": "2026-12-10T14:44:33",
+  "dry_run": false,
+  "counts": {
+    "keep_converged_newer:no_change": 3,
+    "archive_variant:variant_archived": 1,
+    "replace_newer:replaced": 1,
+    "add_from_onedrive_root_zip:copied": 33,
+    "keep_converged_derived_cache:no_change": 37,
+    "add_onedrive_doc:copied": 5,
+    "add_from_canon_onedrive_mirror:copied": 11
+  },
+  "entries": [
+    {
+      "action": "keep_converged_newer",
+      "rel": "scenes/Refrences/C_Guy.mb",
+      "reason": "Converged copy is newer (2026-12-09 10:04 vs zip 08:05).",
+      "zip_size": 38731176,
+      "zip_mtime": "2026-12-09 08:05:12",
+      "status": "no_change"
+    },
+    {
+      "action": "archive_variant",
+      "rel": "scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb",
+      "reason": "Geometry/lights/cameras/texture set identical to converged master (269 meshes, 232 textures, probed). Root-zip copy only adds 5 render-setup lighting-look layers and drops 9 static O_Counter_KS keys. Converged keeps the repathed, AOV-cleaned, render-proven master; the variant is archived under scenes/Refrences/_onedrive_variants.",
+      "zip_size": 19873160,
+      "zip_mtime": "2026-12-09 16:02:32",
+      "variant_path": "X:/Farm_Staging/converged/scenes/Refrences/_onedrive_variants/S_Breakroom_AiToonShaded_v002_20261203__onedrive_root_20261209_1602_lighting_looks.mb",
+      "crc_ok": true,
+      "status": "variant_archived"
+    },
+    {
+      "action": "keep_converged_newer",
+      "rel": "scenes/Refrences/S_OfficeScene01_AiToonShaded.mb",
+      "reason": "Converged copy derives from the newer 2026-12-09 09:23 master (zip copy is 08:41), repathed + AOV-cleaned.",
+      "zip_size": 16802108,
+      "zip_mtime": "2026-12-09 08:41:04",
+      "status": "no_change"
+    },
+    {
+      "action": "replace_newer",
+      "rel": "scenes/Refrences/C_SpiderWalk_SuperSlow_PMB_003.mb",
+      "reason": "OneDrive root zip copy is newer (2026-12-09 19:36 vs 08:05); old converged copy archived to _superseded.",
+      "zip_size": 3669144,
+      "zip_mtime": "2026-12-09 19:36:38",
+      "archived_old_to": "X:/Farm_Staging/_superseded/scenes/Refrences/C_SpiderWalk_SuperSlow_PMB_003__pre_onedrive_20261210.mb",
+      "status": "replaced"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "scenes/Refrences/C_SpiderWalk_Fast_PMB_001.mb",
+      "size": 3574748,
+      "dst": "X:/Farm_Staging/converged/scenes/Refrences/C_SpiderWalk_Fast_PMB_001.mb",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "scenes/Refrences/C_SpiderWalk_Medium_PMB_002.mb",
+      "size": 3659544,
+      "dst": "X:/Farm_Staging/converged/scenes/Refrences/C_SpiderWalk_Medium_PMB_002.mb",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "keep_converged_newer",
+      "rel": "scenes/Spline animation/S_Scene1_JCF.mb",
+      "reason": "Converged copy is newer (2026-12-09 10:23 vs zip 08:03).",
+      "zip_size": 629496,
+      "zip_mtime": "2026-12-09 08:03:10",
+      "status": "no_change"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "scenes/Spline animation/R_Scene12_ENR.mb",
+      "size": 1420944,
+      "dst": "X:/Farm_Staging/converged/scenes/Spline animation/R_Scene12_ENR.mb",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/ad8171ed_T_Tilable_Blinds_Curvature_1024_Raw_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/DefaultMaterial_Base_color_Utility - sRGB - Texture_1001_sRGB_ACEScg.jpg.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/DefaultMaterial_Metallic_Utility - Raw_1001_Raw_ACEScg.jpg.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/DefaultMaterial_Roughness_Utility - Raw_1001_Raw_ACEScg.jpg.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1031_sRGB_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Height_Utility - Raw.1031_Raw_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Metallic_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001_sRGB_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Metallic_Utility - Raw.1001_Raw_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Normal_Utility - Raw.1001_Raw_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Roughness_Utility - Raw.1001_Raw_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_BaseColor.1001_sRGB_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Metallic.1001_Raw_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Normal.1001_Raw_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Roughness.1001_Raw_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/Office/P_ComputerMonitor_AC_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 186669,
+      "dst": "X:/Farm_Staging/converged/sourceimages/Office/P_ComputerMonitor_AC_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/P_Cubical_KMP_Material _21_BaseColor.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/P_Vase1_CRP (2)_DefaultMaterial_Height_Utility - Raw.1001_Raw_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/T_Bookshelf_M_YJJ_Raw_ACEScg.jpg.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/T_Tilable_WoodLaminate_BaseColor_1024_sRGB_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/43996d54_T_Tilable_Blinds_Height_1024.png_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/6c7fb366_T_Tilable_Blinds_ORM_1024.png_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/6e03e988_T_Tilable_Blinds_BaseColor_1024.png_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/ad8171ed_T_Tilable_Blinds_Curvature_1024.png_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Roughness.1031.png_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/P_ComputerMonitor_AC_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001.png_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_BaseColor.1001.jpg_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_Metalness.1001.jpg_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_Roughness.1001.jpg_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/T_BlueStickyNote_KMP.png_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/T_Mouse_N_ZMJ.jpg_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/T_OFF_Monitor_UI_Glow.png_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_BaseColor_1024.png_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_Curvature_1024.png_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_Height_1024.png_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_ORM_1024.png_hcm.swatch",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/O_BreakRoomWoodFloor_ZMJ_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 10316496,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/O_BreakRoomWoodFloor_ZMJ_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/O_BreakRoomWoodFloor_ZMJ_DefaultMaterial_Metallic_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 2344,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/O_BreakRoomWoodFloor_ZMJ_DefaultMaterial_Metallic_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/O_BreakRoomWoodFloor_ZMJ_DefaultMaterial_Normal_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 9687895,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/O_BreakRoomWoodFloor_ZMJ_DefaultMaterial_Normal_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/O_BreakRoomWoodFloor_ZMJ_DefaultMaterial_Roughness_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 8020408,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/O_BreakRoomWoodFloor_ZMJ_DefaultMaterial_Roughness_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/O_Counter_ZMJ (2)_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 95734,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/O_Counter_ZMJ (2)_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/O_Counter_ZMJ (2)_DefaultMaterial_Metallic_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 23827,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/O_Counter_ZMJ (2)_DefaultMaterial_Metallic_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/O_Counter_ZMJ (2)_DefaultMaterial_Normal_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 1583141,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/O_Counter_ZMJ (2)_DefaultMaterial_Normal_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/O_Counter_ZMJ (2)_DefaultMaterial_Roughness_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 733401,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/O_Counter_ZMJ (2)_DefaultMaterial_Roughness_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/textures/O_Table_ZMJ_O_Table_ENR_BaseColor.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/O_Table_ZMJ_O_Table_ENR_Height.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 423448,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/O_Table_ZMJ_O_Table_ENR_Height.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/O_Table_ZMJ_O_Table_ENR_Metallic.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 54709,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/O_Table_ZMJ_O_Table_ENR_Metallic.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/O_Table_ZMJ_O_Table_ENR_Normal.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 2345094,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/O_Table_ZMJ_O_Table_ENR_Normal.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "keep_converged_derived_cache",
+      "rel": "sourceimages/textures/O_Table_ZMJ_O_Table_ENR_Roughness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "status": "no_change",
+      "reason": "Auto-generated .tx / swatch cache; every source texture in the zip is byte-identical in converged."
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_AirFreshener_KS (1)_Material.001_BaseColor_Utility - sRGB - Texture.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 881772,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_AirFreshener_KS (1)_Material.001_BaseColor_Utility - sRGB - Texture.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_AirFreshener_KS (1)_Material.001_Metallic_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 83245,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_AirFreshener_KS (1)_Material.001_Metallic_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_AirFreshener_KS (1)_Material.001_Normal_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 963056,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_AirFreshener_KS (1)_Material.001_Normal_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_AirFreshener_KS (1)_Material.001_Roughness_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 563234,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_AirFreshener_KS (1)_Material.001_Roughness_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_BreakroomTable_AC_T_BreakroomTable_JCF_BaseColor.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 892726,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_BreakroomTable_AC_T_BreakroomTable_JCF_BaseColor.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_BreakroomTable_AC_T_BreakroomTable_JCF_Height.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 27089,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_BreakroomTable_AC_T_BreakroomTable_JCF_Height.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_BreakroomTable_AC_T_BreakroomTable_JCF_Metallic.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 25324,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_BreakroomTable_AC_T_BreakroomTable_JCF_Metallic.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_BreakroomTable_AC_T_BreakroomTable_JCF_Normal.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 746766,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_BreakroomTable_AC_T_BreakroomTable_JCF_Normal.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_BreakroomTable_AC_T_BreakroomTable_JCF_Roughness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 629082,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_BreakroomTable_AC_T_BreakroomTable_JCF_Roughness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_DonutBox_KS (1)_openPBR_shader1_BaseColor_Utility - sRGB - Texture.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 679535,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_DonutBox_KS (1)_openPBR_shader1_BaseColor_Utility - sRGB - Texture.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_DonutBox_KS (1)_openPBR_shader1_Metallic_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 2316,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_DonutBox_KS (1)_openPBR_shader1_Metallic_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_DonutBox_KS (1)_openPBR_shader1_Normal_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 1325934,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_DonutBox_KS (1)_openPBR_shader1_Normal_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_DonutBox_KS (1)_openPBR_shader1_Roughness_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 467979,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_DonutBox_KS (1)_openPBR_shader1_Roughness_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_Laptop_KS (2)_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 401378,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_Laptop_KS (2)_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_Laptop_KS (2)_DefaultMaterial_Emissive_Utility - sRGB - Texture.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 72390,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_Laptop_KS (2)_DefaultMaterial_Emissive_Utility - sRGB - Texture.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_Laptop_KS (2)_DefaultMaterial_Metallic_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 347770,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_Laptop_KS (2)_DefaultMaterial_Metallic_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_Laptop_KS (2)_DefaultMaterial_Normal_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 352239,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_Laptop_KS (2)_DefaultMaterial_Normal_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_from_onedrive_root_zip",
+      "rel": "sourceimages/textures/P_Laptop_KS (2)_DefaultMaterial_Roughness_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "size": 820153,
+      "dst": "X:/Farm_Staging/converged/sourceimages/textures/P_Laptop_KS (2)_DefaultMaterial_Roughness_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+      "reason": "Present only in the newest OneDrive Render_Farm_Proyect.zip.",
+      "crc_ok": true,
+      "status": "copied"
+    },
+    {
+      "action": "add_onedrive_doc",
+      "src": "X:/Farm_Staging/_onedrive_20261210/VFX & Postproduction/Render Layer Settings + READ ME Google Doc.url",
+      "dst": "X:/Farm_Staging/converged/docs/onedrive_vfx_postproduction/Render Layer Settings + READ ME Google Doc.url",
+      "reason": "Team render-layer README / toon shader guide / Nuke base comp / render-layer template.",
+      "size": 120,
+      "crc": "985dc11b",
+      "status": "copied"
+    },
+    {
+      "action": "add_onedrive_doc",
+      "src": "X:/Farm_Staging/_onedrive_20261210/VFX & Postproduction/Render Layer Settings + READ ME.pdf",
+      "dst": "X:/Farm_Staging/converged/docs/onedrive_vfx_postproduction/Render Layer Settings + READ ME.pdf",
+      "reason": "Team render-layer README / toon shader guide / Nuke base comp / render-layer template.",
+      "size": 108591,
+      "crc": "44d153e0",
+      "status": "copied"
+    },
+    {
+      "action": "add_onedrive_doc",
+      "src": "X:/Farm_Staging/_onedrive_20261210/VFX & Postproduction/Nuke_Base_File/Nuke_ShortFilm_BaseFile_OSC.nk",
+      "dst": "X:/Farm_Staging/converged/docs/onedrive_vfx_postproduction/Nuke_Base_File/Nuke_ShortFilm_BaseFile_OSC.nk",
+      "reason": "Team render-layer README / toon shader guide / Nuke base comp / render-layer template.",
+      "size": 5158,
+      "crc": "240a48ce",
+      "status": "copied"
+    },
+    {
+      "action": "add_onedrive_doc",
+      "src": "X:/Farm_Staging/_onedrive_20261210/VFX & Postproduction/Render_Layers/Render_Layers_Base.json",
+      "dst": "X:/Farm_Staging/converged/docs/onedrive_vfx_postproduction/Render_Layers/Render_Layers_Base.json",
+      "reason": "Team render-layer README / toon shader guide / Nuke base comp / render-layer template.",
+      "size": 31048,
+      "crc": "b57e6fdf",
+      "status": "copied"
+    },
+    {
+      "action": "add_onedrive_doc",
+      "src": "X:/Farm_Staging/_onedrive_20261210/VFX & Postproduction/toonshader/ToonShader_Setup.pdf",
+      "dst": "X:/Farm_Staging/converged/docs/onedrive_vfx_postproduction/toonshader/ToonShader_Setup.pdf",
+      "reason": "Team render-layer README / toon shader guide / Nuke base comp / render-layer template.",
+      "size": 713789,
+      "crc": "7647c224",
+      "status": "copied"
+    },
+    {
+      "action": "add_from_canon_onedrive_mirror",
+      "src": "F:/film-304-canon-onedrive/Rigs/Co-Workers/David_Rig_v1.51/David_Rig_v1.51.mb",
+      "dst": "X:/Farm_Staging/converged/scenes/Refrences/David_Rig_v1.51.mb",
+      "reason": "Character rig referenced by S_Sceen46/47/49/50_OSC; not toon-shaded (0 aiToon nodes) - flagged for owner.",
+      "size": 35833504,
+      "crc": "d64c348d",
+      "status": "copied"
+    },
+    {
+      "action": "add_from_canon_onedrive_mirror",
+      "src": "F:/film-304-canon-onedrive/Rigs/Co-Workers/David_Rig_v1.51/Textures/DavidShoes_Texture.png",
+      "dst": "X:/Farm_Staging/converged/sourceimages/TexturesDavid/DavidShoes_Texture.png",
+      "reason": "David rig texture.",
+      "size": 1972688,
+      "crc": "6cd955e8",
+      "status": "copied"
+    },
+    {
+      "action": "add_from_canon_onedrive_mirror",
+      "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/scenes/Refrences/canonical/P_RigMop_KMP.ma",
+      "dst": "X:/Farm_Staging/converged/scenes/Refrences/P_RigMop_KMP.ma",
+      "reason": "Mop rig referenced by S_Scene64-69 (same bytes as canon OneDrive Rigs/R_Mop_KMP).",
+      "size": 176571,
+      "crc": "322f1d69",
+      "status": "copied"
+    },
+    {
+      "action": "add_from_canon_onedrive_mirror",
+      "src": "F:/film-304-canon-onedrive/3D Models/Maya Files/P_Laptop_KS.ma",
+      "dst": "X:/Farm_Staging/converged/scenes/Refrences/P_Laptop_KS.ma",
+      "reason": "Prop referenced by S_Scene19/21/22/24.",
+      "size": 258834,
+      "crc": "8b1e1803",
+      "status": "copied"
+    },
+    {
+      "action": "add_from_canon_onedrive_mirror",
+      "src": "F:/film-304-canon-onedrive/3D Models/Maya Files/O_CoffeeMugLarge_ZMJ.ma",
+      "dst": "X:/Farm_Staging/converged/scenes/Refrences/O_CoffeeMugLarge_ZMJ.ma",
+      "reason": "Prop referenced by S_Scene18_EF.",
+      "size": 282298,
+      "crc": "f82b4cb7",
+      "status": "copied"
+    },
+    {
+      "action": "add_from_canon_onedrive_mirror",
+      "src": "F:/film-304-canon-onedrive/3D Models/FBX Files/P_Swatter_KS.fbx",
+      "dst": "X:/Farm_Staging/converged/scenes/Refrences/P_Swatter_KS.fbx",
+      "reason": "Prop referenced by S_Scene20/33/43/58/59/60.",
+      "size": 27756,
+      "crc": "7dd4b2c7",
+      "status": "copied"
+    },
+    {
+      "action": "add_from_canon_onedrive_mirror",
+      "src": "F:/film-304-canon-onedrive/3D Models/FBX Files/P_BugSpray_KS.fbx",
+      "dst": "X:/Farm_Staging/converged/scenes/Refrences/P_BugSpray_KS.fbx",
+      "reason": "Prop referenced by S_Scene63_CRP_Revised.",
+      "size": 40540,
+      "crc": "8044108d",
+      "status": "copied"
+    },
+    {
+      "action": "add_from_canon_onedrive_mirror",
+      "src": "F:/film-304-canon-onedrive/3D Models/FBX Files/P_ Lighter_KMP.fbx",
+      "dst": "X:/Farm_Staging/converged/scenes/Refrences/P_ Lighter_KMP.fbx",
+      "reason": "Prop referenced by S_Scene63_CRP_Revised.",
+      "size": 40608,
+      "crc": "8bd010aa",
+      "status": "copied"
+    },
+    {
+      "action": "add_from_canon_onedrive_mirror",
+      "src": "F:/film-304-canon-onedrive/Rigs/Co-Workers/David_Rig_v1.51/Textures/David_Skin_Texture/David_Diffuse.1001.png",
+      "dst": "X:/Farm_Staging/converged/sourceimages/TexturesDavid/David_Skin_Texture/David_Diffuse.1001.png",
+      "reason": "David rig skin textures.",
+      "size": 2912095,
+      "crc": "336532c2",
+      "status": "copied"
+    },
+    {
+      "action": "add_from_canon_onedrive_mirror",
+      "src": "F:/film-304-canon-onedrive/Rigs/Co-Workers/David_Rig_v1.51/Textures/David_Skin_Texture/David_Diffuse.1002.png",
+      "dst": "X:/Farm_Staging/converged/sourceimages/TexturesDavid/David_Skin_Texture/David_Diffuse.1002.png",
+      "reason": "David rig skin textures.",
+      "size": 2585478,
+      "crc": "eee053be",
+      "status": "copied"
+    },
+    {
+      "action": "add_from_canon_onedrive_mirror",
+      "src": "F:/film-304-canon-onedrive/Rigs/Co-Workers/David_Rig_v1.51/Textures/David_Skin_Texture/David_Diffuse.1003.png",
+      "dst": "X:/Farm_Staging/converged/sourceimages/TexturesDavid/David_Skin_Texture/David_Diffuse.1003.png",
+      "reason": "David rig skin textures.",
+      "size": 2114569,
+      "crc": "2ec028a8",
+      "status": "copied"
+    }
+  ]
+}

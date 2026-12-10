@@ -1,0 +1,57 @@
+{
+  "mode": "cpu_shot",
+  "mtoa_version": "5.6.2",
+  "arnold_core_version": "7.5.2.0",
+  "selected_scene": "scenes/Spline animation/S_Scene1_JCF.mb",
+  "selection_reason": "Selected scenes/Spline animation/S_Scene1_JCF.mb: missing=1, total_refs=2, aiToon_in_base=0, cameras=4",
+  "in_memory_ref_repaths_for_smoke": [
+    {
+      "ref": "C_GuyRN",
+      "from": "D:/animation/office spider/rigs/OneDrive_2026-10-23/Sam Rig/C_Guy.mb",
+      "to": "X:/Farm_Staging/converged/scenes/Refrences/C_Guy.mb"
+    }
+  ],
+  "camera_used": "|C_Scene2_JCF|C_Scene2_JCFShape",
+  "driver_config": {
+    "zips_enum_index": 2,
+    "exrCompression_enum": "none:rle:zips:zip:piz:pxr24:b44:b44a:dwaa:dwab"
+  },
+  "toon_and_contour": {
+    "aiToon_node_type_present": true,
+    "aiToon_scene_count": 51,
+    "contour_filter_present": true,
+    "defaultArnoldFilter_translator_after": "contour",
+    "gpu_toon_note": "GPU toon is direct lighting only - no GI bounce/reflections."
+  },
+  "render_layers_setup": {
+    "set_transforms_count": 275,
+    "chr_transforms_count": 44,
+    "floor_shapes_count": 2,
+    "chr_proxy_created": false,
+    "layers": [
+      "BG_Set",
+      "CHR_Beauty"
+    ]
+  },
+  "ok": true,
+  "renders": {
+    "BG_Set": {
+      "path": "X:/Farm_Staging/smoke_test/renders_cpu_shot/tmp/BG_Set/smoke_BG_Set.0001.exr",
+      "exists": true,
+      "size_bytes": 1524540,
+      "magic_ok": true,
+      "oiiotool_exit": 0,
+      "oiiotool_info": "Reading X:\\Farm_Staging\\smoke_test\\renders_cpu_shot\\tmp\\BG_Set\\smoke_BG_Set.0001.exr\nX:\\Farm_Staging\\smoke_test\\renders_cpu_shot\\tmp\\BG_Set\\smoke_BG_Set.0001.exr :  960 x  540, 4 channel, half openexr\n    channel list: R, G, B, A\n    tile size: 64 x 64\n    arnold/AA_adaptive_threshold: 0.02\n    arnold/AA_samples: 3\n    arnold/AA_samples_max: 12\n    arnold/AA_seed: -2082661815\n    arnold/aovs/RGBA/filter: \"contour_filter\"\n    arnold/aovs/RGBA/filter_width: 1.65\n    arnold/aovs/RGBA/lpe: 1\n    arnold/aovs/RGBA/lpe_expression: \"C.*\"\n    arnold/aovs/RGBA/source: \"RGBA\"\n    arnold/auto_transparency_depth: 10\n    arnold/bounds_max_x: 959\n    arnold/bounds_max_y: 539\n    arnold/bounds_min_x: 0\n    arnold/bounds_min_y: 0\n    arnold/camera/far_clip: 10000\n    arnold/camera/near_clip: 0.1\n    arnold/color_manager: \"color_manager_ocio\"\n    arnold/color_space: \"ACEScg\"\n    arnold/diffuse_depth: 1\n    arnold/diffuse_samples: 0\n    arnold/fis_filter: \"none\"\n    arnold/fis_filter_width: 3\n    arnold/fps: 24\n    arnold/frame: 1\n    arnold/host/hw: \"1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB\"\n    arnold/host/name: \"fromage\"\n    arnold/host/os: \"Windows 10 (version 10.0, bui",
+      "sec_per_frame": 96.96
+    },
+    "CHR_Beauty": {
+      "path": "X:/Farm_Staging/smoke_test/renders_cpu_shot/tmp/CHR_Beauty/smoke_CHR_Beauty.0001.exr",
+      "exists": true,
+      "size_bytes": 1551770,
+      "magic_ok": true,
+      "oiiotool_exit": 0,
+      "oiiotool_info": "Reading X:\\Farm_Staging\\smoke_test\\renders_cpu_shot\\tmp\\CHR_Beauty\\smoke_CHR_Beauty.0001.exr\nX:\\Farm_Staging\\smoke_test\\renders_cpu_shot\\tmp\\CHR_Beauty\\smoke_CHR_Beauty.0001.exr :  960 x  540, 4 channel, half openexr\n    channel list: R, G, B, A\n    tile size: 64 x 64\n    arnold/AA_adaptive_threshold: 0.02\n    arnold/AA_samples: 3\n    arnold/AA_samples_max: 12\n    arnold/AA_seed: -2082661815\n    arnold/aovs/RGBA/filter: \"contour_filter\"\n    arnold/aovs/RGBA/filter_width: 1.65\n    arnold/aovs/RGBA/lpe: 1\n    arnold/aovs/RGBA/lpe_expression: \"C.*\"\n    arnold/aovs/RGBA/source: \"RGBA\"\n    arnold/auto_transparency_depth: 10\n    arnold/bounds_max_x: 959\n    arnold/bounds_max_y: 539\n    arnold/bounds_min_x: 0\n    arnold/bounds_min_y: 0\n    arnold/camera/far_clip: 10000\n    arnold/camera/near_clip: 0.1\n    arnold/color_manager: \"color_manager_ocio\"\n    arnold/color_space: \"ACEScg\"\n    arnold/diffuse_depth: 1\n    arnold/diffuse_samples: 0\n    arnold/fis_filter: \"none\"\n    arnold/fis_filter_width: 3\n    arnold/fps: 24\n    arnold/frame: 1\n    arnold/host/hw: \"1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB\"\n    arnold/host/name: \"fromage\"\n    arnold/host/os: \"Windows 10 (v",
+      "sec_per_frame": 89.004
+    }
+  }
+}

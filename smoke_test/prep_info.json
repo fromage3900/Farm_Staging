@@ -1,0 +1,15 @@
+{
+  "mtoa_version": "5.6.2",
+  "arnold_core_version": "7.5.2.0",
+  "zips_enum_index": 2,
+  "exrCompression_enum": "none:rle:zips:zip:piz:pxr24:b44:b44a:dwaa:dwab",
+  "toon_and_contour": {
+    "aiToon_node_type_present": true,
+    "aiToon_scene_count": 1,
+    "contour_filter_present": true,
+    "defaultArnoldFilter_translator_after": "contour",
+    "gpu_toon_note": "GPU toon is direct lighting only - no GI bounce/reflections."
+  },
+  "cpu_preset_path": "X:/Farm_Staging/smoke_test/arnold_cpu_fallback.json",
+  "license_scene_path": "X:/Farm_Staging/smoke_test/license_test_scene.ma"
+}

@@ -1,0 +1,26 @@
+{
+  "mode": "gpu_light",
+  "mtoa_version": "5.6.2",
+  "arnold_core_version": "7.5.2.0",
+  "driver_config": {
+    "zips_enum_index": 2,
+    "exrCompression_enum": "none:rle:zips:zip:piz:pxr24:b44:b44a:dwaa:dwab"
+  },
+  "toon_and_contour": {
+    "aiToon_node_type_present": true,
+    "aiToon_scene_count": 1,
+    "contour_filter_present": true,
+    "defaultArnoldFilter_translator_after": "contour",
+    "gpu_toon_note": "GPU toon is direct lighting only - no GI bounce/reflections."
+  },
+  "ok": true,
+  "exr": {
+    "path": "X:/Farm_Staging/smoke_test/renders_gpu_light/tmp/smoke_gpu_light.0001.exr",
+    "exists": true,
+    "size_bytes": 26878,
+    "magic_ok": true,
+    "oiiotool_exit": 0,
+    "oiiotool_info": "Reading X:\\Farm_Staging\\smoke_test\\renders_gpu_light\\tmp\\smoke_gpu_light.0001.exr\nX:\\Farm_Staging\\smoke_test\\renders_gpu_light\\tmp\\smoke_gpu_light.0001.exr :  320 x  180, 4 channel, half openexr\n    channel list: R, G, B, A\n    tile size: 64 x 64\n    arnold/AA_adaptive_threshold: 0.02\n    arnold/AA_samples: 3\n    arnold/AA_samples_max: 12\n    arnold/AA_seed: -2082661815\n    arnold/aovs/RGBA/filter: \"contour_filter\"\n    arnold/aovs/RGBA/filter_width: 1.65\n    arnold/aovs/RGBA/lpe: 1\n    arnold/aovs/RGBA/lpe_expression: \"C.*\"\n    arnold/aovs/RGBA/source: \"RGBA\"\n    arnold/auto_transparency_depth: 10\n    arnold/bounds_max_x: 319\n    arnold/bounds_max_y: 179\n    arnold/bounds_min_x: 0\n    arnold/bounds_min_y: 49\n    arnold/camera/far_clip: 10000\n    arnold/camera/near_clip: 0.1\n    arnold/color_manager: \"color_manager_ocio\"\n    arnold/color_space: \"ACEScg\"\n    arnold/diffuse_depth: 1\n    arnold/diffuse_samples: 0\n    arnold/fis_filter: \"none\"\n    arnold/fis_filter_width: 2.65\n    arnold/fps: 24\n    arnold/frame: 1\n    arnold/host/hw: \"1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB\"\n    arnold/host/name: \"fromage\"\n    arnold/host/os: \"Windows 10 (version 10.0, build",
+    "sec_per_frame": 4.801
+  }
+}

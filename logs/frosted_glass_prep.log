@@ -1,0 +1,146 @@
+builtins : WARNING : Reloading dcc_mcp_* from C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python (cached modules were not from this module root)
+builtins : INFO : dcc-mcp-maya: faulthandler crash log enabled at C:\Users\froma\AppData\Local\Temp\dcc-mcp-maya\maya-faulthandler-49740.log
+dcc_mcp_core._server.observability : INFO : [maya] File logging enabled → C:\Users\froma\AppData\Local\dcc-mcp\log/dcc-mcp-maya.49740.*.log
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-maya 0.9.45 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_maya\__init__.py)
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-core 0.20.53 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_core\__init__.py)
+dcc_mcp_core.server_base : INFO : [maya] dcc-mcp-core 0.20.53 (pid=49740, python=3.13.9, platform=win32)
+dcc_mcp_core._server.observability : INFO : [maya] Job persistence enabled → C:\Users\froma\AppData\Local\dcc-mcp\log\dcc-mcp-maya-49740-jobs.db
+2026-12-10T18:38:11.064987Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 0 skill(s) across 1 search path(s)
+2026-12-10T18:38:11.065060Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::discovery_impl: SkillCatalog: discovered 0 new skill(s), total 0
+2026-12-10T18:38:11.065158Z  INFO ThreadId(01) dcc_mcp_http_py::bridge: create_skill_server(maya): discovered 0 skill(s)
+2026-12-10T18:38:11.065172Z  INFO ThreadId(01) dcc_mcp_http_py::bridge: create_skill_server(maya): discovered 0 accumulated skill(s)
+2026-12-10T18:38:11.066911Z DEBUG ThreadId(01) opentelemetry: name="NoopMeterProvider.MeterCreation" meter_name="dcc-mcp-maya" Meter was obtained from a NoopMeterProvider. No metrics will be recorded. If global::meter_with_scope()/meter() was used, ensure that a valid MeterProvider is set globally before creating Meter.
+dcc_mcp_maya.server : INFO : [maya] Job storage: C:\Users\froma\AppData\Roaming\dcc-mcp\dcc-mcp-maya\jobs.db
+2026-12-10T18:38:11.068690Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: main-thread dispatcher attached — tools/call will route through DccDispatcher::post
+2026-12-10T18:38:11.068851Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: in-process executor registered — load_skill() will use in-process handlers (issue #464)
+dcc_mcp_core._server.execution_bridge : INFO : [maya] Host execution bridge registered (dispatcher=MayaCallableDispatcher, host_dispatcher_attached=False)
+2026-12-10T18:38:11.069004Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: readiness probe installed — /mcp and /v1/call will share it (issue #714)
+dcc_mcp_maya._readiness : INFO : [maya] readiness: dcc-ready — main thread is pumping
+2026-12-10T18:38:11.086538Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 38 skill(s) across 7 search path(s)
+2026-12-10T18:38:11.111494Z DEBUG ThreadId(01) dcc_mcp_skills::loader: skill maya-scripting: unknown metadata.dcc-mcp.introspection key — ignoring
+2026-12-10T18:38:11.120462Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::discovery_impl: SkillCatalog: discovered 38 new skill(s), total 38
+dcc_mcp_core._server.skill_discovery : INFO : [maya] Skills discovered: 38 from 7 path(s)
+2026-12-10T18:38:11.121268Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::loading_impl: SkillCatalog: loaded skill 'maya-scripting' (13 tools registered, handlers: in-process)
+2026-12-10T18:38:11.122110Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::loading_impl: SkillCatalog: loaded skill 'maya-scene' (24 tools registered, handlers: in-process)
+dcc_mcp_core._server.skill_discovery : INFO : [maya] Minimal mode: 2 skill(s) loaded eagerly
+2026-12-10T18:38:11.130085Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 38 skill(s) across 7 search path(s)
+2026-12-10T18:38:11.154759Z DEBUG ThreadId(01) dcc_mcp_skills::loader: skill maya-scripting: unknown metadata.dcc-mcp.introspection key — ignoring
+dcc_mcp_maya._project_tools : INFO : [maya] project tools registered (default scene=<none>)
+dcc_mcp_maya.server : INFO : [maya] builtin action registration completed success=True phases=10 elapsed=0.105s
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-maya 0.9.45 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_maya\__init__.py)
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-core 0.20.53 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_core\__init__.py)
+2026-12-10T18:38:11.192206Z DEBUG ThreadId(01) opentelemetry_sdk: name="MeterProvider.Building" builder="MeterProviderBuilder { resource: Some(Resource { inner: ResourceInner { attrs: {Static(\"service.name\"): String(Owned(\"dcc-mcp-maya\")), Owned(\"dcc.name\"): String(Owned(\"maya\")), Owned(\"dcc.pid\"): String(Owned(\"49740\")), Static(\"service.version\"): String(Owned(\"0.20.53\"))}, schema_url: None } }), readers: [], views: 0 }"
+2026-12-10T18:38:11.192238Z DEBUG ThreadId(01) opentelemetry_sdk: name="MeterProvider.Built"
+2026-12-10T18:38:11.192291Z  INFO ThreadId(01) opentelemetry: name="MeterProvider.GlobalSet" Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope().
+dcc_mcp_core._server.observability : INFO : [maya] In-process telemetry (metrics) enabled
+2026-12-10T18:38:11.199026Z DEBUG ThreadId(01) dcc_mcp_http::server: JobManager storage recovery found no in-flight rows policy="drop"
+2026-12-10T18:38:11.199393Z  INFO ThreadId(01) dcc_mcp_http::handler::rmcp_mount: rmcp MCP endpoint mounted at /mcp (legacy + 2026 stateless dispatcher)
+2026-12-10T18:38:11.199896Z  INFO ThreadId(01) dcc_mcp_http::server: MCP HTTP server maya-mcp v0.9.45 listening on http://127.0.0.1:51460/mcp server_name=maya-mcp server_version=0.9.45
+dcc_mcp_core._server.lifecycle_controller : INFO : [maya] MCP server v0.9.45 started at http://127.0.0.1:51460/mcp
+dcc_mcp_maya.sidecar._supervisor : INFO : dcc-mcp-maya: spawning sidecar C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\scripts\dcc-mcp-server.exe (qt_port=51462, watch_pid=49740, qt_binding=PySide6)
+============================================================
+  dcc-mcp-maya v0.9.45  |  Maya 2027
+============================================================
+  Instance URL : http://127.0.0.1:51460/mcp
+  Gateway      : sidecar-managed (port 9765, starting...)
+  Connect MCP client to: http://127.0.0.1:51460/mcp
+============================================================
+============================================================
+  dcc-mcp-maya v0.9.45
+============================================================
+  Binary       : C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\scripts\dcc-mcp-server.exe
+  PID          : 34864
+  Qt server    : 127.0.0.1:51462  (PySide6)
+  host-rpc URI : qtserver://127.0.0.1:51462
+  watch-pid    : 49740 (Maya)
+  Gateway      : http://127.0.0.1:9765/mcp  (sidecar-managed)
+  stdout log   : C:\Users\froma\AppData\Local\Temp\dcc-mcp-registry\logs\dcc-mcp-sidecar-49740-20261210-133811.stdout.log
+  stderr log   : C:\Users\froma\AppData\Local\Temp\dcc-mcp-registry\logs\dcc-mcp-sidecar-49740-20261210-133811.stderr.log
+============================================================
+mcp-for-maya userSetup: could not open commandPort: Maya command error
+00:00:00   438MB         | log started Thu Dec 10 13:38:11 2026
+00:00:00   438MB         | Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:00   438MB         | running on fromage, pid=49740
+00:00:00   438MB         |  1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:00   438MB         |  NVIDIA driver version 595.95
+00:00:00   438MB         |  GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6449MB available) (NVLink:0)
+00:00:00   438MB         |  Windows 10 (version 10.0, build 26300)
+00:00:00   438MB         |  soft limit for open files changed from 512 to 2048
+00:00:00   438MB         |  
+00:00:00   438MB         | Installing system handler with mask 255
+00:00:01   617MB         | [metadata] loading metadata file: C:\Program Files\Autodesk\Arnold\Maya2027\bin\arnold.mtd
+00:00:01   620MB         | loading plugins from C:\Program Files\Autodesk\Arnold\Maya2027\bin\..\plugins ...
+00:00:01   620MB         |  alembic_proc.dll: alembic uses Arnold 7.5.2.0
+00:00:01   645MB         |  usd_proc.dll: usd uses Arnold 7.5.2.0
+00:00:01   645MB         | loaded 2 plugins from 2 lib(s) in 0:00.01
+Warning: line 1: displayRGBColor is unavailable in batch mode
+Warning: Reference file not found. : I:/HUMBER ANIMATION/SEMESTER 7/ANMN 5/SpiderStory_PMB//scenes/Sam Rig/C_Guy.mb
+Warning: Reference file not found. : I:/HUMBER ANIMATION/SEMESTER 7/ANMN 5/SpiderStory_PMB//scenes/Dana_Rig_v1.5/Dana_Rig_v1.5.mb
+Warning: Reference file not found. : I:/HUMBER ANIMATION/SEMESTER 7/ANMN 5/SpiderStory_PMB//scenes/Rig_FlySwatter_KMP/FlySwatter_KMP.mb
+Warning: Reference file not found. : I:/HUMBER ANIMATION/SEMESTER 7/ANMN 5/SpiderStory_PMB//scenes/Spider/C_Spider.ma
+Warning: Reference file not found. : I:/HUMBER ANIMATION/SEMESTER 7/ANMN 5/SpiderStory_PMB//scenes/S_BreakRoom.mb
+Warning: Unrecognized node type for node 'redshiftOptions'; preserving node information during this session.
+Warning: Errors have occurred while reading this scene that may result in data loss.
+File read in  1.2 seconds.
+Error: Plug-in, "redshift4maya", was not found on MAYA_PLUG_IN_PATH.
+# Traceback (most recent call last):
+#   File "<maya console>", line 1, in <module>
+# RuntimeError: Plug-in, "redshift4maya", was not found on MAYA_PLUG_IN_PATH.
+PREP_GLASS_TEST_OK X:\Farm_Staging\smoke_test\frosted_glass_test\C_Scene41_PMB_glasstest.ma
+00:00:03   905MB         |  unloading 10 plugins
+00:00:03   905MB         |   closing alembic_proc.dll ...
+00:00:03   905MB         |   closing usd_proc.dll ...
+00:00:03   905MB         |   closing hairPhysicalShader_shaders.dll ...
+00:00:03   905MB         |   closing lookdevkit_shaders.dll ...
+00:00:03   905MB         |   closing mtoa_shaders.dll ...
+00:00:03   905MB         |   closing renderSetup_shaders.dll ...
+00:00:03   905MB         |   closing xgenSpline_shaders.dll ...
+00:00:03   905MB         |   closing mtoa_ParticleVolume_proc.dll ...
+00:00:03   905MB         |   closing xgenSpline_procedural.dll ...
+00:00:03   905MB         |   closing xgen_procedural.dll ...
+00:00:03   905MB         |  unloading plugins done
+00:00:03   905MB         | Arnold shutdown
+00:00:03   905MB         | Installing system handler with mask 0
+Stack trace:
+  at + 7FFDC3F1A48E
+  at + 7FFDC3DB9750
+  at + 7FFDC3E03E2F
+  at + 7FFDC3DD7850
+  at + 7FFDC1242D7B
+  at + 7FFD7CC52C94
+  at + 7FFD7CC557A8
+  at + 7FFD7D2AAB03
+  at + 7FFD7D3FC634
+  at + 7FFCDC90CCC1
+  at + 7FFD7D3F4B99
+  at + 7FFD7D2738DE
+  at + 7FFDC1279C85
+  at + 7FFDC12798A7
+  at + 7FFDC127985D
+  at + 7FFCDC96AC85
+  at + 7FFCDC96ADA5
+  at + 7FFDC3ED147A
+  at + 7FFDC3DCB2E3
+  at + 7FFDC3E7B09F
+  at + 7FFDC3E79DAE
+  at + 7FFDC217170B
+  at + 7FFDC12D0813
+  at + 7FFD4188A02C
+  at + 7FFD41891E88
+  at + 7FFD41971061
+  at + 7FFD41914AF1
+  at + 7FFD419155F5
+  at + 7FFD41A9D081
+  at + 7FFD41A980AA
+  at + 7FFD41B52740
+  at + 7FFD41B52DE9
+  at + 7FFD41B523EB
+  at + 7FFD41B4FF39
+  at + 7FFD41B4E979
+  at + 7FFD4186F91C
+  at + 7FFD41870923
+  at + 7FFD41870C98
+  at + 7FFD41870DB2
+  at + 7FF7770822C4
+00007FFD30A78560Result: X:/Farm_Staging/smoke_test/frosted_glass_test/C_Scene41_PMB_glasstest.ma
+Fatal Error. Attempting to save in C:/Users/froma/AppData/Local/Temp/C_Scene41_PMB_glasstest[Recovered-froma.2026-12-10-13.38].ma

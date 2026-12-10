@@ -1,0 +1,29 @@
+{
+  "preset_name": "Film304_Arnold_CPU_Fallback",
+  "arnold_render_options": {
+    "renderDevice": 0,
+    "AASamples": 3,
+    "enableAdaptiveSampling": 1,
+    "AASamplesMax": 12,
+    "AAAdaptiveThreshold": 0.02,
+    "GIDiffuseSamples": 0,
+    "GISpecularSamples": 0,
+    "GITransmissionSamples": 0,
+    "GISssSamples": 0,
+    "GIVolumeSamples": 0
+  },
+  "denoiser": {
+    "node_type": "aiImagerDenoiserOidn",
+    "alias": "denoiser_oidn",
+    "disable_default_arnold_denoiser": true
+  },
+  "driver": {
+    "aiTranslator": "exr",
+    "halfPrecision": 1,
+    "exrCompression_zips_index": 2,
+    "exrCompression_enum": "none:rle:zips:zip:piz:pxr24:b44:b44a:dwaa:dwab",
+    "rgba": true,
+    "preserveLayerName": 0
+  },
+  "notes": "Direct lighting only (GI samples = 0) for fast CPU fallback on machines with driver < 591.28 or VRAM constraints."
+}

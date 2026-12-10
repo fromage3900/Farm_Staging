@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-10T13:59:57",
+  "resolution": "960x540",
+  "jobs": [
+    {
+      "tag": "S_Scene1_JCF_BG_Set",
+      "exit": 0,
+      "wall_sec": 97.75,
+      "peak_ram_mb": 16285,
+      "log_path": "X:/Farm_Staging/logs/motion_proof_S_Scene1_JCF_BG_Set.log"
+    },
+    {
+      "tag": "S_Scene1_JCF_CHR_Beauty",
+      "exit": 0,
+      "wall_sec": 69.91,
+      "peak_ram_mb": 14754,
+      "log_path": "X:/Farm_Staging/logs/motion_proof_S_Scene1_JCF_CHR_Beauty.log"
+    },
+    {
+      "tag": "SC012_single_pass",
+      "exit": 0,
+      "wall_sec": 190.51,
+      "peak_ram_mb": 18625,
+      "log_path": "X:/Farm_Staging/logs/motion_proof_SC012_single_pass.log"
+    }
+  ],
+  "auditor_exit": 0,
+  "auditor_stdout": "AUDIT_EXRS_DONE {\"shots\": 2, \"rendered\": 2, \"not_rendered\": 0, \"non_conforming\": 0, \"csv\": \"X:/Farm_Staging/smoke_test/motion_proof/exr_manifest.csv\"}",
+  "auditor_stderr": "X:\\Farm_Staging\\converged\\pipeline\\audit_exrs.py:10: SyntaxWarning: \"\\F\" is an invalid escape sequence. Such sequences will not work in the future. Did you mean \"\\\\F\"? A raw string is also an option.\n  python pipeline/audit_exrs.py --images-dir X:\\Farm_Staging\\smoke_test\\motion_proof\\images --out-dir X:\\Farm_Staging\\smoke_test\\motion_proof --rendered-only",
+  "manifest_csv": "X:/Farm_Staging/smoke_test/motion_proof/exr_manifest.csv",
+  "diff_sc1_chr_45_vs_55": {
+    "exit": 1,
+    "output": "Computing diff of \"X:\\Farm_Staging\\smoke_test\\motion_proof\\images\\S_Scene1_JCF\\CHR_Beauty\\S_Scene1_JCF_CHR_Beauty.0045.exr\" vs \"X:\\Farm_Staging\\smoke_test\\motion_proof\\images\\S_Scene1_JCF\\CHR_Beauty\\S_Scene1_JCF_CHR_Beauty.0055.exr\"\n  Mean error = 4.28508e-05\n  RMS error = 0.00137383\n  Peak SNR = 57.2413\n  Max error  = 0.431640625 @ (508, 215, A)  values are 6.92606e-05, 2.4139881e-05, 9.775162e-06, 0.87597656 vs 2.026558e-05, 4.529953e-06, 1.3709068e-06, 0.44433594\n  17794 pixels (3.43%) over 1e-06\n  17794 pixels (3.43%) over 1e-06\nFAILURE"
+  },
+  "diff_sc12_36_vs_46": {
+    "exit": 1,
+    "output": "Computing diff of \"X:\\Farm_Staging\\smoke_test\\motion_proof\\images\\SC012_Breakroom_AiToon_ShotReady\\SC012_Breakroom_AiToon_ShotReady.0036.exr\" vs \"X:\\Farm_Staging\\smoke_test\\motion_proof\\images\\SC012_Breakroom_AiToon_ShotReady\\SC012_Breakroom_AiToon_ShotReady.0046.exr\"\n  Mean error = 1.08293e+28\n  RMS error = 4.14892e+29\n  Peak SNR = 45.0396\n  Max error  = 7.411605043640913e+31 @ (786, 520, crypto_object00.B)  values are 0.004348755, 0.003074646, 0.0010900497, 0.4375, 4.2539062, 0.31933594, 0.7368164, 0.5957031, 0, 0, 0, -2.7590902e-30, 0.96902686, 7.411605e+31, 0.014868711, 1.5790379e+31, 0.010090426, -2.868519e-23, 0.006013838, 0, 0, 0, 0 vs 2.002716e-05, 1.31726265e-05, 4.23193e-06, 0\n  518400 pixels (100%) over 1e-06\n  518400 pixels (100%) over 1e-06\nFAILURE"
+  },
+  "stats_sc1_chr_0045": "X:\\Farm_Staging\\smoke_test\\motion_proof\\images\\S_Scene1_JCF\\CHR_Beauty\\S_Scene1_JCF_CHR_Beauty.0045.exr :  960 x  540, 4 channel, half openexr\n    Stats Min: 0.000000 0.000000 0.000000 0.000000 (float)\n    Stats Max: 0.393066 0.309570 0.312012 1.000000 (float)\n    Stats Avg: 0.001496 0.001174 0.001041 0.003930 (float)\n    Stats StdDev: 0.016004 0.010346 0.008085 0.055967 (float)\n    Stats NanCount: 0 0 0 0 \n    Stats InfCount: 0 0 0 0 \n    Stats FiniteCount: 518400 518400 518400 518400 \n    Constant: No\n    Monochrome: No",
+  "previews": {
+    "sc1_bg_0045": "X:/Farm_Staging/smoke_test/motion_proof/previews/sc1_bg_0045.png",
+    "sc1_chr_0045_rgb": "X:/Farm_Staging/smoke_test/motion_proof/previews/sc1_chr_0045_rgb.png",
+    "sc1_chr_0045_alpha": "X:/Farm_Staging/smoke_test/motion_proof/previews/sc1_chr_0045_alpha.png",
+    "sc1_chr_0055_rgb": "X:/Farm_Staging/smoke_test/motion_proof/previews/sc1_chr_0055_rgb.png",
+    "sc12_0036_rgb": "X:/Farm_Staging/smoke_test/motion_proof/previews/sc12_0036_rgb.png",
+    "sc12_0046_rgb": "X:/Farm_Staging/smoke_test/motion_proof/previews/sc12_0046_rgb.png"
+  }
+}

@@ -1,0 +1,812 @@
+{
+  "generated_at": "2026-12-10T12:36:20",
+  "source_report": "X:\\Farm_Staging\\logs\\convergence_report.json",
+  "totals": {
+    "shots_found": 16,
+    "shots_missing": 0,
+    "shots_conflicted": 3,
+    "total_frames": 1280,
+    "shots_no_camera": 0,
+    "shots_no_renderable_cam": 8,
+    "shots_canon_only": 4
+  },
+  "budget": {
+    "total_animation_frames": 1280,
+    "benchmark_marginal_min_per_frame": 8.9,
+    "one_machine_hours": 191.1,
+    "four_machine_hours": 47.8,
+    "note": "Playback-range frames across found shots only; startup charged once per shot job. Excludes lighting iteration."
+  },
+  "rows": [
+    {
+      "slot": 1,
+      "scene": 2,
+      "canon": "Layout/L_Scene2_JCF.mb",
+      "act": "1",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "CANON_ONLY",
+      "pick": "SC002/L_Scene2_JCF.mb",
+      "candidates": [
+        "SC002/L_Scene2_JCF.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "C_Scene2_JCFShape",
+          "renderable": false
+        }
+      ],
+      "renderable_cameras": [],
+      "playback_min": 0.0,
+      "playback_max": 66.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 67,
+      "render_globals_frames": null,
+      "refs_missing": null,
+      "refs_escaped": null,
+      "aitoon_count": null,
+      "note": "not in converged inventory; canon layout probe only"
+    },
+    {
+      "slot": 2,
+      "scene": 5,
+      "canon": "Layout/C_Scene5_YJJ.mb",
+      "act": "1",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "FOUND",
+      "pick": "scenes/Spline animation/S_Scene5_JCF.mb",
+      "candidates": [
+        "scenes/Spline animation/S_Scene5_JCF.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "Scene5_CamShape",
+          "renderable": false,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [],
+      "playback_min": 367.0,
+      "playback_max": 416.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 50,
+      "render_globals_frames": 10,
+      "refs_missing": 2,
+      "refs_escaped": 2,
+      "aitoon_count": 0
+    },
+    {
+      "slot": 3,
+      "scene": 8,
+      "canon": "Layout/L_Scene8_ZMJ.mb",
+      "act": "1",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "FOUND",
+      "pick": "scenes/Spline animation/S_Scene8_JCF.mb",
+      "candidates": [
+        "scenes/Spline animation/S_Scene8_JCF.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "cameraShape1",
+          "renderable": true,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [
+        "cameraShape1"
+      ],
+      "playback_min": 566.0,
+      "playback_max": 697.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 132,
+      "render_globals_frames": 10,
+      "refs_missing": 2,
+      "refs_escaped": 2,
+      "aitoon_count": 0
+    },
+    {
+      "slot": 4,
+      "scene": 10,
+      "canon": "Layout/L_Scene10_ZMJ.mb",
+      "act": "1",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "CANON_ONLY",
+      "pick": "SC010/L_Scene10_ZMJ.mb",
+      "candidates": [
+        "SC010/L_Scene10_ZMJ.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "cameraShape1",
+          "renderable": true
+        }
+      ],
+      "renderable_cameras": [
+        "cameraShape1"
+      ],
+      "playback_min": 1.0,
+      "playback_max": 61.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 61,
+      "render_globals_frames": null,
+      "refs_missing": null,
+      "refs_escaped": null,
+      "aitoon_count": null,
+      "note": "not in converged inventory; canon layout probe only"
+    },
+    {
+      "slot": 5,
+      "scene": 12,
+      "canon": "Layout/L_Scene12_ZMJ.mb",
+      "act": "1",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "CANON_ONLY",
+      "pick": "SC012/L_Scene12_ZMJ.mb",
+      "candidates": [
+        "SC012/L_Scene12_ZMJ.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "cameraShape1",
+          "renderable": true
+        }
+      ],
+      "renderable_cameras": [
+        "cameraShape1"
+      ],
+      "playback_min": 1.0,
+      "playback_max": 87.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 87,
+      "render_globals_frames": null,
+      "refs_missing": null,
+      "refs_escaped": null,
+      "aitoon_count": null,
+      "note": "not in converged inventory; canon layout probe only"
+    },
+    {
+      "slot": 6,
+      "scene": 16,
+      "canon": "Layout/L_Scene16_MDJ.ma",
+      "act": "2",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "FOUND",
+      "pick": "scenes/Spline animation/S_Scene16_ENR.ma",
+      "candidates": [
+        "scenes/Spline animation/S_Scene16_ENR.ma"
+      ],
+      "cameras": [
+        {
+          "shape": "RenderCamShape",
+          "renderable": true,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [
+        "RenderCamShape"
+      ],
+      "playback_min": 1.0,
+      "playback_max": 82.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 82,
+      "render_globals_frames": 10,
+      "refs_missing": 2,
+      "refs_escaped": 2,
+      "aitoon_count": 0
+    },
+    {
+      "slot": 7,
+      "scene": 20,
+      "canon": "Layout/L_Scene20_ENR.mb",
+      "act": "2",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "FOUND",
+      "pick": "scenes/Spline animation/S_Scene20_JCF.mb",
+      "candidates": [
+        "scenes/Spline animation/S_Scene20_JCF.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "cameraShape1",
+          "renderable": false,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [],
+      "playback_min": 1.0,
+      "playback_max": 59.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 59,
+      "render_globals_frames": 10,
+      "refs_missing": 3,
+      "refs_escaped": 3,
+      "aitoon_count": 0
+    },
+    {
+      "slot": 8,
+      "scene": 23,
+      "canon": "Layout/L_Scene23_ENR.mb",
+      "act": "2",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "FOUND",
+      "pick": "scenes/Spline animation/B_Scene23_KS.mb",
+      "candidates": [
+        "scenes/Spline animation/B_Scene23_KS.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "pasted__C_Scene23_ENRShape",
+          "renderable": true,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [
+        "pasted__C_Scene23_ENRShape"
+      ],
+      "playback_min": 1.0,
+      "playback_max": 53.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 53,
+      "render_globals_frames": 10,
+      "refs_missing": 3,
+      "refs_escaped": 3,
+      "aitoon_count": 0
+    },
+    {
+      "slot": 9,
+      "scene": 27,
+      "canon": "Layout/C_Scene27_AC.mb",
+      "act": "2",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "FOUND",
+      "pick": "scenes/Spline animation/S_Scene27_ENR.mb",
+      "candidates": [
+        "scenes/Spline animation/S_Scene27_ENR.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "MainCamShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "backShape",
+          "renderable": false,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [],
+      "playback_min": 0.0,
+      "playback_max": 46.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 47,
+      "render_globals_frames": 10,
+      "refs_missing": 4,
+      "refs_escaped": 4,
+      "aitoon_count": 0
+    },
+    {
+      "slot": 10,
+      "scene": 34,
+      "canon": "Layout/L_Scene34_KMP.ma",
+      "act": "3",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "CANON_ONLY",
+      "pick": "SC034/L_Scene34_KMP.ma",
+      "candidates": [
+        "SC034/L_Scene34_KMP.ma"
+      ],
+      "cameras": [
+        {
+          "shape": "C_Scene34_KMPShape",
+          "renderable": true
+        }
+      ],
+      "renderable_cameras": [
+        "C_Scene34_KMPShape"
+      ],
+      "playback_min": 2130.0,
+      "playback_max": 2221.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 92,
+      "render_globals_frames": null,
+      "refs_missing": null,
+      "refs_escaped": null,
+      "aitoon_count": null,
+      "note": "not in converged inventory; canon layout probe only"
+    },
+    {
+      "slot": 11,
+      "scene": 38,
+      "canon": "Layout/C_Scene38-42_PMB.mb",
+      "act": "3",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "CONFLICT",
+      "pick": "scenes/Spline animation/S_Scene38_JCF.mb",
+      "candidates": [
+        "scenes/Spline animation/S_Scene38_JCF.mb",
+        "scenes/Spline animation/C_Scene38_PMB_003.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "MAINCAM",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "Scene38_CAM_PMB",
+          "renderable": true,
+          "referenced": false
+        },
+        {
+          "shape": "TestCAMShape",
+          "renderable": false,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [
+        "Scene38_CAM_PMB"
+      ],
+      "playback_min": 157.0,
+      "playback_max": 218.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 62,
+      "render_globals_frames": 10,
+      "refs_missing": 6,
+      "refs_escaped": 6,
+      "aitoon_count": 0
+    },
+    {
+      "slot": 12,
+      "scene": 42,
+      "canon": "Layout/C_Scene38-42_PMB.mb",
+      "act": "3",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "FOUND",
+      "pick": "scenes/Spline animation/C_Scene42_PMB_001.mb",
+      "candidates": [
+        "scenes/Spline animation/C_Scene42_PMB_001.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "MAINCAM",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "Scene40_CAM_PMB",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "Scene42_CAM_PMB",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "TestCAMShape",
+          "renderable": false,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [],
+      "playback_min": 372.0,
+      "playback_max": 426.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 55,
+      "render_globals_frames": 10,
+      "refs_missing": 7,
+      "refs_escaped": 7,
+      "aitoon_count": 0
+    },
+    {
+      "slot": 13,
+      "scene": 46,
+      "canon": "Layout/L_Scene46_YJJ.mb",
+      "act": "3",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "FOUND",
+      "pick": "scenes/Spline animation/S_Sceen46_OSC.mb",
+      "candidates": [
+        "scenes/Spline animation/S_Sceen46_OSC.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "camera_sceenShape46",
+          "renderable": false,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [],
+      "playback_min": 0.0,
+      "playback_max": 40.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 41,
+      "render_globals_frames": 10,
+      "refs_missing": 3,
+      "refs_escaped": 3,
+      "aitoon_count": 0
+    },
+    {
+      "slot": 14,
+      "scene": 56,
+      "canon": "Layout/C_Scene56_OSC.mb",
+      "act": "3",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "FOUND",
+      "pick": "scenes/Spline animation/S_Scene56_YJJ.mb",
+      "candidates": [
+        "scenes/Spline animation/S_Scene56_YJJ.mb",
+        "scenes/Spline animation/S_Scene56_KS.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "C_Scene56_KMPShape",
+          "renderable": true,
+          "referenced": false
+        },
+        {
+          "shape": "pasted__C_Scene23_ENRShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "pasted__C_Scene23_ENRShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "pasted__C_Scene23_ENRShape",
+          "renderable": false,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [
+        "C_Scene56_KMPShape"
+      ],
+      "playback_min": 3484.0,
+      "playback_max": 3554.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 71,
+      "render_globals_frames": 10,
+      "refs_missing": 4,
+      "refs_escaped": 4,
+      "aitoon_count": 0,
+      "note": "YJJ pick per owner rule; alternates: S_Scene56_KS.mb"
+    },
+    {
+      "slot": 15,
+      "scene": 62,
+      "canon": "Layout/C_Scene62_AC.mb",
+      "act": "3/owner",
+      "locked_cam": "Cam_Shot62Shape62",
+      "locked_frames": "1-48",
+      "status": "CONFLICT",
+      "pick": "scenes/Spline animation/S_Scene62_AC.mb",
+      "candidates": [
+        "scenes/Spline animation/S_Scene62_AC.mb",
+        "scenes/Spline animation/B_Scene62_AC.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "MainCamShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "backShape",
+          "renderable": false,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [],
+      "playback_min": 0.0,
+      "playback_max": 50.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 51,
+      "render_globals_frames": 10,
+      "refs_missing": 3,
+      "refs_escaped": 3,
+      "aitoon_count": 0
+    },
+    {
+      "slot": 16,
+      "scene": 63,
+      "canon": "Layout/C_Scene63_AC.mb",
+      "act": "3/owner",
+      "locked_cam": "Cam_Shot63AShape1/Cam_Shot63BShape1",
+      "locked_frames": "49-72/73-120",
+      "status": "CONFLICT",
+      "pick": "scenes/Spline animation/S_Scene63_CRP.mb.mb",
+      "candidates": [
+        "scenes/Spline animation/S_Scene63_CRP.mb.mb",
+        "scenes/Spline animation/S_Scene63_CRP_Revised.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "Cameron_Animation_CamShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "MainCamShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "backShape",
+          "renderable": false,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [],
+      "playback_min": 0.0,
+      "playback_max": 80.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 81,
+      "render_globals_frames": 10,
+      "refs_missing": 6,
+      "refs_escaped": 6,
+      "aitoon_count": 0
+    },
+    {
+      "slot": 17,
+      "scene": 64,
+      "canon": "Layout/C_Scene64_AC.mb",
+      "act": "3/owner",
+      "locked_cam": "Cam_Shot64AShape1/Cam_Shot64BShape1",
+      "locked_frames": "121-144/145-192",
+      "status": "FOUND",
+      "pick": "scenes/Spline animation/S_Scene64_ENR.mb",
+      "candidates": [
+        "scenes/Spline animation/S_Scene64_ENR.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "MainCamShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "backShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "leftShape",
+          "renderable": false,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [],
+      "playback_min": 0.0,
+      "playback_max": 52.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 53,
+      "render_globals_frames": 10,
+      "refs_missing": 6,
+      "refs_escaped": 6,
+      "aitoon_count": 0
+    },
+    {
+      "slot": 18,
+      "scene": 65,
+      "canon": "Scenes/Final Shots/SC65/Sc_65.mb",
+      "act": "Final",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "FOUND",
+      "pick": "scenes/Spline animation/S_Scene65_ENR.mb",
+      "candidates": [
+        "scenes/Spline animation/S_Scene65_ENR.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "MainCamShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "backShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "leftShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "persp1Shape",
+          "renderable": true,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [
+        "persp1Shape"
+      ],
+      "playback_min": 48.0,
+      "playback_max": 84.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 37,
+      "render_globals_frames": 10,
+      "refs_missing": 6,
+      "refs_escaped": 6,
+      "aitoon_count": 0
+    },
+    {
+      "slot": 19,
+      "scene": 66,
+      "canon": "Scenes/Final Shots/SC66/Sc_66.mb",
+      "act": "Final",
+      "locked_cam": null,
+      "locked_frames": null,
+      "status": "FOUND",
+      "pick": "scenes/Spline animation/S_Scene66_ENR.mb",
+      "candidates": [
+        "scenes/Spline animation/S_Scene66_ENR.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "MainCamShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "backShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "leftShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "persp1Shape",
+          "renderable": true,
+          "referenced": false
+        },
+        {
+          "shape": "persp2Shape",
+          "renderable": true,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [
+        "persp1Shape",
+        "persp2Shape"
+      ],
+      "playback_min": 85.0,
+      "playback_max": 134.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 50,
+      "render_globals_frames": 10,
+      "refs_missing": 6,
+      "refs_escaped": 6,
+      "aitoon_count": 0
+    },
+    {
+      "slot": 20,
+      "scene": 68,
+      "canon": "Scenes/Final Shots/SC68/Sc_68.mb",
+      "act": "Final",
+      "locked_cam": "CAM_SC68_MainShape1",
+      "locked_frames": "1-120",
+      "status": "FOUND",
+      "pick": "scenes/Spline animation/S_Scene68_ENR.mb",
+      "candidates": [
+        "scenes/Spline animation/S_Scene68_ENR.mb"
+      ],
+      "cameras": [
+        {
+          "shape": "MainCamShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "backShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "leftShape",
+          "renderable": false,
+          "referenced": false
+        },
+        {
+          "shape": "persp1Shape",
+          "renderable": true,
+          "referenced": false
+        },
+        {
+          "shape": "persp2Shape",
+          "renderable": true,
+          "referenced": false
+        },
+        {
+          "shape": "persp3Shape",
+          "renderable": true,
+          "referenced": false
+        },
+        {
+          "shape": "persp4Shape",
+          "renderable": true,
+          "referenced": false
+        }
+      ],
+      "renderable_cameras": [
+        "persp1Shape",
+        "persp2Shape",
+        "persp3Shape",
+        "persp4Shape"
+      ],
+      "playback_min": 172.0,
+      "playback_max": 220.0,
+      "render_start": 1.0,
+      "render_end": 10.0,
+      "playback_frames": 49,
+      "render_globals_frames": 10,
+      "refs_missing": 6,
+      "refs_escaped": 6,
+      "aitoon_count": 0
+    }
+  ],
+  "conflicts": [
+    {
+      "scene": 38,
+      "candidates": [
+        "scenes/Spline animation/S_Scene38_JCF.mb",
+        "scenes/Spline animation/C_Scene38_PMB_003.mb"
+      ]
+    },
+    {
+      "scene": 62,
+      "candidates": [
+        "scenes/Spline animation/S_Scene62_AC.mb",
+        "scenes/Spline animation/B_Scene62_AC.mb"
+      ]
+    },
+    {
+      "scene": 63,
+      "candidates": [
+        "scenes/Spline animation/S_Scene63_CRP.mb.mb",
+        "scenes/Spline animation/S_Scene63_CRP_Revised.mb"
+      ]
+    }
+  ],
+  "missing_scenes": []
+}

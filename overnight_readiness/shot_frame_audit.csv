@@ -1,0 +1,77 @@
+shot_num,scene_file,source_location,category,set_guess,play_min,play_max,frames_1s,frames_2s,render_min,render_max,render_range_stale,local_cam_count,duplicate_group,vfx_beat
+1,S_Scene1_JCF.mb,Render_Farm_Proyect.zip,Spline/Clean,Office,0.0,180.0,181,91,1.0,10.0,True,4,,
+3,S_Scene3_JCF.mb,Render_Farm_Proyect.zip,Spline/Clean,Unknown/Local,0.0,205.0,206,103,1.0,10.0,True,11,,
+4,S_Scene4_ENR.mb,Render_Farm_Proyect.zip,Spline/Clean,Office,0.0,66.0,67,34,1.0,10.0,True,3,,
+5,S_Scene5_JCF.mb,Render_Farm_Proyect.zip,Spline/Clean,Office,367.0,416.0,50,25,1.0,10.0,True,1,,
+6,S_Scene6_JCF.mb,Render_Farm_Proyect.zip,Spline/Clean,Office,417.0,497.0,81,41,1.0,10.0,True,1,,
+7,S_Scene7_JCF.mb,Render_Farm_Proyect.zip,Spline/Clean,Office,498.0,547.0,50,25,1.0,10.0,True,2,,
+8,S_Scene8_JCF.mb,Render_Farm_Proyect.zip,Spline/Clean,Office+Breakroom,566.0,697.0,132,66,1.0,10.0,True,1,,
+9,S_Scene9_JCF.mb,Render_Farm_Proyect.zip,Spline/Clean,Office+Breakroom,1.0,50.0,50,25,1.0,10.0,True,1,,
+11,S_Scene11_JCF.mb,Render_Farm_Proyect.zip,Spline/Clean,Office+Breakroom,1.0,68.0,68,34,1.0,10.0,True,1,,
+12,SC012_Breakroom_AiToon_ShotReady.mb,F:/Film304_SPIDER_RENDER_SAFE/scenes/SC012_Breakroom_AiToon_ShotReady.mb,Hero/External_NotInZip,Breakroom,1.0,87.0,87,44,1.0,87.0,False,1,,HERO Spider reveal (eye throb + rim 0.85 + buzz-lamp)
+13,S_Scene13_ENR.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,1.0,84.0,84,42,1.0,10.0,True,2,,HERO Coffee pour (steam + lamp flicker)
+14,S_Scene14_ENR.ma,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,18.0,67.0,50,25,1.0,47.0,True,1,,
+15,S_Scene15_ENR.ma,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,1.0,41.0,41,21,1.0,10.0,True,1,,
+16,S_Scene16_ENR.ma,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,1.0,82.0,82,41,1.0,10.0,True,1,,
+17,S_Scene17_ENR.ma,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,40.0,87.0,48,24,1.0,10.0,True,1,,HERO Coffee pour (steam + lamp flicker)
+18,S_Scene18_EF.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,127.0,128,64,1.0,10.0,True,1,,
+19,S_Scene19_KS.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,48.0,49,25,1.0,10.0,True,1,,
+20,S_Scene20_JCF.mb,Render_Farm_Proyect.zip,Spline/Clean,Office+Breakroom,1.0,59.0,59,30,1.0,10.0,True,1,,
+21,S_Scene21_YJJ.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,77.0,78,39,1.0,10.0,True,1,,VFX Spider-eye flicker / chase
+22,S_Scene22_YJJ.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,1.0,60.0,60,30,1.0,10.0,True,3,,
+23,B_Scene23_KS.mb,Render_Farm_Proyect.zip,Blocking,Breakroom,1.0,53.0,53,27,1.0,10.0,True,1,,
+24,B_Scene24_KS.mb,Render_Farm_Proyect.zip,Blocking,Breakroom,1.0,49.0,49,25,1.0,10.0,True,2,shot_24,
+24,S_Scene24_YJJ.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,1.0,49.0,49,25,1.0,10.0,True,2,shot_24,
+25,S_Scene25_YJJ.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,41.0,42,21,1.0,10.0,True,1,,
+26,C_Scene26_AC.mb,F:/film-304-toon-spine/Humber_FinalYear_Prep/Film304_SceneLibrary_2026-11-19/SC026/C_Scene26_AC.mb,Hero/External_NotInZip,Breakroom,0.0,24.0,25,13,1.0,10.0,True,1,,VFX Crash/smash impact glints
+27,S_Scene27_ENR.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,46.0,47,24,1.0,10.0,True,2,,
+29,S_Scene29_KMP.ma,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,47.0,48,24,1.0,48.0,False,1,,
+30,L_Scene30_KMP.0012.mb,Render_Farm_Proyect.zip,Layout,Breakroom,1.0,77.0,77,39,1.0,10.0,True,1,,
+31,L_Scene31_KMP.0005.ma,Render_Farm_Proyect.zip,Layout,Breakroom,0.0,55.0,56,28,1.0,10.0,True,1,,
+32,S_Scene32_KMP.ma,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,39.0,40,20,1.0,10.0,True,1,,
+33,S_Scene33_KMP.ma,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,2074.0,2129.0,56,28,1.0,10.0,True,1,,
+35,C_Scene35_PMB_002.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,1.0,80.0,80,40,1.0,10.0,True,4,,VFX Floor chase / spider path
+36,C_Scene36_A_PMB.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,80.0,109.0,30,15,1.0,10.0,True,2,,
+36,C_Scene36_B_PMB.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,111.0,131.0,21,11,1.0,10.0,True,3,,
+37,C_Scene37_PMB_003.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,120.0,172.0,53,27,1.0,10.0,True,3,,
+38,C_Scene38_PMB_003.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,169.0,204.0,36,18,1.0,10.0,True,3,shot_38,HERO Spider macro (gloss+hatch+eyes 2.0)
+38,S_Scene38_JCF.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,157.0,218.0,62,31,1.0,10.0,True,3,shot_38,HERO Spider macro (gloss+hatch+eyes 2.0)
+39,C_Scene39_PMB_002.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,205.0,249.0,45,23,1.0,10.0,True,2,shot_39,
+39,S_Scene39_JCF.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,205.0,249.0,45,23,1.0,10.0,True,2,shot_39,
+39,S_Scene39_YJJ.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,50.0,94.0,45,23,1.0,10.0,True,1,shot_39,
+40,C_Scene40_PMB_002.mb,Render_Farm_Proyect.zip,Spline/Clean,Office+Breakroom,249.0,327.0,79,40,1.0,10.0,True,3,,
+41,C_Scene41_PMB.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,328.0,371.0,44,22,1.0,10.0,True,3,,VFX Frosted glass (transparency + contour)
+42,C_Scene42_PMB_001.mb,Render_Farm_Proyect.zip,Spline/Clean,Office+Breakroom,372.0,426.0,55,28,1.0,10.0,True,4,,
+43,S_Scene43_YJJ.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,1.0,72.0,72,36,1.0,10.0,True,1,,VFX Frosted glass (transparency + contour)
+44,S_Scene44_YJJ.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,1.0,20.0,20,10,1.0,10.0,True,1,,
+45,S_Scene45_JCF.mb,Render_Farm_Proyect.zip,Spline/Clean,Office+Breakroom,0.0,57.0,58,29,1.0,10.0,True,2,,
+46,S_Sceen46_OSC.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,40.0,41,21,1.0,10.0,True,1,,
+47,S_Sceen47_OSC.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,155.0,156,78,1.0,10.0,True,1,,VFX Frosted glass (transparency + contour)
+48,S_Sceen48_OSC.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,48.0,49,25,1.0,10.0,True,1,,VFX Floor chase
+49,S_Sceen49_OSC.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,45.0,46,23,1.0,10.0,True,1,,
+50,S_Sceen50_OSC.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,80.0,81,41,1.0,10.0,True,1,,
+51,S_Sceen51_OSC.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,48.0,49,25,1.0,10.0,True,1,,
+52,S_Sceen52_OSC.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,60.0,61,31,1.0,10.0,True,0,,
+53,S_Scene53_YJJ.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,72.0,73,37,1.0,10.0,True,1,,
+54,S_Scene54_YJJ.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,30.0,31,16,1.0,10.0,True,1,,VFX Ceiling stalk halo risk
+55,S_Scene55_YJJ.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,34.0,35,18,1.0,10.0,True,1,,VFX Floor chase
+56,S_Scene56_KS.mb,Render_Farm_Proyect.zip,Spline/Clean,Office+Breakroom,3484.0,3554.0,71,36,1.0,10.0,True,4,shot_56,
+56,S_Scene56_YJJ.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,3484.0,3554.0,71,36,1.0,10.0,True,4,shot_56,
+57,S_Scene57_KS.mb,Render_Farm_Proyect.zip,Spline/Clean,Office+Breakroom,3555.0,3604.0,50,25,1.0,10.0,True,1,shot_57,
+57,S_Scene57_YJJ.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,3555.0,3604.0,50,25,1.0,10.0,True,2,shot_57,
+58,S_Scene58_YJJ.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,24.0,25,13,1.0,10.0,True,1,,
+59,S_Scene59_YJJ.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,71.0,72,36,1.0,10.0,True,1,,
+60,S_Scene60_YJJ(First).mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,41.0,42,21,1.0,10.0,True,1,shot_60,
+60,S_Scene60_YJJ(Second).mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,41.0,42,21,1.0,10.0,True,1,shot_60,
+61,S_Scene61_KS.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,60.0,61,31,1.0,10.0,True,2,,
+62,B_Scene62_AC.mb,Render_Farm_Proyect.zip,Blocking,Breakroom,0.0,50.0,51,26,1.0,10.0,True,2,shot_62,
+62,S_Scene62_AC.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,50.0,51,26,1.0,10.0,True,2,shot_62,
+63,S_Scene63_CRP.mb.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,80.0,81,41,1.0,10.0,True,3,shot_63,
+63,S_Scene63_CRP_Revised.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,80.0,81,41,1.0,10.0,True,3,shot_63,
+64,S_Scene64_ENR.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,0.0,52.0,53,27,1.0,10.0,True,3,,
+65,S_Scene65_ENR.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,48.0,84.0,37,19,1.0,10.0,True,4,,
+66,S_Scene66_ENR.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,85.0,134.0,50,25,1.0,10.0,True,5,,
+67,S_Scene67_ENR.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,131.0,171.0,41,21,1.0,10.0,True,7,,
+68,S_Scene68_ENR.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,172.0,220.0,49,25,1.0,10.0,True,7,,STORYBOARD Long/multi-char beat check
+69,S_Scene69_KS.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,4118.0,4152.0,35,18,1.0,10.0,True,1,,
+70,S_Sceen70_OSC.mb,Render_Farm_Proyect.zip,Spline/Clean,Breakroom,1.0,70.0,70,35,1.0,10.0,True,1,,

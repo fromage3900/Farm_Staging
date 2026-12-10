@@ -1,0 +1,3 @@
+shot_id,render_mode,bg_path,chr_path,exr_path,start_frame,end_frame,step,is_locked_cam,is_glass_split
+SC012_Breakroom_AiToon_ShotReady,single_pass,,,images/SC012_Breakroom_AiToon_ShotReady/SC012_Breakroom_AiToon_ShotReady.####.exr,36,46,2,false,false
+S_Scene1_JCF,hybrid_split,images/S_Scene1_JCF/BG_Set/S_Scene1_JCF_BG_Set.0045.exr,images/S_Scene1_JCF/CHR_Beauty/S_Scene1_JCF_CHR_Beauty.####.exr,,45,55,2,true,false

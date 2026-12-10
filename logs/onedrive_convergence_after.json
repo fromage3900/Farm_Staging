@@ -1,0 +1,940 @@
+{
+  "onedrive_dir": "X:/Farm_Staging/_onedrive_20261210/VFX & Postproduction",
+  "zips": {
+    "root_newest": {
+      "zip": "Render_Farm_Proyect.zip",
+      "file_count": 1178,
+      "counts": {
+        "baseline:absent": 34,
+        "baseline:identical_in_place": 1104,
+        "baseline:same_path_different_content": 40,
+        "converged:identical_in_place": 1137,
+        "converged:path_differs_but_identical_copy_elsewhere": 1,
+        "converged:same_path_different_content": 40
+      },
+      "not_identical_in_place": [
+        {
+          "rel": "scenes/Refrences/C_Guy.mb",
+          "size": 38731176,
+          "crc": "e6e2d29a",
+          "zip_mtime": "2026-12-09 08:05:12",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/scenes/Refrences/C_Guy.mb",
+          "converged_size": 38730660,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb",
+          "size": 19873160,
+          "crc": "857d0cc6",
+          "zip_mtime": "2026-12-09 16:02:32",
+          "converged": "path_differs_but_identical_copy_elsewhere",
+          "converged_path": "X:/Farm_Staging/converged/scenes/Refrences/_onedrive_variants/S_Breakroom_AiToonShaded_v002_20261203__onedrive_root_20261209_1602_lighting_looks.mb",
+          "converged_size": 19873160,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "scenes/Refrences/S_OfficeScene01_AiToonShaded.mb",
+          "size": 16802108,
+          "crc": "de309bb6",
+          "zip_mtime": "2026-12-09 08:41:04",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/scenes/Refrences/S_OfficeScene01_AiToonShaded.mb",
+          "converged_size": 17320940,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "scenes/Spline animation/S_Scene1_JCF.mb",
+          "size": 629496,
+          "crc": "f12cbda4",
+          "zip_mtime": "2026-12-09 08:03:10",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/scenes/Spline animation/S_Scene1_JCF.mb",
+          "converged_size": 855512,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/ad8171ed_T_Tilable_Blinds_Curvature_1024_Raw_ACEScg.png.tx",
+          "size": 791293,
+          "crc": "812ee115",
+          "zip_mtime": "2026-12-09 07:57:42",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/ad8171ed_T_Tilable_Blinds_Curvature_1024_Raw_ACEScg.png.tx",
+          "converged_size": 792823,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/DefaultMaterial_Base_color_Utility - sRGB - Texture_1001_sRGB_ACEScg.jpg.tx",
+          "size": 280307,
+          "crc": "6075da8e",
+          "zip_mtime": "2026-12-09 07:57:44",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/DefaultMaterial_Base_color_Utility - sRGB - Texture_1001_sRGB_ACEScg.jpg.tx",
+          "converged_size": 280527,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/DefaultMaterial_Metallic_Utility - Raw_1001_Raw_ACEScg.jpg.tx",
+          "size": 3494,
+          "crc": "4de5c8f4",
+          "zip_mtime": "2026-12-09 07:57:44",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/DefaultMaterial_Metallic_Utility - Raw_1001_Raw_ACEScg.jpg.tx",
+          "converged_size": 4097,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/DefaultMaterial_Roughness_Utility - Raw_1001_Raw_ACEScg.jpg.tx",
+          "size": 24448,
+          "crc": "85d5d067",
+          "zip_mtime": "2026-12-09 07:57:44",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/DefaultMaterial_Roughness_Utility - Raw_1001_Raw_ACEScg.jpg.tx",
+          "converged_size": 24479,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1031_sRGB_ACEScg.png.tx",
+          "size": 1954105,
+          "crc": "593a4499",
+          "zip_mtime": "2026-12-09 07:57:46",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1031_sRGB_ACEScg.png.tx",
+          "converged_size": 1954325,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Height_Utility - Raw.1031_Raw_ACEScg.png.tx",
+          "size": 663195,
+          "crc": "51963b5a",
+          "zip_mtime": "2026-12-09 07:57:46",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Height_Utility - Raw.1031_Raw_ACEScg.png.tx",
+          "converged_size": 659782,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Metallic_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+          "size": 2388,
+          "crc": "2f51f870",
+          "zip_mtime": "2026-12-09 07:57:46",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Metallic_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+          "converged_size": 2083389,
+          "baseline": "identical_in_place"
+        },
+        {
+          "rel": "sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001_sRGB_ACEScg.png.tx",
+          "size": 701536,
+          "crc": "a3fe3996",
+          "zip_mtime": "2026-12-09 08:20:28",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001_sRGB_ACEScg.png.tx",
+          "converged_size": 701756,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Metallic_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "size": 60076,
+          "crc": "d5f30b33",
+          "zip_mtime": "2026-12-09 08:20:28",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Metallic_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "converged_size": 51887,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Normal_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "size": 40331,
+          "crc": "04e8170e",
+          "zip_mtime": "2026-12-09 08:20:28",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Normal_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "converged_size": 41299,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Roughness_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "size": 641204,
+          "crc": "029f207e",
+          "zip_mtime": "2026-12-09 08:20:28",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Roughness_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "converged_size": 650770,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_BaseColor.1001_sRGB_ACEScg.png.tx",
+          "size": 630060,
+          "crc": "2dee0ec4",
+          "zip_mtime": "2026-12-09 07:57:46",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_BaseColor.1001_sRGB_ACEScg.png.tx",
+          "converged_size": 630060,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Metallic.1001_Raw_ACEScg.png.tx",
+          "size": 3460,
+          "crc": "574ca946",
+          "zip_mtime": "2026-12-09 07:57:46",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Metallic.1001_Raw_ACEScg.png.tx",
+          "converged_size": 3492,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Normal.1001_Raw_ACEScg.png.tx",
+          "size": 484768,
+          "crc": "39251b39",
+          "zip_mtime": "2026-12-09 07:57:46",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Normal.1001_Raw_ACEScg.png.tx",
+          "converged_size": 486545,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Roughness.1001_Raw_ACEScg.png.tx",
+          "size": 415307,
+          "crc": "d11dcb61",
+          "zip_mtime": "2026-12-09 07:57:46",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Roughness.1001_Raw_ACEScg.png.tx",
+          "converged_size": 421289,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/P_Cubical_KMP_Material _21_BaseColor.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx",
+          "size": 1434705,
+          "crc": "efa59962",
+          "zip_mtime": "2026-12-09 07:57:44",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_BaseColor.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx",
+          "converged_size": 1434613,
+          "baseline": "absent"
+        },
+        {
+          "rel": "sourceimages/Office/P_Vase1_CRP (2)_DefaultMaterial_Height_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "size": 4935,
+          "crc": "b437fb7b",
+          "zip_mtime": "2026-12-09 07:57:42",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/P_Vase1_CRP (2)_DefaultMaterial_Height_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "converged_size": 4352,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/T_Bookshelf_M_YJJ_Raw_ACEScg.jpg.tx",
+          "size": 3251,
+          "crc": "2813fb26",
+          "zip_mtime": "2026-12-09 07:57:42",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/T_Bookshelf_M_YJJ_Raw_ACEScg.jpg.tx",
+          "converged_size": 5816,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/T_Tilable_WoodLaminate_BaseColor_1024_sRGB_ACEScg.png.tx",
+          "size": 2785049,
+          "crc": "91a7a52b",
+          "zip_mtime": "2026-12-09 07:57:44",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/T_Tilable_WoodLaminate_BaseColor_1024_sRGB_ACEScg.png.tx",
+          "converged_size": 2785217,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/43996d54_T_Tilable_Blinds_Height_1024.png_hcm.swatch",
+          "size": 9980,
+          "crc": "4ffdfbfa",
+          "zip_mtime": "2026-12-09 08:30:52",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/43996d54_T_Tilable_Blinds_Height_1024.png_hcm.swatch",
+          "converged_size": 9968,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/6c7fb366_T_Tilable_Blinds_ORM_1024.png_hcm.swatch",
+          "size": 6316,
+          "crc": "fa2ea882",
+          "zip_mtime": "2026-12-09 08:30:52",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/6c7fb366_T_Tilable_Blinds_ORM_1024.png_hcm.swatch",
+          "converged_size": 6304,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/6e03e988_T_Tilable_Blinds_BaseColor_1024.png_hcm.swatch",
+          "size": 6936,
+          "crc": "5d337900",
+          "zip_mtime": "2026-12-09 08:30:52",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/6e03e988_T_Tilable_Blinds_BaseColor_1024.png_hcm.swatch",
+          "converged_size": 6924,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/ad8171ed_T_Tilable_Blinds_Curvature_1024.png_hcm.swatch",
+          "size": 11516,
+          "crc": "4b73ad12",
+          "zip_mtime": "2026-12-09 08:30:52",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/ad8171ed_T_Tilable_Blinds_Curvature_1024.png_hcm.swatch",
+          "converged_size": 11504,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Roughness.1031.png_hcm.swatch",
+          "size": 6972,
+          "crc": "476ed036",
+          "zip_mtime": "2026-12-09 08:07:12",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Roughness.1031.png_hcm.swatch",
+          "converged_size": 6968,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/P_ComputerMonitor_AC_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001.png_hcm.swatch",
+          "size": 2708,
+          "crc": "79c43170",
+          "zip_mtime": "2026-12-09 08:32:00",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/P_ComputerMonitor_AC_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001.png_hcm.swatch",
+          "converged_size": 2696,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_BaseColor.1001.jpg_hcm.swatch",
+          "size": 11792,
+          "crc": "a4ed6237",
+          "zip_mtime": "2026-12-09 08:24:22",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_BaseColor.1001.jpg_hcm.swatch",
+          "converged_size": 11788,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_Metalness.1001.jpg_hcm.swatch",
+          "size": 7484,
+          "crc": "37794b04",
+          "zip_mtime": "2026-12-09 08:29:20",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_Metalness.1001.jpg_hcm.swatch",
+          "converged_size": 7480,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_Roughness.1001.jpg_hcm.swatch",
+          "size": 11388,
+          "crc": "f8463d03",
+          "zip_mtime": "2026-12-09 08:29:20",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_Roughness.1001.jpg_hcm.swatch",
+          "converged_size": 11384,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/T_BlueStickyNote_KMP.png_hcm.swatch",
+          "size": 416,
+          "crc": "c38b6a71",
+          "zip_mtime": "2026-12-09 08:30:56",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/T_BlueStickyNote_KMP.png_hcm.swatch",
+          "converged_size": 412,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/T_Mouse_N_ZMJ.jpg_hcm.swatch",
+          "size": 7200,
+          "crc": "0e61e8d5",
+          "zip_mtime": "2026-12-09 08:25:54",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/T_Mouse_N_ZMJ.jpg_hcm.swatch",
+          "converged_size": 7188,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/T_OFF_Monitor_UI_Glow.png_hcm.swatch",
+          "size": 3548,
+          "crc": "1fcd3035",
+          "zip_mtime": "2026-12-09 08:06:56",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/T_OFF_Monitor_UI_Glow.png_hcm.swatch",
+          "converged_size": 3544,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_BaseColor_1024.png_hcm.swatch",
+          "size": 12132,
+          "crc": "24eafc74",
+          "zip_mtime": "2026-12-09 08:24:18",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_BaseColor_1024.png_hcm.swatch",
+          "converged_size": 12120,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_Curvature_1024.png_hcm.swatch",
+          "size": 12488,
+          "crc": "c60b91d8",
+          "zip_mtime": "2026-12-09 08:24:18",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_Curvature_1024.png_hcm.swatch",
+          "converged_size": 12476,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_Height_1024.png_hcm.swatch",
+          "size": 11628,
+          "crc": "c0656da3",
+          "zip_mtime": "2026-12-09 08:24:18",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_Height_1024.png_hcm.swatch",
+          "converged_size": 11616,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_ORM_1024.png_hcm.swatch",
+          "size": 8428,
+          "crc": "d5e17b48",
+          "zip_mtime": "2026-12-09 08:24:18",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_ORM_1024.png_hcm.swatch",
+          "converged_size": 8416,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/textures/O_Table_ZMJ_O_Table_ENR_BaseColor.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+          "size": 1617825,
+          "crc": "765067aa",
+          "zip_mtime": "2026-12-07 22:43:00",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/textures/O_Table_ZMJ_O_Table_ENR_BaseColor.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+          "converged_size": 1617761,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/textures/O_Table_ZMJ_O_Table_ENR_Roughness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+          "size": 1137174,
+          "crc": "d25125ab",
+          "zip_mtime": "2026-12-07 22:43:00",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/textures/O_Table_ZMJ_O_Table_ENR_Roughness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+          "converged_size": 1137110,
+          "baseline": "same_path_different_content"
+        }
+      ]
+    },
+    "render_Farm": {
+      "zip": "render_Farm/Render_Farm_Proyect.zip",
+      "file_count": 1454,
+      "counts": {
+        "baseline:identical_in_place": 1454,
+        "converged:identical_in_place": 1448,
+        "converged:same_path_different_content": 6
+      },
+      "not_identical_in_place": [
+        {
+          "rel": "scenes/Refrences/C_SpiderWalk_SuperSlow_PMB_003.mb",
+          "size": 3581456,
+          "crc": "27ca32fc",
+          "zip_mtime": "2026-12-09 08:05:28",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/scenes/Refrences/C_SpiderWalk_SuperSlow_PMB_003.mb",
+          "converged_size": 3669144,
+          "baseline": "identical_in_place"
+        },
+        {
+          "rel": "scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb",
+          "size": 19860304,
+          "crc": "6a131ca3",
+          "zip_mtime": "2026-12-09 09:40:30",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb",
+          "converged_size": 19864864,
+          "baseline": "identical_in_place"
+        },
+        {
+          "rel": "scenes/Refrences/S_OfficeScene01_AiToonShaded.mb",
+          "size": 17285664,
+          "crc": "8b8693cd",
+          "zip_mtime": "2026-12-09 09:23:18",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/scenes/Refrences/S_OfficeScene01_AiToonShaded.mb",
+          "converged_size": 17320940,
+          "baseline": "identical_in_place"
+        },
+        {
+          "rel": "sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+          "size": 20468873,
+          "crc": "b31c1db7",
+          "zip_mtime": "2026-12-08 11:25:18",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+          "converged_size": 1954109,
+          "baseline": "identical_in_place"
+        },
+        {
+          "rel": "sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Metallic_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+          "size": 2388,
+          "crc": "2f51f870",
+          "zip_mtime": "2026-12-08 11:25:18",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Metallic_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+          "converged_size": 2083389,
+          "baseline": "identical_in_place"
+        },
+        {
+          "rel": "sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Roughness_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+          "size": 11805080,
+          "crc": "51cc649e",
+          "zip_mtime": "2026-12-08 11:25:18",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Roughness_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+          "converged_size": 1366120,
+          "baseline": "identical_in_place"
+        }
+      ]
+    },
+    "render_Farm_old": {
+      "zip": "render_Farm/old/Render_Farm_Proyect.zip",
+      "file_count": 575,
+      "counts": {
+        "baseline:absent": 2,
+        "baseline:identical_in_place": 536,
+        "baseline:same_path_different_content": 37,
+        "converged:identical_in_place": 535,
+        "converged:same_path_different_content": 40
+      },
+      "not_identical_in_place": [
+        {
+          "rel": "scenes/Refrences/C_Guy.mb",
+          "size": 38731176,
+          "crc": "e6e2d29a",
+          "zip_mtime": "2026-12-09 08:05:12",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/scenes/Refrences/C_Guy.mb",
+          "converged_size": 38730660,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "scenes/Refrences/C_SpiderWalk_SuperSlow_PMB_003.mb",
+          "size": 3581456,
+          "crc": "27ca32fc",
+          "zip_mtime": "2026-12-09 08:05:28",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/scenes/Refrences/C_SpiderWalk_SuperSlow_PMB_003.mb",
+          "converged_size": 3669144,
+          "baseline": "identical_in_place"
+        },
+        {
+          "rel": "scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb",
+          "size": 19859416,
+          "crc": "7aebf005",
+          "zip_mtime": "2026-12-09 07:58:16",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb",
+          "converged_size": 19864864,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "scenes/Refrences/S_OfficeScene01_AiToonShaded.mb",
+          "size": 16802108,
+          "crc": "de309bb6",
+          "zip_mtime": "2026-12-09 08:41:04",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/scenes/Refrences/S_OfficeScene01_AiToonShaded.mb",
+          "converged_size": 17320940,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "scenes/Spline animation/S_Scene1_JCF.mb",
+          "size": 629496,
+          "crc": "f12cbda4",
+          "zip_mtime": "2026-12-09 08:03:10",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/scenes/Spline animation/S_Scene1_JCF.mb",
+          "converged_size": 855512,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/43996d54_T_Tilable_Blinds_Height_1024.png_hcm.swatch",
+          "size": 9980,
+          "crc": "4ffdfbfa",
+          "zip_mtime": "2026-12-09 08:30:52",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/43996d54_T_Tilable_Blinds_Height_1024.png_hcm.swatch",
+          "converged_size": 9968,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/6c7fb366_T_Tilable_Blinds_ORM_1024.png_hcm.swatch",
+          "size": 6316,
+          "crc": "fa2ea882",
+          "zip_mtime": "2026-12-09 08:30:52",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/6c7fb366_T_Tilable_Blinds_ORM_1024.png_hcm.swatch",
+          "converged_size": 6304,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/6e03e988_T_Tilable_Blinds_BaseColor_1024.png_hcm.swatch",
+          "size": 6936,
+          "crc": "5d337900",
+          "zip_mtime": "2026-12-09 08:30:52",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/6e03e988_T_Tilable_Blinds_BaseColor_1024.png_hcm.swatch",
+          "converged_size": 6924,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/ad8171ed_T_Tilable_Blinds_Curvature_1024.png_hcm.swatch",
+          "size": 11516,
+          "crc": "4b73ad12",
+          "zip_mtime": "2026-12-09 08:30:52",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/ad8171ed_T_Tilable_Blinds_Curvature_1024.png_hcm.swatch",
+          "converged_size": 11504,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Roughness.1031.png_hcm.swatch",
+          "size": 6972,
+          "crc": "476ed036",
+          "zip_mtime": "2026-12-09 08:07:12",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Roughness.1031.png_hcm.swatch",
+          "converged_size": 6968,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/P_ComputerMonitor_AC_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001.png_hcm.swatch",
+          "size": 2708,
+          "crc": "79c43170",
+          "zip_mtime": "2026-12-09 08:32:00",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/P_ComputerMonitor_AC_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001.png_hcm.swatch",
+          "converged_size": 2696,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_BaseColor.1001.jpg_hcm.swatch",
+          "size": 11792,
+          "crc": "a4ed6237",
+          "zip_mtime": "2026-12-09 08:24:22",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_BaseColor.1001.jpg_hcm.swatch",
+          "converged_size": 11788,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_Metalness.1001.jpg_hcm.swatch",
+          "size": 7484,
+          "crc": "37794b04",
+          "zip_mtime": "2026-12-09 08:29:20",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_Metalness.1001.jpg_hcm.swatch",
+          "converged_size": 7480,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_Roughness.1001.jpg_hcm.swatch",
+          "size": 11388,
+          "crc": "f8463d03",
+          "zip_mtime": "2026-12-09 08:29:20",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/P_Cubical_KMP_Material _21_Roughness.1001.jpg_hcm.swatch",
+          "converged_size": 11384,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/T_BlueStickyNote_KMP.png_hcm.swatch",
+          "size": 416,
+          "crc": "c38b6a71",
+          "zip_mtime": "2026-12-09 08:30:56",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/T_BlueStickyNote_KMP.png_hcm.swatch",
+          "converged_size": 412,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/T_Mouse_N_ZMJ.jpg_hcm.swatch",
+          "size": 7200,
+          "crc": "0e61e8d5",
+          "zip_mtime": "2026-12-09 08:25:54",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/T_Mouse_N_ZMJ.jpg_hcm.swatch",
+          "converged_size": 7188,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/T_OFF_Monitor_UI_Glow.png_hcm.swatch",
+          "size": 3548,
+          "crc": "1fcd3035",
+          "zip_mtime": "2026-12-09 08:06:56",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/T_OFF_Monitor_UI_Glow.png_hcm.swatch",
+          "converged_size": 3544,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_BaseColor_1024.png_hcm.swatch",
+          "size": 12132,
+          "crc": "24eafc74",
+          "zip_mtime": "2026-12-09 08:24:18",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_BaseColor_1024.png_hcm.swatch",
+          "converged_size": 12120,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_Curvature_1024.png_hcm.swatch",
+          "size": 12488,
+          "crc": "c60b91d8",
+          "zip_mtime": "2026-12-09 08:24:18",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_Curvature_1024.png_hcm.swatch",
+          "converged_size": 12476,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_Height_1024.png_hcm.swatch",
+          "size": 11628,
+          "crc": "c0656da3",
+          "zip_mtime": "2026-12-09 08:24:18",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_Height_1024.png_hcm.swatch",
+          "converged_size": 11616,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_ORM_1024.png_hcm.swatch",
+          "size": 8428,
+          "crc": "d5e17b48",
+          "zip_mtime": "2026-12-09 08:24:18",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/.mayaSwatches/T_Tilable_WoodLaminate_ORM_1024.png_hcm.swatch",
+          "converged_size": 8416,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/ad8171ed_T_Tilable_Blinds_Curvature_1024_Raw_ACEScg.png.tx",
+          "size": 791293,
+          "crc": "812ee115",
+          "zip_mtime": "2026-12-09 07:57:42",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/ad8171ed_T_Tilable_Blinds_Curvature_1024_Raw_ACEScg.png.tx",
+          "converged_size": 792823,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/DefaultMaterial_Base_color_Utility - sRGB - Texture_1001_sRGB_ACEScg.jpg.tx",
+          "size": 280307,
+          "crc": "6075da8e",
+          "zip_mtime": "2026-12-09 07:57:44",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/DefaultMaterial_Base_color_Utility - sRGB - Texture_1001_sRGB_ACEScg.jpg.tx",
+          "converged_size": 280527,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/DefaultMaterial_Metallic_Utility - Raw_1001_Raw_ACEScg.jpg.tx",
+          "size": 3494,
+          "crc": "4de5c8f4",
+          "zip_mtime": "2026-12-09 07:57:44",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/DefaultMaterial_Metallic_Utility - Raw_1001_Raw_ACEScg.jpg.tx",
+          "converged_size": 4097,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/DefaultMaterial_Roughness_Utility - Raw_1001_Raw_ACEScg.jpg.tx",
+          "size": 24448,
+          "crc": "85d5d067",
+          "zip_mtime": "2026-12-09 07:57:44",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/DefaultMaterial_Roughness_Utility - Raw_1001_Raw_ACEScg.jpg.tx",
+          "converged_size": 24479,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1031_sRGB_ACEScg.png.tx",
+          "size": 1954105,
+          "crc": "593a4499",
+          "zip_mtime": "2026-12-09 07:57:46",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1031_sRGB_ACEScg.png.tx",
+          "converged_size": 1954325,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Height_Utility - Raw.1031_Raw_ACEScg.png.tx",
+          "size": 663195,
+          "crc": "51963b5a",
+          "zip_mtime": "2026-12-09 07:57:46",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Height_Utility - Raw.1031_Raw_ACEScg.png.tx",
+          "converged_size": 659782,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Metallic_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+          "size": 2388,
+          "crc": "2f51f870",
+          "zip_mtime": "2026-12-09 07:57:46",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Metallic_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx",
+          "converged_size": 2083389,
+          "baseline": "identical_in_place"
+        },
+        {
+          "rel": "sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001_sRGB_ACEScg.png.tx",
+          "size": 701536,
+          "crc": "a3fe3996",
+          "zip_mtime": "2026-12-09 08:20:28",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001_sRGB_ACEScg.png.tx",
+          "converged_size": 701756,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Metallic_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "size": 60076,
+          "crc": "d5f30b33",
+          "zip_mtime": "2026-12-09 08:20:28",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Metallic_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "converged_size": 51887,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Normal_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "size": 40331,
+          "crc": "04e8170e",
+          "zip_mtime": "2026-12-09 08:20:28",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Normal_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "converged_size": 41299,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Roughness_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "size": 641204,
+          "crc": "029f207e",
+          "zip_mtime": "2026-12-09 08:20:28",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Roughness_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "converged_size": 650770,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_BaseColor.1001_sRGB_ACEScg.png.tx",
+          "size": 630060,
+          "crc": "2dee0ec4",
+          "zip_mtime": "2026-12-09 07:57:46",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_BaseColor.1001_sRGB_ACEScg.png.tx",
+          "converged_size": 630060,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Metallic.1001_Raw_ACEScg.png.tx",
+          "size": 3460,
+          "crc": "574ca946",
+          "zip_mtime": "2026-12-09 07:57:46",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Metallic.1001_Raw_ACEScg.png.tx",
+          "converged_size": 3492,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Normal.1001_Raw_ACEScg.png.tx",
+          "size": 484768,
+          "crc": "39251b39",
+          "zip_mtime": "2026-12-09 07:57:46",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Normal.1001_Raw_ACEScg.png.tx",
+          "converged_size": 486545,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Roughness.1001_Raw_ACEScg.png.tx",
+          "size": 415307,
+          "crc": "d11dcb61",
+          "zip_mtime": "2026-12-09 07:57:46",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Roughness.1001_Raw_ACEScg.png.tx",
+          "converged_size": 421289,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/P_Cubical_KMP_Material _21_BaseColor.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx",
+          "size": 1434705,
+          "crc": "efa59962",
+          "zip_mtime": "2026-12-09 07:57:44",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_BaseColor.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx",
+          "converged_size": 1434613,
+          "baseline": "absent"
+        },
+        {
+          "rel": "sourceimages/Office/P_Vase1_CRP (2)_DefaultMaterial_Height_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "size": 4935,
+          "crc": "b437fb7b",
+          "zip_mtime": "2026-12-09 07:57:42",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/P_Vase1_CRP (2)_DefaultMaterial_Height_Utility - Raw.1001_Raw_ACEScg.png.tx",
+          "converged_size": 4352,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/T_Bookshelf_M_YJJ_Raw_ACEScg.jpg.tx",
+          "size": 3251,
+          "crc": "2813fb26",
+          "zip_mtime": "2026-12-09 07:57:42",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/T_Bookshelf_M_YJJ_Raw_ACEScg.jpg.tx",
+          "converged_size": 5816,
+          "baseline": "same_path_different_content"
+        },
+        {
+          "rel": "sourceimages/Office/T_Tilable_WoodLaminate_BaseColor_1024_sRGB_ACEScg.png.tx",
+          "size": 2785049,
+          "crc": "91a7a52b",
+          "zip_mtime": "2026-12-09 07:57:44",
+          "converged": "same_path_different_content",
+          "converged_path": "X:/Farm_Staging/converged/sourceimages/Office/T_Tilable_WoodLaminate_BaseColor_1024_sRGB_ACEScg.png.tx",
+          "converged_size": 2785217,
+          "baseline": "same_path_different_content"
+        }
+      ]
+    }
+  },
+  "loose_files": [
+    {
+      "rel": "Render Layer Settings + READ ME Google Doc.url",
+      "size": 120,
+      "converged_copy": "X:/Farm_Staging/converged/docs/onedrive_vfx_postproduction/Render Layer Settings + READ ME Google Doc.url"
+    },
+    {
+      "rel": "Render Layer Settings + READ ME.pdf",
+      "size": 108591,
+      "converged_copy": "X:/Farm_Staging/converged/docs/onedrive_vfx_postproduction/Render Layer Settings + READ ME.pdf"
+    },
+    {
+      "rel": "Nuke_Base_File/Nuke_ShortFilm_BaseFile_OSC.nk",
+      "size": 5158,
+      "converged_copy": "X:/Farm_Staging/converged/docs/onedrive_vfx_postproduction/Nuke_Base_File/Nuke_ShortFilm_BaseFile_OSC.nk"
+    },
+    {
+      "rel": "Render_Layers/Render_Layers_Base.json",
+      "size": 31048,
+      "converged_copy": "X:/Farm_Staging/converged/docs/onedrive_vfx_postproduction/Render_Layers/Render_Layers_Base.json"
+    },
+    {
+      "rel": "toonshader/ToonShader_Setup.pdf",
+      "size": 713789,
+      "converged_copy": "X:/Farm_Staging/converged/docs/onedrive_vfx_postproduction/toonshader/ToonShader_Setup.pdf"
+    }
+  ]
+}

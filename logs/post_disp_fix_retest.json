@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-10T13:17:45",
+  "scene": "scenes/Spline animation/S_Scene1_JCF.mb",
+  "resolution": "1920x1080",
+  "ignoreDisplacement": 1,
+  "cpu": {
+    "exit_code": 0,
+    "timed_out": false,
+    "wall_sec": 706.399,
+    "peak_ram_mb": 1925,
+    "ok": true,
+    "result": {
+      "device": "cpu",
+      "resolution": "1920x1080",
+      "ignoreDisplacement": 1,
+      "disabled_ref_aovs": 0,
+      "vram_samples_used_free_total_mib": [
+        "5657, 6341, 12282",
+        "5655, 6343, 12282",
+        "5777, 6221, 12282"
+      ],
+      "ok": true,
+      "renders": {
+        "BG_Set": {
+          "path": "X:/Farm_Staging/smoke_test/post_disp_fix/cpu/tmp/BG_Set/S_Scene1_JCF_BG_Set.0001.exr",
+          "exists": true,
+          "size_bytes": 7127764,
+          "magic_ok": true,
+          "oiiotool_exit": 0,
+          "oiiotool_summary": "X:\\Farm_Staging\\smoke_test\\post_disp_fix\\cpu\\tmp\\BG_Set\\S_Scene1_JCF_BG_Set.0001.exr : 1920 x 1080, 4 channel, half openexr",
+          "sec_per_frame": 640.997
+        },
+        "CHR_Beauty": {
+          "path": "X:/Farm_Staging/smoke_test/post_disp_fix/cpu/tmp/CHR_Beauty/S_Scene1_JCF_CHR_Beauty.0001.exr",
+          "exists": true,
+          "size_bytes": 253719,
+          "magic_ok": true,
+          "oiiotool_exit": 0,
+          "oiiotool_summary": "X:\\Farm_Staging\\smoke_test\\post_disp_fix\\cpu\\tmp\\CHR_Beauty\\S_Scene1_JCF_CHR_Beauty.0001.exr : 1920 x 1080, 4 channel, half openexr",
+          "sec_per_frame": 23.521
+        }
+      }
+    },
+    "log_tail": ""
+  },
+  "gpu": {
+    "exit_code": 3221225477,
+    "timed_out": false,
+    "wall_sec": 90.05,
+    "peak_ram_mb": 37211,
+    "ok": false,
+    "result": null,
+    "log_tail": "  ai.dll!__jit_debug_register_code\n  ai.dll!__jit_debug_register_code\n  ai.dll!__jit_debug_register_code\n  ucrtbase.dll!wcsrchr\n  KERNEL32.DLL!BaseThreadInitThunk\n  ntdll.dll!RtlUserThreadStart\n00007FFD30A78560Error: This file contains unknown data which is preventing Maya from changing the file format.\nCheck if unsupported plug-ins are used in the scene. Remove the unsupported data and resave.\nSee this article for more detail.\nhttps://www.autodesk.com/maya-unknown-nodes-save-error\nFatal Error. Attempting to save in C:/Users/froma/AppData/Local/Temp/S_Scene1_JCF[Recovered-froma.2026-12-10-13.17].ma\nError: This file contains unknown data which is preventing Maya from changing the file format.\nCheck if unsupported plug-ins are used in the scene. Remove the unsupported data and resave.\nSee this article for more detail.\nhttps://www.autodesk.com/maya-unknown-nodes-save-error"
+  }
+}

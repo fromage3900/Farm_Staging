@@ -1,0 +1,38 @@
+# Local source/audit inputs intentionally not published in the operational repository
+baseline/
+_onedrive*/
+_superseded/
+
+# Shortcut/link artifacts can expose private cloud-document URLs
+*.url
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Maya-generated thumbnails, autosaves, crash files, and temporary files
+.mayaSwatches/
+autosave/
+*.swatch
+*.swatches
+*.tmp
+*.bak
+render_profile/mayaLog
+render_profile/2027/prefs/mayaCrashFile.cfl
+
+# Active/transient probe and benchmark output; commit curated reports instead
+logs/_devin_tmp/
+logs/cpu_gpu_bench/
+logs/cpu_gpu_benchmark.json
+smoke_test/cpu_gpu_bench/
+
+# Operating-system/editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary local setup/edit helpers
+_portability_edit.py

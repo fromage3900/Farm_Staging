@@ -1,0 +1,192 @@
+builtins : WARNING : Reloading dcc_mcp_* from C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python (cached modules were not from this module root)
+builtins : INFO : dcc-mcp-maya: faulthandler crash log enabled at C:\Users\froma\AppData\Local\Temp\dcc-mcp-maya\maya-faulthandler-29560.log
+dcc_mcp_core._server.observability : INFO : [maya] File logging enabled → C:\Users\froma\AppData\Local\dcc-mcp\log/dcc-mcp-maya.29560.*.log
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-maya 0.9.45 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_maya\__init__.py)
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-core 0.20.53 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_core\__init__.py)
+dcc_mcp_core.server_base : INFO : [maya] dcc-mcp-core 0.20.53 (pid=29560, python=3.13.9, platform=win32)
+dcc_mcp_core._server.observability : INFO : [maya] Job persistence enabled → C:\Users\froma\AppData\Local\dcc-mcp\log\dcc-mcp-maya-29560-jobs.db
+2026-12-10T18:04:39.716217Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 0 skill(s) across 1 search path(s)
+2026-12-10T18:04:39.717940Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::discovery_impl: SkillCatalog: discovered 0 new skill(s), total 0
+2026-12-10T18:04:39.717973Z  INFO ThreadId(01) dcc_mcp_http_py::bridge: create_skill_server(maya): discovered 0 skill(s)
+2026-12-10T18:04:39.718001Z  INFO ThreadId(01) dcc_mcp_http_py::bridge: create_skill_server(maya): discovered 0 accumulated skill(s)
+2026-12-10T18:04:39.733117Z DEBUG ThreadId(01) opentelemetry: name="NoopMeterProvider.MeterCreation" meter_name="dcc-mcp-maya" Meter was obtained from a NoopMeterProvider. No metrics will be recorded. If global::meter_with_scope()/meter() was used, ensure that a valid MeterProvider is set globally before creating Meter.
+dcc_mcp_maya.server : INFO : [maya] Job storage: C:\Users\froma\AppData\Roaming\dcc-mcp\dcc-mcp-maya\jobs.db
+2026-12-10T18:04:39.739605Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: main-thread dispatcher attached — tools/call will route through DccDispatcher::post
+2026-12-10T18:04:39.740106Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: in-process executor registered — load_skill() will use in-process handlers (issue #464)
+dcc_mcp_core._server.execution_bridge : INFO : [maya] Host execution bridge registered (dispatcher=MayaCallableDispatcher, host_dispatcher_attached=False)
+2026-12-10T18:04:39.740868Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: readiness probe installed — /mcp and /v1/call will share it (issue #714)
+dcc_mcp_maya._readiness : INFO : [maya] readiness: dcc-ready — main thread is pumping
+2026-12-10T18:04:39.824662Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 38 skill(s) across 7 search path(s)
+2026-12-10T18:04:39.921643Z DEBUG ThreadId(01) dcc_mcp_skills::loader: skill maya-scripting: unknown metadata.dcc-mcp.introspection key — ignoring
+2026-12-10T18:04:39.954867Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::discovery_impl: SkillCatalog: discovered 38 new skill(s), total 38
+dcc_mcp_core._server.skill_discovery : INFO : [maya] Skills discovered: 38 from 7 path(s)
+2026-12-10T18:04:39.958341Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::loading_impl: SkillCatalog: loaded skill 'maya-scripting' (13 tools registered, handlers: in-process)
+2026-12-10T18:04:39.960267Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::loading_impl: SkillCatalog: loaded skill 'maya-scene' (24 tools registered, handlers: in-process)
+dcc_mcp_core._server.skill_discovery : INFO : [maya] Minimal mode: 2 skill(s) loaded eagerly
+2026-12-10T18:04:39.980882Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 38 skill(s) across 7 search path(s)
+2026-12-10T18:04:40.034816Z DEBUG ThreadId(01) dcc_mcp_skills::loader: skill maya-scripting: unknown metadata.dcc-mcp.introspection key — ignoring
+dcc_mcp_maya._project_tools : INFO : [maya] project tools registered (default scene=<none>)
+dcc_mcp_maya.server : INFO : [maya] builtin action registration completed success=True phases=10 elapsed=0.306s
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-maya 0.9.45 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_maya\__init__.py)
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-core 0.20.53 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_core\__init__.py)
+2026-12-10T18:04:40.124689Z DEBUG ThreadId(01) opentelemetry_sdk: name="MeterProvider.Building" builder="MeterProviderBuilder { resource: Some(Resource { inner: ResourceInner { attrs: {Static(\"service.name\"): String(Owned(\"dcc-mcp-maya\")), Owned(\"dcc.name\"): String(Owned(\"maya\")), Owned(\"dcc.pid\"): String(Owned(\"29560\")), Static(\"service.version\"): String(Owned(\"0.20.53\"))}, schema_url: None } }), readers: [], views: 0 }"
+2026-12-10T18:04:40.128861Z DEBUG ThreadId(01) opentelemetry_sdk: name="MeterProvider.Built"
+2026-12-10T18:04:40.129485Z  INFO ThreadId(01) opentelemetry: name="MeterProvider.GlobalSet" Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope().
+dcc_mcp_core._server.observability : INFO : [maya] In-process telemetry (metrics) enabled
+2026-12-10T18:04:40.163400Z DEBUG ThreadId(01) dcc_mcp_http::server: JobManager storage recovery found no in-flight rows policy="drop"
+2026-12-10T18:04:40.172926Z  INFO ThreadId(01) dcc_mcp_http::handler::rmcp_mount: rmcp MCP endpoint mounted at /mcp (legacy + 2026 stateless dispatcher)
+2026-12-10T18:04:40.176756Z  INFO ThreadId(01) dcc_mcp_http::server: MCP HTTP server maya-mcp v0.9.45 listening on http://127.0.0.1:60160/mcp server_name=maya-mcp server_version=0.9.45
+dcc_mcp_core._server.lifecycle_controller : INFO : [maya] MCP server v0.9.45 started at http://127.0.0.1:60160/mcp
+dcc_mcp_maya.sidecar._supervisor : INFO : dcc-mcp-maya: spawning sidecar C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\scripts\dcc-mcp-server.exe (qt_port=60162, watch_pid=29560, qt_binding=PySide6)
+============================================================
+  dcc-mcp-maya v0.9.45  |  Maya 2027
+============================================================
+  Instance URL : http://127.0.0.1:60160/mcp
+  Gateway      : sidecar-managed (port 9765, starting...)
+  Connect MCP client to: http://127.0.0.1:60160/mcp
+============================================================
+============================================================
+  dcc-mcp-maya v0.9.45
+============================================================
+  Binary       : C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\scripts\dcc-mcp-server.exe
+  PID          : 27268
+  Qt server    : 127.0.0.1:60162  (PySide6)
+  host-rpc URI : qtserver://127.0.0.1:60162
+  watch-pid    : 29560 (Maya)
+  Gateway      : http://127.0.0.1:9765/mcp  (sidecar-managed)
+  stdout log   : C:\Users\froma\AppData\Local\Temp\dcc-mcp-registry\logs\dcc-mcp-sidecar-29560-20261210-130441.stdout.log
+  stderr log   : C:\Users\froma\AppData\Local\Temp\dcc-mcp-registry\logs\dcc-mcp-sidecar-29560-20261210-130441.stderr.log
+============================================================
+mcp-for-maya userSetup: could not open commandPort: Maya command error
+00:00:00   438MB         | log started Thu Dec 10 13:04:41 2026
+00:00:00   438MB         | Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:00   438MB         | running on fromage, pid=29560
+00:00:00   438MB         |  1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:00   438MB         |  NVIDIA driver version 595.95
+00:00:00   438MB         |  GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6340MB available) (NVLink:0)
+00:00:00   438MB         |  Windows 10 (version 10.0, build 26300)
+00:00:00   438MB         |  soft limit for open files changed from 512 to 2048
+00:00:00   438MB         |  
+00:00:00   438MB         | Installing system handler with mask 255
+00:00:01   617MB         | [metadata] loading metadata file: C:\Program Files\Autodesk\Arnold\Maya2027\bin\arnold.mtd
+00:00:01   620MB         | loading plugins from C:\Program Files\Autodesk\Arnold\Maya2027\bin\..\plugins ...
+00:00:01   620MB         |  alembic_proc.dll: alembic uses Arnold 7.5.2.0
+00:00:01   645MB         |  usd_proc.dll: usd uses Arnold 7.5.2.0
+00:00:01   645MB         | loaded 2 plugins from 2 lib(s) in 0:00.20
+Warning: line 1: displayRGBColor is unavailable in batch mode
+Warning: Reference file not found. : D:/animation/office spider/rigs/OneDrive_2026-10-23/Sam Rig/C_Guy.mb
+Warning: Unrecognized node type for node 'redshiftOptions'; preserving node information during this session.
+Warning: Unrecognized node type for node 'hyperShadePrimaryNodeEditorSavedTabsInfo'; preserving node information during this session.
+Warning: line 1: Scene-Metadata is not supported for referenced files.
+Warning: Could not open file. : D:/animation/office spider/rigs/OneDrive_2026-10-23/Sam Rig/C_Guy.mb
+Warning: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS004|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS004Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS001|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS001Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS002|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS002Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KSShape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS005|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS005Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS003|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS003Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: Errors have occurred while reading this scene that may result in data loss.
+Read 3 files in  4.2 seconds.
+Error: Plug-in, "redshift4maya", was not found on MAYA_PLUG_IN_PATH.
+# Traceback (most recent call last):
+#   File "<maya console>", line 1, in <module>
+# RuntimeError: Plug-in, "redshift4maya", was not found on MAYA_PLUG_IN_PATH.
+Warning: Reference file path remapped from 'X:/Farm_Staging/converged/scenes/Refrences/C_Guy.mb' to 'X:/Farm_Staging/converged/scenes/Refrences/C_Guy.mb'.
+Warning: Unrecognized node type for node 'defaultRedshiftPostEffects'; preserving node information during this session.
+Warning: Unrecognized node type for node 'hyperShadePrimaryNodeEditorSavedTabsInfo'; preserving node information during this session.
+Warning: Errors have occurred while reading this scene that may result in data loss.
+File read in  14.8 seconds.
+Exporting Arnold Scene...
+00:00:23  1332MB WARNING |   defaultArnoldDriver/driver_exr: could not read STRING parameter "compression"
+00:00:25  1365MB         | log started Thu Dec 10 13:05:06 2026
+00:00:25  1365MB         | Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:25  1365MB         | host application: MtoA 5.6.2 0fb4635c (HEAD) Maya 2027.2
+00:00:25  1365MB         | running on fromage, pid=29560
+00:00:25  1365MB         |  1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:25  1365MB         |  NVIDIA driver version 595.95
+00:00:25  1365MB         |  GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6349MB available) (NVLink:0)
+00:00:25  1365MB         |  Windows 10 (version 10.0, build 26300)
+00:00:25  1365MB         |  soft limit for open files is set at 2048
+00:00:25  1365MB         |  
+00:00:26  1690MB WARNING | [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+Exporting Arnold Scene...
+00:11:05  1708MB WARNING |    defaultArnoldDriver/driver_exr: could not read STRING parameter "compression"
+Warning: C_Guy:RootCenterBtwLegs_M_orientConstraint1 (Orient Constraint): Has No Effect not supported on this constraint.  Switching to Blocked.
+Warning: C_Guy:RootCenterBtwLegs_M_pointConstraint1 (Point Constraint): Has No Effect not supported on this constraint.  Switching to Blocked.
+00:11:05  1732MB         |  log started Thu Dec 10 13:15:47 2026
+00:11:05  1732MB         |  Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:11:05  1732MB         |  host application: MtoA 5.6.2 0fb4635c (HEAD) Maya 2027.2
+00:11:05  1732MB         |  running on fromage, pid=29560
+00:11:05  1732MB         |   1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:11:05  1732MB         |   NVIDIA driver version 595.95
+00:11:05  1732MB         |   GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6342MB available) (NVLink:0)
+00:11:05  1732MB         |   Windows 10 (version 10.0, build 26300)
+00:11:05  1732MB         |   soft limit for open files is set at 2048
+00:11:05  1732MB         |   
+00:11:05  1925MB WARNING |  [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+[dcc-mcp-maya] Gateway NOT reachable at http://127.0.0.1:9765/health after 12 attempt(s). Last probe error: HTTP 400. The sidecar may still be starting the gateway, stale registry state may need cleanup, or the dcc-mcp-server binary may be missing the gateway-daemon feature.
+POST_DISP_CPU_DONE {"device": "cpu", "resolution": "1920x1080", "ignoreDisplacement": 1, "disabled_ref_aovs": 0, "vram_samples_used_free_total_mib": ["5657, 6341, 12282", "5655, 6343, 12282", "5777, 6221, 12282"], "ok": true, "renders": {"BG_Set": {"path": "X:/Farm_Staging/smoke_test/post_disp_fix/cpu/tmp/BG_Set/S_Scene1_JCF_BG_Set.0001.exr", "exists": true, "size_bytes": 7127764, "magic_ok": true, "oiiotool_exit": 0, "oiiotool_summary": "X:\\Farm_Staging\\smoke_test\\post_disp_fix\\cpu\\tmp\\BG_Set\\S_Scene1_JCF_BG_Set.0001.exr : 1920 x 1080, 4 channel, half openexr", "sec_per_frame": 640.997}, "CHR_Beauty": {"path": "X:/Farm_Staging/smoke_test/post_disp_fix/cpu/tmp/CHR_Beauty/S_Scene1_JCF_CHR_Beauty.0001.exr", "exists": true, "size_bytes": 253719, "magic_ok": true, "oiiotool_exit": 0, "oiiotool_summary": "X:\\Farm_Staging\\smoke_test\\post_disp_fix\\cpu\\tmp\\CHR_Beauty\\S_Scene1_JCF_CHR_Beauty.0001.exr : 1920 x 1080, 4 channel, half openexr", "sec_per_frame": 23.521}}}
+00:11:28  1675MB         |   unloading 10 plugins
+00:11:28  1675MB         |    closing alembic_proc.dll ...
+00:11:28  1675MB         |    closing usd_proc.dll ...
+00:11:28  1675MB         |    closing hairPhysicalShader_shaders.dll ...
+00:11:28  1675MB         |    closing lookdevkit_shaders.dll ...
+00:11:28  1675MB         |    closing mtoa_shaders.dll ...
+00:11:28  1675MB         |    closing renderSetup_shaders.dll ...
+00:11:28  1675MB         |    closing xgenSpline_shaders.dll ...
+00:11:28  1675MB         |    closing mtoa_ParticleVolume_proc.dll ...
+00:11:28  1675MB         |    closing xgenSpline_procedural.dll ...
+00:11:28  1675MB         |    closing xgen_procedural.dll ...
+00:11:28  1675MB         |   unloading plugins done
+00:11:28  1675MB         |  Arnold shutdown
+00:11:28  1675MB         |  Installing system handler with mask 0
+Stack trace:
+  at + 7FFDC3F1A48E
+  at + 7FFDC3DB9750
+  at + 7FFDC3E03E2F
+  at + 7FFDC3DD7850
+  at + 7FFDC1242D7B
+  at + 7FFD7CC52C94
+  at + 7FFD7CC557A8
+  at + 7FFD7D6CAB03
+  at + 7FFD7D81C634
+  at + 7FFCBD36CCC1
+  at + 7FFD7D814B99
+  at + 7FFD7D6938DE
+  at + 7FFDC1279C85
+  at + 7FFDC12798A7
+  at + 7FFDC127985D
+  at + 7FFCBD3CAC85
+  at + 7FFCBD3CADA5
+  at + 7FFDC3ED147A
+  at + 7FFDC3DCB2E3
+  at + 7FFDC3E7B09F
+  at + 7FFDC3E79DAE
+  at + 7FFDC217170B
+  at + 7FFDC12D0813
+  at + 7FFD4188A02C
+  at + 7FFD41891E88
+  at + 7FFD41971061
+  at + 7FFD41914AF1
+  at + 7FFD419155F5
+  at + 7FFD41A9D081
+  at + 7FFD41A980AA
+  at + 7FFD41B52740
+  at + 7FFD41B52DE9
+  at + 7FFD41B523EB
+  at + 7FFD41B4FF39
+  at + 7FFD41B4E979
+  at + 7FFD4186F91C
+  at + 7FFD41870923
+  at + 7FFD41870C98
+  at + 7FFD41870DB2
+  at + 7FF7770822C4
+00007FFD30A78560Error: This file contains unknown data which is preventing Maya from changing the file format.
+Check if unsupported plug-ins are used in the scene. Remove the unsupported data and resave.
+See this article for more detail.
+https://www.autodesk.com/maya-unknown-nodes-save-error
+Fatal Error. Attempting to save in C:/Users/froma/AppData/Local/Temp/S_Scene1_JCF[Recovered-froma.2026-12-10-13.16].ma
+Error: This file contains unknown data which is preventing Maya from changing the file format.
+Check if unsupported plug-ins are used in the scene. Remove the unsupported data and resave.
+See this article for more detail.
+https://www.autodesk.com/maya-unknown-nodes-save-error

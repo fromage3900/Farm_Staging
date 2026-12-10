@@ -1,0 +1,536 @@
+
+Starting "C:\Program Files\Autodesk\Maya2027\bin\mayabatch.exe"
+00:00:00   653MB         | log started Thu Dec 10 13:54:03 2026
+00:00:00   653MB         | Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:00   653MB         | running on fromage, pid=50552
+00:00:00   653MB         |  1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:00   653MB         |  NVIDIA driver version 595.95
+00:00:00   653MB         |  GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6202MB available) (NVLink:0)
+00:00:00   653MB         |  Windows 10 (version 10.0, build 26300)
+00:00:00   653MB         |  soft limit for open files changed from 512 to 2048
+00:00:00   653MB         |  
+00:00:00   653MB         | Installing system handler with mask 255
+00:00:02   962MB         | [metadata] loading metadata file: C:\Program Files\Autodesk\Arnold\Maya2027\bin\arnold.mtd
+00:00:02   965MB         | loading plugins from C:\Program Files\Autodesk\Arnold\Maya2027\bin\..\plugins ...
+00:00:02   965MB         |  alembic_proc.dll: alembic uses Arnold 7.5.2.0
+00:00:02   999MB         |  usd_proc.dll: usd uses Arnold 7.5.2.0
+00:00:02   999MB         | loaded 2 plugins from 2 lib(s) in 0:00.02
+00:00:02  1012MB         |  unloading 2 plugins
+00:00:02  1012MB         |   closing alembic_proc.dll ...
+00:00:02  1012MB         |   closing usd_proc.dll ...
+00:00:02  1006MB         |  unloading plugins done
+00:00:02  1006MB         | Arnold shutdown
+00:00:02   991MB         | Installing system handler with mask 0
+bifrostGraph::bifrostRiggingMenu: (kFailure): Unexpected Internal Failure
+Initialized VP2.0 renderer {
+  Version : 2016.11.62.12. Feature Level 5.
+  Adapter : NVIDIA GeForce RTX 4070 SUPER/PCIe/SSE2
+  Vendor ID: 4318. Device ID : 10115
+  Driver : C:\WINDOWS\System32\DriverStore\FileRepository\nvhdc.inf_amd64_b1ac92a5da30b00b\nvoglv64.dll.dll:32.0.15.9595.
+  API : OpenGL V.4.6.
+  Max texture size : 16384 * 16384.
+  Max texture coords : 32
+  Shader versions supported (Vertex: 5, Geometry: 5, Pixel 5).
+  Shader compiler profile : (Best card profile)
+  Active stereo support available : 0
+  GPU Memory Limit : 12282 MB.
+  CPU Memory Limit : 62021.3 MB.
+  MultiDraw consolidation : enabled
+}
+OpenCL evaluator is attempting to initialize OpenCL.
+Detected 1 OpenCL Platforms: 
+ 0: NVIDIA Corporation. NVIDIA CUDA. OpenCL 3.0 CUDA 13.2.74.
+ Supported extensions: cl_khr_global_int32_base_atomics cl_khr_global_int32_extended_atomics cl_khr_local_int32_base_atomics cl_khr_local_int32_extended_atomics cl_khr_fp64 cl_khr_3d_image_writes cl_khr_byte_addressable_store cl_khr_icd cl_khr_gl_sharing cl_nv_compiler_options cl_nv_device_attribute_query cl_nv_pragma_unroll cl_nv_d3d10_sharing cl_khr_d3d10_sharing cl_nv_d3d11_sharing cl_nv_copy_opts cl_nv_create_buffer cl_khr_int64_base_atomics cl_khr_int64_extended_atomics cl_khr_device_uuid cl_khr_pci_bus_info cl_khr_external_semaphore cl_khr_external_memory cl_khr_external_semaphore_win32 cl_khr_external_memory_win32 cl_khr_semaphore 
+ Selected matching OpenCL Platform: NVIDIA Corporation NVIDIA CUDA OpenCL 3.0 CUDA 13.2.74.
+OpenCL evaluator choosing OpenCL platform NVIDIA Corporation.
+OpenCL evaluator is unable to find a GPU device that can share VBOs with OpenGL.
+Turtle Renderer MAYA_APP_VERSION.0.0
+Running Turtle startup script
+00:00:00  2971MB         | log started Thu Dec 10 13:54:20 2026
+00:00:00  2971MB         | Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:00  2971MB         | running on fromage, pid=50552
+00:00:00  2971MB         |  1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:00  2987MB         |  NVIDIA driver version 595.95
+00:00:00  2987MB         |  GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6203MB available) (NVLink:0)
+00:00:00  2987MB         |  Windows 10 (version 10.0, build 26300)
+00:00:00  2987MB         |  soft limit for open files is set at 2048
+00:00:00  2987MB         |  
+00:00:00  2987MB         | Installing system handler with mask 255
+00:00:00  2995MB         | [metadata] loading metadata file: C:\Program Files\Autodesk\Arnold\Maya2027\bin\arnold.mtd
+00:00:00  2998MB         | loading plugins from C:\Program Files\Autodesk\Arnold\Maya2027\bin\..\plugins ...
+00:00:00  2998MB         |  alembic_proc.dll: alembic uses Arnold 7.5.2.0
+00:00:00  3057MB         |  usd_proc.dll: usd uses Arnold 7.5.2.0
+00:00:00  3057MB         | loaded 2 plugins from 2 lib(s) in 0:00.01
+
+API error detected in D:\Jenkins\workspace\maya\src\Maya\src\AWplugins\freeze\TfreezePlugin.cpp at line 91
+: (kInvalidParameter): Object is incompatible with this method
+
+API error detected in D:\Jenkins\workspace\maya\src\Maya\src\AWplugins\freeze\TfreezePlugin.cpp at line 168
+registerExtension failed - probably due to locked nodes.
+     Remove locked nodes and reload the plug-in before use.
+maya2027 FlowRetopology Logs: C:/Users/froma/AppData/Local/Autodesk/FlowGraphEngine/maya2027/2026-12-10/FlowRetopology_20261210T185413Z_50552.log
+Warning: Package jaraco.functools is already loaded, but could not get version info for it.
+Warning: Package jaraco.context is already loaded, but could not get version info for it.
+# Warning: Incompatible Python package 'zipp' version (installed: 3.19.2, required >=3.20).
+PLUGIN_CONSTRUCT_STORAGE_PATHS optimization on
+PLUGIN_ENABLE_CACHING optimization on
+PLUGIN_ENABLE_STORAGE_CHECK optimization on
+PLUGIN_ENABLE_CACHING optimization on
+PLUGIN_ENABLE_STORAGE_CHECK optimization on
+MayaUSD Plugin version: 0.37.0
+Initializing ME Data plugin...
+maya2027 FlowWedging Logs: C:/Users/froma/AppData/Local/Autodesk/FlowGraphEngine/maya2027/2026-12-10/FlowWedging_20261210T185421Z_50552.log
+builtins : INFO : dcc-mcp-maya: faulthandler crash log enabled at C:\Users\froma\AppData\Local\Temp\dcc-mcp-maya\maya-faulthandler-50552.log
+dcc_mcp_core._server.observability : INFO : [maya] File logging enabled \u2192 C:\Users\froma\AppData\Local\dcc-mcp\log/dcc-mcp-maya.50552.*.log
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-maya 0.9.45 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_maya\__init__.py)
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-core 0.20.53 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_core\__init__.py)
+dcc_mcp_core.server_base : INFO : [maya] dcc-mcp-core 0.20.53 (pid=50552, python=3.13.9, platform=win32)
+dcc_mcp_core._server.observability : INFO : [maya] Job persistence enabled \u2192 C:\Users\froma\AppData\Local\dcc-mcp\log\dcc-mcp-maya-50552-jobs.db
+2026-12-10T18:54:25.380293Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 0 skill(s) across 1 search path(s)
+2026-12-10T18:54:25.380375Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::discovery_impl: SkillCatalog: discovered 0 new skill(s), total 0
+2026-12-10T18:54:25.380388Z  INFO ThreadId(01) dcc_mcp_http_py::bridge: create_skill_server(maya): discovered 0 skill(s)
+2026-12-10T18:54:25.380402Z  INFO ThreadId(01) dcc_mcp_http_py::bridge: create_skill_server(maya): discovered 0 accumulated skill(s)
+2026-12-10T18:54:25.381542Z DEBUG ThreadId(01) opentelemetry: name="NoopMeterProvider.MeterCreation" meter_name="dcc-mcp-maya" Meter was obtained from a NoopMeterProvider. No metrics will be recorded. If global::meter_with_scope()/meter() was used, ensure that a valid MeterProvider is set globally before creating Meter.
+dcc_mcp_maya.server : INFO : [maya] Job storage: C:\Users\froma\AppData\Roaming\dcc-mcp\dcc-mcp-maya\jobs.db
+2026-12-10T18:54:25.383333Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: main-thread dispatcher attached — tools/call will route through DccDispatcher::post
+2026-12-10T18:54:25.383472Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: in-process executor registered — load_skill() will use in-process handlers (issue #464)
+dcc_mcp_core._server.execution_bridge : INFO : [maya] Host execution bridge registered (dispatcher=MayaCallableDispatcher, host_dispatcher_attached=False)
+2026-12-10T18:54:25.383605Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: readiness probe installed — /mcp and /v1/call will share it (issue #714)
+dcc_mcp_maya._readiness : INFO : [maya] readiness: dcc-ready � main thread is pumping
+2026-12-10T18:54:25.403229Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 38 skill(s) across 7 search path(s)
+2026-12-10T18:54:25.431239Z DEBUG ThreadId(01) dcc_mcp_skills::loader: skill maya-scripting: unknown metadata.dcc-mcp.introspection key — ignoring
+2026-12-10T18:54:25.441849Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::discovery_impl: SkillCatalog: discovered 38 new skill(s), total 38
+dcc_mcp_core._server.skill_discovery : INFO : [maya] Skills discovered: 38 from 7 path(s)
+2026-12-10T18:54:25.442740Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::loading_impl: SkillCatalog: loaded skill 'maya-scripting' (13 tools registered, handlers: in-process)
+2026-12-10T18:54:25.443672Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::loading_impl: SkillCatalog: loaded skill 'maya-scene' (24 tools registered, handlers: in-process)
+dcc_mcp_core._server.skill_discovery : INFO : [maya] Minimal mode: 2 skill(s) loaded eagerly
+2026-12-10T18:54:25.453880Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 38 skill(s) across 7 search path(s)
+2026-12-10T18:54:25.484907Z DEBUG ThreadId(01) dcc_mcp_skills::loader: skill maya-scripting: unknown metadata.dcc-mcp.introspection key — ignoring
+dcc_mcp_maya._project_tools : INFO : [maya] project tools registered (default scene=<none>)
+dcc_mcp_maya.server : INFO : [maya] builtin action registration completed success=True phases=10 elapsed=0.127s
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-maya 0.9.45 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_maya\__init__.py)
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-core 0.20.53 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_core\__init__.py)
+2026-12-10T18:54:25.539534Z DEBUG ThreadId(01) opentelemetry_sdk: name="MeterProvider.Building" builder="MeterProviderBuilder { resource: Some(Resource { inner: ResourceInner { attrs: {Static(\"service.name\"): String(Owned(\"dcc-mcp-maya\")), Static(\"service.version\"): String(Owned(\"0.20.53\")), Owned(\"dcc.pid\"): String(Owned(\"50552\")), Owned(\"dcc.name\"): String(Owned(\"maya\"))}, schema_url: None } }), readers: [], views: 0 }"
+2026-12-10T18:54:25.539569Z DEBUG ThreadId(01) opentelemetry_sdk: name="MeterProvider.Built"
+2026-12-10T18:54:25.539629Z  INFO ThreadId(01) opentelemetry: name="MeterProvider.GlobalSet" Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope().
+dcc_mcp_core._server.observability : INFO : [maya] In-process telemetry (metrics) enabled
+2026-12-10T18:54:25.548824Z DEBUG ThreadId(01) dcc_mcp_http::server: JobManager storage recovery found no in-flight rows policy="drop"
+2026-12-10T18:54:25.549193Z  INFO ThreadId(01) dcc_mcp_http::handler::rmcp_mount: rmcp MCP endpoint mounted at /mcp (legacy + 2026 stateless dispatcher)
+2026-12-10T18:54:25.549684Z  INFO ThreadId(01) dcc_mcp_http::server: MCP HTTP server maya-mcp v0.9.45 listening on http://127.0.0.1:60730/mcp server_name=maya-mcp server_version=0.9.45
+dcc_mcp_core._server.lifecycle_controller : INFO : [maya] MCP server v0.9.45 started at http://127.0.0.1:60730/mcp
+dcc_mcp_maya.sidecar._supervisor : INFO : dcc-mcp-maya: spawning sidecar C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\scripts\dcc-mcp-server.exe (qt_port=60732, watch_pid=50552, qt_binding=PySide6)
+============================================================
+  dcc-mcp-maya v0.9.45  |  Maya 2027
+============================================================
+  Instance URL : http://127.0.0.1:60730/mcp
+  Gateway      : sidecar-managed (port 9765, starting...)
+  Connect MCP client to: http://127.0.0.1:60730/mcp
+============================================================
+============================================================
+  dcc-mcp-maya v0.9.45
+============================================================
+  Binary       : C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\scripts\dcc-mcp-server.exe
+  PID          : 15048
+  Qt server    : 127.0.0.1:60732  (PySide6)
+  host-rpc URI : qtserver://127.0.0.1:60732
+  watch-pid    : 50552 (Maya)
+  Gateway      : http://127.0.0.1:9765/mcp  (sidecar-managed)
+  stdout log   : C:\Users\froma\AppData\Local\Temp\dcc-mcp-registry\logs\dcc-mcp-sidecar-50552-20261210-135425.stdout.log
+  stderr log   : C:\Users\froma\AppData\Local\Temp\dcc-mcp-registry\logs\dcc-mcp-sidecar-50552-20261210-135425.stderr.log
+============================================================
+mcp-for-maya userSetup: could not open commandPort: Maya command error
+Warning: file: X:/Farm_Staging/converged/scenes/lighting/S_Scene1_JCF.ma line 8696: Selected nodes were ignored since the 'scene' flag was used.
+Warning: line 1: Unrecognized node type for node 'hyperShadePrimaryNodeEditorSavedTabsInfo'; preserving node information during this session.
+Warning: line 1: Scene-Metadata is not supported for referenced files.
+Error: line 1: Cannot delete 'S_OfficeScene01_ENR:renderSetup' as it has locked or read-only children.
+Error: RuntimeError: file <maya console> line 1: Plug-in, "redshift4maya", was not found on MAYA_PLUG_IN_PATH.
+Warning: line 1: Unrecognized node type for node 'redshiftOptions'; preserving node information during this session.
+Warning: line 1: Unrecognized node type for node 'defaultRedshiftPostEffects'; preserving node information during this session.
+Warning: line 1: Unrecognized node type for node 'hyperShadePrimaryNodeEditorSavedTabsInfo'; preserving node information during this session.
+Warning: line 1: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS004|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS004Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: line 1: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS001|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS001Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: line 1: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS002|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS002Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: line 1: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KSShape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: line 1: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS005|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS005Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: line 1: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS003|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS003Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: line 1: Errors have occurred while reading this scene that may result in data loss.
+Read 3 files in  3.8 seconds.
+Result: X:/Farm_Staging/converged/scenes/lighting/S_Scene1_JCF.ma
+Warning: Found camera |C_Scene2_JCF|C_Scene2_JCFShape
+Exporting Arnold Scene...
+WARNING |    defaultArnoldDriver/driver_exr: could not read STRING parameter "compression"
+Updating Arnold Scene...
+00:00:09  3796MB         |  log started Thu Dec 10 13:54:30 2026
+00:00:09  3796MB         |  Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:09  3796MB         |  running on fromage, pid=50552
+00:00:09  3796MB         |   1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:09  3796MB         |   NVIDIA driver version 595.95
+00:00:09  3796MB         |   GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6165MB available) (NVLink:0)
+00:00:09  3796MB         |   Windows 10 (version 10.0, build 26300)
+00:00:09  3796MB         |   soft limit for open files is set at 2048
+00:00:09  3796MB         |   
+00:00:09  3796MB         |  
+00:00:09  3796MB         |  authorizing with license manager: user ...
+00:00:10  3799MB         |  [user] authorized user "n01358429" in 0:00.89
+00:00:10  3799MB         |  [user] expiration date: 2027-04-12T19:59:59-04:00
+00:00:10  3799MB         |  
+00:00:10  3799MB         |  [color_manager] using color manager defaultColorMgtGlobals of type "color_manager_ocio"
+00:00:10  3801MB         |  [color_manager_ocio] defaultColorMgtGlobals : using OCIO configuration file C:/Program Files/Autodesk/Maya2027/resources/OCIO-configs/Maya2022-default/config.ocio
+00:00:10  3801MB         |  [color_manager] rendering color space is "ACEScg"
+00:00:10  3856MB         |   
+00:00:10  3856MB         |  there are 3 lights and 162 objects:
+00:00:10  3856MB         |        1 persp_camera
+00:00:10  3856MB         |        1 distant_light
+00:00:10  3856MB         |        2 quad_light
+00:00:10  3856MB         |       98 image
+00:00:10  3856MB         |        2 utility
+00:00:10  3856MB         |       13 toon
+00:00:10  3856MB         |       17 standard_surface
+00:00:10  3856MB         |        3 bump2d
+00:00:10  3856MB         |       80 color_correct
+00:00:10  3856MB         |        2 layer_rgba
+00:00:10  3856MB         |       15 multiply
+00:00:10  3856MB         |       12 normal_map
+00:00:10  3856MB         |        5 ramp_float
+00:00:10  3856MB         |        1 ramp_rgb
+00:00:10  3856MB         |       23 range
+00:00:10  3856MB         |        8 uv_transform
+00:00:10  3856MB         |        1 cryptomatte
+00:00:10  3856MB         |        1 driver_exr
+00:00:10  3856MB         |        2 imager_denoiser_oidn
+00:00:10  3856MB         |        2 box_filter
+00:00:10  3856MB         |        1 gaussian_filter
+00:00:10  3856MB         |        2 closest_filter
+00:00:10  3856MB         |        1 contour_filter
+00:00:10  3856MB         |      161 polymesh
+00:00:10  3856MB         |        2 list_aggregate
+00:00:10  3856MB         |        3 color_manager_ocio
+00:00:10  3856MB         |   
+00:00:10  3856MB         |  rendering image at 960 x 540, 3 AA samples
+00:00:10  3856MB         |    AA samples max    12
+00:00:10  3856MB         |    AA adaptive threshold 0.02
+00:00:10  3856MB         |    AA sample clamp   <disabled>
+00:00:10  3856MB         |    diffuse           <disabled by samples>
+00:00:10  3856MB         |    specular          <disabled by samples>
+00:00:10  3856MB         |    transmission      <disabled by samples>
+00:00:10  3856MB         |    volume indirect   <disabled by samples>
+00:00:10  3856MB         |    total                          depth  2
+00:00:10  3856MB         |    bssrdf            <disabled>
+00:00:10  3856MB         |    light             <using per light samples>
+00:00:10  3856MB         |    transparency      depth 10
+00:00:10  3856MB         |  full scene initialize (456 nodes)
+00:00:10  3944MB         |   creating root object list ...
+00:00:10  3944MB         |  full scene initialize done in 0:00.02 (multithreaded)
+00:00:10  3944MB         |  fast scene update (456 of 457 nodes)
+00:00:10  3945MB         |   /S_OfficeScene01_ENR:LGT_Variations/S_OfficeScene01_ENR:LGT_01_MorningDaylight/S_OfficeScene01_ENR:L_Office_Light_KMP/S_OfficeScene01_ENR:L_Office_Light_KMPShape: distant_light using 1 sample, 2 volume samples
+00:00:10  3945MB         |   /S_OfficeScene01_ENR:areaLight1/S_OfficeScene01_ENR:areaLight1Shape: quad_light using 1 sample, 2 volume samples
+00:00:10  3945MB         |   /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1: quad_light using 2 samples, 2 volume samples
+00:00:10  3945MB         |   Cryptomatte filter 'crypto_object_filter': set up to match 'film304_crypto_gaussian_filter/gaussian_filter'
+00:00:10  3945MB         |   Cryptomatte manifest created - 0.000322 seconds
+00:00:10  3947MB         |   [color_manager_ocio] ai_default_color_manager_ocio : using builtin OCIO configuration file C:\Program Files\Autodesk\Arnold\Maya2027\bin\../ocio/configs/arnold/config.ocio
+00:00:10  3947MB         |   [OIDN]: gpu device 'NVIDIA GeForce RTX 4070 SUPER' created
+00:00:11  4035MB         |   [OIDN] film304_denoiser_oidn: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+00:00:11  4035MB         |   [OIDN] defaultArnoldDenoiser: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+00:00:11  4035MB         |   procedural instancing optimization done in 0:00.00 (0 object promoted)
+00:00:11  4035MB         |   scene bounds: (-1619.43665 -1619.43665 -1619.43665) -> (1619.43665 1619.43665 2047.66101)
+00:00:11  4035MB         |  fast scene update done in 0:00.09 (multithreaded)
+00:00:11  4035MB         |  [quad_light] /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1: 128x128 importance map done in 0:00.00, average energy 0.832626
+00:00:11  4035MB         |  [light_sampler] Group 0: Total number of lights 3, sampled lights 0, fixed lights 3
+00:00:11  4035MB         |  [light_sampler] Group 0: Took 0.008000 ms to build the tree
+00:00:11  4035MB         |  [aov] parsing 1 drivers ...
+00:00:11  4035MB         |  [aov] parsing 4 render_outputs for driver: defaultArnoldDriver/driver_exr.RGBA
+00:00:11  4048MB         |  [aov] registered driver: "defaultArnoldDriver/driver_exr.RGBA" (driver_exr)
+00:00:11  4048MB         |  [aov]  * "RGBA" of type RGBA filtered by "defaultArnoldFilter/contour_filter" (contour_filter)
+00:00:11  4048MB         |  [aov]  * "Z" of type FLOAT filtered by "aiAOVFilter1/closest_filter" (closest_filter)
+00:00:11  4048MB         |  [aov]  * "N" of type VECTOR filtered by "film304_N_closest_filter/closest_filter" (closest_filter)
+00:00:11  4048MB         |  [aov]  * "crypto_object00" of type FLOAT filtered by "crypto_object_filter" (cryptomatte_filter)
+00:00:11  4048MB         |  [aov]  * "crypto_object01" of type FLOAT filtered by "crypto_object_filter" (cryptomatte_filter)
+00:00:11  4048MB         |  [aov]  * "crypto_object02" of type FLOAT filtered by "crypto_object_filter" (cryptomatte_filter)
+00:00:11  4048MB         |  [aov]  * "crypto_object" of type RGB filtered by "cryptomatte_noop_filter" (cryptomatte_filter)
+00:00:11  4048MB         |  [aov] done preparing 21 AOVs for 9 outputs to 1 driver (5 deep AOVs)
+00:00:11  4050MB WARNING |  [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+00:00:11  4168MB         |  starting 24 bucket workers of size 64x64 ...
+00:00:16 15615MB         |     1% done - 203 rays/pixel
+00:00:19 15753MB         |     5% done - 246 rays/pixel
+00:00:21 15814MB         |    10% done - 225 rays/pixel
+00:00:23 15864MB         |    15% done - 353 rays/pixel
+00:00:26 15916MB         |    20% done - 313 rays/pixel
+00:00:27 15934MB         |    25% done - 145 rays/pixel
+00:00:29 15973MB         |    30% done - 250 rays/pixel
+00:00:34 16009MB         |    35% done - 473 rays/pixel
+00:00:37 16034MB         |    40% done - 516 rays/pixel
+00:00:39 16052MB         |    45% done - 176 rays/pixel
+00:00:43 16074MB         |    50% done - 426 rays/pixel
+00:00:45 16084MB         |    55% done - 321 rays/pixel
+00:00:48 16107MB         |    60% done - 573 rays/pixel
+00:00:50 16121MB         |    65% done - 189 rays/pixel
+00:00:54 16137MB         |    70% done - 508 rays/pixel
+00:00:55 16140MB         |    75% done - 121 rays/pixel
+00:00:59 16160MB         |    80% done - 546 rays/pixel
+00:01:02 16174MB         |    85% done - 326 rays/pixel
+00:01:04 16174MB         |    90% done - 283 rays/pixel
+00:01:06 16190MB         |    95% done - 188 rays/pixel
+00:01:08 16195MB         |   100% done - 143 rays/pixel
+00:01:09 16195MB         |  render done in 0:58.039
+00:01:09 16285MB         |  [driver_exr] writing file `X:/Farm_Staging/smoke_test/motion_proof/images/S_Scene1_JCF/BG_Set/S_Scene1_JCF_BG_Set.0045.exr'
+00:01:11  4498MB         | render done
+00:01:11  4498MB         |  
+00:01:11  4498MB         | -----------------------------------------------------------------------------------
+00:01:11  4498MB         | Outputs                  defaultArnoldDriver/driver_exr.RGBA frame time                    1:01.37    machine utilization (64.57%) 
+00:01:11  4498MB         |   license checkout time      0:00.89 
+00:01:11  4498MB         |   node init                  0:00.12 
+00:01:11  4498MB         |   driver init/close          0:00.73 
+00:01:11  4498MB         |   rendering                  0:58.03 
+00:01:11  4498MB         |    accel building            0:00.03 
+00:01:11  4498MB         |    pixel rendering           0:58.00 
+00:01:11  4498MB         |   unaccounted                0:01.57 
+00:01:11  4498MB         |  -----------------------------------------------------------------------------------
+00:01:11  4498MB         |  top frame self-times by category 
+00:01:11  4498MB         |   AiTextureHandleAccess                                             0:10.51 (18.30%) 
+00:01:11  4498MB         |   processBucketSamples                                              0:05.67 ( 9.87%) 
+00:01:11  4498MB         |   surface closure                                                   0:05.13 ( 8.93%) 
+00:01:11  4498MB         |    S_OfficeScene01_ENR:M_Cubical_KMP                                0:02.26 ( 3.94%) 
+00:01:11  4498MB         |    S_OfficeScene01_ENR:M_FloorOffice_KMP                            0:01.38 ( 2.42%) 
+00:01:11  4498MB         |    S_OfficeScene01_ENR:M_Printer_KMP                                0:00.88 ( 1.55%) 
+00:01:11  4498MB         |   RenderBucket                                                      0:04.24 ( 7.38%) 
+00:01:11  4498MB         |   BVH::intersect                                                    0:03.80 ( 6.61%) 
+00:01:11  4498MB         |    /S_OfficeScene01_ENR:nurbsCylinder1/S_OfficeScene01_ENR:nurbsCylinderShape1     0:00.28 ( 0.50%) 
+00:01:11  4498MB         |   LightSampling                                                     0:03.77 ( 6.57%) 
+00:01:11  4498MB         |    /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1     0:03.40 ( 5.93%) 
+00:01:11  4498MB         |    /S_OfficeScene01_ENR:areaLight1/S_OfficeScene01_ENR:areaLight1Shape     0:00.35 ( 0.63%) 
+00:01:11  4498MB         |   TraceCameraRay                                                    0:03.58 ( 6.24%) 
+00:01:11  4498MB         |   standard_surface                                                  0:03.28 ( 5.72%) 
+00:01:11  4498MB         |    S_OfficeScene01_ENR:M_Cubical_KMP                                0:01.63 ( 2.85%) 
+00:01:11  4498MB         |    S_OfficeScene01_ENR:M_FloorOffice_KMP                            0:00.80 ( 1.39%) 
+00:01:11  4498MB         |    S_OfficeScene01_ENR:M_Printer_KMP                                0:00.42 ( 0.74%) 
+00:01:11  4498MB         |   AiLightsPrepare                                                   0:02.32 ( 4.04%) 
+00:01:11  4498MB         |    /S_OfficeScene01_ENR:O_BreakRoomFloor_ZMJ/S_OfficeScene01_ENR:O_BreakRoomFloor_ZMJShape     0:00.72 ( 1.26%) 
+00:01:11  4498MB         |    /S_OfficeScene01_ENR:P_cubical_KMP029/S_OfficeScene01_ENR:P_cubical_KMP029Shape     0:00.40 ( 0.70%) 
+00:01:11  4498MB         |    /S_OfficeScene01_ENR:O_Printer_KS/S_OfficeScene01_ENR:O_Printer_KSShape     0:00.37 ( 0.66%) 
+00:01:11  4498MB         |   polymesh::intersect                                               0:02.03 ( 3.53%) 
+00:01:11  4498MB         |   sampleNextBatch                                                   0:01.86 ( 3.24%) 
+00:01:11  4498MB         |   accumulateBucketSamples                                           0:01.68 ( 2.93%) 
+00:01:11  4498MB         |   TraceShadow                                                       0:01.63 ( 2.85%) 
+00:01:11  4498MB         |  -----------------------------------------------------------------------------------
+00:01:11  4498MB         |  top frame self-times by node 
+00:01:11  4498MB         |   quad_light:/S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1     0:06.07 (10.57%) 
+00:01:11  4498MB         |    LightSampling                                                    0:03.40 ( 5.93%) 
+00:01:11  4498MB         |    TraceShadow                                                      0:01.21 ( 2.11%) 
+00:01:11  4498MB         |    BVH::intersect                                                   0:01.12 ( 1.95%) 
+00:01:11  4498MB         |    ray traversal+intersection                                       0:00.31 ( 0.54%) 
+00:01:11  4498MB         |   processBucketSamples                                              0:05.67 ( 9.87%) 
+00:01:11  4498MB         |   standard_surface:S_OfficeScene01_ENR:M_Cubical_KMP                0:04.40 ( 7.66%) 
+00:01:11  4498MB         |    surface closure                                                  0:02.26 ( 3.94%) 
+00:01:11  4498MB         |   RenderBucket                                                      0:04.24 ( 7.38%) 
+00:01:11  4498MB         |   TraceCameraRay                                                    0:03.58 ( 6.24%) 
+00:01:11  4498MB         |   standard_surface:S_OfficeScene01_ENR:M_FloorOffice_KMP            0:03.08 ( 5.37%) 
+00:01:11  4498MB         |    surface closure                                                  0:01.38 ( 2.42%) 
+00:01:11  4498MB         |    AiLightsTrace                                                    0:00.32 ( 0.56%) 
+00:01:11  4498MB         |   image:S_OfficeScene01_ENR:file283                                 0:02.21 ( 3.85%) 
+00:01:11  4498MB         |    AiTextureHandleAccess                                            0:02.04 ( 3.55%) 
+00:01:11  4498MB         |   image:S_OfficeScene01_ENR:file208                                 0:02.07 ( 3.61%) 
+00:01:11  4498MB         |    AiTextureHandleAccess                                            0:01.94 ( 3.39%) 
+00:01:11  4498MB         |   sampleNextBatch                                                   0:01.86 ( 3.24%) 
+00:01:11  4498MB         |   standard_surface:S_OfficeScene01_ENR:M_Printer_KMP                0:01.74 ( 3.04%) 
+00:01:11  4498MB         |    surface closure                                                  0:00.88 ( 1.55%) 
+00:01:11  4498MB         |   accumulateBucketSamples                                           0:01.68 ( 2.93%) 
+00:01:11  4498MB         |   cryptomatte:_aov_cryptomatte                                      0:01.16 ( 2.03%) 
+00:01:11  4498MB         |    AiAOVSet                                                         0:00.62 ( 1.09%) 
+00:01:11  4498MB         |    AOV shaders                                                      0:00.53 ( 0.93%) 
+00:01:11  4498MB         |  -----------------------------------------------------------------------------------
+00:01:11  4498MB         |  peak CPU memory used    16328.32MB 
+00:01:11  4498MB         |   at startup             2651.63MB 
+00:01:11  4498MB         |   AOV samples            11200.65MB 
+00:01:11  4498MB         |   output buffers           11.25MB 
+00:01:11  4498MB         |   framebuffers             63.28MB 
+00:01:11  4498MB         |   node overhead             0.04MB 
+00:01:11  4498MB         |   message passing           0.05MB 
+00:01:11  4498MB         |   memory pools             49.10MB 
+00:01:11  4498MB         |   geometry                  2.78MB 
+00:01:11  4498MB         |    top level                0.00MB 
+00:01:11  4498MB         |    polymesh                 2.78MB 
+00:01:11  4498MB         |     vertices                0.74MB 
+00:01:11  4498MB         |     vertex indices          0.37MB 
+00:01:11  4498MB         |     polygon base offsets    0.00MB 
+00:01:11  4498MB         |     polygon IDs             0.00MB 
+00:01:11  4498MB         |     triangulation           0.00MB 
+00:01:11  4498MB         |     packed normals          0.10MB 
+00:01:11  4498MB         |     normal indices          0.28MB 
+00:01:11  4498MB         |     uv coords               0.28MB 
+00:01:11  4498MB         |     uv coords idxs          0.37MB 
+00:01:11  4498MB         |     uniform indices         0.10MB 
+00:01:11  4498MB         |     userdata                0.01MB 
+00:01:11  4498MB         |   accel structs             2.40MB 
+00:01:11  4498MB         |   quad importance map       0.13MB 
+00:01:11  4498MB         |   strings                  24.51MB 
+00:01:11  4498MB         |   texture cache            74.46MB 
+00:01:11  4498MB         |   profiler                  4.49MB 
+00:01:11  4498MB         |   backtrace handler       335.50MB 
+00:01:11  4498MB         |   unaccounted            1908.03MB 
+00:01:11  4498MB         |  -----------------------------------------------------------------------------------
+00:01:11  4498MB         |  ray counts                      ( /pixel, /sample) (% total) (avg. hits) (max hits)
+00:01:11  4498MB         |   camera                40445798 (  78.02,    1.00) ( 24.56%) (     2.32) (      11)
+00:01:11  4498MB         |   shadow               124230776 ( 239.64,    3.07) ( 75.44%) (     0.71) (      11)
+00:01:11  4498MB         |   total                164676574 ( 317.66,    4.07) (100.00%) (     1.11) (      11)
+00:01:11  4498MB         |  by ray depth:              0
+00:01:11  4498MB         |   total                   100.0% 
+00:01:11  4498MB         |  -----------------------------------------------------------------------------------
+00:01:11  4498MB         |  shader calls                    (  /pixel,  /sample) (% total)
+00:01:11  4498MB         |   primary               530479257 ( 1023.30,    13.12) ( 76.95%)
+00:01:11  4498MB         |   transparent_shadow    158894544 (  306.51,     3.93) ( 23.05%)
+00:01:11  4498MB         |   total                 689373801 ( 1329.81,    17.04) (100.00%)
+00:01:11  4498MB         |  by ray depth:              0
+00:01:11  4498MB         |   total                   100.0% 
+00:01:11  4498MB         |  -----------------------------------------------------------------------------------
+00:01:11  4498MB         |  geometry                        (% hit ) (instances) (  init mem,  final mem)
+00:01:11  4498MB         |   top level                     1 (100.0%) (        0) (      0.00,       0.00)
+00:01:11  4498MB         |   polymeshes                  161 ( 62.1%) (        0) (      2.78,       2.78)
+00:01:11  4498MB         |  -----------------------------------------------------------------------------------
+00:01:11  4498MB         |  geometric elements              (      min) (       avg.) (      max)
+00:01:11  4498MB         |   objects (top level)         161 (      161) (      161.0) (      161)
+00:01:11  4498MB         |   polygons                  83587 (        1) (      519.2) (    17604)
+00:01:11  4498MB         |  -----------------------------------------------------------------------------------
+00:01:11  4498MB         |  triangle tessellation           (      min) (       avg.) (      max) (/ element) (% total)
+00:01:11  4498MB         |   polymeshes              117040 (        2) (     1170.4) (    35208) (     1.74) (100.00%)
+00:01:11  4498MB         |   unique triangles        117040 
+00:01:11  4498MB         |   visible triangles       144674 
+00:01:11  4498MB         |   largest polymeshes by triangle count 
+00:01:11  4498MB         |       35208 tris -- /S_OfficeScene01_ENR:P_Calendar_SG3/S_OfficeScene01_ENR:P_Calendar_SG3Shape
+00:01:11  4498MB         |       14768 tris -- /S_OfficeScene01_ENR:P_Bookshelf_PMB/S_OfficeScene01_ENR:SM_Book_PMB/S_OfficeScene01_ENR:SM_Book_PMBShape
+00:01:11  4498MB         |        6560 tris -- /S_OfficeScene01_ENR:O_Keyboard_KS1/S_OfficeScene01_ENR:O_Keyboard_KS1Shape
+00:01:11  4498MB         |        6560 tris -- /S_OfficeScene01_ENR:O_Keyboard_KS/S_OfficeScene01_ENR:O_Keyboard_KSShape
+00:01:11  4498MB         |        6560 tris -- /S_OfficeScene01_ENR:O_Keyboard_KS3/S_OfficeScene01_ENR:O_Keyboard_KS3Shape
+00:01:11  4498MB         |  -----------------------------------------------------------------------------------
+00:01:11  4498MB         |  OpenImageIO Texture statistics
+00:01:11  4498MB         |    Options:  gray_to_rgb=true flip_t=false max_tile_channels=6 stochastic=0 
+00:01:11  4498MB         |    Queries/batches : 
+00:01:11  4498MB         |      texture     :  237684161 queries in 237684161 batches
+00:01:11  4498MB         |      texture 3d  :  0 queries in 0 batches
+00:01:11  4498MB         |      shadow      :  0 queries in 0 batches
+00:01:11  4498MB         |      environment :  0 queries in 0 batches
+00:01:11  4498MB         |      gettextureinfo :  0 queries
+00:01:11  4498MB         |    Interpolations :
+00:01:11  4498MB         |      closest  : 32
+00:01:11  4498MB         |      bilinear : 246596804
+00:01:11  4498MB         |      bicubic  : 355463906
+00:01:11  4498MB         |    Average anisotropic probes : 1.85
+00:01:11  4498MB         |    Max anisotropy in the wild : 1e+06
+00:01:11  4498MB         |  
+00:01:11  4498MB         |  OpenImageIO ImageCache statistics (000001BAAE9C8040) ver 2.6.3.0dev
+00:01:11  4498MB         |    Options:  max_memory_MB=4096.0 max_open_files=1536 autotile=0
+00:01:11  4498MB         |              autoscanline=true automip=false forcefloat=false
+00:01:11  4498MB         |              accept_untiled=true accept_unmipped=true deduplicate=true
+00:01:11  4498MB         |              unassociatedalpha=false failure_retries=0 openexr:core=1 
+00:01:11  4498MB         |    Images : 48 unique
+00:01:11  4498MB         |      ImageInputs : 48 created, 46 current, 46 peak
+00:01:11  4498MB         |      Total pixel data size of all images referenced : 985.4 MB
+00:01:11  4498MB         |      Total actual file size of all images referenced : 129.4 MB
+00:01:11  4498MB         |      Pixel data read : 74.4 MB
+00:01:11  4498MB         |      File I/O time : 2.2s (0.1s average per thread, for 24 threads)
+00:01:11  4498MB         |      File open time only : 0.2s
+00:01:11  4498MB         |    Tiles: 4554 created, 4553 current, 4553 peak
+00:01:11  4498MB         |      total tile requests : 773707754
+00:01:11  4498MB         |      micro-cache misses : 17484373 (2.3%)
+00:01:11  4498MB         |      main cache misses : 4554 (0.0%)
+00:01:11  4498MB         |      redundant reads: 0 tiles, 0 B
+00:01:11  4498MB         |      Peak cache memory : 74.5 MB
+00:01:11  4498MB         |    Cache : 75.4 MB
+00:01:11  4498MB         |      Strings : 126 B, count : 3
+00:01:11  4498MB         |      Thread info : 200 KB, count : 24
+00:01:11  4498MB         |      Fingerprints : 736 B, count : 46
+00:01:11  4498MB         |      Tiles : 75.0 MB, count : 4553
+00:01:11  4498MB         |      Files : 192 KB, count : 48
+00:01:11  4498MB         |        Format 'openexr' : 155 KB, count : 38
+00:01:11  4498MB         |          Image inputs : 9 KB, count : 38
+00:01:11  4498MB         |          Image specs : 304 B, count : 38
+00:01:11  4498MB         |          Subimages : 125 KB, count : 38
+00:01:11  4498MB         |            Level infos : 118 KB, count : 412
+00:01:11  4498MB         |              Image specs : 96 KB, count : 824
+00:01:11  4498MB         |                Members : 128 KB
+00:01:11  4498MB         |                Extra attributes : 9 KB
+00:01:11  4498MB         |                Channel names : 38 KB
+00:01:11  4498MB         |        Format 'tiff' : 36 KB, count : 10
+00:01:11  4498MB         |          Image inputs : 2 KB, count : 10
+00:01:11  4498MB         |          Image specs : 80 B, count : 10
+00:01:11  4498MB         |          Subimages : 28 KB, count : 10
+00:01:11  4498MB         |            Level infos : 27 KB, count : 106
+00:01:11  4498MB         |              Image specs : 22 KB, count : 212
+00:01:11  4498MB         |                Members : 33 KB
+00:01:11  4498MB         |                Extra attributes : 2 KB
+00:01:11  4498MB         |                Channel names : 7 KB
+00:01:11  4498MB         |    Image file statistics:
+00:01:11  4498MB         |          opens   tiles    MB read   --redundant--   I/O time  res              File
+00:01:11  4498MB         |        1    1       69        0.3                  0.0s       1024x1024x1.u8   X:/Farm_Staging/converged/sourceimages/Office/43996d54_T_Tilable_Blinds_Height_1024_Raw_ACEScg.png.tx  MIP-COUNT[0,53,14,2,0,0,0,0,0,0,0]
+00:01:11  4498MB         |        2    1       69        0.8                  0.0s       1024x1024x3.u8   X:/Farm_Staging/converged/sourceimages/Office/6c7fb366_T_Tilable_Blinds_ORM_1024_Raw_ACEScg.png.tx  MIP-COUNT[0,53,14,2,0,0,0,0,0,0,0]
+00:01:11  4498MB         |        3    1       70        1.6                  0.0s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/6e03e988_T_Tilable_Blinds_BaseColor_1024_sRGB_ACEScg.png.tx  MIP-COUNT[0,53,14,2,0,0,0,0,0,0,1]
+00:01:11  4498MB         |        4    1       10        0.1                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/DefaultMaterial_Metallic_Utility - Raw_1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[0,0,1,2,1,1,1,1,1,1,1]
+00:01:11  4498MB         |        5    1      256        6.0                  0.0s       4096x4096x3.f16  X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[220,35,0,0,0,0,0,0,0,0,0,0,1]
+00:01:11  4498MB         |        6    1      256        6.0                  0.0s       4096x4096x3.f16  X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Emissive_Utility - sRGB - Texture.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[220,35,0,0,0,0,0,0,0,0,0,0,1]
+00:01:11  4498MB         |        7    1      256        2.0                  0.0s       4096x4096x1.f16  X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Metallic_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[220,35,0,0,0,0,0,0,0,0,0,0,1]
+00:01:11  4498MB         |        8    1      256        6.0                  0.3s       4096x4096x3.f16  X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Normal_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[220,35,0,0,0,0,0,0,0,0,0,0,1]
+00:01:11  4498MB         |        9    1      256        2.0                  0.0s       4096x4096x1.f16  X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_DefaultMaterial_Roughness_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[220,35,0,0,0,0,0,0,0,0,0,0,1]
+00:01:11  4498MB         |       10    1       77        1.8                  0.1s       4096x4096x3.f16  X:/Farm_Staging/converged/sourceimages/Office/O_CARBreakRoomFloor_ZMJ_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[72,4,0,0,0,0,0,0,0,0,0,0,1]
+00:01:11  4498MB         |       11    1        0        0.0                  0.0s         64x  64x1.f16  X:/Farm_Staging/converged/sourceimages/Office/O_CARBreakRoomFloor_ZMJ_DefaultMaterial_Metallic_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  DUPLICATES X:/Farm_Staging/converged/sourceimages/Office/T_Bookshelf_M_YJJ_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx
+00:01:11  4498MB         |       12    1       77        1.8                  0.2s       4096x4096x3.f16  X:/Farm_Staging/converged/sourceimages/Office/O_CARBreakRoomFloor_ZMJ_DefaultMaterial_Normal_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[72,4,0,0,0,0,0,0,0,0,0,0,1]
+00:01:11  4498MB         |       13    1       77        0.6                  0.0s       4096x4096x1.f16  X:/Farm_Staging/converged/sourceimages/Office/O_CARBreakRoomFloor_ZMJ_DefaultMaterial_Roughness_Utility - Raw.1031_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[72,4,0,0,0,0,0,0,0,0,0,0,1]
+00:01:11  4498MB         |       14    1        7        0.2                  0.0s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/O_Marker_ZMJ (1)_S_Breakroom_ZMJ1_Pencil_BaseColor_Utility - sRGB - Texture.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[0,0,0,4,1,1,0,0,0,0,1]
+00:01:11  4498MB         |       15    1        7        0.1                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/O_Marker_ZMJ (1)_S_Breakroom_ZMJ1_Pencil_Metallic_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[0,0,0,4,1,1,0,0,0,0,1]
+00:01:11  4498MB         |       16    1        7        0.2                  0.0s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/O_Marker_ZMJ (1)_S_Breakroom_ZMJ1_Pencil_Normal_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[0,0,0,4,1,1,0,0,0,0,1]
+00:01:11  4498MB         |       17    1        7        0.1                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/O_Marker_ZMJ (1)_S_Breakroom_ZMJ1_Pencil_Roughness_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[0,0,0,4,1,1,0,0,0,0,1]
+00:01:11  4498MB         |       18    1      198        4.6                  0.1s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[173,15,4,4,1,0,0,0,0,0,1]
+00:01:11  4498MB         |       19    1      198        1.5                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Metallic_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[173,15,4,4,1,0,0,0,0,0,1]
+00:01:11  4498MB         |       20    1      198        4.6                  0.0s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Normal_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[173,15,4,4,1,0,0,0,0,0,1]
+00:01:11  4498MB         |       21    1      198        1.5                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/O_Printer_KS_KMP_DefaultMaterial_Roughness_Utility - Raw.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[173,15,4,4,1,0,0,0,0,0,1]
+00:01:11  4498MB         |       22    1       53        1.2                  0.0s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_BaseColor.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[18,15,14,4,1,0,0,0,0,0,1]
+00:01:11  4498MB         |       23    1        0        0.0                  0.0s         64x  64x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Metallic.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  DUPLICATES X:/Farm_Staging/converged/sourceimages/Office/T_Bookshelf_M_YJJ_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx
+00:01:11  4498MB         |       24    1       53        1.2                  0.0s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Normal.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[18,15,14,4,1,0,0,0,0,0,1]
+00:01:11  4498MB         |       25    1       53        0.4                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Calendar_SG_T_Calendar_JCF_Roughness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[18,15,14,4,1,0,0,0,0,0,1]
+00:01:11  4498MB         |       26    1      233        5.5                  0.1s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_BaseColor.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[188,42,2,0,0,0,0,0,0,0,1]
+00:01:11  4498MB         |       27    1      284        2.2                  0.1s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Metalness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[199,58,16,4,1,1,1,1,1,1,1]
+00:01:11  4498MB         |       28    1      233        5.5                  0.2s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Normal.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[188,42,2,0,0,0,0,0,0,0,1]
+00:01:11  4498MB         |       29    1      251        2.0                  0.1s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Roughness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[188,44,9,3,1,1,1,1,1,1,1]
+00:01:11  4498MB         |       30    1      283        6.6                  0.1s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_SSS_1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[198,58,16,4,1,1,1,1,1,1,1]
+00:01:11  4498MB         |       31    1      157        3.7                  0.1s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/S_Keyboard_KS_DefaultMaterial_BaseColor_Utility - sRGB - Texture.1001_sRGB_ACEScg.png.tx  MIP-COUNT[95,38,16,4,1,1,1,0,0,0,1]
+00:01:11  4498MB         |       32    1      156        0.6                  0.2s       1024x1024x1.u8   X:/Farm_Staging/converged/sourceimages/Office/S_Keyboard_KS_DefaultMaterial_Roughness_Utility - Raw.1001_Raw_ACEScg.png.tx  MIP-COUNT[95,38,16,4,1,1,1,0,0,0,0]
+00:01:11  4498MB         |       33    1        0        0.0                  0.0s         64x  64x3.f16  X:/Farm_Staging/converged/sourceimages/Office/T_BlueStickyNote_KMP_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-UNUSED MIP-COUNT[0,0,0,0,0,0,0]
+00:01:11  4498MB         |       34    1       40        0.9                  0.0s       2048x2048x3.f16  X:/Farm_Staging/converged/sourceimages/Office/T_Bookshelf_BC_YJJ_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[0,27,12,0,0,0,0,0,0,0,0,1]
+00:01:11  4498MB         |       35    1        0        0.0                  0.0s         64x  64x1.f16  X:/Farm_Staging/converged/sourceimages/Office/T_Bookshelf_M_YJJ_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-UNUSED MIP-COUNT[0,0,0,0,0,0,0]
+00:01:11  4498MB         |       36    1       40        0.9                  0.0s       2048x2048x3.f16  X:/Farm_Staging/converged/sourceimages/Office/T_Bookshelf_N_YJJ_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[0,27,12,0,0,0,0,0,0,0,0,1]
+00:01:11  4498MB         |       37    1        0        0.0                  0.0s         64x  64x1.f16  X:/Farm_Staging/converged/sourceimages/Office/T_Bookshelf_R_YJJ_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-UNUSED MIP-COUNT[0,0,0,0,0,0,0]
+00:01:11  4498MB         |       38    1        0        0.0                  0.0s         64x  64x3.f16  X:/Farm_Staging/converged/sourceimages/Office/T_File_BC_KS_sRGB_ACEScg.jpg.tx  MIP-UNUSED MIP-COUNT[0,0,0,0,0,0,0]
+00:01:11  4498MB         |       39    1        0        0.0                  0.0s         64x  64x1.u8   X:/Farm_Staging/converged/sourceimages/Office/T_File_R_KS_Raw_ACEScg.jpg.tx  MIP-UNUSED MIP-COUNT[0,0,0,0,0,0,0]
+00:01:11  4498MB         |       40    1       23        0.5                  0.0s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/T_Plant_BC_EF_sRGB_ACEScg.jpg.tx  MIP-COUNT[0,0,13,4,1,1,1,1,1,0,1]
+00:01:11  4498MB         |       41    1       22        0.1                  0.0s       1024x1024x1.u8   X:/Farm_Staging/converged/sourceimages/Office/T_Plant_R_EF_Raw_ACEScg.jpg.tx  MIP-COUNT[0,0,13,4,1,1,1,1,1,0,0]
+00:01:11  4498MB         |       42    1       21        0.5                  0.0s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/T_Tilable_OfficeWall_BaseColor_1024_sRGB_ACEScg.png.tx  MIP-COUNT[0,0,16,4,0,0,0,0,0,0,1]
+00:01:11  4498MB         |       43    1       20        0.2                  0.0s       1024x1024x3.u8   X:/Farm_Staging/converged/sourceimages/Office/T_Tilable_OfficeWall_ORM_1024_Raw_ACEScg.png.tx  MIP-COUNT[0,0,16,4,0,0,0,0,0,0,0]
+00:01:11  4498MB         |       44    1        4        0.1                  0.0s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/T_Tilable_WoodLaminate_BaseColor_1024_sRGB_ACEScg.png.tx  MIP-COUNT[0,0,0,2,1,0,0,0,0,0,1]
+00:01:11  4498MB         |       45    1        3        0.0                  0.0s       1024x1024x1.u8   X:/Farm_Staging/converged/sourceimages/Office/T_Tilable_WoodLaminate_Curvature_1024_Raw_ACEScg.png.tx  MIP-COUNT[0,0,0,2,1,0,0,0,0,0,0]
+00:01:11  4498MB         |       46    1        3        0.0                  0.0s       1024x1024x1.u8   X:/Farm_Staging/converged/sourceimages/Office/T_Tilable_WoodLaminate_Height_1024_Raw_ACEScg.png.tx  MIP-COUNT[0,0,0,2,1,0,0,0,0,0,0]
+00:01:11  4498MB         |       47    1        3        0.0                  0.0s       1024x1024x3.u8   X:/Farm_Staging/converged/sourceimages/Office/T_Tilable_WoodLaminate_ORM_1024_Raw_ACEScg.png.tx  MIP-COUNT[0,0,0,2,1,0,0,0,0,0,0]
+00:01:11  4498MB         |       48    1       69        0.3                  0.0s       1024x1024x1.u8   X:/Farm_Staging/converged/sourceimages/Office/ad8171ed_T_Tilable_Blinds_Curvature_1024_Raw_ACEScg.png.tx  MIP-COUNT[0,53,14,2,0,0,0,0,0,0,0]
+00:01:11  4498MB         |  
+00:01:11  4498MB         |    Tot:    48     4553       74.4   (    0    0.0) 2.2s     
+00:01:11  4498MB         |    2 were exact duplicates of other images
+00:01:11  4498MB         |    5 were constant-valued in all pixels
+00:01:11  4498MB         |    Broken or invalid files: 0
+00:01:11  4498MB         |  -----------------------------------------------------------------------------------
+00:01:11  4498MB         |  number of warnings, warning type:
+00:01:11  4498MB         |      1:  %s: could not read %s parameter "%s"
+00:01:11  4498MB         |      1:  [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+00:01:11  4498MB         |  -----------------------------------------------------------------------------------
+Scene X:\Farm_Staging\converged\scenes\lighting\S_Scene1_JCF.ma completed.
+00:01:11  4095MB         |    unloading 11 plugins
+00:01:11  4095MB         |     closing alembic_proc.dll ...
+00:01:11  4095MB         |     closing usd_proc.dll ...
+00:01:11  4088MB         |     closing hairPhysicalShader_shaders.dll ...
+00:01:11  4088MB         |     closing lookdevkit_shaders.dll ...
+00:01:11  4088MB         |     closing mtoa_shaders.dll ...
+00:01:11  4088MB         |     closing renderSetup_shaders.dll ...
+00:01:11  4088MB         |     closing xgenSpline_shaders.dll ...
+00:01:11  4088MB         |     closing mtoa_ParticleVolume_proc.dll ...
+00:01:11  4088MB         |     closing xgenSpline_procedural.dll ...
+00:01:11  4088MB         |     closing xgen_procedural.dll ...
+00:01:11  4088MB         |     closing arnold_bifrost.dll ...
+00:01:11  4088MB         |    unloading plugins done
+00:01:11  4088MB         |   Arnold shutdown
+00:01:11  4073MB         |   Installing system handler with mask 0

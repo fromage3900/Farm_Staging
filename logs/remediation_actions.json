@@ -1,0 +1,237 @@
+{
+  "copies": {
+    "copied": [
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/scenes/Refrences/canonical/Sam_Rig_v1.2.mb",
+        "dst": "X:/Farm_Staging/converged/scenes/Refrences/Sam_Rig_v1.2.mb",
+        "size_bytes": 38666556,
+        "category": "rig"
+      },
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/scenes/Refrences/canonical/FlySwatter_KMP.mb",
+        "dst": "X:/Farm_Staging/converged/scenes/Refrences/FlySwatter_KMP.mb",
+        "size_bytes": 249676,
+        "category": "rig"
+      },
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/references/Film304_MasterLightRig_v01.ma",
+        "dst": "X:/Farm_Staging/converged/references/Film304_MasterLightRig_v01.ma",
+        "size_bytes": 33351,
+        "category": "light_rig"
+      },
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/references/BreakroomLighting_ZMJ.mb",
+        "dst": "X:/Farm_Staging/converged/references/BreakroomLighting_ZMJ.mb",
+        "size_bytes": 17948,
+        "category": "light_rig"
+      },
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_BaseColor.1031.png",
+        "dst": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_BaseColor.1031.png",
+        "size_bytes": 913487,
+        "category": "office_texture"
+      },
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Height.1031.png",
+        "dst": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Height.1031.png",
+        "size_bytes": 182056,
+        "category": "office_texture"
+      },
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Metallic.1031.png",
+        "dst": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Metallic.1031.png",
+        "size_bytes": 1118,
+        "category": "office_texture"
+      },
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/S_Printer_KS (1)_DefaultMaterial_Height_Utility - Raw.1001.png",
+        "dst": "X:/Farm_Staging/converged/sourceimages/Office/S_Printer_KS (1)_DefaultMaterial_Height_Utility - Raw.1001.png",
+        "size_bytes": 15896,
+        "category": "office_texture"
+      },
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/S_Printer_KS (1)_DefaultMaterial_Metallic_Utility - Raw.1001.png",
+        "dst": "X:/Farm_Staging/converged/sourceimages/Office/S_Printer_KS (1)_DefaultMaterial_Metallic_Utility - Raw.1001.png",
+        "size_bytes": 32115,
+        "category": "office_texture"
+      },
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/S_Printer_KS (1)_DefaultMaterial_Normal_Utility - Raw.1001.png",
+        "dst": "X:/Farm_Staging/converged/sourceimages/Office/S_Printer_KS (1)_DefaultMaterial_Normal_Utility - Raw.1001.png",
+        "size_bytes": 56475,
+        "category": "office_texture"
+      },
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/T_Cactus_BC_EF.jpg",
+        "dst": "X:/Farm_Staging/converged/sourceimages/Office/T_Cactus_BC_EF.jpg",
+        "size_bytes": 104133,
+        "category": "office_texture"
+      },
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/T_Cactus_H_EF.jpg",
+        "dst": "X:/Farm_Staging/converged/sourceimages/Office/T_Cactus_H_EF.jpg",
+        "size_bytes": 22787,
+        "category": "office_texture"
+      },
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/T_Cactus_M_EF.jpg",
+        "dst": "X:/Farm_Staging/converged/sourceimages/Office/T_Cactus_M_EF.jpg",
+        "size_bytes": 12620,
+        "category": "office_texture"
+      },
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/T_Cactus_N_EF.jpg",
+        "dst": "X:/Farm_Staging/converged/sourceimages/Office/T_Cactus_N_EF.jpg",
+        "size_bytes": 279331,
+        "category": "office_texture"
+      },
+      {
+        "src": "F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/sourceimages/Office/T_Cactus_R_EF.jpg",
+        "dst": "X:/Farm_Staging/converged/sourceimages/Office/T_Cactus_R_EF.jpg",
+        "size_bytes": 97340,
+        "category": "office_texture"
+      }
+    ],
+    "skipped_existing": [
+      {
+        "dst": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_BaseColor.1031_sRGB_ACEScg.png.tx",
+        "category": "office_texture_tx"
+      },
+      {
+        "dst": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Height.1031_Raw_ACEScg.png.tx",
+        "category": "office_texture_tx"
+      },
+      {
+        "dst": "X:/Farm_Staging/converged/sourceimages/Office/O_BreakRoomFloor_ZMJ_T_CarpetFloor_JCF_Metallic.1031_Raw_ACEScg.png.tx",
+        "category": "office_texture_tx"
+      }
+    ],
+    "missing_source": []
+  },
+  "set_masters": [
+    {
+      "scene": "scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb",
+      "repathed_files": 235,
+      "already_ok_files": 0,
+      "unfound_files_count": 8,
+      "unfound_files_sample": [
+        {
+          "node": "FlySwatter_KMP1:file2",
+          "raw": "D:/Organized/5th semester/animation art/substance/fly swater/3/P_Swatter_KS (1)_Material_Height_Utility - Raw.1001_Raw_ACEScg.png.tx"
+        },
+        {
+          "node": "FlySwatter_KMP1:file3",
+          "raw": "D:/Organized/5th semester/animation art/Rig_FlySwatter_KMP/Textures/P_Swatter_KS (1)_Material_BaseColor_Utility - sRGB - Texture.1001.png"
+        },
+        {
+          "node": "FlySwatter_KMP1:file4",
+          "raw": "D:/Organized/5th semester/animation art/substance/fly swater/3/P_Swatter_KS (1)_Material_Height_Utility - Raw.1001.png"
+        },
+        {
+          "node": "FlySwatter_KMP1:file5",
+          "raw": "D:/Organized/5th semester/animation art/Rig_FlySwatter_KMP/Textures/P_Swatter_KS (1)_Material_Metalness_Utility - Raw.1001.png"
+        },
+        {
+          "node": "FlySwatter_KMP1:file6",
+          "raw": "D:/Organized/5th semester/animation art/Rig_FlySwatter_KMP/Textures/P_Swatter_KS (1)_Material_Normal_Utility - Raw.1001.png"
+        },
+        {
+          "node": "FlySwatter_KMP1:file7",
+          "raw": "D:/Organized/5th semester/animation art/Rig_FlySwatter_KMP/Textures/P_Swatter_KS (1)_Material_Roughness_Utility - Raw.1001.png"
+        },
+        {
+          "node": "FlySwatter_KMP1:file8",
+          "raw": "D:/Organized/5th semester/animation art/Rig_FlySwatter_KMP/Textures/P_Swatter_KS (1)_Material_Opacity_Utility - Raw).1001.png"
+        },
+        {
+          "node": "base_color_texture",
+          "raw": "C:/Users/n01682001/Desktop/Render_Farm_Proyect/Render_Farm_Proyect//sourceimages/Breakroom/Untitled"
+        }
+      ],
+      "skipped_locked_or_ref_count": 0,
+      "repathed_refs": [],
+      "unfound_refs": [],
+      "muted_bifrost": [],
+      "saved_size_bytes": 19864704
+    },
+    {
+      "scene": "scenes/Refrences/S_OfficeScene01_AiToonShaded.mb",
+      "repathed_files": 318,
+      "already_ok_files": 0,
+      "unfound_files_count": 16,
+      "unfound_files_sample": [
+        {
+          "node": "file151",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/P_Cubical_BC_KMP_MDJ.jpg"
+        },
+        {
+          "node": "file152",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/P_Cubical_N_KMP_MDJ.jpg"
+        },
+        {
+          "node": "file153",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/P_Cubical_R_KMP_MDJ.jpg"
+        },
+        {
+          "node": "file154",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/P_Cubical_M_KMP_MDJ.jpg"
+        },
+        {
+          "node": "file155",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/P_Cubical_H_KMP_MDJ.jpg"
+        },
+        {
+          "node": "file156",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/T_Whiteboard_BC_YJJ.jpg"
+        },
+        {
+          "node": "file157",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/T_Whiteboard_N_YJJ.jpg"
+        },
+        {
+          "node": "file158",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/T_Whiteboard_R_YJJ.jpg"
+        },
+        {
+          "node": "file159",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/T_Whiteboard_M_YJJ.jpg"
+        },
+        {
+          "node": "file160",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/T_Whiteboard_H_YJJ.jpg"
+        },
+        {
+          "node": "file166",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/P_Cubical_BC_KMP_MDJ.jpg"
+        },
+        {
+          "node": "file167",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/P_Cubical_N_KMP_MDJ.jpg"
+        },
+        {
+          "node": "file168",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/P_Cubical_R_KMP_MDJ.jpg"
+        },
+        {
+          "node": "file169",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/P_Cubical_M_KMP_MDJ.jpg"
+        },
+        {
+          "node": "file170",
+          "raw": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/Office_AiToonShaded//textures/P_Cubical_H_KMP_MDJ.jpg"
+        }
+      ],
+      "skipped_locked_or_ref_count": 0,
+      "repathed_refs": [
+        {
+          "ref": "Film304_MasterLightRig_v01RN",
+          "from": "D:/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE (1)/Film304_Maya_Final_2026-11-27_TEAM_PORTABLE/StudioKit/maya/lighting/Film304_MasterLightRig_v01.ma",
+          "to": "references/Film304_MasterLightRig_v01.ma"
+        }
+      ],
+      "unfound_refs": [],
+      "muted_bifrost": [],
+      "saved_size_bytes": 17320300
+    }
+  ]
+}

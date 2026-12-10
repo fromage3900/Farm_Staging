@@ -1,0 +1,76 @@
+{
+  "shot_count": 2,
+  "rendered_shots": 2,
+  "not_rendered_shots": 0,
+  "non_conforming_count": 0,
+  "audits": [
+    {
+      "shot_id": "SC012_Breakroom_AiToon_ShotReady",
+      "bucket": "SINGLE",
+      "rendered_count": 6,
+      "start_frame": 36,
+      "end_frame": 46,
+      "detected_step": 2,
+      "missing_frames": [],
+      "tiny_or_zero_files": [],
+      "header_ok": true,
+      "header_note": "oiiotool_multichannel_ok",
+      "median_bytes": 3561824,
+      "pattern": "images/SC012_Breakroom_AiToon_ShotReady/SC012_Breakroom_AiToon_ShotReady.####.exr"
+    },
+    {
+      "shot_id": "S_Scene1_JCF",
+      "bucket": "BG_Set",
+      "rendered_count": 1,
+      "start_frame": 45,
+      "end_frame": 45,
+      "detected_step": 2,
+      "missing_frames": [],
+      "tiny_or_zero_files": [],
+      "header_ok": true,
+      "header_note": "oiiotool_multichannel_ok",
+      "median_bytes": 3930768,
+      "pattern": "images/S_Scene1_JCF/BG_Set/S_Scene1_JCF_BG_Set.0045.exr"
+    },
+    {
+      "shot_id": "S_Scene1_JCF",
+      "bucket": "CHR_Beauty",
+      "rendered_count": 6,
+      "start_frame": 45,
+      "end_frame": 55,
+      "detected_step": 2,
+      "missing_frames": [],
+      "tiny_or_zero_files": [],
+      "header_ok": true,
+      "header_note": "oiiotool_rgba4_ok",
+      "median_bytes": 95738,
+      "pattern": "images/S_Scene1_JCF/CHR_Beauty/S_Scene1_JCF_CHR_Beauty.####.exr"
+    }
+  ],
+  "rows": [
+    {
+      "shot_id": "SC012_Breakroom_AiToon_ShotReady",
+      "render_mode": "single_pass",
+      "bg_path": "",
+      "chr_path": "",
+      "exr_path": "images/SC012_Breakroom_AiToon_ShotReady/SC012_Breakroom_AiToon_ShotReady.####.exr",
+      "start_frame": 36,
+      "end_frame": 46,
+      "step": 2,
+      "is_locked_cam": "false",
+      "is_glass_split": "false"
+    },
+    {
+      "shot_id": "S_Scene1_JCF",
+      "render_mode": "hybrid_split",
+      "bg_path": "images/S_Scene1_JCF/BG_Set/S_Scene1_JCF_BG_Set.0045.exr",
+      "chr_path": "images/S_Scene1_JCF/CHR_Beauty/S_Scene1_JCF_CHR_Beauty.####.exr",
+      "exr_path": "",
+      "start_frame": 45,
+      "end_frame": 55,
+      "step": 2,
+      "is_locked_cam": "true",
+      "is_glass_split": "false"
+    }
+  ]
+}

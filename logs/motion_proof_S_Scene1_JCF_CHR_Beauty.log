@@ -1,0 +1,1807 @@
+
+Starting "C:\Program Files\Autodesk\Maya2027\bin\mayabatch.exe"
+00:00:00   651MB         | log started Thu Dec 10 13:55:41 2026
+00:00:00   651MB         | Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:00   651MB         | running on fromage, pid=11608
+00:00:00   652MB         |  1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:00   652MB         |  NVIDIA driver version 595.95
+00:00:00   652MB         |  GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6188MB available) (NVLink:0)
+00:00:00   652MB         |  Windows 10 (version 10.0, build 26300)
+00:00:00   652MB         |  soft limit for open files changed from 512 to 2048
+00:00:00   652MB         |  
+00:00:00   652MB         | Installing system handler with mask 255
+00:00:02   961MB         | [metadata] loading metadata file: C:\Program Files\Autodesk\Arnold\Maya2027\bin\arnold.mtd
+00:00:02   964MB         | loading plugins from C:\Program Files\Autodesk\Arnold\Maya2027\bin\..\plugins ...
+00:00:02   965MB         |  alembic_proc.dll: alembic uses Arnold 7.5.2.0
+00:00:02   998MB         |  usd_proc.dll: usd uses Arnold 7.5.2.0
+00:00:02   998MB         | loaded 2 plugins from 2 lib(s) in 0:00.03
+00:00:02  1012MB         |  unloading 2 plugins
+00:00:02  1012MB         |   closing alembic_proc.dll ...
+00:00:02  1012MB         |   closing usd_proc.dll ...
+00:00:02  1006MB         |  unloading plugins done
+00:00:02  1006MB         | Arnold shutdown
+00:00:02   990MB         | Installing system handler with mask 0
+bifrostGraph::bifrostRiggingMenu: (kFailure): Unexpected Internal Failure
+Initialized VP2.0 renderer {
+  Version : 2016.11.62.12. Feature Level 5.
+  Adapter : NVIDIA GeForce RTX 4070 SUPER/PCIe/SSE2
+  Vendor ID: 4318. Device ID : 10115
+  Driver : C:\WINDOWS\System32\DriverStore\FileRepository\nvhdc.inf_amd64_b1ac92a5da30b00b\nvoglv64.dll.dll:32.0.15.9595.
+  API : OpenGL V.4.6.
+  Max texture size : 16384 * 16384.
+  Max texture coords : 32
+  Shader versions supported (Vertex: 5, Geometry: 5, Pixel 5).
+  Shader compiler profile : (Best card profile)
+  Active stereo support available : 0
+  GPU Memory Limit : 12282 MB.
+  CPU Memory Limit : 62021.3 MB.
+  MultiDraw consolidation : enabled
+}
+OpenCL evaluator is attempting to initialize OpenCL.
+Detected 1 OpenCL Platforms: 
+ 0: NVIDIA Corporation. NVIDIA CUDA. OpenCL 3.0 CUDA 13.2.74.
+ Supported extensions: cl_khr_global_int32_base_atomics cl_khr_global_int32_extended_atomics cl_khr_local_int32_base_atomics cl_khr_local_int32_extended_atomics cl_khr_fp64 cl_khr_3d_image_writes cl_khr_byte_addressable_store cl_khr_icd cl_khr_gl_sharing cl_nv_compiler_options cl_nv_device_attribute_query cl_nv_pragma_unroll cl_nv_d3d10_sharing cl_khr_d3d10_sharing cl_nv_d3d11_sharing cl_nv_copy_opts cl_nv_create_buffer cl_khr_int64_base_atomics cl_khr_int64_extended_atomics cl_khr_device_uuid cl_khr_pci_bus_info cl_khr_external_semaphore cl_khr_external_memory cl_khr_external_semaphore_win32 cl_khr_external_memory_win32 cl_khr_semaphore 
+ Selected matching OpenCL Platform: NVIDIA Corporation NVIDIA CUDA OpenCL 3.0 CUDA 13.2.74.
+OpenCL evaluator choosing OpenCL platform NVIDIA Corporation.
+OpenCL evaluator is unable to find a GPU device that can share VBOs with OpenGL.
+Turtle Renderer MAYA_APP_VERSION.0.0
+Running Turtle startup script
+00:00:00  2965MB         | log started Thu Dec 10 13:55:53 2026
+00:00:00  2965MB         | Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:00  2965MB         | running on fromage, pid=11608
+00:00:00  2965MB         |  1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:00  2980MB         |  NVIDIA driver version 595.95
+00:00:00  2980MB         |  GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6118MB available) (NVLink:0)
+00:00:00  2980MB         |  Windows 10 (version 10.0, build 26300)
+00:00:00  2980MB         |  soft limit for open files is set at 2048
+00:00:00  2980MB         |  
+00:00:00  2980MB         | Installing system handler with mask 255
+00:00:00  2989MB         | [metadata] loading metadata file: C:\Program Files\Autodesk\Arnold\Maya2027\bin\arnold.mtd
+00:00:00  2991MB         | loading plugins from C:\Program Files\Autodesk\Arnold\Maya2027\bin\..\plugins ...
+00:00:00  2991MB         |  alembic_proc.dll: alembic uses Arnold 7.5.2.0
+00:00:00  3049MB         |  usd_proc.dll: usd uses Arnold 7.5.2.0
+00:00:00  3049MB         | loaded 2 plugins from 2 lib(s) in 0:00.02
+
+API error detected in D:\Jenkins\workspace\maya\src\Maya\src\AWplugins\freeze\TfreezePlugin.cpp at line 91
+: (kInvalidParameter): Object is incompatible with this method
+
+API error detected in D:\Jenkins\workspace\maya\src\Maya\src\AWplugins\freeze\TfreezePlugin.cpp at line 168
+registerExtension failed - probably due to locked nodes.
+     Remove locked nodes and reload the plug-in before use.
+maya2027 FlowRetopology Logs: C:/Users/froma/AppData/Local/Autodesk/FlowGraphEngine/maya2027/2026-12-10/FlowRetopology_20261210T185548Z_11608.log
+Warning: Package jaraco.functools is already loaded, but could not get version info for it.
+Warning: Package jaraco.context is already loaded, but could not get version info for it.
+# Warning: Incompatible Python package 'zipp' version (installed: 3.19.2, required >=3.20).
+PLUGIN_CONSTRUCT_STORAGE_PATHS optimization on
+PLUGIN_ENABLE_CACHING optimization on
+PLUGIN_ENABLE_STORAGE_CHECK optimization on
+PLUGIN_ENABLE_CACHING optimization on
+PLUGIN_ENABLE_STORAGE_CHECK optimization on
+MayaUSD Plugin version: 0.37.0
+Initializing ME Data plugin...
+maya2027 FlowWedging Logs: C:/Users/froma/AppData/Local/Autodesk/FlowGraphEngine/maya2027/2026-12-10/FlowWedging_20261210T185554Z_11608.log
+builtins : INFO : dcc-mcp-maya: faulthandler crash log enabled at C:\Users\froma\AppData\Local\Temp\dcc-mcp-maya\maya-faulthandler-11608.log
+dcc_mcp_core._server.observability : INFO : [maya] File logging enabled \u2192 C:\Users\froma\AppData\Local\dcc-mcp\log/dcc-mcp-maya.11608.*.log
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-maya 0.9.45 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_maya\__init__.py)
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-core 0.20.53 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_core\__init__.py)
+dcc_mcp_core.server_base : INFO : [maya] dcc-mcp-core 0.20.53 (pid=11608, python=3.13.9, platform=win32)
+dcc_mcp_core._server.observability : INFO : [maya] Job persistence enabled \u2192 C:\Users\froma\AppData\Local\dcc-mcp\log\dcc-mcp-maya-11608-jobs.db
+2026-12-10T18:55:57.671573Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 0 skill(s) across 1 search path(s)
+2026-12-10T18:55:57.671656Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::discovery_impl: SkillCatalog: discovered 0 new skill(s), total 0
+2026-12-10T18:55:57.671663Z  INFO ThreadId(01) dcc_mcp_http_py::bridge: create_skill_server(maya): discovered 0 skill(s)
+2026-12-10T18:55:57.671698Z  INFO ThreadId(01) dcc_mcp_http_py::bridge: create_skill_server(maya): discovered 0 accumulated skill(s)
+2026-12-10T18:55:57.673013Z DEBUG ThreadId(01) opentelemetry: name="NoopMeterProvider.MeterCreation" meter_name="dcc-mcp-maya" Meter was obtained from a NoopMeterProvider. No metrics will be recorded. If global::meter_with_scope()/meter() was used, ensure that a valid MeterProvider is set globally before creating Meter.
+dcc_mcp_maya.server : INFO : [maya] Job storage: C:\Users\froma\AppData\Roaming\dcc-mcp\dcc-mcp-maya\jobs.db
+2026-12-10T18:55:57.674752Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: main-thread dispatcher attached — tools/call will route through DccDispatcher::post
+2026-12-10T18:55:57.674870Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: in-process executor registered — load_skill() will use in-process handlers (issue #464)
+dcc_mcp_core._server.execution_bridge : INFO : [maya] Host execution bridge registered (dispatcher=MayaCallableDispatcher, host_dispatcher_attached=False)
+2026-12-10T18:55:57.674980Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: readiness probe installed — /mcp and /v1/call will share it (issue #714)
+dcc_mcp_maya._readiness : INFO : [maya] readiness: dcc-ready � main thread is pumping
+2026-12-10T18:55:57.691836Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 38 skill(s) across 7 search path(s)
+2026-12-10T18:55:57.716714Z DEBUG ThreadId(01) dcc_mcp_skills::loader: skill maya-scripting: unknown metadata.dcc-mcp.introspection key — ignoring
+2026-12-10T18:55:57.725474Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::discovery_impl: SkillCatalog: discovered 38 new skill(s), total 38
+dcc_mcp_core._server.skill_discovery : INFO : [maya] Skills discovered: 38 from 7 path(s)
+2026-12-10T18:55:57.726268Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::loading_impl: SkillCatalog: loaded skill 'maya-scripting' (13 tools registered, handlers: in-process)
+2026-12-10T18:55:57.727061Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::loading_impl: SkillCatalog: loaded skill 'maya-scene' (24 tools registered, handlers: in-process)
+dcc_mcp_core._server.skill_discovery : INFO : [maya] Minimal mode: 2 skill(s) loaded eagerly
+2026-12-10T18:55:57.734070Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 38 skill(s) across 7 search path(s)
+2026-12-10T18:55:57.757526Z DEBUG ThreadId(01) dcc_mcp_skills::loader: skill maya-scripting: unknown metadata.dcc-mcp.introspection key — ignoring
+dcc_mcp_maya._project_tools : INFO : [maya] project tools registered (default scene=<none>)
+dcc_mcp_maya.server : INFO : [maya] builtin action registration completed success=True phases=10 elapsed=0.098s
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-maya 0.9.45 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_maya\__init__.py)
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-core 0.20.53 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_core\__init__.py)
+2026-12-10T18:55:57.793262Z DEBUG ThreadId(01) opentelemetry_sdk: name="MeterProvider.Building" builder="MeterProviderBuilder { resource: Some(Resource { inner: ResourceInner { attrs: {Static(\"service.version\"): String(Owned(\"0.20.53\")), Owned(\"dcc.name\"): String(Owned(\"maya\")), Owned(\"dcc.pid\"): String(Owned(\"11608\")), Static(\"service.name\"): String(Owned(\"dcc-mcp-maya\"))}, schema_url: None } }), readers: [], views: 0 }"
+2026-12-10T18:55:57.793289Z DEBUG ThreadId(01) opentelemetry_sdk: name="MeterProvider.Built"
+2026-12-10T18:55:57.793338Z  INFO ThreadId(01) opentelemetry: name="MeterProvider.GlobalSet" Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope().
+dcc_mcp_core._server.observability : INFO : [maya] In-process telemetry (metrics) enabled
+2026-12-10T18:55:57.799347Z DEBUG ThreadId(01) dcc_mcp_http::server: JobManager storage recovery found no in-flight rows policy="drop"
+2026-12-10T18:55:57.799670Z  INFO ThreadId(01) dcc_mcp_http::handler::rmcp_mount: rmcp MCP endpoint mounted at /mcp (legacy + 2026 stateless dispatcher)
+2026-12-10T18:55:57.800137Z  INFO ThreadId(01) dcc_mcp_http::server: MCP HTTP server maya-mcp v0.9.45 listening on http://127.0.0.1:51613/mcp server_name=maya-mcp server_version=0.9.45
+dcc_mcp_core._server.lifecycle_controller : INFO : [maya] MCP server v0.9.45 started at http://127.0.0.1:51613/mcp
+dcc_mcp_maya.sidecar._supervisor : INFO : dcc-mcp-maya: spawning sidecar C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\scripts\dcc-mcp-server.exe (qt_port=51615, watch_pid=11608, qt_binding=PySide6)
+============================================================
+  dcc-mcp-maya v0.9.45  |  Maya 2027
+============================================================
+  Instance URL : http://127.0.0.1:51613/mcp
+  Gateway      : sidecar-managed (port 9765, starting...)
+  Connect MCP client to: http://127.0.0.1:51613/mcp
+============================================================
+============================================================
+  dcc-mcp-maya v0.9.45
+============================================================
+  Binary       : C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\scripts\dcc-mcp-server.exe
+  PID          : 47524
+  Qt server    : 127.0.0.1:51615  (PySide6)
+  host-rpc URI : qtserver://127.0.0.1:51615
+  watch-pid    : 11608 (Maya)
+  Gateway      : http://127.0.0.1:9765/mcp  (sidecar-managed)
+  stdout log   : C:\Users\froma\AppData\Local\Temp\dcc-mcp-registry\logs\dcc-mcp-sidecar-11608-20261210-135557.stdout.log
+  stderr log   : C:\Users\froma\AppData\Local\Temp\dcc-mcp-registry\logs\dcc-mcp-sidecar-11608-20261210-135557.stderr.log
+============================================================
+mcp-for-maya userSetup: could not open commandPort: Maya command error
+Warning: file: X:/Farm_Staging/converged/scenes/lighting/S_Scene1_JCF.ma line 8696: Selected nodes were ignored since the 'scene' flag was used.
+Warning: line 1: Unrecognized node type for node 'hyperShadePrimaryNodeEditorSavedTabsInfo'; preserving node information during this session.
+Warning: line 1: Scene-Metadata is not supported for referenced files.
+Error: line 1: Cannot delete 'S_OfficeScene01_ENR:renderSetup' as it has locked or read-only children.
+Error: RuntimeError: file <maya console> line 1: Plug-in, "redshift4maya", was not found on MAYA_PLUG_IN_PATH.
+Warning: line 1: Unrecognized node type for node 'redshiftOptions'; preserving node information during this session.
+Warning: line 1: Unrecognized node type for node 'defaultRedshiftPostEffects'; preserving node information during this session.
+Warning: line 1: Unrecognized node type for node 'hyperShadePrimaryNodeEditorSavedTabsInfo'; preserving node information during this session.
+Warning: line 1: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS004|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS004Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: line 1: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS001|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS001Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: line 1: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS002|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS002Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: line 1: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KSShape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: line 1: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS005|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS005Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: line 1: The mesh |S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS003|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS003Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: line 1: Errors have occurred while reading this scene that may result in data loss.
+Read 3 files in  3 seconds.
+Result: X:/Farm_Staging/converged/scenes/lighting/S_Scene1_JCF.ma
+Warning: Found camera |C_Scene2_JCF|C_Scene2_JCFShape
+Exporting Arnold Scene...
+WARNING |    defaultArnoldDriver/driver_exr: could not read STRING parameter "compression"
+Warning: C_Guy:RootCenterBtwLegs_M_orientConstraint1 (Orient Constraint): Has No Effect not supported on this constraint.  Switching to Blocked.
+Warning: C_Guy:RootCenterBtwLegs_M_pointConstraint1 (Point Constraint): Has No Effect not supported on this constraint.  Switching to Blocked.
+Updating Arnold Scene...
+00:00:09  3818MB         |  log started Thu Dec 10 13:56:03 2026
+00:00:09  3818MB         |  Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:09  3818MB         |  running on fromage, pid=11608
+00:00:09  3818MB         |   1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:09  3818MB         |   NVIDIA driver version 595.95
+00:00:09  3818MB         |   GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6126MB available) (NVLink:0)
+00:00:09  3818MB         |   Windows 10 (version 10.0, build 26300)
+00:00:09  3818MB         |   soft limit for open files is set at 2048
+00:00:09  3818MB         |   
+00:00:09  3818MB         |  
+00:00:09  3818MB         |  authorizing with license manager: user ...
+00:00:10  3822MB         |  [user] authorized user "n01358429" in 0:00.81
+00:00:10  3822MB         |  [user] expiration date: 2027-04-12T19:59:59-04:00
+00:00:10  3822MB         |  
+00:00:10  3822MB         |  [color_manager] using color manager defaultColorMgtGlobals of type "color_manager_ocio"
+00:00:10  3823MB         |  [color_manager_ocio] defaultColorMgtGlobals : using OCIO configuration file C:/Program Files/Autodesk/Maya2027/resources/OCIO-configs/Maya2022-default/config.ocio
+00:00:10  3823MB         |  [color_manager] rendering color space is "ACEScg"
+00:00:10  3878MB         |   
+00:00:10  3878MB         |  there are 3 lights and 182 objects:
+00:00:10  3878MB         |        1 persp_camera
+00:00:10  3878MB         |        1 distant_light
+00:00:10  3878MB         |        2 quad_light
+00:00:10  3878MB         |      100 image
+00:00:10  3878MB         |        2 utility
+00:00:10  3878MB         |       21 toon
+00:00:10  3878MB         |       21 standard_surface
+00:00:10  3878MB         |        3 bump2d
+00:00:10  3878MB         |       80 color_correct
+00:00:10  3878MB         |        2 layer_rgba
+00:00:10  3878MB         |       15 multiply
+00:00:10  3878MB         |       12 normal_map
+00:00:10  3878MB         |        5 ramp_float
+00:00:10  3878MB         |        9 ramp_rgb
+00:00:10  3878MB         |       23 range
+00:00:10  3878MB         |        8 uv_transform
+00:00:10  3878MB         |        1 driver_exr
+00:00:10  3878MB         |        2 imager_denoiser_oidn
+00:00:10  3878MB         |        2 box_filter
+00:00:10  3878MB         |        1 contour_filter
+00:00:10  3878MB         |      181 polymesh
+00:00:10  3878MB         |        2 list_aggregate
+00:00:10  3878MB         |        3 color_manager_ocio
+00:00:10  3878MB         |   
+00:00:10  3878MB         |  rendering image at 960 x 540, 3 AA samples
+00:00:10  3878MB         |    AA samples max    12
+00:00:10  3878MB         |    AA adaptive threshold 0.02
+00:00:10  3878MB         |    AA sample clamp   <disabled>
+00:00:10  3878MB         |    diffuse           <disabled by samples>
+00:00:10  3878MB         |    specular          <disabled by samples>
+00:00:10  3878MB         |    transmission      <disabled by samples>
+00:00:10  3878MB         |    volume indirect   <disabled by samples>
+00:00:10  3878MB         |    total                          depth  2
+00:00:10  3878MB         |    bssrdf            <disabled>
+00:00:10  3878MB         |    light             <using per light samples>
+00:00:10  3878MB         |    transparency      depth 10
+00:00:10  3878MB         |  full scene initialize (494 nodes)
+00:00:10  3969MB         |   creating root object list ...
+00:00:10  3969MB         |  full scene initialize done in 0:00.02 (multithreaded)
+00:00:10  3969MB         |  fast scene update (494 of 495 nodes)
+00:00:10  3970MB         |   /S_OfficeScene01_ENR:areaLight1/S_OfficeScene01_ENR:areaLight1Shape: quad_light using 1 sample, 2 volume samples
+00:00:10  3970MB         |   /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1: quad_light using 2 samples, 2 volume samples
+00:00:10  3970MB         |   [color_manager_ocio] ai_default_color_manager_ocio : using builtin OCIO configuration file C:\Program Files\Autodesk\Arnold\Maya2027\bin\../ocio/configs/arnold/config.ocio
+00:00:10  3970MB         |   [OIDN]: gpu device 'NVIDIA GeForce RTX 4070 SUPER' created
+00:00:10  4058MB         |   [OIDN] defaultArnoldDenoiser: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+00:00:10  4058MB         |   [OIDN] film304_denoiser_oidn: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+00:00:10  4058MB         |   /S_OfficeScene01_ENR:LGT_Variations/S_OfficeScene01_ENR:LGT_01_MorningDaylight/S_OfficeScene01_ENR:L_Office_Light_KMP/S_OfficeScene01_ENR:L_Office_Light_KMPShape: distant_light using 1 sample, 2 volume samples
+00:00:10  4058MB         |   procedural instancing optimization done in 0:00.00 (0 object promoted)
+00:00:10  4058MB         |   scene bounds: (-1619.43665 -1619.43665 -1619.43665) -> (1619.43665 1619.43665 2047.66101)
+00:00:10  4058MB         |  fast scene update done in 0:00.08 (multithreaded)
+00:00:10  4058MB         |  [quad_light] /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1: 128x128 importance map done in 0:00.00, average energy 0.832626
+00:00:10  4058MB         |  [light_sampler] Group 0: Total number of lights 3, sampled lights 0, fixed lights 3
+00:00:10  4058MB         |  [light_sampler] Group 0: Took 0.012000 ms to build the tree
+00:00:10  4058MB         |  [aov] parsing 1 drivers ...
+00:00:10  4058MB         |  [aov] parsing 1 render_outputs for driver: defaultArnoldDriver/driver_exr.RGBA
+00:00:10  4071MB         |  [aov] registered driver: "defaultArnoldDriver/driver_exr.RGBA" (driver_exr)
+00:00:10  4071MB         |  [aov]  * "RGBA" of type RGBA filtered by "defaultArnoldFilter/contour_filter" (contour_filter)
+00:00:10  4071MB         |  [aov] done preparing 14 AOVs for 3 outputs to 1 driver (0 deep AOVs)
+00:00:10  4071MB WARNING |  [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+00:00:10  4103MB         |  starting 24 bucket workers of size 64x64 ...
+00:00:11 13709MB         |     1% done - 10 rays/pixel
+00:00:11 13952MB         |     5% done - 10 rays/pixel
+00:00:11 14521MB         |    10% done - 12 rays/pixel
+00:00:11 14549MB         |    15% done - 13 rays/pixel
+00:00:11 14555MB         |    20% done - 9 rays/pixel
+00:00:12 14556MB         |    25% done - 17 rays/pixel
+00:00:12 14556MB         |    30% done - 9 rays/pixel
+00:00:12 14561MB         |    35% done - 15 rays/pixel
+00:00:12 14563MB         |    40% done - 14 rays/pixel
+00:00:12 14567MB         |    45% done - 23 rays/pixel
+00:00:13 14570MB         |    50% done - 17 rays/pixel
+00:00:13 14571MB         |    55% done - 13 rays/pixel
+00:00:13 14572MB         |    60% done - 38 rays/pixel
+00:00:13 14578MB         |    65% done - 24 rays/pixel
+00:00:13 14578MB         |    70% done - 3 rays/pixel
+00:00:14 14581MB         |    75% done - 42 rays/pixel
+00:00:14 14584MB         |    80% done - 6 rays/pixel
+00:00:14 14584MB         |    85% done - 7 rays/pixel
+00:00:14 14587MB         |    90% done - 15 rays/pixel
+00:00:14 14590MB         |    95% done - 16 rays/pixel
+00:00:14 14600MB         |   100% done - 10 rays/pixel
+00:00:15 14603MB         |  render done in 0:04.694
+00:00:15 14653MB         |  [driver_exr] writing file `X:/Farm_Staging/smoke_test/motion_proof/images/S_Scene1_JCF/CHR_Beauty/S_Scene1_JCF_CHR_Beauty.0045.exr'
+00:00:16  4245MB         | render done
+00:00:16  4245MB         |  
+00:00:16  4245MB         | -----------------------------------------------------------------------------------
+00:00:16  4245MB         | Outputs                  defaultArnoldDriver/driver_exr.RGBA frame time                    0:06.78    machine utilization (43.10%) 
+00:00:16  4245MB         |   license checkout time      0:00.81 
+00:00:16  4245MB         |   node init                  0:00.11 
+00:00:16  4245MB         |   driver init/close          0:00.17 
+00:00:16  4245MB         |   rendering                  0:04.69 
+00:00:16  4245MB         |    accel building            0:00.02 
+00:00:16  4245MB         |    pixel rendering           0:04.66 
+00:00:16  4245MB         |   unaccounted                0:00.98 
+00:00:16  4245MB         |  -----------------------------------------------------------------------------------
+00:00:16  4245MB         |  top frame self-times by category 
+00:00:16  4245MB         |   RenderBucket                                                      0:01.72 (39.38%) 
+00:00:16  4245MB         |   processBucketSamples                                              0:00.73 (16.87%) 
+00:00:16  4245MB         |   accumulateBucketSamples                                           0:00.48 (11.17%) 
+00:00:16  4245MB         |   adaptive work                                                     0:00.25 ( 5.76%) 
+00:00:16  4245MB         |   TraceCameraRay                                                    0:00.19 ( 4.43%) 
+00:00:16  4245MB         |   BVH::intersect                                                    0:00.18 ( 4.33%) 
+00:00:16  4245MB         |    /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_Shirt_GEO/C_Guy:Sam_Shirt_GEOShape     0:00.02 ( 0.68%) 
+00:00:16  4245MB         |   sampleNextBatch                                                   0:00.15 ( 3.53%) 
+00:00:16  4245MB         |   LightSampling                                                     0:00.11 ( 2.68%) 
+00:00:16  4245MB         |    /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1     0:00.11 ( 2.56%) 
+00:00:16  4245MB         |   AiTextureHandleAccess                                             0:00.09 ( 2.09%) 
+00:00:16  4245MB         |  -----------------------------------------------------------------------------------
+00:00:16  4245MB         |  top frame self-times by node 
+00:00:16  4245MB         |   RenderBucket                                                      0:01.72 (39.38%) 
+00:00:16  4245MB         |   processBucketSamples                                              0:00.73 (16.87%) 
+00:00:16  4245MB         |   accumulateBucketSamples                                           0:00.48 (11.17%) 
+00:00:16  4245MB         |   adaptive work                                                     0:00.25 ( 5.76%) 
+00:00:16  4245MB         |   TraceCameraRay                                                    0:00.19 ( 4.43%) 
+00:00:16  4245MB         |   quad_light:/S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1     0:00.17 ( 3.97%) 
+00:00:16  4245MB         |    LightSampling                                                    0:00.11 ( 2.56%) 
+00:00:16  4245MB         |    BVH::intersect                                                   0:00.03 ( 0.71%) 
+00:00:16  4245MB         |    TraceShadow                                                      0:00.02 ( 0.53%) 
+00:00:16  4245MB         |   sampleNextBatch                                                   0:00.15 ( 3.53%) 
+00:00:16  4245MB         |  -----------------------------------------------------------------------------------
+00:00:16  4245MB         |  peak CPU memory used    14654.68MB 
+00:00:16  4245MB         |   at startup             2644.25MB 
+00:00:16  4245MB         |   AOV samples            10413.21MB 
+00:00:16  4245MB         |   output buffers            3.75MB 
+00:00:16  4245MB         |   framebuffers             21.09MB 
+00:00:16  4245MB         |   node overhead             0.04MB 
+00:00:16  4245MB         |   message passing           0.05MB 
+00:00:16  4245MB         |   memory pools             34.60MB 
+00:00:16  4245MB         |   geometry                  3.79MB 
+00:00:16  4245MB         |    top level                0.00MB 
+00:00:16  4245MB         |    polymesh                 3.78MB 
+00:00:16  4245MB         |     vertices                0.62MB 
+00:00:16  4245MB         |     vertex indices          0.33MB 
+00:00:16  4245MB         |     polygon base offsets    0.00MB 
+00:00:16  4245MB         |     polygon IDs             0.00MB 
+00:00:16  4245MB         |     triangulation           0.00MB 
+00:00:16  4245MB         |     packed normals          0.15MB 
+00:00:16  4245MB         |     normal indices          0.28MB 
+00:00:16  4245MB         |     shader indices          0.01MB 
+00:00:16  4245MB         |     uv coords               0.25MB 
+00:00:16  4245MB         |     uv coords idxs          0.33MB 
+00:00:16  4245MB         |     uniform indices         0.09MB 
+00:00:16  4245MB         |     userdata                0.00MB 
+00:00:16  4245MB         |   accel structs             1.94MB 
+00:00:16  4245MB         |   quad importance map       0.13MB 
+00:00:16  4245MB         |   strings                  24.50MB 
+00:00:16  4245MB         |   texture cache             8.27MB 
+00:00:16  4245MB         |   profiler                  0.15MB 
+00:00:16  4245MB         |   backtrace handler       336.54MB 
+00:00:16  4245MB         |   unaccounted            1162.36MB 
+00:00:16  4245MB         |  -----------------------------------------------------------------------------------
+00:00:16  4245MB         |  ray counts                      ( /pixel, /sample) (% total) (avg. hits) (max hits)
+00:00:16  4245MB         |   camera                 6139360 (  11.84,    1.00) ( 74.55%) (     0.13) (       2)
+00:00:16  4245MB         |   shadow                 2095667 (   4.04,    0.34) ( 25.45%) (     0.46) (      10)
+00:00:16  4245MB         |   total                  8235027 (  15.89,    1.34) (100.00%) (     0.22) (      10)
+00:00:16  4245MB         |  by ray depth:              0
+00:00:16  4245MB         |   total                   100.0% 
+00:00:16  4245MB         |  -----------------------------------------------------------------------------------
+00:00:16  4245MB         |  shader calls                    (  /pixel,  /sample) (% total)
+00:00:16  4245MB         |   primary                 1842587 (    3.55,     0.30) ( 60.30%)
+00:00:16  4245MB         |   transparent_shadow      1213262 (    2.34,     0.20) ( 39.70%)
+00:00:16  4245MB         |   total                   3055849 (    5.89,     0.50) (100.00%)
+00:00:16  4245MB         |  by ray depth:              0
+00:00:16  4245MB         |   total                   100.0% 
+00:00:16  4245MB         |  -----------------------------------------------------------------------------------
+00:00:16  4245MB         |  geometry                        (% hit ) (instances) (  init mem,  final mem)
+00:00:16  4245MB         |   top level                     1 (100.0%) (        0) (      0.00,       0.00)
+00:00:16  4245MB         |   polymeshes                  181 ( 32.0%) (        0) (      3.78,       3.78)
+00:00:16  4245MB         |  -----------------------------------------------------------------------------------
+00:00:16  4245MB         |  geometric elements              (      min) (       avg.) (      max)
+00:00:16  4245MB         |   objects (top level)         181 (      181) (      181.0) (      181)
+00:00:16  4245MB         |   polygons                 108878 (        1) (      601.5) (    17604)
+00:00:16  4245MB         |  -----------------------------------------------------------------------------------
+00:00:16  4245MB         |  triangle tessellation           (      min) (       avg.) (      max) (/ element) (% total)
+00:00:16  4245MB         |   polymeshes              103715 (       12) (     1788.2) (    35208) (     1.88) (100.00%)
+00:00:16  4245MB         |   unique triangles        103715 
+00:00:16  4245MB         |   visible triangles       195048 
+00:00:16  4245MB         |   largest polymeshes by triangle count 
+00:00:16  4245MB         |       35208 tris -- /S_OfficeScene01_ENR:P_Calendar_SG3/S_OfficeScene01_ENR:P_Calendar_SG3Shape
+00:00:16  4245MB         |       14968 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_BodyPartial_GEO/C_Guy:Sam_BodyPartial_GEOShape
+00:00:16  4245MB         |        6560 tris -- /S_OfficeScene01_ENR:O_Keyboard_KS1/S_OfficeScene01_ENR:O_Keyboard_KS1Shape
+00:00:16  4245MB         |        5142 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_Pants_GEO/C_Guy:Sam_Pants_GEOShape
+00:00:16  4245MB         |        4240 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_UpperTeeth_GEO/C_Guy:Sam_UpperTeeth_GEOShape
+00:00:16  4245MB         |  -----------------------------------------------------------------------------------
+00:00:16  4245MB         |  OpenImageIO Texture statistics
+00:00:16  4245MB         |    Options:  gray_to_rgb=true flip_t=false max_tile_channels=6 stochastic=0 
+00:00:16  4245MB         |    Queries/batches : 
+00:00:16  4245MB         |      texture     :  617019 queries in 617019 batches
+00:00:16  4245MB         |      texture 3d  :  0 queries in 0 batches
+00:00:16  4245MB         |      shadow      :  0 queries in 0 batches
+00:00:16  4245MB         |      environment :  0 queries in 0 batches
+00:00:16  4245MB         |      gettextureinfo :  0 queries
+00:00:16  4245MB         |    Interpolations :
+00:00:16  4245MB         |      closest  : 4
+00:00:16  4245MB         |      bilinear : 1422093
+00:00:16  4245MB         |      bicubic  : 1432
+00:00:16  4245MB         |    Average anisotropic probes : 1.43
+00:00:16  4245MB         |    Max anisotropy in the wild : 1.05e+03
+00:00:16  4245MB         |  
+00:00:16  4245MB         |  OpenImageIO ImageCache statistics (000002087F172040) ver 2.6.3.0dev
+00:00:16  4245MB         |    Options:  max_memory_MB=4096.0 max_open_files=1536 autotile=0
+00:00:16  4245MB         |              autoscanline=true automip=false forcefloat=false
+00:00:16  4245MB         |              accept_untiled=true accept_unmipped=true deduplicate=true
+00:00:16  4245MB         |              unassociatedalpha=false failure_retries=0 openexr:core=1 
+00:00:16  4245MB         |    Images : 5 unique
+00:00:16  4245MB         |      ImageInputs : 4 created, 4 current, 4 peak
+00:00:16  4245MB         |      Total pixel data size of all images referenced : 45.3 MB
+00:00:16  4245MB         |      Total actual file size of all images referenced : 6.8 MB
+00:00:16  4245MB         |      Pixel data read : 8.3 MB
+00:00:16  4245MB         |      File I/O time : 0.1s (0.0s average per thread, for 24 threads)
+00:00:16  4245MB         |      File open time only : 0.0s
+00:00:16  4245MB         |    Tiles: 548 created, 548 current, 548 peak
+00:00:16  4245MB         |      total tile requests : 1494872
+00:00:16  4245MB         |      micro-cache misses : 116521 (7.8%)
+00:00:16  4245MB         |      main cache misses : 548 (0.0%)
+00:00:16  4245MB         |      redundant reads: 0 tiles, 0 B
+00:00:16  4245MB         |      Peak cache memory : 8.3 MB
+00:00:16  4245MB         |    Cache : 8.6 MB
+00:00:16  4245MB         |      Strings : 126 B, count : 3
+00:00:16  4245MB         |      Thread info : 199 KB, count : 24
+00:00:16  4245MB         |      Fingerprints : 64 B, count : 4
+00:00:16  4245MB         |      Tiles : 8.3 MB, count : 548
+00:00:16  4245MB         |      Files : 16 KB, count : 5
+00:00:16  4245MB         |        Format 'constant' : 496 B, count : 1
+00:00:16  4245MB         |          Image inputs : 16 B, count : 1
+00:00:16  4245MB         |          Image specs : 8 B, count : 1
+00:00:16  4245MB         |        Format 'openexr' : 16 KB, count : 4
+00:00:16  4245MB         |          Image inputs : 1 KB, count : 4
+00:00:16  4245MB         |          Image specs : 32 B, count : 4
+00:00:16  4245MB         |          Subimages : 12 KB, count : 4
+00:00:16  4245MB         |            Level infos : 12 KB, count : 45
+00:00:16  4245MB         |              Image specs : 10 KB, count : 90
+00:00:16  4245MB         |                Members : 14 KB
+00:00:16  4245MB         |                Extra attributes : 1 KB
+00:00:16  4245MB         |                Channel names : 3 KB
+00:00:16  4245MB         |    Image file statistics:
+00:00:16  4245MB         |          opens   tiles    MB read   --redundant--   I/O time  res              File
+00:00:16  4245MB         |    BROKEN                                                                      C:/Users/n01682001/Desktop/Render_Farm_Proyect/Render_Farm_Proyect//sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Shoes_Diffuse.png
+00:00:16  4245MB         |        2    1      209        1.6                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Metalness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[136,46,16,4,1,1,1,1,1,1,1]
+00:00:16  4245MB         |        3    1       84        0.7                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Roughness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[46,20,8,3,1,1,1,1,1,1,1]
+00:00:16  4245MB         |        4    1      209        4.9                  0.1s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_SSS_1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[136,46,16,4,1,1,1,1,1,1,1]
+00:00:16  4245MB         |        5    1       46        1.1                  0.0s       2048x2048x3.f16  X:/Farm_Staging/converged/sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Diffuse.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[0,7,18,13,4,1,0,1,1,0,0,1]
+00:00:16  4245MB         |  
+00:00:16  4245MB         |    Tot:     4      548        8.3   (    0    0.0) 0.1s     
+00:00:16  4245MB         |    1 was constant-valued in all pixels
+00:00:16  4245MB         |    Broken or invalid files: 1
+00:00:16  4245MB         |        1  C:/Users/n01682001/Desktop/Render_Farm_Proyect/Render_Farm_Proyect//sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Shoes_Diffuse.png
+00:00:16  4245MB         |  -----------------------------------------------------------------------------------
+00:00:16  4245MB         |  number of warnings, warning type:
+00:00:16  4245MB         |      1:  %s: could not read %s parameter "%s"
+00:00:16  4245MB         |      1:  [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+00:00:16  4245MB         |  -----------------------------------------------------------------------------------
+00:00:16  4245MB         |  performance warnings:
+00:00:16  4245MB WARNING |   Rendering CPU utilization was only 43%. Your render may be bound by a single threaded process or I/O.
+00:00:16  4245MB         |  -----------------------------------------------------------------------------------
+Exporting Arnold Scene...
+WARNING |     defaultArnoldDriver/driver_exr: could not read STRING parameter "compression"
+Updating Arnold Scene...
+00:00:17  4024MB         |   log started Thu Dec 10 13:56:10 2026
+00:00:17  4024MB         |   Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:17  4024MB         |   running on fromage, pid=11608
+00:00:17  4024MB         |    1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:17  4024MB         |    NVIDIA driver version 595.95
+00:00:17  4024MB         |    GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6150MB available) (NVLink:0)
+00:00:17  4024MB         |    Windows 10 (version 10.0, build 26300)
+00:00:17  4024MB         |    soft limit for open files is set at 2048
+00:00:17  4024MB         |    
+00:00:17  4024MB         |   
+00:00:17  4024MB         |   authorizing with license manager: user ...
+00:00:17  4024MB         |   [user] authorized user "n01358429"
+00:00:17  4024MB         |   [user] expiration date: 2027-04-12T19:59:59-04:00
+00:00:17  4024MB         |   
+00:00:17  4024MB         |   [color_manager] using color manager defaultColorMgtGlobals of type "color_manager_ocio"
+00:00:17  4024MB         |   [color_manager_ocio] defaultColorMgtGlobals : using OCIO configuration file C:/Program Files/Autodesk/Maya2027/resources/OCIO-configs/Maya2022-default/config.ocio
+00:00:17  4024MB         |   [color_manager] rendering color space is "ACEScg"
+00:00:17  4077MB         |    
+00:00:17  4077MB         |   there are 3 lights and 182 objects:
+00:00:17  4077MB         |         1 persp_camera
+00:00:17  4077MB         |         1 distant_light
+00:00:17  4077MB         |         2 quad_light
+00:00:17  4077MB         |       100 image
+00:00:17  4077MB         |         2 utility
+00:00:17  4077MB         |        21 toon
+00:00:17  4077MB         |        21 standard_surface
+00:00:17  4077MB         |         3 bump2d
+00:00:17  4077MB         |        80 color_correct
+00:00:17  4077MB         |         2 layer_rgba
+00:00:17  4077MB         |        15 multiply
+00:00:17  4077MB         |        12 normal_map
+00:00:17  4077MB         |         5 ramp_float
+00:00:17  4077MB         |         9 ramp_rgb
+00:00:17  4077MB         |        23 range
+00:00:17  4077MB         |         8 uv_transform
+00:00:17  4077MB         |         1 driver_exr
+00:00:17  4077MB         |         2 imager_denoiser_oidn
+00:00:17  4077MB         |         2 box_filter
+00:00:17  4077MB         |         1 contour_filter
+00:00:17  4077MB         |       181 polymesh
+00:00:17  4077MB         |         2 list_aggregate
+00:00:17  4077MB         |         3 color_manager_ocio
+00:00:17  4077MB         |    
+00:00:17  4077MB         |   rendering image at 960 x 540, 3 AA samples
+00:00:17  4077MB         |     AA samples max    12
+00:00:17  4077MB         |     AA adaptive threshold 0.02
+00:00:17  4077MB         |     AA sample clamp   <disabled>
+00:00:17  4077MB         |     diffuse           <disabled by samples>
+00:00:17  4077MB         |     specular          <disabled by samples>
+00:00:17  4077MB         |     transmission      <disabled by samples>
+00:00:17  4077MB         |     volume indirect   <disabled by samples>
+00:00:17  4077MB         |     total                          depth  2
+00:00:17  4077MB         |     bssrdf            <disabled>
+00:00:17  4077MB         |     light             <using per light samples>
+00:00:17  4077MB         |     transparency      depth 10
+00:00:17  4077MB         |   full scene initialize (494 nodes)
+00:00:17  4088MB         |    creating root object list ...
+00:00:17  4088MB         |   full scene initialize done in 0:00.02 (multithreaded)
+00:00:17  4088MB         |   fast scene update (494 of 495 nodes)
+00:00:17  4088MB         |    /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1: quad_light using 2 samples, 2 volume samples
+00:00:17  4088MB         |    /S_OfficeScene01_ENR:areaLight1/S_OfficeScene01_ENR:areaLight1Shape: quad_light using 1 sample, 2 volume samples
+00:00:17  4088MB         |    /S_OfficeScene01_ENR:LGT_Variations/S_OfficeScene01_ENR:LGT_01_MorningDaylight/S_OfficeScene01_ENR:L_Office_Light_KMP/S_OfficeScene01_ENR:L_Office_Light_KMPShape: distant_light using 1 sample, 2 volume samples
+00:00:17  4089MB         |    [OIDN]: gpu device 'NVIDIA GeForce RTX 4070 SUPER' created
+00:00:17  4095MB         |    [color_manager_ocio] ai_default_color_manager_ocio : using builtin OCIO configuration file C:\Program Files\Autodesk\Arnold\Maya2027\bin\../ocio/configs/arnold/config.ocio
+00:00:17  4168MB         |    [OIDN] defaultArnoldDenoiser: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+00:00:17  4168MB         |    [OIDN] film304_denoiser_oidn: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+00:00:17  4168MB         |    procedural instancing optimization done in 0:00.00 (0 object promoted)
+00:00:17  4168MB         |    scene bounds: (-1619.43665 -1619.43665 -1619.43665) -> (1619.43665 1619.43665 2047.66101)
+00:00:17  4168MB         |   fast scene update done in 0:00.04 (multithreaded)
+00:00:17  4168MB         |   [quad_light] /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1: 128x128 importance map done in 0:00.00, average energy 0.832626
+00:00:17  4168MB         |   [light_sampler] Group 0: Total number of lights 3, sampled lights 0, fixed lights 3
+00:00:17  4168MB         |   [light_sampler] Group 0: Took 0.006000 ms to build the tree
+00:00:17  4168MB         |   [aov] parsing 1 drivers ...
+00:00:17  4168MB         |   [aov] parsing 1 render_outputs for driver: defaultArnoldDriver/driver_exr.RGBA
+00:00:17  4181MB         |   [aov] registered driver: "defaultArnoldDriver/driver_exr.RGBA" (driver_exr)
+00:00:17  4181MB         |   [aov]  * "RGBA" of type RGBA filtered by "defaultArnoldFilter/contour_filter" (contour_filter)
+00:00:17  4181MB         |   [aov] done preparing 14 AOVs for 3 outputs to 1 driver (0 deep AOVs)
+00:00:17  4181MB WARNING |   [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+00:00:17  4212MB         |   starting 24 bucket workers of size 64x64 ...
+00:00:17 14126MB         |      1% done - 10 rays/pixel
+00:00:17 14558MB         |      5% done - 10 rays/pixel
+00:00:18 14641MB         |     10% done - 10 rays/pixel
+00:00:18 14646MB         |     15% done - 19 rays/pixel
+00:00:18 14649MB         |     20% done - 10 rays/pixel
+00:00:18 14650MB         |     25% done - 13 rays/pixel
+00:00:19 14650MB         |     30% done - 10 rays/pixel
+00:00:19 14651MB         |     35% done - 13 rays/pixel
+00:00:19 14652MB         |     40% done - 31 rays/pixel
+00:00:19 14655MB         |     45% done - 15 rays/pixel
+00:00:19 14655MB         |     50% done - 16 rays/pixel
+00:00:19 14655MB         |     55% done - 7 rays/pixel
+00:00:20 14655MB         |     60% done - 21 rays/pixel
+00:00:20 14655MB         |     65% done - 12 rays/pixel
+00:00:20 14655MB         |     70% done - 20 rays/pixel
+00:00:20 14656MB         |     75% done - 19 rays/pixel
+00:00:21 14656MB         |     80% done - 16 rays/pixel
+00:00:21 14656MB         |     85% done - 25 rays/pixel
+00:00:21 14657MB         |     90% done - 18 rays/pixel
+00:00:21 14658MB         |     95% done - 6 rays/pixel
+00:00:21 14668MB         |    100% done - 27 rays/pixel
+00:00:22 14668MB         |   render done in 0:04.835
+00:00:22 14697MB         |   [driver_exr] writing file `X:/Farm_Staging/smoke_test/motion_proof/images/S_Scene1_JCF/CHR_Beauty/S_Scene1_JCF_CHR_Beauty.0047.exr'
+00:00:22  4288MB         |  render done
+00:00:22  4288MB         |   
+00:00:22  4288MB         |  -----------------------------------------------------------------------------------
+00:00:22  4288MB         | Outputs                 defaultArnoldDriver/driver_exr.RGBA frame time                    0:05.83    machine utilization (49.86%) 
+00:00:22  4288MB         |   node init                  0:00.07 
+00:00:22  4288MB         |   driver init/close          0:00.15 
+00:00:22  4288MB         |   rendering                  0:04.83 
+00:00:22  4288MB         |    accel building            0:00.01 
+00:00:22  4288MB         |    pixel rendering           0:04.82 
+00:00:22  4288MB         |   unaccounted                0:00.77 
+00:00:22  4288MB         |  -----------------------------------------------------------------------------------
+00:00:22  4288MB         |  top frame self-times by category 
+00:00:22  4288MB         |   RenderBucket                                                      0:03.56 (39.88%) 
+00:00:22  4288MB         |   processBucketSamples                                              0:01.49 (16.69%) 
+00:00:22  4288MB         |   accumulateBucketSamples                                           0:00.95 (10.65%) 
+00:00:22  4288MB         |   adaptive work                                                     0:00.52 ( 5.91%) 
+00:00:22  4288MB         |   TraceCameraRay                                                    0:00.38 ( 4.30%) 
+00:00:22  4288MB         |   sampleNextBatch                                                   0:00.36 ( 4.04%) 
+00:00:22  4288MB         |   BVH::intersect                                                    0:00.35 ( 4.01%) 
+00:00:22  4288MB         |   LightSampling                                                     0:00.22 ( 2.50%) 
+00:00:22  4288MB         |  -----------------------------------------------------------------------------------
+00:00:22  4288MB         |  top frame self-times by node 
+00:00:22  4288MB         |   RenderBucket                                                      0:03.56 (39.88%) 
+00:00:22  4288MB         |   processBucketSamples                                              0:01.49 (16.69%) 
+00:00:22  4288MB         |   accumulateBucketSamples                                           0:00.95 (10.65%) 
+00:00:22  4288MB         |   adaptive work                                                     0:00.52 ( 5.91%) 
+00:00:22  4288MB         |   TraceCameraRay                                                    0:00.38 ( 4.30%) 
+00:00:22  4288MB         |   sampleNextBatch                                                   0:00.36 ( 4.04%) 
+00:00:22  4288MB         |   BVH::intersect                                                    0:00.35 ( 4.01%) 
+00:00:22  4288MB         |   LightSampling                                                     0:00.22 ( 2.50%) 
+00:00:22  4288MB         |  -----------------------------------------------------------------------------------
+00:00:22  4288MB         |  peak CPU memory used    14697.68MB 
+00:00:22  4288MB         |   at startup             2644.25MB 
+00:00:22  4288MB         |   AOV samples            10413.21MB 
+00:00:22  4288MB         |   output buffers            3.75MB 
+00:00:22  4288MB         |   framebuffers             21.09MB 
+00:00:22  4288MB         |   node overhead             0.04MB 
+00:00:22  4288MB         |   message passing           0.05MB 
+00:00:22  4288MB         |   memory pools             33.60MB 
+00:00:22  4288MB         |   geometry                  3.79MB 
+00:00:22  4288MB         |    top level                0.00MB 
+00:00:22  4288MB         |    polymesh                 3.78MB 
+00:00:22  4288MB         |     vertices                0.62MB 
+00:00:22  4288MB         |     vertex indices          0.33MB 
+00:00:22  4288MB         |     polygon base offsets    0.00MB 
+00:00:22  4288MB         |     polygon IDs             0.00MB 
+00:00:22  4288MB         |     triangulation           0.00MB 
+00:00:22  4288MB         |     packed normals          0.15MB 
+00:00:22  4288MB         |     normal indices          0.28MB 
+00:00:22  4288MB         |     shader indices          0.01MB 
+00:00:22  4288MB         |     uv coords               0.25MB 
+00:00:22  4288MB         |     uv coords idxs          0.33MB 
+00:00:22  4288MB         |     uniform indices         0.08MB 
+00:00:22  4288MB         |     userdata                0.00MB 
+00:00:22  4288MB         |   accel structs             1.93MB 
+00:00:22  4288MB         |   quad importance map       0.13MB 
+00:00:22  4288MB         |   strings                  24.50MB 
+00:00:22  4288MB         |   texture cache             8.46MB 
+00:00:22  4288MB         |   profiler                  0.28MB 
+00:00:22  4288MB         |   backtrace handler       336.54MB 
+00:00:22  4288MB         |   unaccounted            1206.04MB 
+00:00:22  4288MB         |  -----------------------------------------------------------------------------------
+00:00:22  4288MB         |  ray counts                      ( /pixel, /sample) (% total) (avg. hits) (max hits)
+00:00:22  4288MB         |   camera                 6142664 (  11.85,    1.00) ( 74.54%) (     0.13) (       2)
+00:00:22  4288MB         |   shadow                 2098508 (   4.05,    0.34) ( 25.46%) (     0.46) (      10)
+00:00:22  4288MB         |   total                  8241172 (  15.90,    1.34) (100.00%) (     0.22) (      10)
+00:00:22  4288MB         |  by ray depth:              0
+00:00:22  4288MB         |   total                   100.0% 
+00:00:22  4288MB         |  -----------------------------------------------------------------------------------
+00:00:22  4288MB         |  shader calls                    (  /pixel,  /sample) (% total)
+00:00:22  4288MB         |   primary                 1845286 (    3.56,     0.30) ( 60.09%)
+00:00:22  4288MB         |   transparent_shadow      1225429 (    2.36,     0.20) ( 39.91%)
+00:00:22  4288MB         |   total                   3070715 (    5.92,     0.50) (100.00%)
+00:00:22  4288MB         |  by ray depth:              0
+00:00:22  4288MB         |   total                   100.0% 
+00:00:22  4288MB         |  -----------------------------------------------------------------------------------
+00:00:22  4288MB         |  geometry                        (% hit ) (instances) (  init mem,  final mem)
+00:00:22  4288MB         |   top level                     1 (100.0%) (        0) (      0.00,       0.00)
+00:00:22  4288MB         |   polymeshes                  181 ( 31.5%) (        0) (      3.78,       3.78)
+00:00:22  4288MB         |  -----------------------------------------------------------------------------------
+00:00:22  4288MB         |  geometric elements              (      min) (       avg.) (      max)
+00:00:22  4288MB         |   objects (top level)         181 (      181) (      181.0) (      181)
+00:00:22  4288MB         |   polygons                 108878 (        1) (      601.5) (    17604)
+00:00:22  4288MB         |  -----------------------------------------------------------------------------------
+00:00:22  4288MB         |  triangle tessellation           (      min) (       avg.) (      max) (/ element) (% total)
+00:00:22  4288MB         |   polymeshes              103703 (       12) (     1819.4) (    35208) (     1.88) (100.00%)
+00:00:22  4288MB         |   unique triangles        103703 
+00:00:22  4288MB         |   visible triangles       195048 
+00:00:22  4288MB         |   largest polymeshes by triangle count 
+00:00:22  4288MB         |       35208 tris -- /S_OfficeScene01_ENR:P_Calendar_SG3/S_OfficeScene01_ENR:P_Calendar_SG3Shape
+00:00:22  4288MB         |       14968 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_BodyPartial_GEO/C_Guy:Sam_BodyPartial_GEOShape
+00:00:22  4288MB         |        6560 tris -- /S_OfficeScene01_ENR:O_Keyboard_KS1/S_OfficeScene01_ENR:O_Keyboard_KS1Shape
+00:00:22  4288MB         |        5142 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_Pants_GEO/C_Guy:Sam_Pants_GEOShape
+00:00:22  4288MB         |        4240 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_UpperTeeth_GEO/C_Guy:Sam_UpperTeeth_GEOShape
+00:00:22  4288MB         |  -----------------------------------------------------------------------------------
+00:00:22  4288MB         |  OpenImageIO Texture statistics
+00:00:22  4288MB         |    Options:  gray_to_rgb=true flip_t=false max_tile_channels=6 stochastic=0 
+00:00:22  4288MB         |    Queries/batches : 
+00:00:22  4288MB         |      texture     :  1238805 queries in 1238805 batches
+00:00:22  4288MB         |      texture 3d  :  0 queries in 0 batches
+00:00:22  4288MB         |      shadow      :  0 queries in 0 batches
+00:00:22  4288MB         |      environment :  0 queries in 0 batches
+00:00:22  4288MB         |      gettextureinfo :  0 queries
+00:00:22  4288MB         |    Interpolations :
+00:00:22  4288MB         |      closest  : 8
+00:00:22  4288MB         |      bilinear : 2849384
+00:00:22  4288MB         |      bicubic  : 2724
+00:00:22  4288MB         |    Average anisotropic probes : 1.42
+00:00:22  4288MB         |    Max anisotropy in the wild : 1.05e+03
+00:00:22  4288MB         |  
+00:00:22  4288MB         |  OpenImageIO ImageCache statistics (000002087F172040) ver 2.6.3.0dev
+00:00:22  4288MB         |    Options:  max_memory_MB=4096.0 max_open_files=1536 autotile=0
+00:00:22  4288MB         |              autoscanline=true automip=false forcefloat=false
+00:00:22  4288MB         |              accept_untiled=true accept_unmipped=true deduplicate=true
+00:00:22  4288MB         |              unassociatedalpha=false failure_retries=0 openexr:core=1 
+00:00:22  4288MB         |    Images : 5 unique
+00:00:22  4288MB         |      ImageInputs : 4 created, 4 current, 4 peak
+00:00:22  4288MB         |      Total pixel data size of all images referenced : 45.3 MB
+00:00:22  4288MB         |      Total actual file size of all images referenced : 6.8 MB
+00:00:22  4288MB         |      Pixel data read : 8.5 MB
+00:00:22  4288MB         |      File I/O time : 0.1s (0.0s average per thread, for 25 threads)
+00:00:22  4288MB         |      File open time only : 0.0s
+00:00:22  4288MB         |    Tiles: 560 created, 560 current, 560 peak
+00:00:22  4288MB         |      total tile requests : 2995511
+00:00:22  4288MB         |      micro-cache misses : 229121 (7.6%)
+00:00:22  4288MB         |      main cache misses : 560 (0.0%)
+00:00:22  4288MB         |      redundant reads: 0 tiles, 0 B
+00:00:22  4288MB         |      Peak cache memory : 8.5 MB
+00:00:22  4288MB         |    Cache : 8.7 MB
+00:00:22  4288MB         |      Strings : 126 B, count : 3
+00:00:22  4288MB         |      Thread info : 208 KB, count : 25
+00:00:22  4288MB         |      Fingerprints : 64 B, count : 4
+00:00:22  4288MB         |      Tiles : 8.5 MB, count : 560
+00:00:22  4288MB         |      Files : 16 KB, count : 5
+00:00:22  4288MB         |        Format 'constant' : 496 B, count : 1
+00:00:22  4288MB         |          Image inputs : 16 B, count : 1
+00:00:22  4288MB         |          Image specs : 8 B, count : 1
+00:00:22  4288MB         |        Format 'openexr' : 16 KB, count : 4
+00:00:22  4288MB         |          Image inputs : 1 KB, count : 4
+00:00:22  4288MB         |          Image specs : 32 B, count : 4
+00:00:22  4288MB         |          Subimages : 12 KB, count : 4
+00:00:22  4288MB         |            Level infos : 12 KB, count : 45
+00:00:22  4288MB         |              Image specs : 10 KB, count : 90
+00:00:22  4288MB         |                Members : 14 KB
+00:00:22  4288MB         |                Extra attributes : 1 KB
+00:00:22  4288MB         |                Channel names : 3 KB
+00:00:22  4288MB         |    Image file statistics:
+00:00:22  4288MB         |          opens   tiles    MB read   --redundant--   I/O time  res              File
+00:00:22  4288MB         |    BROKEN                                                                      C:/Users/n01682001/Desktop/Render_Farm_Proyect/Render_Farm_Proyect//sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Shoes_Diffuse.png
+00:00:22  4288MB         |        2    1      214        1.7                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Metalness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[140,47,16,4,1,1,1,1,1,1,1]
+00:00:22  4288MB         |        3    1       85        0.7                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Roughness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[47,20,8,3,1,1,1,1,1,1,1]
+00:00:22  4288MB         |        4    1      214        5.0                  0.1s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_SSS_1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[140,47,16,4,1,1,1,1,1,1,1]
+00:00:22  4288MB         |        5    1       47        1.1                  0.0s       2048x2048x3.f16  X:/Farm_Staging/converged/sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Diffuse.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[0,7,18,13,4,1,1,1,1,0,0,1]
+00:00:22  4288MB         |  
+00:00:22  4288MB         |    Tot:     4      560        8.5   (    0    0.0) 0.1s     
+00:00:22  4288MB         |    1 was constant-valued in all pixels
+00:00:22  4288MB         |    Broken or invalid files: 1
+00:00:22  4288MB         |        1  C:/Users/n01682001/Desktop/Render_Farm_Proyect/Render_Farm_Proyect//sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Shoes_Diffuse.png
+00:00:22  4288MB         |  -----------------------------------------------------------------------------------
+00:00:22  4288MB         |  number of warnings, warning type:
+00:00:22  4288MB         |      1:  %s: could not read %s parameter "%s"
+00:00:22  4288MB         |      1:  [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+00:00:22  4288MB         |  -----------------------------------------------------------------------------------
+00:00:22  4288MB         |  performance warnings:
+00:00:22  4288MB WARNING |   Rendering CPU utilization was only 49%. Your render may be bound by a single threaded process or I/O.
+00:00:22  4288MB         |  -----------------------------------------------------------------------------------
+Exporting Arnold Scene...
+WARNING |     defaultArnoldDriver/driver_exr: could not read STRING parameter "compression"
+Updating Arnold Scene...
+00:00:23  4061MB         |   log started Thu Dec 10 13:56:17 2026
+00:00:23  4061MB         |   Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:23  4061MB         |   running on fromage, pid=11608
+00:00:23  4061MB         |    1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:23  4061MB         |    NVIDIA driver version 595.95
+00:00:23  4061MB         |    GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6170MB available) (NVLink:0)
+00:00:23  4061MB         |    Windows 10 (version 10.0, build 26300)
+00:00:23  4061MB         |    soft limit for open files is set at 2048
+00:00:23  4061MB         |    
+00:00:23  4061MB         |   
+00:00:23  4061MB         |   authorizing with license manager: user ...
+00:00:23  4061MB         |   [user] authorized user "n01358429"
+00:00:23  4061MB         |   [user] expiration date: 2027-04-12T19:59:59-04:00
+00:00:23  4061MB         |   
+00:00:23  4062MB         |   [color_manager] using color manager defaultColorMgtGlobals of type "color_manager_ocio"
+00:00:23  4062MB         |   [color_manager_ocio] defaultColorMgtGlobals : using OCIO configuration file C:/Program Files/Autodesk/Maya2027/resources/OCIO-configs/Maya2022-default/config.ocio
+00:00:23  4062MB         |   [color_manager] rendering color space is "ACEScg"
+00:00:23  4115MB         |    
+00:00:23  4115MB         |   there are 3 lights and 182 objects:
+00:00:23  4115MB         |         1 persp_camera
+00:00:23  4115MB         |         1 distant_light
+00:00:23  4115MB         |         2 quad_light
+00:00:23  4115MB         |       100 image
+00:00:23  4115MB         |         2 utility
+00:00:23  4115MB         |        21 toon
+00:00:23  4115MB         |        21 standard_surface
+00:00:23  4115MB         |         3 bump2d
+00:00:23  4115MB         |        80 color_correct
+00:00:23  4115MB         |         2 layer_rgba
+00:00:23  4115MB         |        15 multiply
+00:00:23  4115MB         |        12 normal_map
+00:00:23  4115MB         |         5 ramp_float
+00:00:23  4115MB         |         9 ramp_rgb
+00:00:23  4115MB         |        23 range
+00:00:23  4115MB         |         8 uv_transform
+00:00:23  4115MB         |         1 driver_exr
+00:00:23  4115MB         |         2 imager_denoiser_oidn
+00:00:23  4115MB         |         2 box_filter
+00:00:23  4115MB         |         1 contour_filter
+00:00:23  4115MB         |       181 polymesh
+00:00:23  4115MB         |         2 list_aggregate
+00:00:23  4115MB         |         3 color_manager_ocio
+00:00:23  4115MB         |    
+00:00:23  4115MB         |   rendering image at 960 x 540, 3 AA samples
+00:00:23  4115MB         |     AA samples max    12
+00:00:23  4115MB         |     AA adaptive threshold 0.02
+00:00:23  4115MB         |     AA sample clamp   <disabled>
+00:00:23  4115MB         |     diffuse           <disabled by samples>
+00:00:23  4115MB         |     specular          <disabled by samples>
+00:00:23  4115MB         |     transmission      <disabled by samples>
+00:00:23  4115MB         |     volume indirect   <disabled by samples>
+00:00:23  4115MB         |     total                          depth  2
+00:00:23  4115MB         |     bssrdf            <disabled>
+00:00:23  4115MB         |     light             <using per light samples>
+00:00:23  4115MB         |     transparency      depth 10
+00:00:23  4115MB         |   full scene initialize (494 nodes)
+00:00:23  4122MB         |    creating root object list ...
+00:00:23  4122MB         |   full scene initialize done in 0:00.01 (multithreaded)
+00:00:23  4122MB         |   fast scene update (494 of 495 nodes)
+00:00:23  4122MB         |    /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1: quad_light using 2 samples, 2 volume samples
+00:00:23  4122MB         |    /S_OfficeScene01_ENR:areaLight1/S_OfficeScene01_ENR:areaLight1Shape: quad_light using 1 sample, 2 volume samples
+00:00:23  4122MB         |    [OIDN]: gpu device 'NVIDIA GeForce RTX 4070 SUPER' created
+00:00:23  4122MB         |    /S_OfficeScene01_ENR:LGT_Variations/S_OfficeScene01_ENR:LGT_01_MorningDaylight/S_OfficeScene01_ENR:L_Office_Light_KMP/S_OfficeScene01_ENR:L_Office_Light_KMPShape: distant_light using 1 sample, 2 volume samples
+00:00:23  4152MB         |    [color_manager_ocio] ai_default_color_manager_ocio : using builtin OCIO configuration file C:\Program Files\Autodesk\Arnold\Maya2027\bin\../ocio/configs/arnold/config.ocio
+00:00:23  4200MB         |    [OIDN] defaultArnoldDenoiser: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+00:00:23  4200MB         |    [OIDN] film304_denoiser_oidn: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+00:00:23  4200MB         |    procedural instancing optimization done in 0:00.00 (0 object promoted)
+00:00:23  4200MB         |    scene bounds: (-1619.43665 -1619.43665 -1619.43665) -> (1619.43665 1619.43665 2047.66101)
+00:00:23  4200MB         |   fast scene update done in 0:00.05 (multithreaded)
+00:00:23  4200MB         |   [quad_light] /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1: 128x128 importance map done in 0:00.00, average energy 0.832626
+00:00:23  4200MB         |   [light_sampler] Group 0: Total number of lights 3, sampled lights 0, fixed lights 3
+00:00:23  4200MB         |   [light_sampler] Group 0: Took 0.007000 ms to build the tree
+00:00:23  4200MB         |   [aov] parsing 1 drivers ...
+00:00:23  4200MB         |   [aov] parsing 1 render_outputs for driver: defaultArnoldDriver/driver_exr.RGBA
+00:00:23  4212MB         |   [aov] registered driver: "defaultArnoldDriver/driver_exr.RGBA" (driver_exr)
+00:00:23  4212MB         |   [aov]  * "RGBA" of type RGBA filtered by "defaultArnoldFilter/contour_filter" (contour_filter)
+00:00:23  4212MB         |   [aov] done preparing 14 AOVs for 3 outputs to 1 driver (0 deep AOVs)
+00:00:23  4212MB WARNING |   [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+00:00:23  4244MB         |   starting 24 bucket workers of size 64x64 ...
+00:00:24 13409MB         |      1% done - 10 rays/pixel
+00:00:24 14028MB         |      5% done - 10 rays/pixel
+00:00:24 14373MB         |     10% done - 11 rays/pixel
+00:00:24 14646MB         |     15% done - 13 rays/pixel
+00:00:25 14672MB         |     20% done - 16 rays/pixel
+00:00:25 14672MB         |     25% done - 6 rays/pixel
+00:00:25 14676MB         |     30% done - 26 rays/pixel
+00:00:25 14676MB         |     35% done - 3 rays/pixel
+00:00:25 14680MB         |     40% done - 29 rays/pixel
+00:00:25 14680MB         |     45% done - 16 rays/pixel
+00:00:26 14681MB         |     50% done - 20 rays/pixel
+00:00:26 14681MB         |     55% done - 7 rays/pixel
+00:00:26 14681MB         |     60% done - 16 rays/pixel
+00:00:26 14681MB         |     65% done - 15 rays/pixel
+00:00:26 14681MB         |     70% done - 23 rays/pixel
+00:00:27 14681MB         |     75% done - 32 rays/pixel
+00:00:27 14681MB         |     80% done - 12 rays/pixel
+00:00:27 14681MB         |     85% done - 5 rays/pixel
+00:00:27 14682MB         |     90% done - 22 rays/pixel
+00:00:27 14683MB         |     95% done - 5 rays/pixel
+00:00:27 14692MB         |    100% done - 34 rays/pixel
+00:00:28 14692MB         |   render done in 0:04.576
+00:00:28 14719MB         |   [driver_exr] writing file `X:/Farm_Staging/smoke_test/motion_proof/images/S_Scene1_JCF/CHR_Beauty/S_Scene1_JCF_CHR_Beauty.0049.exr'
+00:00:29  4310MB         |  render done
+00:00:29  4310MB         |   
+00:00:29  4310MB         |  -----------------------------------------------------------------------------------
+00:00:29  4310MB         | Outputs                 defaultArnoldDriver/driver_exr.RGBA frame time                    0:05.43    machine utilization (53.93%) 
+00:00:29  4310MB         |   node init                  0:00.06 
+00:00:29  4310MB         |   driver init/close          0:00.16 
+00:00:29  4310MB         |   rendering                  0:04.57 
+00:00:29  4310MB         |    accel building            0:00.01 
+00:00:29  4310MB         |    pixel rendering           0:04.56 
+00:00:29  4310MB         |   unaccounted                0:00.62 
+00:00:29  4310MB         |  -----------------------------------------------------------------------------------
+00:00:29  4310MB         |  top frame self-times by category 
+00:00:29  4310MB         |   RenderBucket                                                      0:05.37 (40.57%) 
+00:00:29  4310MB         |   processBucketSamples                                              0:02.20 (16.65%) 
+00:00:29  4310MB         |   accumulateBucketSamples                                           0:01.33 (10.05%) 
+00:00:29  4310MB         |   adaptive work                                                     0:00.78 ( 5.90%) 
+00:00:29  4310MB         |   TraceCameraRay                                                    0:00.54 ( 4.09%) 
+00:00:29  4310MB         |   BVH::intersect                                                    0:00.53 ( 4.04%) 
+00:00:29  4310MB         |   sampleNextBatch                                                   0:00.52 ( 3.99%) 
+00:00:29  4310MB         |   LightSampling                                                     0:00.32 ( 2.42%) 
+00:00:29  4310MB         |  -----------------------------------------------------------------------------------
+00:00:29  4310MB         |  top frame self-times by node 
+00:00:29  4310MB         |   RenderBucket                                                      0:05.37 (40.57%) 
+00:00:29  4310MB         |   processBucketSamples                                              0:02.20 (16.65%) 
+00:00:29  4310MB         |   accumulateBucketSamples                                           0:01.33 (10.05%) 
+00:00:29  4310MB         |   adaptive work                                                     0:00.78 ( 5.90%) 
+00:00:29  4310MB         |   TraceCameraRay                                                    0:00.54 ( 4.09%) 
+00:00:29  4310MB         |   sampleNextBatch                                                   0:00.52 ( 3.99%) 
+00:00:29  4310MB         |   BVH::intersect                                                    0:00.52 ( 3.94%) 
+00:00:29  4310MB         |   LightSampling                                                     0:00.31 ( 2.38%) 
+00:00:29  4310MB         |  -----------------------------------------------------------------------------------
+00:00:29  4310MB         |  peak CPU memory used    14720.59MB 
+00:00:29  4310MB         |   at startup             2644.25MB 
+00:00:29  4310MB         |   AOV samples            10413.21MB 
+00:00:29  4310MB         |   output buffers            3.75MB 
+00:00:29  4310MB         |   framebuffers             21.09MB 
+00:00:29  4310MB         |   node overhead             0.04MB 
+00:00:29  4310MB         |   message passing           0.05MB 
+00:00:29  4310MB         |   memory pools             36.10MB 
+00:00:29  4310MB         |   geometry                  3.79MB 
+00:00:29  4310MB         |    top level                0.00MB 
+00:00:29  4310MB         |    polymesh                 3.78MB 
+00:00:29  4310MB         |     vertices                0.62MB 
+00:00:29  4310MB         |     vertex indices          0.33MB 
+00:00:29  4310MB         |     polygon base offsets    0.00MB 
+00:00:29  4310MB         |     polygon IDs             0.00MB 
+00:00:29  4310MB         |     triangulation           0.00MB 
+00:00:29  4310MB         |     packed normals          0.15MB 
+00:00:29  4310MB         |     normal indices          0.28MB 
+00:00:29  4310MB         |     shader indices          0.01MB 
+00:00:29  4310MB         |     uv coords               0.25MB 
+00:00:29  4310MB         |     uv coords idxs          0.33MB 
+00:00:29  4310MB         |     uniform indices         0.08MB 
+00:00:29  4310MB         |     userdata                0.00MB 
+00:00:29  4310MB         |   accel structs             1.93MB 
+00:00:29  4310MB         |   quad importance map       0.13MB 
+00:00:29  4310MB         |   strings                  24.50MB 
+00:00:29  4310MB         |   texture cache             8.46MB 
+00:00:29  4310MB         |   profiler                  0.41MB 
+00:00:29  4310MB         |   backtrace handler       336.54MB 
+00:00:29  4310MB         |   unaccounted            1226.32MB 
+00:00:29  4310MB         |  -----------------------------------------------------------------------------------
+00:00:29  4310MB         |  ray counts                      ( /pixel, /sample) (% total) (avg. hits) (max hits)
+00:00:29  4310MB         |   camera                 6140482 (  11.85,    1.00) ( 74.55%) (     0.13) (       2)
+00:00:29  4310MB         |   shadow                 2096294 (   4.04,    0.34) ( 25.45%) (     0.46) (      10)
+00:00:29  4310MB         |   total                  8236776 (  15.89,    1.34) (100.00%) (     0.22) (      10)
+00:00:29  4310MB         |  by ray depth:              0
+00:00:29  4310MB         |   total                   100.0% 
+00:00:29  4310MB         |  -----------------------------------------------------------------------------------
+00:00:29  4310MB         |  shader calls                    (  /pixel,  /sample) (% total)
+00:00:29  4310MB         |   primary                 1844367 (    3.56,     0.30) ( 60.17%)
+00:00:29  4310MB         |   transparent_shadow      1220831 (    2.35,     0.20) ( 39.83%)
+00:00:29  4310MB         |   total                   3065198 (    5.91,     0.50) (100.00%)
+00:00:29  4310MB         |  by ray depth:              0
+00:00:29  4310MB         |   total                   100.0% 
+00:00:29  4310MB         |  -----------------------------------------------------------------------------------
+00:00:29  4310MB         |  geometry                        (% hit ) (instances) (  init mem,  final mem)
+00:00:29  4310MB         |   top level                     1 (100.0%) (        0) (      0.00,       0.00)
+00:00:29  4310MB         |   polymeshes                  181 ( 31.5%) (        0) (      3.78,       3.78)
+00:00:29  4310MB         |  -----------------------------------------------------------------------------------
+00:00:29  4310MB         |  geometric elements              (      min) (       avg.) (      max)
+00:00:29  4310MB         |   objects (top level)         181 (      181) (      181.0) (      181)
+00:00:29  4310MB         |   polygons                 108878 (        1) (      601.5) (    17604)
+00:00:29  4310MB         |  -----------------------------------------------------------------------------------
+00:00:29  4310MB         |  triangle tessellation           (      min) (       avg.) (      max) (/ element) (% total)
+00:00:29  4310MB         |   polymeshes              103703 (       12) (     1819.4) (    35208) (     1.88) (100.00%)
+00:00:29  4310MB         |   unique triangles        103703 
+00:00:29  4310MB         |   visible triangles       195048 
+00:00:29  4310MB         |   largest polymeshes by triangle count 
+00:00:29  4310MB         |       35208 tris -- /S_OfficeScene01_ENR:P_Calendar_SG3/S_OfficeScene01_ENR:P_Calendar_SG3Shape
+00:00:29  4310MB         |       14968 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_BodyPartial_GEO/C_Guy:Sam_BodyPartial_GEOShape
+00:00:29  4310MB         |        6560 tris -- /S_OfficeScene01_ENR:O_Keyboard_KS1/S_OfficeScene01_ENR:O_Keyboard_KS1Shape
+00:00:29  4310MB         |        5142 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_Pants_GEO/C_Guy:Sam_Pants_GEOShape
+00:00:29  4310MB         |        4240 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_UpperTeeth_GEO/C_Guy:Sam_UpperTeeth_GEOShape
+00:00:29  4310MB         |  -----------------------------------------------------------------------------------
+00:00:29  4310MB         |  OpenImageIO Texture statistics
+00:00:29  4310MB         |    Options:  gray_to_rgb=true flip_t=false max_tile_channels=6 stochastic=0 
+00:00:29  4310MB         |    Queries/batches : 
+00:00:29  4310MB         |      texture     :  1858770 queries in 1858770 batches
+00:00:29  4310MB         |      texture 3d  :  0 queries in 0 batches
+00:00:29  4310MB         |      shadow      :  0 queries in 0 batches
+00:00:29  4310MB         |      environment :  0 queries in 0 batches
+00:00:29  4310MB         |      gettextureinfo :  0 queries
+00:00:29  4310MB         |    Interpolations :
+00:00:29  4310MB         |      closest  : 12
+00:00:29  4310MB         |      bilinear : 4274043
+00:00:29  4310MB         |      bicubic  : 4130
+00:00:29  4310MB         |    Average anisotropic probes : 1.42
+00:00:29  4310MB         |    Max anisotropy in the wild : 1.05e+03
+00:00:29  4310MB         |  
+00:00:29  4310MB         |  OpenImageIO ImageCache statistics (000002087F172040) ver 2.6.3.0dev
+00:00:29  4310MB         |    Options:  max_memory_MB=4096.0 max_open_files=1536 autotile=0
+00:00:29  4310MB         |              autoscanline=true automip=false forcefloat=false
+00:00:29  4310MB         |              accept_untiled=true accept_unmipped=true deduplicate=true
+00:00:29  4310MB         |              unassociatedalpha=false failure_retries=0 openexr:core=1 
+00:00:29  4310MB         |    Images : 5 unique
+00:00:29  4310MB         |      ImageInputs : 4 created, 4 current, 4 peak
+00:00:29  4310MB         |      Total pixel data size of all images referenced : 45.3 MB
+00:00:29  4310MB         |      Total actual file size of all images referenced : 6.8 MB
+00:00:29  4310MB         |      Pixel data read : 8.5 MB
+00:00:29  4310MB         |      File I/O time : 0.1s (0.0s average per thread, for 26 threads)
+00:00:29  4310MB         |      File open time only : 0.0s
+00:00:29  4310MB         |    Tiles: 560 created, 560 current, 560 peak
+00:00:29  4310MB         |      total tile requests : 4492893
+00:00:29  4310MB         |      micro-cache misses : 342920 (7.6%)
+00:00:29  4310MB         |      main cache misses : 560 (0.0%)
+00:00:29  4310MB         |      redundant reads: 0 tiles, 0 B
+00:00:29  4310MB         |      Peak cache memory : 8.5 MB
+00:00:29  4310MB         |    Cache : 8.8 MB
+00:00:29  4310MB         |      Strings : 126 B, count : 3
+00:00:29  4310MB         |      Thread info : 216 KB, count : 26
+00:00:29  4310MB         |      Fingerprints : 64 B, count : 4
+00:00:29  4310MB         |      Tiles : 8.5 MB, count : 560
+00:00:29  4310MB         |      Files : 16 KB, count : 5
+00:00:29  4310MB         |        Format 'constant' : 496 B, count : 1
+00:00:29  4310MB         |          Image inputs : 16 B, count : 1
+00:00:29  4310MB         |          Image specs : 8 B, count : 1
+00:00:29  4310MB         |        Format 'openexr' : 16 KB, count : 4
+00:00:29  4310MB         |          Image inputs : 1 KB, count : 4
+00:00:29  4310MB         |          Image specs : 32 B, count : 4
+00:00:29  4310MB         |          Subimages : 12 KB, count : 4
+00:00:29  4310MB         |            Level infos : 12 KB, count : 45
+00:00:29  4310MB         |              Image specs : 10 KB, count : 90
+00:00:29  4310MB         |                Members : 14 KB
+00:00:29  4310MB         |                Extra attributes : 1 KB
+00:00:29  4310MB         |                Channel names : 3 KB
+00:00:29  4310MB         |    Image file statistics:
+00:00:29  4310MB         |          opens   tiles    MB read   --redundant--   I/O time  res              File
+00:00:29  4310MB         |    BROKEN                                                                      C:/Users/n01682001/Desktop/Render_Farm_Proyect/Render_Farm_Proyect//sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Shoes_Diffuse.png
+00:00:29  4310MB         |        2    1      214        1.7                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Metalness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[140,47,16,4,1,1,1,1,1,1,1]
+00:00:29  4310MB         |        3    1       85        0.7                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Roughness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[47,20,8,3,1,1,1,1,1,1,1]
+00:00:29  4310MB         |        4    1      214        5.0                  0.1s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_SSS_1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[140,47,16,4,1,1,1,1,1,1,1]
+00:00:29  4310MB         |        5    1       47        1.1                  0.0s       2048x2048x3.f16  X:/Farm_Staging/converged/sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Diffuse.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[0,7,18,13,4,1,1,1,1,0,0,1]
+00:00:29  4310MB         |  
+00:00:29  4310MB         |    Tot:     4      560        8.5   (    0    0.0) 0.1s     
+00:00:29  4310MB         |    1 was constant-valued in all pixels
+00:00:29  4310MB         |    Broken or invalid files: 1
+00:00:29  4310MB         |        1  C:/Users/n01682001/Desktop/Render_Farm_Proyect/Render_Farm_Proyect//sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Shoes_Diffuse.png
+00:00:29  4310MB         |  -----------------------------------------------------------------------------------
+00:00:29  4310MB         |  number of warnings, warning type:
+00:00:29  4310MB         |      1:  %s: could not read %s parameter "%s"
+00:00:29  4310MB         |      1:  [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+00:00:29  4310MB         |  -----------------------------------------------------------------------------------
+Exporting Arnold Scene...
+WARNING |     defaultArnoldDriver/driver_exr: could not read STRING parameter "compression"
+Updating Arnold Scene...
+00:00:29  4080MB         |   log started Thu Dec 10 13:56:23 2026
+00:00:29  4080MB         |   Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:29  4080MB         |   running on fromage, pid=11608
+00:00:29  4080MB         |    1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:29  4080MB         |    NVIDIA driver version 595.95
+00:00:29  4080MB         |    GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6175MB available) (NVLink:0)
+00:00:29  4080MB         |    Windows 10 (version 10.0, build 26300)
+00:00:29  4080MB         |    soft limit for open files is set at 2048
+00:00:29  4080MB         |    
+00:00:29  4080MB         |   
+00:00:29  4080MB         |   authorizing with license manager: user ...
+00:00:29  4080MB         |   [user] authorized user "n01358429"
+00:00:29  4080MB         |   [user] expiration date: 2027-04-12T19:59:59-04:00
+00:00:29  4080MB         |   
+00:00:29  4080MB         |   [color_manager] using color manager defaultColorMgtGlobals of type "color_manager_ocio"
+00:00:29  4080MB         |   [color_manager_ocio] defaultColorMgtGlobals : using OCIO configuration file C:/Program Files/Autodesk/Maya2027/resources/OCIO-configs/Maya2022-default/config.ocio
+00:00:29  4080MB         |   [color_manager] rendering color space is "ACEScg"
+00:00:29  4134MB         |    
+00:00:29  4134MB         |   there are 3 lights and 182 objects:
+00:00:29  4134MB         |         1 persp_camera
+00:00:29  4134MB         |         1 distant_light
+00:00:29  4134MB         |         2 quad_light
+00:00:29  4134MB         |       100 image
+00:00:29  4134MB         |         2 utility
+00:00:29  4134MB         |        21 toon
+00:00:29  4134MB         |        21 standard_surface
+00:00:29  4134MB         |         3 bump2d
+00:00:29  4134MB         |        80 color_correct
+00:00:29  4134MB         |         2 layer_rgba
+00:00:29  4134MB         |        15 multiply
+00:00:29  4134MB         |        12 normal_map
+00:00:29  4134MB         |         5 ramp_float
+00:00:29  4134MB         |         9 ramp_rgb
+00:00:29  4134MB         |        23 range
+00:00:29  4134MB         |         8 uv_transform
+00:00:29  4134MB         |         1 driver_exr
+00:00:29  4134MB         |         2 imager_denoiser_oidn
+00:00:29  4134MB         |         2 box_filter
+00:00:29  4134MB         |         1 contour_filter
+00:00:29  4134MB         |       181 polymesh
+00:00:29  4134MB         |         2 list_aggregate
+00:00:29  4134MB         |         3 color_manager_ocio
+00:00:29  4134MB         |    
+00:00:29  4134MB         |   rendering image at 960 x 540, 3 AA samples
+00:00:29  4134MB         |     AA samples max    12
+00:00:29  4134MB         |     AA adaptive threshold 0.02
+00:00:29  4134MB         |     AA sample clamp   <disabled>
+00:00:29  4134MB         |     diffuse           <disabled by samples>
+00:00:29  4134MB         |     specular          <disabled by samples>
+00:00:29  4134MB         |     transmission      <disabled by samples>
+00:00:29  4134MB         |     volume indirect   <disabled by samples>
+00:00:29  4134MB         |     total                          depth  2
+00:00:29  4134MB         |     bssrdf            <disabled>
+00:00:29  4134MB         |     light             <using per light samples>
+00:00:29  4134MB         |     transparency      depth 10
+00:00:29  4134MB         |   full scene initialize (494 nodes)
+00:00:29  4142MB         |    creating root object list ...
+00:00:29  4142MB         |   full scene initialize done in 0:00.01 (multithreaded)
+00:00:29  4142MB         |   fast scene update (494 of 495 nodes)
+00:00:29  4142MB         |    /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1: quad_light using 2 samples, 2 volume samples
+00:00:29  4142MB         |    /S_OfficeScene01_ENR:areaLight1/S_OfficeScene01_ENR:areaLight1Shape: quad_light using 1 sample, 2 volume samples
+00:00:29  4142MB         |    /S_OfficeScene01_ENR:LGT_Variations/S_OfficeScene01_ENR:LGT_01_MorningDaylight/S_OfficeScene01_ENR:L_Office_Light_KMP/S_OfficeScene01_ENR:L_Office_Light_KMPShape: distant_light using 1 sample, 2 volume samples
+00:00:29  4142MB         |    [OIDN]: gpu device 'NVIDIA GeForce RTX 4070 SUPER' created
+00:00:29  4149MB         |    [color_manager_ocio] ai_default_color_manager_ocio : using builtin OCIO configuration file C:\Program Files\Autodesk\Arnold\Maya2027\bin\../ocio/configs/arnold/config.ocio
+00:00:29  4219MB         |    [OIDN] defaultArnoldDenoiser: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+00:00:29  4219MB         |    [OIDN] film304_denoiser_oidn: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+00:00:29  4219MB         |    procedural instancing optimization done in 0:00.00 (0 object promoted)
+00:00:29  4219MB         |    scene bounds: (-1619.43665 -1619.43665 -1619.43665) -> (1619.43665 1619.43665 2047.66101)
+00:00:29  4219MB         |   fast scene update done in 0:00.05 (multithreaded)
+00:00:29  4219MB         |   [quad_light] /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1: 128x128 importance map done in 0:00.00, average energy 0.832626
+00:00:29  4219MB         |   [light_sampler] Group 0: Total number of lights 3, sampled lights 0, fixed lights 3
+00:00:29  4219MB         |   [light_sampler] Group 0: Took 0.009000 ms to build the tree
+00:00:29  4219MB         |   [aov] parsing 1 drivers ...
+00:00:29  4219MB         |   [aov] parsing 1 render_outputs for driver: defaultArnoldDriver/driver_exr.RGBA
+00:00:29  4231MB         |   [aov] registered driver: "defaultArnoldDriver/driver_exr.RGBA" (driver_exr)
+00:00:29  4231MB         |   [aov]  * "RGBA" of type RGBA filtered by "defaultArnoldFilter/contour_filter" (contour_filter)
+00:00:29  4231MB         |   [aov] done preparing 14 AOVs for 3 outputs to 1 driver (0 deep AOVs)
+00:00:29  4232MB WARNING |   [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+00:00:29  4263MB         |   starting 24 bucket workers of size 64x64 ...
+00:00:30 14107MB         |      1% done - 10 rays/pixel
+00:00:30 14479MB         |      5% done - 10 rays/pixel
+00:00:30 14588MB         |     10% done - 10 rays/pixel
+00:00:30 14608MB         |     15% done - 15 rays/pixel
+00:00:31 14647MB         |     20% done - 9 rays/pixel
+00:00:31 14695MB         |     25% done - 11 rays/pixel
+00:00:31 14695MB         |     30% done - 19 rays/pixel
+00:00:31 14696MB         |     35% done - 16 rays/pixel
+00:00:32 14696MB         |     40% done - 15 rays/pixel
+00:00:32 14696MB         |     45% done - 10 rays/pixel
+00:00:32 14697MB         |     50% done - 27 rays/pixel
+00:00:32 14697MB         |     55% done - 18 rays/pixel
+00:00:32 14697MB         |     60% done - 12 rays/pixel
+00:00:33 14700MB         |     65% done - 43 rays/pixel
+00:00:33 14700MB         |     70% done - 9 rays/pixel
+00:00:33 14700MB         |     75% done - 27 rays/pixel
+00:00:33 14700MB         |     80% done - 21 rays/pixel
+00:00:33 14700MB         |     85% done - 9 rays/pixel
+00:00:34 14705MB         |     90% done - 14 rays/pixel
+00:00:34 14706MB         |     95% done - 12 rays/pixel
+00:00:34 14710MB         |    100% done - 10 rays/pixel
+00:00:34 14710MB         |   render done in 0:04.752
+00:00:34 14738MB         |   [driver_exr] writing file `X:/Farm_Staging/smoke_test/motion_proof/images/S_Scene1_JCF/CHR_Beauty/S_Scene1_JCF_CHR_Beauty.0051.exr'
+00:00:35  4329MB         |  render done
+00:00:35  4329MB         |   
+00:00:35  4329MB         |  -----------------------------------------------------------------------------------
+00:00:35  4329MB         | Outputs                 defaultArnoldDriver/driver_exr.RGBA frame time                    0:05.60    machine utilization (52.05%) 
+00:00:35  4329MB         |   node init                  0:00.07 
+00:00:35  4329MB         |   driver init/close          0:00.15 
+00:00:35  4329MB         |   rendering                  0:04.75 
+00:00:35  4329MB         |    accel building            0:00.01 
+00:00:35  4329MB         |    pixel rendering           0:04.72 
+00:00:35  4329MB         |   unaccounted                0:00.62 
+00:00:35  4329MB         |  -----------------------------------------------------------------------------------
+00:00:35  4329MB         |  top frame self-times by category 
+00:00:35  4329MB         |   RenderBucket                                                      0:07.23 (40.78%) 
+00:00:35  4329MB         |   processBucketSamples                                              0:03.02 (17.06%) 
+00:00:35  4329MB         |   accumulateBucketSamples                                           0:01.76 ( 9.93%) 
+00:00:35  4329MB         |   adaptive work                                                     0:01.03 ( 5.82%) 
+00:00:35  4329MB         |   BVH::intersect                                                    0:00.70 ( 3.97%) 
+00:00:35  4329MB         |   sampleNextBatch                                                   0:00.68 ( 3.85%) 
+00:00:35  4329MB         |   TraceCameraRay                                                    0:00.68 ( 3.84%) 
+00:00:35  4329MB         |   LightSampling                                                     0:00.42 ( 2.40%) 
+00:00:35  4329MB         |  -----------------------------------------------------------------------------------
+00:00:35  4329MB         |  top frame self-times by node 
+00:00:35  4329MB         |   RenderBucket                                                      0:07.23 (40.78%) 
+00:00:35  4329MB         |   processBucketSamples                                              0:03.02 (17.06%) 
+00:00:35  4329MB         |   accumulateBucketSamples                                           0:01.76 ( 9.93%) 
+00:00:35  4329MB         |   adaptive work                                                     0:01.03 ( 5.82%) 
+00:00:35  4329MB         |   BVH::intersect                                                    0:00.69 ( 3.89%) 
+00:00:35  4329MB         |   sampleNextBatch                                                   0:00.68 ( 3.85%) 
+00:00:35  4329MB         |   TraceCameraRay                                                    0:00.68 ( 3.84%) 
+00:00:35  4329MB         |   LightSampling                                                     0:00.41 ( 2.33%) 
+00:00:35  4329MB         |  -----------------------------------------------------------------------------------
+00:00:35  4329MB         |  peak CPU memory used    14739.11MB 
+00:00:35  4329MB         |   at startup             2644.25MB 
+00:00:35  4329MB         |   AOV samples            10413.21MB 
+00:00:35  4329MB         |   output buffers            3.75MB 
+00:00:35  4329MB         |   framebuffers             21.09MB 
+00:00:35  4329MB         |   node overhead             0.04MB 
+00:00:35  4329MB         |   message passing           0.05MB 
+00:00:35  4329MB         |   memory pools             32.10MB 
+00:00:35  4329MB         |   geometry                  3.79MB 
+00:00:35  4329MB         |    top level                0.00MB 
+00:00:35  4329MB         |    polymesh                 3.78MB 
+00:00:35  4329MB         |     vertices                0.62MB 
+00:00:35  4329MB         |     vertex indices          0.33MB 
+00:00:35  4329MB         |     polygon base offsets    0.00MB 
+00:00:35  4329MB         |     polygon IDs             0.00MB 
+00:00:35  4329MB         |     triangulation           0.00MB 
+00:00:35  4329MB         |     packed normals          0.15MB 
+00:00:35  4329MB         |     normal indices          0.28MB 
+00:00:35  4329MB         |     shader indices          0.01MB 
+00:00:35  4329MB         |     uv coords               0.25MB 
+00:00:35  4329MB         |     uv coords idxs          0.33MB 
+00:00:35  4329MB         |     uniform indices         0.09MB 
+00:00:35  4329MB         |     userdata                0.00MB 
+00:00:35  4329MB         |   accel structs             1.94MB 
+00:00:35  4329MB         |   quad importance map       0.13MB 
+00:00:35  4329MB         |   strings                  24.50MB 
+00:00:35  4329MB         |   texture cache             8.50MB 
+00:00:35  4329MB         |   profiler                  0.52MB 
+00:00:35  4329MB         |   backtrace handler       336.54MB 
+00:00:35  4329MB         |   unaccounted            1248.70MB 
+00:00:35  4329MB         |  -----------------------------------------------------------------------------------
+00:00:35  4329MB         |  ray counts                      ( /pixel, /sample) (% total) (avg. hits) (max hits)
+00:00:35  4329MB         |   camera                 6142427 (  11.85,    1.00) ( 74.56%) (     0.13) (       2)
+00:00:35  4329MB         |   shadow                 2095648 (   4.04,    0.34) ( 25.44%) (     0.46) (      10)
+00:00:35  4329MB         |   total                  8238075 (  15.89,    1.34) (100.00%) (     0.22) (      10)
+00:00:35  4329MB         |  by ray depth:              0
+00:00:35  4329MB         |   total                   100.0% 
+00:00:35  4329MB         |  -----------------------------------------------------------------------------------
+00:00:35  4329MB         |  shader calls                    (  /pixel,  /sample) (% total)
+00:00:35  4329MB         |   primary                 1843276 (    3.56,     0.30) ( 60.08%)
+00:00:35  4329MB         |   transparent_shadow      1224629 (    2.36,     0.20) ( 39.92%)
+00:00:35  4329MB         |   total                   3067905 (    5.92,     0.50) (100.00%)
+00:00:35  4329MB         |  by ray depth:              0
+00:00:35  4329MB         |   total                   100.0% 
+00:00:35  4329MB         |  -----------------------------------------------------------------------------------
+00:00:35  4329MB         |  geometry                        (% hit ) (instances) (  init mem,  final mem)
+00:00:35  4329MB         |   top level                     1 (100.0%) (        0) (      0.00,       0.00)
+00:00:35  4329MB         |   polymeshes                  181 ( 32.6%) (        0) (      3.78,       3.78)
+00:00:35  4329MB         |  -----------------------------------------------------------------------------------
+00:00:35  4329MB         |  geometric elements              (      min) (       avg.) (      max)
+00:00:35  4329MB         |   objects (top level)         181 (      181) (      181.0) (      181)
+00:00:35  4329MB         |   polygons                 108878 (        1) (      601.5) (    17604)
+00:00:35  4329MB         |  -----------------------------------------------------------------------------------
+00:00:35  4329MB         |  triangle tessellation           (      min) (       avg.) (      max) (/ element) (% total)
+00:00:35  4329MB         |   polymeshes              103727 (       12) (     1758.1) (    35208) (     1.88) (100.00%)
+00:00:35  4329MB         |   unique triangles        103727 
+00:00:35  4329MB         |   visible triangles       195048 
+00:00:35  4329MB         |   largest polymeshes by triangle count 
+00:00:35  4329MB         |       35208 tris -- /S_OfficeScene01_ENR:P_Calendar_SG3/S_OfficeScene01_ENR:P_Calendar_SG3Shape
+00:00:35  4329MB         |       14968 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_BodyPartial_GEO/C_Guy:Sam_BodyPartial_GEOShape
+00:00:35  4329MB         |        6560 tris -- /S_OfficeScene01_ENR:O_Keyboard_KS1/S_OfficeScene01_ENR:O_Keyboard_KS1Shape
+00:00:35  4329MB         |        5142 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_Pants_GEO/C_Guy:Sam_Pants_GEOShape
+00:00:35  4329MB         |        4240 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_UpperTeeth_GEO/C_Guy:Sam_UpperTeeth_GEOShape
+00:00:35  4329MB         |  -----------------------------------------------------------------------------------
+00:00:35  4329MB         |  OpenImageIO Texture statistics
+00:00:35  4329MB         |    Options:  gray_to_rgb=true flip_t=false max_tile_channels=6 stochastic=0 
+00:00:35  4329MB         |    Queries/batches : 
+00:00:35  4329MB         |      texture     :  2480356 queries in 2480356 batches
+00:00:35  4329MB         |      texture 3d  :  0 queries in 0 batches
+00:00:35  4329MB         |      shadow      :  0 queries in 0 batches
+00:00:35  4329MB         |      environment :  0 queries in 0 batches
+00:00:35  4329MB         |      gettextureinfo :  0 queries
+00:00:35  4329MB         |    Interpolations :
+00:00:35  4329MB         |      closest  : 16
+00:00:35  4329MB         |      bilinear : 5704404
+00:00:35  4329MB         |      bicubic  : 5655
+00:00:35  4329MB         |    Average anisotropic probes : 1.42
+00:00:35  4329MB         |    Max anisotropy in the wild : 1.05e+03
+00:00:35  4329MB         |  
+00:00:35  4329MB         |  OpenImageIO ImageCache statistics (000002087F172040) ver 2.6.3.0dev
+00:00:35  4329MB         |    Options:  max_memory_MB=4096.0 max_open_files=1536 autotile=0
+00:00:35  4329MB         |              autoscanline=true automip=false forcefloat=false
+00:00:35  4329MB         |              accept_untiled=true accept_unmipped=true deduplicate=true
+00:00:35  4329MB         |              unassociatedalpha=false failure_retries=0 openexr:core=1 
+00:00:35  4329MB         |    Images : 5 unique
+00:00:35  4329MB         |      ImageInputs : 4 created, 4 current, 4 peak
+00:00:35  4329MB         |      Total pixel data size of all images referenced : 45.3 MB
+00:00:35  4329MB         |      Total actual file size of all images referenced : 6.8 MB
+00:00:35  4329MB         |      Pixel data read : 8.5 MB
+00:00:35  4329MB         |      File I/O time : 0.1s (0.0s average per thread, for 27 threads)
+00:00:35  4329MB         |      File open time only : 0.0s
+00:00:35  4329MB         |    Tiles: 563 created, 563 current, 563 peak
+00:00:35  4329MB         |      total tile requests : 5996804
+00:00:35  4329MB         |      micro-cache misses : 454352 (7.6%)
+00:00:35  4329MB         |      main cache misses : 563 (0.0%)
+00:00:35  4329MB         |      redundant reads: 0 tiles, 0 B
+00:00:35  4329MB         |      Peak cache memory : 8.5 MB
+00:00:35  4329MB         |    Cache : 8.8 MB
+00:00:35  4329MB         |      Strings : 126 B, count : 3
+00:00:35  4329MB         |      Thread info : 225 KB, count : 27
+00:00:35  4329MB         |      Fingerprints : 64 B, count : 4
+00:00:35  4329MB         |      Tiles : 8.6 MB, count : 563
+00:00:35  4329MB         |      Files : 16 KB, count : 5
+00:00:35  4329MB         |        Format 'constant' : 496 B, count : 1
+00:00:35  4329MB         |          Image inputs : 16 B, count : 1
+00:00:35  4329MB         |          Image specs : 8 B, count : 1
+00:00:35  4329MB         |        Format 'openexr' : 16 KB, count : 4
+00:00:35  4329MB         |          Image inputs : 1 KB, count : 4
+00:00:35  4329MB         |          Image specs : 32 B, count : 4
+00:00:35  4329MB         |          Subimages : 12 KB, count : 4
+00:00:35  4329MB         |            Level infos : 12 KB, count : 45
+00:00:35  4329MB         |              Image specs : 10 KB, count : 90
+00:00:35  4329MB         |                Members : 14 KB
+00:00:35  4329MB         |                Extra attributes : 1 KB
+00:00:35  4329MB         |                Channel names : 3 KB
+00:00:35  4329MB         |    Image file statistics:
+00:00:35  4329MB         |          opens   tiles    MB read   --redundant--   I/O time  res              File
+00:00:35  4329MB         |    BROKEN                                                                      C:/Users/n01682001/Desktop/Render_Farm_Proyect/Render_Farm_Proyect//sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Shoes_Diffuse.png
+00:00:35  4329MB         |        2    1      215        1.7                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Metalness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[141,47,16,4,1,1,1,1,1,1,1]
+00:00:35  4329MB         |        3    1       86        0.7                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Roughness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[48,20,8,3,1,1,1,1,1,1,1]
+00:00:35  4329MB         |        4    1      215        5.0                  0.1s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_SSS_1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[141,47,16,4,1,1,1,1,1,1,1]
+00:00:35  4329MB         |        5    1       47        1.1                  0.0s       2048x2048x3.f16  X:/Farm_Staging/converged/sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Diffuse.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[0,7,18,13,4,1,1,1,1,0,0,1]
+00:00:35  4329MB         |  
+00:00:35  4329MB         |    Tot:     4      563        8.5   (    0    0.0) 0.1s     
+00:00:35  4329MB         |    1 was constant-valued in all pixels
+00:00:35  4329MB         |    Broken or invalid files: 1
+00:00:35  4329MB         |        1  C:/Users/n01682001/Desktop/Render_Farm_Proyect/Render_Farm_Proyect//sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Shoes_Diffuse.png
+00:00:35  4329MB         |  -----------------------------------------------------------------------------------
+00:00:35  4329MB         |  number of warnings, warning type:
+00:00:35  4329MB         |      1:  %s: could not read %s parameter "%s"
+00:00:35  4329MB         |      1:  [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+00:00:35  4329MB         |  -----------------------------------------------------------------------------------
+Exporting Arnold Scene...
+WARNING |     defaultArnoldDriver/driver_exr: could not read STRING parameter "compression"
+Updating Arnold Scene...
+00:00:36  4099MB         |   log started Thu Dec 10 13:56:29 2026
+00:00:36  4099MB         |   Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:36  4099MB         |   running on fromage, pid=11608
+00:00:36  4099MB         |    1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:36  4099MB         |    NVIDIA driver version 595.95
+00:00:36  4099MB         |    GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6116MB available) (NVLink:0)
+00:00:36  4099MB         |    Windows 10 (version 10.0, build 26300)
+00:00:36  4099MB         |    soft limit for open files is set at 2048
+00:00:36  4099MB         |    
+00:00:36  4099MB         |   
+00:00:36  4099MB         |   authorizing with license manager: user ...
+00:00:36  4099MB         |   [user] authorized user "n01358429"
+00:00:36  4099MB         |   [user] expiration date: 2027-04-12T19:59:59-04:00
+00:00:36  4099MB         |   
+00:00:36  4099MB         |   [color_manager] using color manager defaultColorMgtGlobals of type "color_manager_ocio"
+00:00:36  4099MB         |   [color_manager_ocio] defaultColorMgtGlobals : using OCIO configuration file C:/Program Files/Autodesk/Maya2027/resources/OCIO-configs/Maya2022-default/config.ocio
+00:00:36  4099MB         |   [color_manager] rendering color space is "ACEScg"
+00:00:36  4153MB         |    
+00:00:36  4153MB         |   there are 3 lights and 182 objects:
+00:00:36  4153MB         |         1 persp_camera
+00:00:36  4153MB         |         1 distant_light
+00:00:36  4153MB         |         2 quad_light
+00:00:36  4153MB         |       100 image
+00:00:36  4153MB         |         2 utility
+00:00:36  4153MB         |        21 toon
+00:00:36  4153MB         |        21 standard_surface
+00:00:36  4153MB         |         3 bump2d
+00:00:36  4153MB         |        80 color_correct
+00:00:36  4153MB         |         2 layer_rgba
+00:00:36  4153MB         |        15 multiply
+00:00:36  4153MB         |        12 normal_map
+00:00:36  4153MB         |         5 ramp_float
+00:00:36  4153MB         |         9 ramp_rgb
+00:00:36  4153MB         |        23 range
+00:00:36  4153MB         |         8 uv_transform
+00:00:36  4153MB         |         1 driver_exr
+00:00:36  4153MB         |         2 imager_denoiser_oidn
+00:00:36  4153MB         |         2 box_filter
+00:00:36  4153MB         |         1 contour_filter
+00:00:36  4153MB         |       181 polymesh
+00:00:36  4153MB         |         2 list_aggregate
+00:00:36  4153MB         |         3 color_manager_ocio
+00:00:36  4153MB         |    
+00:00:36  4153MB         |   rendering image at 960 x 540, 3 AA samples
+00:00:36  4153MB         |     AA samples max    12
+00:00:36  4153MB         |     AA adaptive threshold 0.02
+00:00:36  4153MB         |     AA sample clamp   <disabled>
+00:00:36  4153MB         |     diffuse           <disabled by samples>
+00:00:36  4153MB         |     specular          <disabled by samples>
+00:00:36  4153MB         |     transmission      <disabled by samples>
+00:00:36  4153MB         |     volume indirect   <disabled by samples>
+00:00:36  4153MB         |     total                          depth  2
+00:00:36  4153MB         |     bssrdf            <disabled>
+00:00:36  4153MB         |     light             <using per light samples>
+00:00:36  4153MB         |     transparency      depth 10
+00:00:36  4153MB         |   full scene initialize (494 nodes)
+00:00:36  4158MB         |    creating root object list ...
+00:00:36  4158MB         |   full scene initialize done in 0:00.01 (multithreaded)
+00:00:36  4158MB         |   fast scene update (494 of 495 nodes)
+00:00:36  4158MB         |    /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1: quad_light using 2 samples, 2 volume samples
+00:00:36  4158MB         |    /S_OfficeScene01_ENR:areaLight1/S_OfficeScene01_ENR:areaLight1Shape: quad_light using 1 sample, 2 volume samples
+00:00:36  4158MB         |    [OIDN]: gpu device 'NVIDIA GeForce RTX 4070 SUPER' created
+00:00:36  4158MB         |    /S_OfficeScene01_ENR:LGT_Variations/S_OfficeScene01_ENR:LGT_01_MorningDaylight/S_OfficeScene01_ENR:L_Office_Light_KMP/S_OfficeScene01_ENR:L_Office_Light_KMPShape: distant_light using 1 sample, 2 volume samples
+00:00:36  4172MB         |    [color_manager_ocio] ai_default_color_manager_ocio : using builtin OCIO configuration file C:\Program Files\Autodesk\Arnold\Maya2027\bin\../ocio/configs/arnold/config.ocio
+00:00:36  4235MB         |    [OIDN] film304_denoiser_oidn: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+00:00:36  4235MB         |    [OIDN] defaultArnoldDenoiser: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+00:00:36  4235MB         |    procedural instancing optimization done in 0:00.00 (0 object promoted)
+00:00:36  4235MB         |    scene bounds: (-1619.43665 -1619.43665 -1619.43665) -> (1619.43665 1619.43665 2047.66101)
+00:00:36  4235MB         |   fast scene update done in 0:00.05 (multithreaded)
+00:00:36  4236MB         |   [quad_light] /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1: 128x128 importance map done in 0:00.00, average energy 0.832626
+00:00:36  4236MB         |   [light_sampler] Group 0: Total number of lights 3, sampled lights 0, fixed lights 3
+00:00:36  4236MB         |   [light_sampler] Group 0: Took 0.005000 ms to build the tree
+00:00:36  4236MB         |   [aov] parsing 1 drivers ...
+00:00:36  4236MB         |   [aov] parsing 1 render_outputs for driver: defaultArnoldDriver/driver_exr.RGBA
+00:00:36  4248MB         |   [aov] registered driver: "defaultArnoldDriver/driver_exr.RGBA" (driver_exr)
+00:00:36  4248MB         |   [aov]  * "RGBA" of type RGBA filtered by "defaultArnoldFilter/contour_filter" (contour_filter)
+00:00:36  4248MB         |   [aov] done preparing 14 AOVs for 3 outputs to 1 driver (0 deep AOVs)
+00:00:36  4248MB WARNING |   [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+00:00:36  4280MB         |   starting 24 bucket workers of size 64x64 ...
+00:00:36 14241MB         |      1% done - 10 rays/pixel
+00:00:36 14387MB         |      5% done - 10 rays/pixel
+00:00:37 14556MB         |     10% done - 10 rays/pixel
+00:00:37 14653MB         |     15% done - 18 rays/pixel
+00:00:37 14654MB         |     20% done - 7 rays/pixel
+00:00:37 14706MB         |     25% done - 22 rays/pixel
+00:00:37 14707MB         |     30% done - 3 rays/pixel
+00:00:38 14707MB         |     35% done - 25 rays/pixel
+00:00:38 14708MB         |     40% done - 15 rays/pixel
+00:00:38 14708MB         |     45% done - 15 rays/pixel
+00:00:38 14709MB         |     50% done - 19 rays/pixel
+00:00:39 14709MB         |     55% done - 8 rays/pixel
+00:00:39 14709MB         |     60% done - 13 rays/pixel
+00:00:39 14709MB         |     65% done - 35 rays/pixel
+00:00:39 14709MB         |     70% done - 7 rays/pixel
+00:00:39 14709MB         |     75% done - 19 rays/pixel
+00:00:40 14709MB         |     80% done - 23 rays/pixel
+00:00:40 14709MB         |     85% done - 10 rays/pixel
+00:00:40 14710MB         |     90% done - 15 rays/pixel
+00:00:40 14713MB         |     95% done - 13 rays/pixel
+00:00:40 14719MB         |    100% done - 29 rays/pixel
+00:00:41 14719MB         |   render done in 0:05.014
+00:00:41 14746MB         |   [driver_exr] writing file `X:/Farm_Staging/smoke_test/motion_proof/images/S_Scene1_JCF/CHR_Beauty/S_Scene1_JCF_CHR_Beauty.0053.exr'
+00:00:42  4337MB         |  render done
+00:00:42  4337MB         |   
+00:00:42  4337MB         |  -----------------------------------------------------------------------------------
+00:00:42  4337MB         | Outputs                 defaultArnoldDriver/driver_exr.RGBA frame time                    0:05.94    machine utilization (48.85%) 
+00:00:42  4337MB         |   node init                  0:00.06 
+00:00:42  4337MB         |   driver init/close          0:00.19 
+00:00:42  4337MB         |   rendering                  0:05.01 
+00:00:42  4337MB         |    accel building            0:00.01 
+00:00:42  4337MB         |    pixel rendering           0:05.00 
+00:00:42  4337MB         |   unaccounted                0:00.66 
+00:00:42  4337MB         |  -----------------------------------------------------------------------------------
+00:00:42  4337MB         |  top frame self-times by category 
+00:00:42  4337MB         |   RenderBucket                                                      0:09.09 (40.59%) 
+00:00:42  4337MB         |   processBucketSamples                                              0:03.85 (17.22%) 
+00:00:42  4337MB         |   accumulateBucketSamples                                           0:02.25 (10.06%) 
+00:00:42  4337MB         |   adaptive work                                                     0:01.27 ( 5.70%) 
+00:00:42  4337MB         |   BVH::intersect                                                    0:00.89 ( 4.01%) 
+00:00:42  4337MB         |   TraceCameraRay                                                    0:00.85 ( 3.82%) 
+00:00:42  4337MB         |   sampleNextBatch                                                   0:00.85 ( 3.80%) 
+00:00:42  4337MB         |   LightSampling                                                     0:00.53 ( 2.38%) 
+00:00:42  4337MB         |   AiLightsPrepare                                                   0:00.47 ( 2.14%) 
+00:00:42  4337MB         |  -----------------------------------------------------------------------------------
+00:00:42  4337MB         |  top frame self-times by node 
+00:00:42  4337MB         |   RenderBucket                                                      0:09.09 (40.59%) 
+00:00:42  4337MB         |   processBucketSamples                                              0:03.85 (17.22%) 
+00:00:42  4337MB         |   accumulateBucketSamples                                           0:02.25 (10.06%) 
+00:00:42  4337MB         |   adaptive work                                                     0:01.27 ( 5.70%) 
+00:00:42  4337MB         |   BVH::intersect                                                    0:00.89 ( 4.00%) 
+00:00:42  4337MB         |   TraceCameraRay                                                    0:00.85 ( 3.82%) 
+00:00:42  4337MB         |   sampleNextBatch                                                   0:00.85 ( 3.80%) 
+00:00:42  4337MB         |   LightSampling                                                     0:00.51 ( 2.31%) 
+00:00:42  4337MB         |   AiLightsPrepare                                                   0:00.47 ( 2.10%) 
+00:00:42  4337MB         |  -----------------------------------------------------------------------------------
+00:00:42  4337MB         |  peak CPU memory used    14747.13MB 
+00:00:42  4337MB         |   at startup             2644.25MB 
+00:00:42  4337MB         |   AOV samples            10413.21MB 
+00:00:42  4337MB         |   output buffers            3.75MB 
+00:00:42  4337MB         |   framebuffers             21.09MB 
+00:00:42  4337MB         |   node overhead             0.04MB 
+00:00:42  4337MB         |   message passing           0.05MB 
+00:00:42  4337MB         |   memory pools             35.60MB 
+00:00:42  4337MB         |   geometry                  3.79MB 
+00:00:42  4337MB         |    top level                0.00MB 
+00:00:42  4337MB         |    polymesh                 3.78MB 
+00:00:42  4337MB         |     vertices                0.62MB 
+00:00:42  4337MB         |     vertex indices          0.33MB 
+00:00:42  4337MB         |     polygon base offsets    0.00MB 
+00:00:42  4337MB         |     polygon IDs             0.00MB 
+00:00:42  4337MB         |     triangulation           0.00MB 
+00:00:42  4337MB         |     packed normals          0.15MB 
+00:00:42  4337MB         |     normal indices          0.28MB 
+00:00:42  4337MB         |     shader indices          0.01MB 
+00:00:42  4337MB         |     uv coords               0.25MB 
+00:00:42  4337MB         |     uv coords idxs          0.33MB 
+00:00:42  4337MB         |     uniform indices         0.08MB 
+00:00:42  4337MB         |     userdata                0.00MB 
+00:00:42  4337MB         |   accel structs             1.94MB 
+00:00:42  4337MB         |   quad importance map       0.13MB 
+00:00:42  4337MB         |   strings                  24.50MB 
+00:00:42  4337MB         |   texture cache             8.50MB 
+00:00:42  4337MB         |   profiler                  0.62MB 
+00:00:42  4337MB         |   backtrace handler       336.54MB 
+00:00:42  4337MB         |   unaccounted            1253.11MB 
+00:00:42  4337MB         |  -----------------------------------------------------------------------------------
+00:00:42  4337MB         |  ray counts                      ( /pixel, /sample) (% total) (avg. hits) (max hits)
+00:00:42  4337MB         |   camera                 6142172 (  11.85,    1.00) ( 74.59%) (     0.13) (       2)
+00:00:42  4337MB         |   shadow                 2092273 (   4.04,    0.34) ( 25.41%) (     0.46) (      10)
+00:00:42  4337MB         |   total                  8234445 (  15.88,    1.34) (100.00%) (     0.22) (      10)
+00:00:42  4337MB         |  by ray depth:              0
+00:00:42  4337MB         |   total                   100.0% 
+00:00:42  4337MB         |  -----------------------------------------------------------------------------------
+00:00:42  4337MB         |  shader calls                    (  /pixel,  /sample) (% total)
+00:00:42  4337MB         |   primary                 1841489 (    3.55,     0.30) ( 60.09%)
+00:00:42  4337MB         |   transparent_shadow      1223286 (    2.36,     0.20) ( 39.91%)
+00:00:42  4337MB         |   total                   3064775 (    5.91,     0.50) (100.00%)
+00:00:42  4337MB         |  by ray depth:              0
+00:00:42  4337MB         |   total                   100.0% 
+00:00:42  4337MB         |  -----------------------------------------------------------------------------------
+00:00:42  4337MB         |  geometry                        (% hit ) (instances) (  init mem,  final mem)
+00:00:42  4337MB         |   top level                     1 (100.0%) (        0) (      0.00,       0.00)
+00:00:42  4337MB         |   polymeshes                  181 ( 31.5%) (        0) (      3.78,       3.78)
+00:00:42  4337MB         |  -----------------------------------------------------------------------------------
+00:00:42  4337MB         |  geometric elements              (      min) (       avg.) (      max)
+00:00:42  4337MB         |   objects (top level)         181 (      181) (      181.0) (      181)
+00:00:42  4337MB         |   polygons                 108878 (        1) (      601.5) (    17604)
+00:00:42  4337MB         |  -----------------------------------------------------------------------------------
+00:00:42  4337MB         |  triangle tessellation           (      min) (       avg.) (      max) (/ element) (% total)
+00:00:42  4337MB         |   polymeshes              103703 (       12) (     1819.4) (    35208) (     1.88) (100.00%)
+00:00:42  4337MB         |   unique triangles        103703 
+00:00:42  4337MB         |   visible triangles       195048 
+00:00:42  4337MB         |   largest polymeshes by triangle count 
+00:00:42  4337MB         |       35208 tris -- /S_OfficeScene01_ENR:P_Calendar_SG3/S_OfficeScene01_ENR:P_Calendar_SG3Shape
+00:00:42  4337MB         |       14968 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_BodyPartial_GEO/C_Guy:Sam_BodyPartial_GEOShape
+00:00:42  4337MB         |        6560 tris -- /S_OfficeScene01_ENR:O_Keyboard_KS1/S_OfficeScene01_ENR:O_Keyboard_KS1Shape
+00:00:42  4337MB         |        5142 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_Pants_GEO/C_Guy:Sam_Pants_GEOShape
+00:00:42  4337MB         |        4240 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_UpperTeeth_GEO/C_Guy:Sam_UpperTeeth_GEOShape
+00:00:42  4337MB         |  -----------------------------------------------------------------------------------
+00:00:42  4337MB         |  OpenImageIO Texture statistics
+00:00:42  4337MB         |    Options:  gray_to_rgb=true flip_t=false max_tile_channels=6 stochastic=0 
+00:00:42  4337MB         |    Queries/batches : 
+00:00:42  4337MB         |      texture     :  3100991 queries in 3100991 batches
+00:00:42  4337MB         |      texture 3d  :  0 queries in 0 batches
+00:00:42  4337MB         |      shadow      :  0 queries in 0 batches
+00:00:42  4337MB         |      environment :  0 queries in 0 batches
+00:00:42  4337MB         |      gettextureinfo :  0 queries
+00:00:42  4337MB         |    Interpolations :
+00:00:42  4337MB         |      closest  : 20
+00:00:42  4337MB         |      bilinear : 7130091
+00:00:42  4337MB         |      bicubic  : 7141
+00:00:42  4337MB         |    Average anisotropic probes : 1.42
+00:00:42  4337MB         |    Max anisotropy in the wild : 1.05e+03
+00:00:42  4337MB         |  
+00:00:42  4337MB         |  OpenImageIO ImageCache statistics (000002087F172040) ver 2.6.3.0dev
+00:00:42  4337MB         |    Options:  max_memory_MB=4096.0 max_open_files=1536 autotile=0
+00:00:42  4337MB         |              autoscanline=true automip=false forcefloat=false
+00:00:42  4337MB         |              accept_untiled=true accept_unmipped=true deduplicate=true
+00:00:42  4337MB         |              unassociatedalpha=false failure_retries=0 openexr:core=1 
+00:00:42  4337MB         |    Images : 5 unique
+00:00:42  4337MB         |      ImageInputs : 4 created, 4 current, 4 peak
+00:00:42  4337MB         |      Total pixel data size of all images referenced : 45.3 MB
+00:00:42  4337MB         |      Total actual file size of all images referenced : 6.8 MB
+00:00:42  4337MB         |      Pixel data read : 8.5 MB
+00:00:42  4337MB         |      File I/O time : 0.1s (0.0s average per thread, for 28 threads)
+00:00:42  4337MB         |      File open time only : 0.0s
+00:00:42  4337MB         |    Tiles: 563 created, 563 current, 563 peak
+00:00:42  4337MB         |      total tile requests : 7494335
+00:00:42  4337MB         |      micro-cache misses : 568914 (7.6%)
+00:00:42  4337MB         |      main cache misses : 563 (0.0%)
+00:00:42  4337MB         |      redundant reads: 0 tiles, 0 B
+00:00:42  4337MB         |      Peak cache memory : 8.5 MB
+00:00:42  4337MB         |    Cache : 8.8 MB
+00:00:42  4337MB         |      Strings : 126 B, count : 3
+00:00:42  4337MB         |      Thread info : 233 KB, count : 28
+00:00:42  4337MB         |      Fingerprints : 64 B, count : 4
+00:00:42  4337MB         |      Tiles : 8.6 MB, count : 563
+00:00:42  4337MB         |      Files : 16 KB, count : 5
+00:00:42  4337MB         |        Format 'constant' : 496 B, count : 1
+00:00:42  4337MB         |          Image inputs : 16 B, count : 1
+00:00:42  4337MB         |          Image specs : 8 B, count : 1
+00:00:42  4337MB         |        Format 'openexr' : 16 KB, count : 4
+00:00:42  4337MB         |          Image inputs : 1 KB, count : 4
+00:00:42  4337MB         |          Image specs : 32 B, count : 4
+00:00:42  4337MB         |          Subimages : 12 KB, count : 4
+00:00:42  4337MB         |            Level infos : 12 KB, count : 45
+00:00:42  4337MB         |              Image specs : 10 KB, count : 90
+00:00:42  4337MB         |                Members : 14 KB
+00:00:42  4337MB         |                Extra attributes : 1 KB
+00:00:42  4337MB         |                Channel names : 3 KB
+00:00:42  4337MB         |    Image file statistics:
+00:00:42  4337MB         |          opens   tiles    MB read   --redundant--   I/O time  res              File
+00:00:42  4337MB         |    BROKEN                                                                      C:/Users/n01682001/Desktop/Render_Farm_Proyect/Render_Farm_Proyect//sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Shoes_Diffuse.png
+00:00:42  4337MB         |        2    1      215        1.7                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Metalness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[141,47,16,4,1,1,1,1,1,1,1]
+00:00:42  4337MB         |        3    1       86        0.7                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Roughness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[48,20,8,3,1,1,1,1,1,1,1]
+00:00:42  4337MB         |        4    1      215        5.0                  0.1s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_SSS_1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[141,47,16,4,1,1,1,1,1,1,1]
+00:00:42  4337MB         |        5    1       47        1.1                  0.0s       2048x2048x3.f16  X:/Farm_Staging/converged/sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Diffuse.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[0,7,18,13,4,1,1,1,1,0,0,1]
+00:00:42  4337MB         |  
+00:00:42  4337MB         |    Tot:     4      563        8.5   (    0    0.0) 0.1s     
+00:00:42  4337MB         |    1 was constant-valued in all pixels
+00:00:42  4337MB         |    Broken or invalid files: 1
+00:00:42  4337MB         |        1  C:/Users/n01682001/Desktop/Render_Farm_Proyect/Render_Farm_Proyect//sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Shoes_Diffuse.png
+00:00:42  4337MB         |  -----------------------------------------------------------------------------------
+00:00:42  4337MB         |  number of warnings, warning type:
+00:00:42  4337MB         |      1:  %s: could not read %s parameter "%s"
+00:00:42  4337MB         |      1:  [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+00:00:42  4337MB         |  -----------------------------------------------------------------------------------
+00:00:42  4337MB         |  performance warnings:
+00:00:42  4337MB WARNING |   Rendering CPU utilization was only 48%. Your render may be bound by a single threaded process or I/O.
+00:00:42  4337MB         |  -----------------------------------------------------------------------------------
+Exporting Arnold Scene...
+WARNING |     defaultArnoldDriver/driver_exr: could not read STRING parameter "compression"
+Updating Arnold Scene...
+00:00:42  4109MB         |   log started Thu Dec 10 13:56:36 2026
+00:00:42  4109MB         |   Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:42  4109MB         |   running on fromage, pid=11608
+00:00:42  4109MB         |    1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:42  4109MB         |    NVIDIA driver version 595.95
+00:00:42  4109MB         |    GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6150MB available) (NVLink:0)
+00:00:42  4109MB         |    Windows 10 (version 10.0, build 26300)
+00:00:42  4109MB         |    soft limit for open files is set at 2048
+00:00:42  4109MB         |    
+00:00:42  4109MB         |   
+00:00:42  4109MB         |   authorizing with license manager: user ...
+00:00:42  4109MB         |   [user] authorized user "n01358429"
+00:00:42  4109MB         |   [user] expiration date: 2027-04-12T19:59:59-04:00
+00:00:42  4109MB         |   
+00:00:42  4109MB         |   [color_manager] using color manager defaultColorMgtGlobals of type "color_manager_ocio"
+00:00:42  4109MB         |   [color_manager_ocio] defaultColorMgtGlobals : using OCIO configuration file C:/Program Files/Autodesk/Maya2027/resources/OCIO-configs/Maya2022-default/config.ocio
+00:00:42  4109MB         |   [color_manager] rendering color space is "ACEScg"
+00:00:42  4163MB         |    
+00:00:42  4163MB         |   there are 3 lights and 182 objects:
+00:00:42  4163MB         |         1 persp_camera
+00:00:42  4163MB         |         1 distant_light
+00:00:42  4163MB         |         2 quad_light
+00:00:42  4163MB         |       100 image
+00:00:42  4163MB         |         2 utility
+00:00:42  4163MB         |        21 toon
+00:00:42  4163MB         |        21 standard_surface
+00:00:42  4163MB         |         3 bump2d
+00:00:42  4163MB         |        80 color_correct
+00:00:42  4163MB         |         2 layer_rgba
+00:00:42  4163MB         |        15 multiply
+00:00:42  4163MB         |        12 normal_map
+00:00:42  4163MB         |         5 ramp_float
+00:00:42  4163MB         |         9 ramp_rgb
+00:00:42  4163MB         |        23 range
+00:00:42  4163MB         |         8 uv_transform
+00:00:42  4163MB         |         1 driver_exr
+00:00:42  4163MB         |         2 imager_denoiser_oidn
+00:00:42  4163MB         |         2 box_filter
+00:00:42  4163MB         |         1 contour_filter
+00:00:42  4163MB         |       181 polymesh
+00:00:42  4163MB         |         2 list_aggregate
+00:00:42  4163MB         |         3 color_manager_ocio
+00:00:42  4163MB         |    
+00:00:42  4163MB         |   rendering image at 960 x 540, 3 AA samples
+00:00:42  4163MB         |     AA samples max    12
+00:00:42  4163MB         |     AA adaptive threshold 0.02
+00:00:42  4163MB         |     AA sample clamp   <disabled>
+00:00:42  4163MB         |     diffuse           <disabled by samples>
+00:00:42  4163MB         |     specular          <disabled by samples>
+00:00:42  4163MB         |     transmission      <disabled by samples>
+00:00:42  4163MB         |     volume indirect   <disabled by samples>
+00:00:42  4163MB         |     total                          depth  2
+00:00:42  4163MB         |     bssrdf            <disabled>
+00:00:42  4163MB         |     light             <using per light samples>
+00:00:42  4163MB         |     transparency      depth 10
+00:00:42  4163MB         |   full scene initialize (494 nodes)
+00:00:42  4168MB         |    creating root object list ...
+00:00:42  4168MB         |   full scene initialize done in 0:00.01 (multithreaded)
+00:00:42  4168MB         |   fast scene update (494 of 495 nodes)
+00:00:42  4168MB         |    /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1: quad_light using 2 samples, 2 volume samples
+00:00:42  4168MB         |    /S_OfficeScene01_ENR:areaLight1/S_OfficeScene01_ENR:areaLight1Shape: quad_light using 1 sample, 2 volume samples
+00:00:42  4168MB         |    /S_OfficeScene01_ENR:LGT_Variations/S_OfficeScene01_ENR:LGT_01_MorningDaylight/S_OfficeScene01_ENR:L_Office_Light_KMP/S_OfficeScene01_ENR:L_Office_Light_KMPShape: distant_light using 1 sample, 2 volume samples
+00:00:42  4168MB         |    [OIDN]: gpu device 'NVIDIA GeForce RTX 4070 SUPER' created
+00:00:42  4181MB         |    [color_manager_ocio] ai_default_color_manager_ocio : using builtin OCIO configuration file C:\Program Files\Autodesk\Arnold\Maya2027\bin\../ocio/configs/arnold/config.ocio
+00:00:42  4245MB         |    [OIDN] defaultArnoldDenoiser: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+00:00:42  4245MB         |    [OIDN] film304_denoiser_oidn: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+00:00:42  4245MB         |    procedural instancing optimization done in 0:00.00 (0 object promoted)
+00:00:42  4245MB         |    scene bounds: (-1619.43665 -1619.43665 -1619.43665) -> (1619.43665 1619.43665 2047.66101)
+00:00:42  4245MB         |   fast scene update done in 0:00.05 (multithreaded)
+00:00:42  4245MB         |   [quad_light] /S_OfficeScene01_ENR:aiAreaLight1/S_OfficeScene01_ENR:aiAreaLightShape1: 128x128 importance map done in 0:00.00, average energy 0.832626
+00:00:42  4245MB         |   [light_sampler] Group 0: Total number of lights 3, sampled lights 0, fixed lights 3
+00:00:42  4245MB         |   [light_sampler] Group 0: Took 0.006000 ms to build the tree
+00:00:42  4245MB         |   [aov] parsing 1 drivers ...
+00:00:42  4245MB         |   [aov] parsing 1 render_outputs for driver: defaultArnoldDriver/driver_exr.RGBA
+00:00:42  4258MB         |   [aov] registered driver: "defaultArnoldDriver/driver_exr.RGBA" (driver_exr)
+00:00:42  4258MB         |   [aov]  * "RGBA" of type RGBA filtered by "defaultArnoldFilter/contour_filter" (contour_filter)
+00:00:42  4258MB         |   [aov] done preparing 14 AOVs for 3 outputs to 1 driver (0 deep AOVs)
+00:00:42  4258MB WARNING |   [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+00:00:42  4289MB         |   starting 24 bucket workers of size 64x64 ...
+00:00:43 14234MB         |      1% done - 10 rays/pixel
+00:00:43 14602MB         |      5% done - 10 rays/pixel
+00:00:43 14714MB         |     10% done - 10 rays/pixel
+00:00:44 14714MB         |     15% done - 16 rays/pixel
+00:00:44 14714MB         |     20% done - 10 rays/pixel
+00:00:44 14714MB         |     25% done - 11 rays/pixel
+00:00:44 14714MB         |     30% done - 12 rays/pixel
+00:00:45 14715MB         |     35% done - 12 rays/pixel
+00:00:45 14715MB         |     40% done - 23 rays/pixel
+00:00:45 14715MB         |     45% done - 12 rays/pixel
+00:00:45 14716MB         |     50% done - 19 rays/pixel
+00:00:45 14716MB         |     55% done - 6 rays/pixel
+00:00:46 14716MB         |     60% done - 33 rays/pixel
+00:00:46 14716MB         |     65% done - 13 rays/pixel
+00:00:46 14716MB         |     70% done - 19 rays/pixel
+00:00:46 14717MB         |     75% done - 19 rays/pixel
+00:00:46 14717MB         |     80% done - 13 rays/pixel
+00:00:47 14717MB         |     85% done - 9 rays/pixel
+00:00:47 14717MB         |     90% done - 14 rays/pixel
+00:00:47 14720MB         |     95% done - 28 rays/pixel
+00:00:47 14726MB         |    100% done - 29 rays/pixel
+00:00:48 14726MB         |   render done in 0:05.044
+00:00:48 14754MB         |   [driver_exr] writing file `X:/Farm_Staging/smoke_test/motion_proof/images/S_Scene1_JCF/CHR_Beauty/S_Scene1_JCF_CHR_Beauty.0055.exr'
+00:00:48  4345MB         |  render done
+00:00:48  4345MB         |   
+00:00:48  4345MB         |  -----------------------------------------------------------------------------------
+00:00:48  4345MB         | Outputs                 defaultArnoldDriver/driver_exr.RGBA frame time                    0:05.96    machine utilization (45.72%) 
+00:00:48  4345MB         |   node init                  0:00.07 
+00:00:48  4345MB         |   driver init/close          0:00.16 
+00:00:48  4345MB         |   rendering                  0:05.04 
+00:00:48  4345MB         |    accel building            0:00.02 
+00:00:48  4345MB         |    pixel rendering           0:05.01 
+00:00:48  4345MB         |   unaccounted                0:00.68 
+00:00:48  4345MB         |  -----------------------------------------------------------------------------------
+00:00:48  4345MB         |  top frame self-times by category 
+00:00:48  4345MB         |   RenderBucket                                                      0:10.82 (39.81%) 
+00:00:48  4345MB         |   processBucketSamples                                              0:04.69 (17.25%) 
+00:00:48  4345MB         |   accumulateBucketSamples                                           0:02.82 (10.41%) 
+00:00:48  4345MB         |   adaptive work                                                     0:01.57 ( 5.78%) 
+00:00:48  4345MB         |   BVH::intersect                                                    0:01.19 ( 4.41%) 
+00:00:48  4345MB         |   TraceCameraRay                                                    0:01.05 ( 3.87%) 
+00:00:48  4345MB         |   sampleNextBatch                                                   0:01.04 ( 3.84%) 
+00:00:48  4345MB         |   LightSampling                                                     0:00.63 ( 2.34%) 
+00:00:48  4345MB         |   AiLightsPrepare                                                   0:00.56 ( 2.08%) 
+00:00:48  4345MB         |  -----------------------------------------------------------------------------------
+00:00:48  4345MB         |  top frame self-times by node 
+00:00:48  4345MB         |   RenderBucket                                                      0:10.82 (39.81%) 
+00:00:48  4345MB         |   processBucketSamples                                              0:04.69 (17.25%) 
+00:00:48  4345MB         |   accumulateBucketSamples                                           0:02.82 (10.41%) 
+00:00:48  4345MB         |   adaptive work                                                     0:01.57 ( 5.78%) 
+00:00:48  4345MB         |   BVH::intersect                                                    0:01.19 ( 4.41%) 
+00:00:48  4345MB         |   TraceCameraRay                                                    0:01.05 ( 3.87%) 
+00:00:48  4345MB         |   sampleNextBatch                                                   0:01.04 ( 3.84%) 
+00:00:48  4345MB         |   LightSampling                                                     0:00.63 ( 2.34%) 
+00:00:48  4345MB         |   AiLightsPrepare                                                   0:00.56 ( 2.08%) 
+00:00:48  4345MB         |  -----------------------------------------------------------------------------------
+00:00:48  4345MB         |  peak CPU memory used    14755.05MB 
+00:00:48  4345MB         |   at startup             2644.25MB 
+00:00:48  4345MB         |   AOV samples            10413.21MB 
+00:00:48  4345MB         |   output buffers            3.75MB 
+00:00:48  4345MB         |   framebuffers             21.09MB 
+00:00:48  4345MB         |   node overhead             0.04MB 
+00:00:48  4345MB         |   message passing           0.05MB 
+00:00:48  4345MB         |   memory pools             37.10MB 
+00:00:48  4345MB         |   geometry                  3.79MB 
+00:00:48  4345MB         |    top level                0.00MB 
+00:00:48  4345MB         |    polymesh                 3.78MB 
+00:00:48  4345MB         |     vertices                0.62MB 
+00:00:48  4345MB         |     vertex indices          0.33MB 
+00:00:48  4345MB         |     polygon base offsets    0.00MB 
+00:00:48  4345MB         |     polygon IDs             0.00MB 
+00:00:48  4345MB         |     triangulation           0.00MB 
+00:00:48  4345MB         |     packed normals          0.15MB 
+00:00:48  4345MB         |     normal indices          0.28MB 
+00:00:48  4345MB         |     shader indices          0.01MB 
+00:00:48  4345MB         |     uv coords               0.25MB 
+00:00:48  4345MB         |     uv coords idxs          0.33MB 
+00:00:48  4345MB         |     uniform indices         0.08MB 
+00:00:48  4345MB         |     userdata                0.00MB 
+00:00:48  4345MB         |   accel structs             1.94MB 
+00:00:48  4345MB         |   quad importance map       0.13MB 
+00:00:48  4345MB         |   strings                  24.50MB 
+00:00:48  4345MB         |   texture cache             8.52MB 
+00:00:48  4345MB         |   profiler                  0.71MB 
+00:00:48  4345MB         |   backtrace handler       336.54MB 
+00:00:48  4345MB         |   unaccounted            1259.43MB 
+00:00:48  4345MB         |  -----------------------------------------------------------------------------------
+00:00:48  4345MB         |  ray counts                      ( /pixel, /sample) (% total) (avg. hits) (max hits)
+00:00:48  4345MB         |   camera                 6138917 (  11.84,    1.00) ( 74.54%) (     0.13) (       1)
+00:00:48  4345MB         |   shadow                 2096266 (   4.04,    0.34) ( 25.46%) (     0.46) (      11)
+00:00:48  4345MB         |   total                  8235183 (  15.89,    1.34) (100.00%) (     0.22) (      11)
+00:00:48  4345MB         |  by ray depth:              0
+00:00:48  4345MB         |   total                   100.0% 
+00:00:48  4345MB         |  -----------------------------------------------------------------------------------
+00:00:48  4345MB         |  shader calls                    (  /pixel,  /sample) (% total)
+00:00:48  4345MB         |   primary                 1843089 (    3.56,     0.30) ( 60.08%)
+00:00:48  4345MB         |   transparent_shadow      1224626 (    2.36,     0.20) ( 39.92%)
+00:00:48  4345MB         |   total                   3067715 (    5.92,     0.50) (100.00%)
+00:00:48  4345MB         |  by ray depth:              0
+00:00:48  4345MB         |   total                   100.0% 
+00:00:48  4345MB         |  -----------------------------------------------------------------------------------
+00:00:48  4345MB         |  geometry                        (% hit ) (instances) (  init mem,  final mem)
+00:00:48  4345MB         |   top level                     1 (100.0%) (        0) (      0.00,       0.00)
+00:00:48  4345MB         |   polymeshes                  181 ( 31.5%) (        0) (      3.78,       3.78)
+00:00:48  4345MB         |  -----------------------------------------------------------------------------------
+00:00:48  4345MB         |  geometric elements              (      min) (       avg.) (      max)
+00:00:48  4345MB         |   objects (top level)         181 (      181) (      181.0) (      181)
+00:00:48  4345MB         |   polygons                 108878 (        1) (      601.5) (    17604)
+00:00:48  4345MB         |  -----------------------------------------------------------------------------------
+00:00:48  4345MB         |  triangle tessellation           (      min) (       avg.) (      max) (/ element) (% total)
+00:00:48  4345MB         |   polymeshes              103703 (       12) (     1819.4) (    35208) (     1.88) (100.00%)
+00:00:48  4345MB         |   unique triangles        103703 
+00:00:48  4345MB         |   visible triangles       195048 
+00:00:48  4345MB         |   largest polymeshes by triangle count 
+00:00:48  4345MB         |       35208 tris -- /S_OfficeScene01_ENR:P_Calendar_SG3/S_OfficeScene01_ENR:P_Calendar_SG3Shape
+00:00:48  4345MB         |       14968 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_BodyPartial_GEO/C_Guy:Sam_BodyPartial_GEOShape
+00:00:48  4345MB         |        6560 tris -- /S_OfficeScene01_ENR:O_Keyboard_KS1/S_OfficeScene01_ENR:O_Keyboard_KS1Shape
+00:00:48  4345MB         |        5142 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_Pants_GEO/C_Guy:Sam_Pants_GEOShape
+00:00:48  4345MB         |        4240 tris -- /C_Guy:Group/C_Guy:Geometry/C_Guy:Sam_UpperTeeth_GEO/C_Guy:Sam_UpperTeeth_GEOShape
+00:00:48  4345MB         |  -----------------------------------------------------------------------------------
+00:00:48  4345MB         |  OpenImageIO Texture statistics
+00:00:48  4345MB         |    Options:  gray_to_rgb=true flip_t=false max_tile_channels=6 stochastic=0 
+00:00:48  4345MB         |    Queries/batches : 
+00:00:48  4345MB         |      texture     :  3722463 queries in 3722463 batches
+00:00:48  4345MB         |      texture 3d  :  0 queries in 0 batches
+00:00:48  4345MB         |      shadow      :  0 queries in 0 batches
+00:00:48  4345MB         |      environment :  0 queries in 0 batches
+00:00:48  4345MB         |      gettextureinfo :  0 queries
+00:00:48  4345MB         |    Interpolations :
+00:00:48  4345MB         |      closest  : 24
+00:00:48  4345MB         |      bilinear : 8557338
+00:00:48  4345MB         |      bicubic  : 8468
+00:00:48  4345MB         |    Average anisotropic probes : 1.42
+00:00:48  4345MB         |    Max anisotropy in the wild : 1.05e+03
+00:00:48  4345MB         |  
+00:00:48  4345MB         |  OpenImageIO ImageCache statistics (000002087F172040) ver 2.6.3.0dev
+00:00:48  4345MB         |    Options:  max_memory_MB=4096.0 max_open_files=1536 autotile=0
+00:00:48  4345MB         |              autoscanline=true automip=false forcefloat=false
+00:00:48  4345MB         |              accept_untiled=true accept_unmipped=true deduplicate=true
+00:00:48  4345MB         |              unassociatedalpha=false failure_retries=0 openexr:core=1 
+00:00:48  4345MB         |    Images : 5 unique
+00:00:48  4345MB         |      ImageInputs : 4 created, 4 current, 4 peak
+00:00:48  4345MB         |      Total pixel data size of all images referenced : 45.3 MB
+00:00:48  4345MB         |      Total actual file size of all images referenced : 6.8 MB
+00:00:48  4345MB         |      Pixel data read : 8.5 MB
+00:00:48  4345MB         |      File I/O time : 0.1s (0.0s average per thread, for 29 threads)
+00:00:48  4345MB         |      File open time only : 0.0s
+00:00:48  4345MB         |    Tiles: 565 created, 565 current, 565 peak
+00:00:48  4345MB         |      total tile requests : 8996194
+00:00:48  4345MB         |      micro-cache misses : 686979 (7.6%)
+00:00:48  4345MB         |      main cache misses : 565 (0.0%)
+00:00:48  4345MB         |      redundant reads: 0 tiles, 0 B
+00:00:48  4345MB         |      Peak cache memory : 8.5 MB
+00:00:48  4345MB         |    Cache : 8.8 MB
+00:00:48  4345MB         |      Strings : 126 B, count : 3
+00:00:48  4345MB         |      Thread info : 241 KB, count : 29
+00:00:48  4345MB         |      Fingerprints : 64 B, count : 4
+00:00:48  4345MB         |      Tiles : 8.6 MB, count : 565
+00:00:48  4345MB         |      Files : 16 KB, count : 5
+00:00:48  4345MB         |        Format 'constant' : 496 B, count : 1
+00:00:48  4345MB         |          Image inputs : 16 B, count : 1
+00:00:48  4345MB         |          Image specs : 8 B, count : 1
+00:00:48  4345MB         |        Format 'openexr' : 16 KB, count : 4
+00:00:48  4345MB         |          Image inputs : 1 KB, count : 4
+00:00:48  4345MB         |          Image specs : 32 B, count : 4
+00:00:48  4345MB         |          Subimages : 12 KB, count : 4
+00:00:48  4345MB         |            Level infos : 12 KB, count : 45
+00:00:48  4345MB         |              Image specs : 10 KB, count : 90
+00:00:48  4345MB         |                Members : 14 KB
+00:00:48  4345MB         |                Extra attributes : 1 KB
+00:00:48  4345MB         |                Channel names : 3 KB
+00:00:48  4345MB         |    Image file statistics:
+00:00:48  4345MB         |          opens   tiles    MB read   --redundant--   I/O time  res              File
+00:00:48  4345MB         |    BROKEN                                                                      C:/Users/n01682001/Desktop/Render_Farm_Proyect/Render_Farm_Proyect//sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Shoes_Diffuse.png
+00:00:48  4345MB         |        2    1      215        1.7                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Metalness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[141,47,16,4,1,1,1,1,1,1,1]
+00:00:48  4345MB         |        3    1       88        0.7                  0.0s       1024x1024x1.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_Roughness.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[49,21,8,3,1,1,1,1,1,1,1]
+00:00:48  4345MB         |        4    1      215        5.0                  0.1s       1024x1024x3.f16  X:/Farm_Staging/converged/sourceimages/Office/P_Cubical_KMP_Material _21_SSS_1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.jpg.tx  MIP-COUNT[141,47,16,4,1,1,1,1,1,1,1]
+00:00:48  4345MB         |        5    1       47        1.1                  0.0s       2048x2048x3.f16  X:/Farm_Staging/converged/sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Diffuse.1001_sRGB Encoded Rec.709 (sRGB)_ACEScg.png.tx  MIP-COUNT[0,7,18,13,4,1,1,1,1,0,0,1]
+00:00:48  4345MB         |  
+00:00:48  4345MB         |    Tot:     4      565        8.5   (    0    0.0) 0.1s     
+00:00:48  4345MB         |    1 was constant-valued in all pixels
+00:00:48  4345MB         |    Broken or invalid files: 1
+00:00:48  4345MB         |        1  C:/Users/n01682001/Desktop/Render_Farm_Proyect/Render_Farm_Proyect//sourceimages/TexturesSam/Sam_Skin_Texture/Sam_Shoes_Diffuse.png
+00:00:48  4345MB         |  -----------------------------------------------------------------------------------
+00:00:48  4345MB         |  number of warnings, warning type:
+00:00:48  4345MB         |      1:  %s: could not read %s parameter "%s"
+00:00:48  4345MB         |      1:  [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+00:00:48  4345MB         |  -----------------------------------------------------------------------------------
+00:00:48  4345MB         |  performance warnings:
+00:00:48  4345MB WARNING |   Rendering CPU utilization was only 45%. Your render may be bound by a single threaded process or I/O.
+00:00:48  4345MB         |  -----------------------------------------------------------------------------------
+Scene X:\Farm_Staging\converged\scenes\lighting\S_Scene1_JCF.ma completed.
+00:00:48  4091MB         |    unloading 11 plugins
+00:00:48  4091MB         |     closing alembic_proc.dll ...
+00:00:48  4091MB         |     closing usd_proc.dll ...
+00:00:48  4084MB         |     closing hairPhysicalShader_shaders.dll ...
+00:00:48  4084MB         |     closing lookdevkit_shaders.dll ...
+00:00:48  4084MB         |     closing mtoa_shaders.dll ...
+00:00:48  4084MB         |     closing renderSetup_shaders.dll ...
+00:00:48  4084MB         |     closing xgenSpline_shaders.dll ...
+00:00:48  4084MB         |     closing mtoa_ParticleVolume_proc.dll ...
+00:00:48  4084MB         |     closing xgenSpline_procedural.dll ...
+00:00:48  4084MB         |     closing xgen_procedural.dll ...
+00:00:48  4084MB         |     closing arnold_bifrost.dll ...
+00:00:48  4084MB         |    unloading plugins done
+00:00:49  4084MB         |   Arnold shutdown
+00:00:49  4069MB         |   Installing system handler with mask 0

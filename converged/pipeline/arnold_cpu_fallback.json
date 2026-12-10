@@ -1,0 +1,50 @@
+{
+  "preset_name": "Film304_Arnold_CPU_Default",
+  "arnold_render_options": {
+    "renderDevice": 0,
+    "aovMode": 1,
+    "outputVarianceAOVs": 0,
+    "ignoreDisplacement": 1,
+    "autoTx": 0,
+    "AASamples": 3,
+    "enableAdaptiveSampling": 1,
+    "AASamplesMax": 12,
+    "AAAdaptiveThreshold": 0.02,
+    "GIDiffuseSamples": 0,
+    "GISpecularSamples": 0,
+    "GITransmissionSamples": 0,
+    "GISssSamples": 0,
+    "GIVolumeSamples": 0,
+    "GIDiffuseDepth": 0,
+    "GISpecularDepth": 1,
+    "GITotalDepth": 2
+  },
+  "denoiser": {
+    "node_type": "aiImagerDenoiserOidn",
+    "alias": "denoiser_oidn",
+    "layerSelection": "RGBA",
+    "disable_default_arnold_denoiser": true
+  },
+  "filter": {
+    "aiTranslator": "contour",
+    "width": 1.65
+  },
+  "driver": {
+    "aiTranslator": "exr",
+    "mergeAOVs": 1,
+    "halfPrecision": 1,
+    "exrCompression_zips_index": 2,
+    "rgba": true,
+    "preserveLayerName": 0
+  },
+  "aovs": {
+    "whitelist": ["RGBA", "Z", "N", "crypto_object"],
+    "RGBA_filter": "contour (1.65)",
+    "Z_filter": "closest",
+    "N_filter": "closest",
+    "crypto_object_depth": 6,
+    "crypto_object_filter": "cryptomatte (gaussian 2.0)",
+    "denoise_beauty_only": true
+  },
+  "notes": "Production default for mixed lab machines (contour_filter is CPU-native). ignoreDisplacement=1 eliminates O_Keyboard_KS* 10.8 GB displacement spike."
+}

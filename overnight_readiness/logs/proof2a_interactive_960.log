@@ -1,0 +1,199 @@
+builtins : WARNING : Reloading dcc_mcp_* from C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python (cached modules were not from this module root)
+builtins : INFO : dcc-mcp-maya: faulthandler crash log enabled at C:\Users\froma\AppData\Local\Temp\dcc-mcp-maya\maya-faulthandler-1956.log
+dcc_mcp_core._server.observability : INFO : [maya] File logging enabled → C:\Users\froma\AppData\Local\dcc-mcp\log/dcc-mcp-maya.1956.*.log
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-maya 0.9.45 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_maya\__init__.py)
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-core 0.20.53 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_core\__init__.py)
+dcc_mcp_core.server_base : INFO : [maya] dcc-mcp-core 0.20.53 (pid=1956, python=3.13.9, platform=win32)
+dcc_mcp_core._server.observability : INFO : [maya] Job persistence enabled → C:\Users\froma\AppData\Local\dcc-mcp\log\dcc-mcp-maya-1956-jobs.db
+2026-12-10T17:33:49.901308Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 0 skill(s) across 1 search path(s)
+2026-12-10T17:33:49.901388Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::discovery_impl: SkillCatalog: discovered 0 new skill(s), total 0
+2026-12-10T17:33:49.901396Z  INFO ThreadId(01) dcc_mcp_http_py::bridge: create_skill_server(maya): discovered 0 skill(s)
+2026-12-10T17:33:49.901407Z  INFO ThreadId(01) dcc_mcp_http_py::bridge: create_skill_server(maya): discovered 0 accumulated skill(s)
+2026-12-10T17:33:49.903303Z DEBUG ThreadId(01) opentelemetry: name="NoopMeterProvider.MeterCreation" meter_name="dcc-mcp-maya" Meter was obtained from a NoopMeterProvider. No metrics will be recorded. If global::meter_with_scope()/meter() was used, ensure that a valid MeterProvider is set globally before creating Meter.
+dcc_mcp_maya.server : INFO : [maya] Job storage: C:\Users\froma\AppData\Roaming\dcc-mcp\dcc-mcp-maya\jobs.db
+2026-12-10T17:33:49.905120Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: main-thread dispatcher attached — tools/call will route through DccDispatcher::post
+2026-12-10T17:33:49.905545Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: in-process executor registered — load_skill() will use in-process handlers (issue #464)
+dcc_mcp_core._server.execution_bridge : INFO : [maya] Host execution bridge registered (dispatcher=MayaCallableDispatcher, host_dispatcher_attached=False)
+2026-12-10T17:33:49.905778Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: readiness probe installed — /mcp and /v1/call will share it (issue #714)
+dcc_mcp_maya._readiness : INFO : [maya] readiness: dcc-ready — main thread is pumping
+2026-12-10T17:33:49.927661Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 38 skill(s) across 7 search path(s)
+2026-12-10T17:33:49.958357Z DEBUG ThreadId(01) dcc_mcp_skills::loader: skill maya-scripting: unknown metadata.dcc-mcp.introspection key — ignoring
+2026-12-10T17:33:49.970143Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::discovery_impl: SkillCatalog: discovered 38 new skill(s), total 38
+dcc_mcp_core._server.skill_discovery : INFO : [maya] Skills discovered: 38 from 7 path(s)
+2026-12-10T17:33:49.970984Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::loading_impl: SkillCatalog: loaded skill 'maya-scripting' (13 tools registered, handlers: in-process)
+2026-12-10T17:33:49.971848Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::loading_impl: SkillCatalog: loaded skill 'maya-scene' (24 tools registered, handlers: in-process)
+dcc_mcp_core._server.skill_discovery : INFO : [maya] Minimal mode: 2 skill(s) loaded eagerly
+2026-12-10T17:33:49.986311Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 38 skill(s) across 7 search path(s)
+2026-12-10T17:33:50.022253Z DEBUG ThreadId(01) dcc_mcp_skills::loader: skill maya-scripting: unknown metadata.dcc-mcp.introspection key — ignoring
+dcc_mcp_maya._project_tools : INFO : [maya] project tools registered (default scene=<none>)
+dcc_mcp_maya.server : INFO : [maya] builtin action registration completed success=True phases=10 elapsed=0.135s
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-maya 0.9.45 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_maya\__init__.py)
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-core 0.20.53 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_core\__init__.py)
+2026-12-10T17:33:50.062314Z DEBUG ThreadId(01) opentelemetry_sdk: name="MeterProvider.Building" builder="MeterProviderBuilder { resource: Some(Resource { inner: ResourceInner { attrs: {Owned(\"dcc.pid\"): String(Owned(\"1956\")), Static(\"service.name\"): String(Owned(\"dcc-mcp-maya\")), Static(\"service.version\"): String(Owned(\"0.20.53\")), Owned(\"dcc.name\"): String(Owned(\"maya\"))}, schema_url: None } }), readers: [], views: 0 }"
+2026-12-10T17:33:50.062346Z DEBUG ThreadId(01) opentelemetry_sdk: name="MeterProvider.Built"
+2026-12-10T17:33:50.062400Z  INFO ThreadId(01) opentelemetry: name="MeterProvider.GlobalSet" Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope().
+dcc_mcp_core._server.observability : INFO : [maya] In-process telemetry (metrics) enabled
+2026-12-10T17:33:50.086659Z DEBUG ThreadId(01) dcc_mcp_http::server: JobManager storage recovery found no in-flight rows policy="drop"
+2026-12-10T17:33:50.087046Z  INFO ThreadId(01) dcc_mcp_http::handler::rmcp_mount: rmcp MCP endpoint mounted at /mcp (legacy + 2026 stateless dispatcher)
+2026-12-10T17:33:50.087501Z  INFO ThreadId(01) dcc_mcp_http::server: MCP HTTP server maya-mcp v0.9.45 listening on http://127.0.0.1:55072/mcp server_name=maya-mcp server_version=0.9.45
+dcc_mcp_core._server.lifecycle_controller : INFO : [maya] MCP server v0.9.45 started at http://127.0.0.1:55072/mcp
+dcc_mcp_maya.sidecar._supervisor : INFO : dcc-mcp-maya: spawning sidecar C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\scripts\dcc-mcp-server.exe (qt_port=55077, watch_pid=1956, qt_binding=PySide6)
+============================================================
+  dcc-mcp-maya v0.9.45  |  Maya 2027
+============================================================
+  Instance URL : http://127.0.0.1:55072/mcp
+  Gateway      : sidecar-managed (port 9765, starting...)
+  Connect MCP client to: http://127.0.0.1:55072/mcp
+============================================================
+============================================================
+  dcc-mcp-maya v0.9.45
+============================================================
+  Binary       : C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\scripts\dcc-mcp-server.exe
+  PID          : 39828
+  Qt server    : 127.0.0.1:55077  (PySide6)
+  host-rpc URI : qtserver://127.0.0.1:55077
+  watch-pid    : 1956 (Maya)
+  Gateway      : http://127.0.0.1:9765/mcp  (sidecar-managed)
+  stdout log   : C:\Users\froma\AppData\Local\Temp\dcc-mcp-registry\logs\dcc-mcp-sidecar-1956-20261210-123350.stdout.log
+  stderr log   : C:\Users\froma\AppData\Local\Temp\dcc-mcp-registry\logs\dcc-mcp-sidecar-1956-20261210-123350.stderr.log
+============================================================
+mcp-for-maya userSetup: could not open commandPort: Maya command error
+00:00:00   595MB         | log started Thu Dec 10 12:33:51 2026
+00:00:00   595MB         | Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:00   595MB         | running on fromage, pid=1956
+00:00:00   595MB         |  1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:00   595MB         |  NVIDIA driver version 595.95
+00:00:00   595MB         |  GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (4960MB available) (NVLink:0)
+00:00:00   595MB         |  Windows 10 (version 10.0, build 26300)
+00:00:00   595MB         |  soft limit for open files changed from 512 to 2048
+00:00:00   595MB         |  
+00:00:00   595MB         | Installing system handler with mask 255
+00:00:01   858MB         | [metadata] loading metadata file: C:\Program Files\Autodesk\Arnold\Maya2027\bin\arnold.mtd
+00:00:01   861MB         | loading plugins from C:\Program Files\Autodesk\Arnold\Maya2027\bin\..\plugins ...
+00:00:01   861MB         |  alembic_proc.dll: alembic uses Arnold 7.5.2.0
+00:00:01   895MB         |  usd_proc.dll: usd uses Arnold 7.5.2.0
+00:00:01   896MB         | loaded 2 plugins from 2 lib(s) in 0:00.02
+00:00:01   910MB         |  unloading 2 plugins
+00:00:01   910MB         |   closing alembic_proc.dll ...
+00:00:01   910MB         |   closing usd_proc.dll ...
+00:00:01   903MB         |  unloading plugins done
+00:00:01   903MB         | Arnold shutdown
+00:00:01   888MB         | Installing system handler with mask 0
+// Bifrost: Pre-loaded mayaUsdPlugin to access proper Maya USD libraries.
+Loading Bifrost version 3.1.0.8-202604141530-f322b89
+Loading library: Amino, version: 3.1.0.8, from: Autodesk.
+Loading library: bif, version: 3.1.0.8, from: Autodesk.
+Loading library: geometries, version: 3.1.0.8, from: Autodesk.
+Loading library: fluids, version: 3.1.0.8, from: Autodesk.
+Loading library: particles, version: 3.1.0.8, from: Autodesk.
+Loading library: file, version: 3.1.0.8, from: Autodesk.
+Loading library: machine_learning, version: 3.1.0.8, from: Autodesk.
+Loading library: mpm, version: 3.1.0.8, from: Autodesk.
+Loading library: rigid_bodies, version: 3.1.0.8, from: Autodesk.
+Loading library: ocean, version: 3.1.0.8, from: Autodesk.
+Loading library: nucleus, version: 3.1.0.8, from: Autodesk.
+Loading library: scatter, version: 3.1.0.8, from: Autodesk.
+Loading library: simulation, version: 3.1.0.8, from: Autodesk.
+Loading library: rigging, version: 3.1.0.8, from: Autodesk.
+Loading library: fields, version: 3.1.0.8, from: Autodesk.
+Loading library: wedging, version: 3.1.0.8, from: Autodesk.
+Loading library: graphs, version: 3.1.0, from: Autodesk.
+Loading library: AminoMayaTranslation, from: Autodesk.
+Loading library: fcurveMayaTranslations, from: Autodesk.
+Loading library: bifrostObjectMayaTranslations, from: Autodesk.
+Loading library: riggingMayaTranslations, from: Autodesk.
+Loading library: usd_pack, version: 1.4.3, from: Autodesk.
+Loading library: usdMayaTranslations, version: 1.4.3, from: Autodesk.
+Initialized VP2.0 renderer {
+  Version : 2016.11.62.12. Feature Level 4.
+  Adapter : NVIDIA GeForce RTX 4070 SUPER/PCIe/SSE2
+  Vendor ID: 4318. Device ID : 10115
+  Driver : .
+  API : OpenGL V.4.6.
+  Max texture size : 32768 * 32768.
+  Max texture coords : 8
+  Shader versions supported (Vertex: 4, Geometry: 4, Pixel 4).
+  Shader compiler profile : (Best card profile)
+  Active stereo support available : 0
+  GPU Memory Limit : 12282 MB.
+  CPU Memory Limit : 62021.3 MB.
+}
+OpenCL evaluator is attempting to initialize OpenCL.
+Detected 1 OpenCL Platforms: 
+ 0: NVIDIA Corporation. NVIDIA CUDA. OpenCL 3.0 CUDA 13.2.74.
+ Supported extensions: cl_khr_global_int32_base_atomics cl_khr_global_int32_extended_atomics cl_khr_local_int32_base_atomics cl_khr_local_int32_extended_atomics cl_khr_fp64 cl_khr_3d_image_writes cl_khr_byte_addressable_store cl_khr_icd cl_khr_gl_sharing cl_nv_compiler_options cl_nv_device_attribute_query cl_nv_pragma_unroll cl_nv_d3d10_sharing cl_khr_d3d10_sharing cl_nv_d3d11_sharing cl_nv_copy_opts cl_nv_create_buffer cl_khr_int64_base_atomics cl_khr_int64_extended_atomics cl_khr_device_uuid cl_khr_pci_bus_info cl_khr_external_semaphore cl_khr_external_memory cl_khr_external_semaphore_win32 cl_khr_external_memory_win32 cl_khr_semaphore 
+ Selected matching OpenCL Platform: NVIDIA Corporation NVIDIA CUDA OpenCL 3.0 CUDA 13.2.74.
+OpenCL evaluator choosing OpenCL platform NVIDIA Corporation.
+OpenCL evaluator is unable to find a GPU device that can share VBOs with OpenGL.
+Warning: Fragment BIFisoSurfaceVoxelFragmentVtt missing Cg implementation
+Warning: Fragment BIFisoSurfaceVoxelFragmentVttInteractive missing Cg implementation
+Warning: Fragment BIFvolumeVoxelFragmentVtt missing Cg implementation
+00:00:00  2734MB         | log started Thu Dec 10 12:33:59 2026
+00:00:00  2734MB         | Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:00  2734MB         | running on fromage, pid=1956
+00:00:00  2734MB         |  1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:00  2749MB         |  NVIDIA driver version 595.95
+00:00:00  2749MB         |  GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (4898MB available) (NVLink:0)
+00:00:00  2749MB         |  Windows 10 (version 10.0, build 26300)
+00:00:00  2749MB         |  soft limit for open files is set at 2048
+00:00:00  2749MB         |  
+00:00:00  2749MB         | Installing system handler with mask 255
+00:00:00  2757MB         | [metadata] loading metadata file: C:\Program Files\Autodesk\Arnold\Maya2027\bin\arnold.mtd
+00:00:00  2760MB         | loading plugins from C:\Program Files\Autodesk\Arnold\Maya2027\bin\..\plugins ...
+00:00:00  2760MB         |  alembic_proc.dll: alembic uses Arnold 7.5.2.0
+00:00:00  2812MB         |  usd_proc.dll: usd uses Arnold 7.5.2.0
+00:00:00  2812MB         | loaded 2 plugins from 2 lib(s) in 0:00.01
+Bifrost: New GraphContainerPreview added to the Workspace.
+Warning: The mesh |group1|O_WallWindow_ZMJ|O_WallWindow_ZMJShape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: The mesh |group1|O_TeaHolder_ZMJ|O_TeaHolder_ZMJShape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: The mesh |group1|O_CoffeeBag_ZMJ|O_CoffeeBag_ZMJShape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: The mesh |group1|O_CoffeeBag_ZMJ1|O_CoffeeBag_ZMJ1Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: The mesh |DonutBox_Main_CTL|Donutbox_TopGRPwswwd|Dontubox_Baseqw|O_DonutBoxBase_KS|O_DonutBoxBase_KSShape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: The mesh |group14|O_WallWindow_ZMJ1|O_WallWindow_ZMJ1Shape contains invalid or unused components.  These can be cleaned up using the Mesh Cleanup dialog.
+Warning: Errors have occurred while reading this scene that may result in data loss.
+Read 3 files in  12.2 seconds.
+Error: line 1: line 1: menuSet: There are no menuSets to query.
+Error: line 1: line 1: Error evaluating argument at position 1 in procedure "findMenuSetFromLabel".
+Error: line 1: Bifrost: The user's default publishing location does not exist: C:/Users/froma/Autodesk/Bifrost/Compounds
+Exporting Arnold Scene...
+00:00:03  2971MB WARNING |   defaultArnoldDriver/driver_exr: could not read STRING parameter "compression"
+[Library] Error: Bifrost: The user's default publishing location does not exist: C:/Users/froma/Autodesk/Bifrost/Compounds
+[Library] Info: Info: Loading library: Amino, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: bif, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: geometries, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: fluids, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: particles, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: file, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: machine_learning, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: mpm, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: rigid_bodies, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: ocean, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: nucleus, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: scatter, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: simulation, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: rigging, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: fields, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: wedging, version: 3.1.0.8, from: Autodesk.
+[Library] Info: Info: Loading library: graphs, version: 3.1.0, from: Autodesk.
+[Library] Info: Info: Loading library: usd_pack, version: 1.4.3, from: Autodesk.
+[Library] Info: Info: Loading library: arnold, from: Autodesk.
+00:00:08  4546MB WARNING | /GRP_Volumetric_FX/VOL_SteamPlume_01/VOL_SteamPlume_01Shape: parameter "opaque" is deprecated
+00:00:08  4579MB WARNING | /GRP_Volumetric_FX/VOL_SteamPlume_00/VOL_SteamPlume_00Shape: parameter "opaque" is deprecated
+00:00:09  4602MB         | log started Thu Dec 10 12:34:08 2026
+00:00:09  4602MB         | Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+00:00:09  4602MB         | host application: MtoA 5.6.2 0fb4635c (HEAD) Maya 2027.2
+00:00:09  4602MB         | running on fromage, pid=1956
+00:00:09  4602MB         |  1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+00:00:09  4602MB         |  NVIDIA driver version 595.95
+00:00:09  4602MB         |  GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (4949MB available) (NVLink:0)
+00:00:09  4602MB         |  Windows 10 (version 10.0, build 26300)
+00:00:09  4602MB         |  soft limit for open files is set at 2048
+00:00:09  4602MB         |  
+00:00:10  5296MB WARNING |  [disp] /group1/O_EsspressoPlate_ZMJ85/O_EsspressoPlate_ZMJ85Shape: padding is at least 10x smaller than it should be! given disp_padding: 0, recommended: 0.21150884
+00:00:10  5297MB WARNING |  [disp] /group1/O_EsspressoPlate_ZMJ84/O_EsspressoPlate_ZMJ84Shape: padding is at least 10x smaller than it should be! given disp_padding: 0, recommended: 0.21150884
+00:00:10  5300MB WARNING |  [disp] /group1/O_EsspressoPlate_ZMJ58/O_EsspressoPlate_ZMJ58Shape: padding is at least 10x smaller than it should be! given disp_padding: 0, recommended: 0.21150884
+00:00:10  5300MB WARNING |  [disp] /group1/O_CoffeeBag_ZMJ1/O_CoffeeBag_ZMJ1Shape: padding is at least 10x smaller than it should be! given disp_padding: 0, recommended: 0.378318757
+00:00:10  5300MB WARNING |  [disp] /group1/O_EsspressoPlate_ZMJ59/O_EsspressoPlate_ZMJ59Shape: padding is at least 10x smaller than it should be! given disp_padding: 0, recommended: 0.21150884
+00:07:19  5769MB WARNING |  found NaN/inf in AIT_PBR_028.out.RGB when shading object /group1/O_Backsplash_ZMJ/O_Backsplash_ZMJShape
+
+[TIMEOUT after 600s]

@@ -1,0 +1,331 @@
+#! C:/Program Files/Nuke17.1v1/nuke-17.1.1.dll -nx
+#write_info Render_Node file:"" format:"2500 1250 1" chans:":rgba.red:rgba.green:rgba.blue:" framerange:"1 100" fps:"0" colorspace:"default" datatype:"unknown" transfer:"unknown" views:"main" colorManagement:"Nuke"
+version 17.1 v1
+define_window_layout_xml {<?xml version="1.0" encoding="UTF-8"?>
+<layout version="1.0">
+    <window x="0" y="0" w="1919" h="1001" screen="0">
+        <splitter orientation="1">
+            <split size="40"/>
+            <dock id="" hideTitles="1" activePageId="Toolbar.1">
+                <page id="Toolbar.1"/>
+            </dock>
+            <split size="1256" stretch="1"/>
+            <splitter orientation="2">
+                <split size="562"/>
+                <dock id="" activePageId="Viewer.1">
+                    <page id="Viewer.1"/>
+                </dock>
+                <split size="396"/>
+                <dock id="" activePageId="DAG.1" focus="true">
+                    <page id="DAG.1"/>
+                    <page id="Curve Editor.1"/>
+                    <page id="DopeSheet.1"/>
+                </dock>
+            </splitter>
+            <split size="615"/>
+            <dock id="" activePageId="Properties.1">
+                <page id="Properties.1"/>
+                <page id="uk.co.thefoundry.backgroundrenderview.1"/>
+                <page id="Scenegraph.1"/>
+            </dock>
+        </splitter>
+    </window>
+</layout>
+}
+Root {
+ inputs 0
+ gsv  {
+  __default__ {
+  }
+  __panel__ {
+   tab {Main}
+  }
+ 
+}
+ name "D:/5TO SEMESTRE/animation/Nuke_Base_File/Nuke_ShortFilm_BaseFile_OSC.nk"
+ format "1920 1080 0 0 1920 1080 1 HD_1080"
+ proxy_type scale
+ proxy_format "1024 778 0 0 1024 778 1 1K_Super_35(full-ap)"
+ colorManagement Nuke
+ workingSpaceLUT linear
+ monitorLut sRGB
+ monitorOutLUT rec709
+ int8Lut sRGB
+ int16Lut sRGB
+ logLut Cineon
+ floatLut linear
+}
+BackdropNode {
+ inputs 0
+ name Background_Layer
+ xpos -129
+ ypos 391
+ bdwidth 510
+ bdheight 286
+}
+BackdropNode {
+ inputs 0
+ name Charcters_Layer
+ xpos -727
+ ypos -57
+ bdwidth 509
+ bdheight 294
+}
+Read {
+ inputs 0
+ file_type jpeg
+ file "D:/5TO SEMESTRE/animation/Nuke_Base_File/Images/Mokeup_Image.jpg"
+ format "2500 1250 0 0 2500 1250 1 "
+ origset true
+ name AO_RLAYER
+ xpos -3
+ ypos -202
+}
+Blur {
+ size {{parent.Blur2.size x1 0}}
+ name Blur3
+ xpos 128
+ ypos -178
+}
+Read {
+ inputs 0
+ file_type jpeg
+ file "D:/5TO SEMESTRE/animation/Nuke_Base_File/Images/Mokeup_Image.jpg"
+ format "2500 1250 0 0 2500 1250 1 "
+ origset true
+ name Characters_Rlayer
+ xpos -708
+ ypos 60
+}
+set Ne32a8000 [stack 0]
+Dot {
+ name Dot1
+ xpos -674
+ ypos -3
+}
+Shuffle2 {
+ fromInput1 {
+  {0}
+  B
+ }
+ fromInput2 {
+  {0}
+  B
+ }
+ name Specular_Shuffle
+ xpos -545
+ ypos -30
+ postage_stamp true
+}
+Grade {
+ name Ligth_color
+ xpos -435
+ ypos -7
+}
+push $Ne32a8000
+Shuffle2 {
+ fromInput1 {
+  {0}
+  B
+ }
+ fromInput2 {
+  {0}
+  B
+ }
+ name Diffuse_Indirect
+ xpos -544
+ ypos 67
+ postage_stamp true
+}
+push $Ne32a8000
+Dot {
+ name Dot2
+ xpos -674
+ ypos 185
+}
+Shuffle2 {
+ fromInput1 {
+  {0}
+  B
+ }
+ fromInput2 {
+  {0}
+  B
+ }
+ name Diffuse_Direct
+ xpos -540
+ ypos 158
+ postage_stamp true
+}
+Merge2 {
+ inputs 2
+ operation plus
+ name Merge2
+ xpos -314
+ ypos 181
+}
+Merge2 {
+ inputs 2
+ operation plus
+ name Merge1
+ xpos -314
+ ypos -7
+}
+Grade {
+ name Color_Correction
+ xpos -169
+ ypos -7
+}
+Saturation {
+ name Saturation1
+ xpos -17
+ ypos -7
+}
+Blur {
+ name Blur2
+ xpos 128
+ ypos -13
+}
+Read {
+ inputs 0
+ file_type jpeg
+ file "D:/5TO SEMESTRE/animation/Nuke_Base_File/Images/Mokeup_Image.jpg"
+ format "2500 1250 0 0 2500 1250 1 "
+ origset true
+ name Shadows_RLAYER
+ xpos 1
+ ypos 231
+}
+Blur {
+ name Blur1
+ xpos 132
+ ypos 255
+}
+Read {
+ inputs 0
+ file_type jpeg
+ file "D:/5TO SEMESTRE/animation/Nuke_Base_File/Images/Mokeup_Image.jpg"
+ format "2500 1250 0 0 2500 1250 1 "
+ origset true
+ name Background_Rlayer
+ xpos -118
+ ypos 503
+}
+set Ne32a8a00 [stack 0]
+Dot {
+ name Dot3
+ xpos -84
+ ypos 446
+}
+Shuffle2 {
+ fromInput1 {
+  {0}
+  B
+ }
+ fromInput2 {
+  {0}
+  B
+ }
+ name Specular_Shuffle1
+ xpos 45
+ ypos 419
+ postage_stamp true
+}
+Grade {
+ name Ligth_color1
+ xpos 155
+ ypos 442
+}
+push $Ne32a8a00
+Shuffle2 {
+ fromInput1 {
+  {0}
+  B
+ }
+ fromInput2 {
+  {0}
+  B
+ }
+ name Diffuse_Indirect1
+ xpos 46
+ ypos 510
+ postage_stamp true
+}
+push $Ne32a8a00
+Dot {
+ name Dot4
+ xpos -84
+ ypos 634
+}
+Shuffle2 {
+ fromInput1 {
+  {0}
+  B
+ }
+ fromInput2 {
+  {0}
+  B
+ }
+ name Diffuse_Direct1
+ xpos 50
+ ypos 607
+ postage_stamp true
+}
+Merge2 {
+ inputs 2
+ operation plus
+ name Merge3
+ xpos 276
+ ypos 630
+}
+Merge2 {
+ inputs 2
+ operation plus
+ name Merge4
+ xpos 276
+ ypos 442
+}
+Merge2 {
+ inputs 2
+ name Merge_Shadow_Background
+ xpos 276
+ ypos 261
+}
+Merge2 {
+ inputs 2
+ name Merge_Character_BackG
+ xpos 276
+ ypos -7
+}
+Merge2 {
+ inputs 2
+ operation multiply
+ name Merge_AO_Character
+ xpos 276
+ ypos -172
+}
+Grade {
+ name Grade1
+ xpos 433
+ ypos -172
+}
+set Nea691e00 [stack 0]
+Viewer {
+ frame 1
+ frame_range 1-100
+ render_settings_schema false
+ monitorOutNDISenderName "NukeX - untitled - Viewer1"
+ monitorOutOutputTransform rec709
+ name Viewer1
+ xpos 648
+ ypos -172
+}
+push $Nea691e00
+Write {
+ ocioColorspace scene_linear
+ display default
+ view sRGB
+ name Render_Node
+ xpos 433
+ ypos -275
+}

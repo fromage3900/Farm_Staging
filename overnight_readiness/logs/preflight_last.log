@@ -1,0 +1,650 @@
+
+Starting "C:\Program Files\Autodesk\Maya2027\bin\mayabatch.exe"
+00:00:00   652MB         | log started Thu Dec 10 12:44:15 2026
+
+00:00:00   652MB         | Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+
+00:00:00   652MB         | running on fromage, pid=13332
+
+00:00:00   652MB         |  1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+
+00:00:00   652MB         |  NVIDIA driver version 595.95
+
+00:00:00   652MB         |  GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6192MB available) (NVLink:0)
+
+00:00:00   652MB         |  Windows 10 (version 10.0, build 26300)
+
+00:00:00   652MB         |  soft limit for open files changed from 512 to 2048
+
+00:00:00   652MB         |  
+
+00:00:00   652MB         | Installing system handler with mask 255
+
+00:00:02   961MB         | [metadata] loading metadata file: C:\Program Files\Autodesk\Arnold\Maya2027\bin\arnold.mtd
+
+00:00:02   964MB         | loading plugins from C:\Program Files\Autodesk\Arnold\Maya2027\bin\..\plugins ...
+
+00:00:02   964MB         |  alembic_proc.dll: alembic uses Arnold 7.5.2.0
+
+00:00:02   998MB         |  usd_proc.dll: usd uses Arnold 7.5.2.0
+
+00:00:02   998MB         | loaded 2 plugins from 2 lib(s) in 0:00.03
+
+00:00:02  1012MB         |  unloading 2 plugins
+
+00:00:02  1012MB         |   closing alembic_proc.dll ...
+
+00:00:02  1012MB         |   closing usd_proc.dll ...
+
+00:00:02  1005MB         |  unloading plugins done
+
+00:00:02  1005MB         | Arnold shutdown
+
+00:00:02   990MB         | Installing system handler with mask 0
+
+bifrostGraph::bifrostRiggingMenu: (kFailure): Unexpected Internal Failure
+
+Initialized VP2.0 renderer {
+
+  Version : 2016.11.62.12. Feature Level 5.
+
+  Adapter : NVIDIA GeForce RTX 4070 SUPER/PCIe/SSE2
+
+  Vendor ID: 4318. Device ID : 10115
+
+  Driver : C:\WINDOWS\System32\DriverStore\FileRepository\nvhdc.inf_amd64_b1ac92a5da30b00b\nvoglv64.dll.dll:32.0.15.9595.
+
+  API : OpenGL V.4.6.
+
+  Max texture size : 16384 * 16384.
+
+  Max texture coords : 32
+
+  Shader versions supported (Vertex: 5, Geometry: 5, Pixel 5).
+
+  Shader compiler profile : (Best card profile)
+
+  Active stereo support available : 0
+
+  GPU Memory Limit : 12282 MB.
+
+  CPU Memory Limit : 62021.3 MB.
+
+  MultiDraw consolidation : enabled
+
+}
+
+OpenCL evaluator is attempting to initialize OpenCL.
+
+Detected 1 OpenCL Platforms: 
+
+ 0: NVIDIA Corporation. NVIDIA CUDA. OpenCL 3.0 CUDA 13.2.74.
+
+ Supported extensions: cl_khr_global_int32_base_atomics cl_khr_global_int32_extended_atomics cl_khr_local_int32_base_atomics cl_khr_local_int32_extended_atomics cl_khr_fp64 cl_khr_3d_image_writes cl_khr_byte_addressable_store cl_khr_icd cl_khr_gl_sharing cl_nv_compiler_options cl_nv_device_attribute_query cl_nv_pragma_unroll cl_nv_d3d10_sharing cl_khr_d3d10_sharing cl_nv_d3d11_sharing cl_nv_copy_opts cl_nv_create_buffer cl_khr_int64_base_atomics cl_khr_int64_extended_atomics cl_khr_device_uuid cl_khr_pci_bus_info cl_khr_external_semaphore cl_khr_external_memory cl_khr_external_semaphore_win32 cl_khr_external_memory_win32 cl_khr_semaphore 
+
+ Selected matching OpenCL Platform: NVIDIA Corporation NVIDIA CUDA OpenCL 3.0 CUDA 13.2.74.
+
+OpenCL evaluator choosing OpenCL platform NVIDIA Corporation.
+
+OpenCL evaluator is unable to find a GPU device that can share VBOs with OpenGL.
+
+Turtle Renderer MAYA_APP_VERSION.0.0
+
+Running Turtle startup script
+
+00:00:00  2976MB         | log started Thu Dec 10 12:44:29 2026
+
+00:00:00  2976MB         | Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+
+00:00:00  2976MB         | running on fromage, pid=13332
+
+00:00:00  2976MB         |  1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+
+00:00:00  2991MB         |  NVIDIA driver version 595.95
+
+00:00:00  2992MB         |  GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6208MB available) (NVLink:0)
+
+00:00:00  2992MB         |  Windows 10 (version 10.0, build 26300)
+
+00:00:00  2992MB         |  soft limit for open files is set at 2048
+
+00:00:00  2992MB         |  
+
+00:00:00  2992MB         | Installing system handler with mask 255
+
+00:00:00  3000MB         | [metadata] loading metadata file: C:\Program Files\Autodesk\Arnold\Maya2027\bin\arnold.mtd
+
+00:00:00  3003MB         | loading plugins from C:\Program Files\Autodesk\Arnold\Maya2027\bin\..\plugins ...
+
+00:00:00  3003MB         |  alembic_proc.dll: alembic uses Arnold 7.5.2.0
+
+00:00:00  3064MB         |  usd_proc.dll: usd uses Arnold 7.5.2.0
+
+00:00:00  3064MB         | loaded 2 plugins from 2 lib(s) in 0:00.02
+
+
+
+API error detected in D:\Jenkins\workspace\maya\src\Maya\src\AWplugins\freeze\TfreezePlugin.cpp at line 91
+
+: (kInvalidParameter): Object is incompatible with this method
+
+
+
+API error detected in D:\Jenkins\workspace\maya\src\Maya\src\AWplugins\freeze\TfreezePlugin.cpp at line 168
+
+registerExtension failed - probably due to locked nodes.
+
+     Remove locked nodes and reload the plug-in before use.
+
+maya2027 FlowRetopology Logs: C:/Users/froma/AppData/Local/Autodesk/FlowGraphEngine/maya2027/2026-12-10/FlowRetopology_20261210T174423Z_13332.log
+
+Warning: Package jaraco.functools is already loaded, but could not get version info for it.
+
+Warning: Package jaraco.context is already loaded, but could not get version info for it.
+
+# Warning: Incompatible Python package 'zipp' version (installed: 3.19.2, required >=3.20).
+
+PLUGIN_CONSTRUCT_STORAGE_PATHS optimization on
+
+PLUGIN_ENABLE_CACHING optimization on
+
+PLUGIN_ENABLE_STORAGE_CHECK optimization on
+
+PLUGIN_ENABLE_CACHING optimization on
+
+PLUGIN_ENABLE_STORAGE_CHECK optimization on
+
+MayaUSD Plugin version: 0.37.0
+
+Initializing ME Data plugin...
+
+maya2027 FlowWedging Logs: C:/Users/froma/AppData/Local/Autodesk/FlowGraphEngine/maya2027/2026-12-10/FlowWedging_20261210T174430Z_13332.log
+
+builtins : INFO : dcc-mcp-maya: faulthandler crash log enabled at C:\Users\froma\AppData\Local\Temp\dcc-mcp-maya\maya-faulthandler-13332.log
+
+dcc_mcp_core._server.observability : INFO : [maya] File logging enabled \u2192 C:\Users\froma\AppData\Local\dcc-mcp\log/dcc-mcp-maya.13332.*.log
+
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-maya 0.9.45 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_maya\__init__.py)
+
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-core 0.20.53 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_core\__init__.py)
+
+dcc_mcp_core.server_base : INFO : [maya] dcc-mcp-core 0.20.53 (pid=13332, python=3.13.9, platform=win32)
+
+dcc_mcp_core._server.observability : INFO : [maya] Job persistence enabled \u2192 C:\Users\froma\AppData\Local\dcc-mcp\log\dcc-mcp-maya-13332-jobs.db
+
+2026-12-10T17:44:33.541252Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 0 skill(s) across 1 search path(s)
+
+2026-12-10T17:44:33.541336Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::discovery_impl: SkillCatalog: discovered 0 new skill(s), total 0
+
+2026-12-10T17:44:33.541346Z  INFO ThreadId(01) dcc_mcp_http_py::bridge: create_skill_server(maya): discovered 0 skill(s)
+
+2026-12-10T17:44:33.541357Z  INFO ThreadId(01) dcc_mcp_http_py::bridge: create_skill_server(maya): discovered 0 accumulated skill(s)
+
+2026-12-10T17:44:33.542550Z DEBUG ThreadId(01) opentelemetry: name="NoopMeterProvider.MeterCreation" meter_name="dcc-mcp-maya" Meter was obtained from a NoopMeterProvider. No metrics will be recorded. If global::meter_with_scope()/meter() was used, ensure that a valid MeterProvider is set globally before creating Meter.
+
+dcc_mcp_maya.server : INFO : [maya] Job storage: C:\Users\froma\AppData\Roaming\dcc-mcp\dcc-mcp-maya\jobs.db
+
+2026-12-10T17:44:33.544390Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: main-thread dispatcher attached — tools/call will route through DccDispatcher::post
+
+2026-12-10T17:44:33.544525Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: in-process executor registered — load_skill() will use in-process handlers (issue #464)
+
+dcc_mcp_core._server.execution_bridge : INFO : [maya] Host execution bridge registered (dispatcher=MayaCallableDispatcher, host_dispatcher_attached=False)
+
+2026-12-10T17:44:33.544643Z  INFO ThreadId(01) dcc_mcp_http_py::skill_server: McpHttpServer: readiness probe installed — /mcp and /v1/call will share it (issue #714)
+
+dcc_mcp_maya._readiness : INFO : [maya] readiness: dcc-ready � main thread is pumping
+
+2026-12-10T17:44:33.563237Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 38 skill(s) across 7 search path(s)
+
+2026-12-10T17:44:33.592312Z DEBUG ThreadId(01) dcc_mcp_skills::loader: skill maya-scripting: unknown metadata.dcc-mcp.introspection key — ignoring
+
+2026-12-10T17:44:33.602589Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::discovery_impl: SkillCatalog: discovered 38 new skill(s), total 38
+
+dcc_mcp_core._server.skill_discovery : INFO : [maya] Skills discovered: 38 from 7 path(s)
+
+2026-12-10T17:44:33.603467Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::loading_impl: SkillCatalog: loaded skill 'maya-scripting' (13 tools registered, handlers: in-process)
+
+2026-12-10T17:44:33.604370Z  INFO ThreadId(01) dcc_mcp_skills::catalog::catalog::loading_impl: SkillCatalog: loaded skill 'maya-scene' (24 tools registered, handlers: in-process)
+
+dcc_mcp_core._server.skill_discovery : INFO : [maya] Minimal mode: 2 skill(s) loaded eagerly
+
+2026-12-10T17:44:33.613149Z DEBUG ThreadId(01) dcc_mcp_skills::scanner: Discovered 38 skill(s) across 7 search path(s)
+
+2026-12-10T17:44:33.640647Z DEBUG ThreadId(01) dcc_mcp_skills::loader: skill maya-scripting: unknown metadata.dcc-mcp.introspection key — ignoring
+
+dcc_mcp_maya._project_tools : INFO : [maya] project tools registered (default scene=<none>)
+
+dcc_mcp_maya.server : INFO : [maya] builtin action registration completed success=True phases=10 elapsed=0.116s
+
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-maya 0.9.45 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_maya\__init__.py)
+
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-core 0.20.53 (module: C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\dcc_mcp_core\__init__.py)
+
+2026-12-10T17:44:33.683651Z DEBUG ThreadId(01) opentelemetry_sdk: name="MeterProvider.Building" builder="MeterProviderBuilder { resource: Some(Resource { inner: ResourceInner { attrs: {Static(\"service.version\"): String(Owned(\"0.20.53\")), Owned(\"dcc.name\"): String(Owned(\"maya\")), Static(\"service.name\"): String(Owned(\"dcc-mcp-maya\")), Owned(\"dcc.pid\"): String(Owned(\"13332\"))}, schema_url: None } }), readers: [], views: 0 }"
+
+2026-12-10T17:44:33.683682Z DEBUG ThreadId(01) opentelemetry_sdk: name="MeterProvider.Built"
+
+2026-12-10T17:44:33.683732Z  INFO ThreadId(01) opentelemetry: name="MeterProvider.GlobalSet" Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope().
+
+dcc_mcp_core._server.observability : INFO : [maya] In-process telemetry (metrics) enabled
+
+2026-12-10T17:44:33.686121Z DEBUG ThreadId(01) dcc_mcp_http::server: JobManager storage recovery found no in-flight rows policy="drop"
+
+2026-12-10T17:44:33.686471Z  INFO ThreadId(01) dcc_mcp_http::handler::rmcp_mount: rmcp MCP endpoint mounted at /mcp (legacy + 2026 stateless dispatcher)
+
+2026-12-10T17:44:33.686965Z  INFO ThreadId(01) dcc_mcp_http::server: MCP HTTP server maya-mcp v0.9.45 listening on http://127.0.0.1:53459/mcp server_name=maya-mcp server_version=0.9.45
+
+dcc_mcp_core._server.lifecycle_controller : INFO : [maya] MCP server v0.9.45 started at http://127.0.0.1:53459/mcp
+
+dcc_mcp_maya.sidecar._supervisor : INFO : dcc-mcp-maya: spawning sidecar C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\scripts\dcc-mcp-server.exe (qt_port=53461, watch_pid=13332, qt_binding=PySide6)
+
+============================================================
+
+  dcc-mcp-maya v0.9.45  |  Maya 2027
+
+============================================================
+
+  Instance URL : http://127.0.0.1:53459/mcp
+
+  Gateway      : sidecar-managed (port 9765, starting...)
+
+  Connect MCP client to: http://127.0.0.1:53459/mcp
+
+============================================================
+
+============================================================
+
+  dcc-mcp-maya v0.9.45
+
+============================================================
+
+  Binary       : C:\Users\froma\OneDrive\Documents\maya\2027\modules\dcc-mcp-maya\python\scripts\dcc-mcp-server.exe
+
+  PID          : 41376
+
+  Qt server    : 127.0.0.1:53461  (PySide6)
+
+  host-rpc URI : qtserver://127.0.0.1:53461
+
+  watch-pid    : 13332 (Maya)
+
+  Gateway      : http://127.0.0.1:9765/mcp  (sidecar-managed)
+
+  stdout log   : C:\Users\froma\AppData\Local\Temp\dcc-mcp-registry\logs\dcc-mcp-sidecar-13332-20261210-124433.stdout.log
+
+  stderr log   : C:\Users\froma\AppData\Local\Temp\dcc-mcp-registry\logs\dcc-mcp-sidecar-13332-20261210-124433.stderr.log
+
+============================================================
+
+mcp-for-maya userSetup: could not open commandPort: Maya command error
+Error: file: X:/Farm_Staging/overnight_readiness/tools/license_sanity.ma line 149: The aiOptions 'defaultArnoldRenderOptions' has no '.render_device' attribute.
+
+Error: file: X:/Farm_Staging/overnight_readiness/tools/license_sanity.ma line 149: setAttr: No object matches name: .render_device
+
+Warning: file: X:/Farm_Staging/overnight_readiness/tools/license_sanity.ma line 268: Selected nodes were ignored since the 'scene' flag was used.
+
+File read in  0.034 seconds.
+
+Error: line 1: Error reading file.
+
+Error: line 1: Error reading file.
+
+Exporting Arnold Scene...
+
+WARNING |    defaultArnoldDriver/driver_exr: could not read STRING parameter "compression"
+
+Updating Arnold Scene...
+
+00:00:04  3337MB         |  log started Thu Dec 10 12:44:34 2026
+
+00:00:04  3337MB         |  Arnold 7.5.2.0 [3a23c15b] windows x86_64 icx-2025.2.0 oiio-2.6.3 osl-1.14.2 vdb-11.0.0 adlsdk-10.0.1.66 clmhub-3.3.0.15 rlm-17.0.1 optix-8.0.0 2026/06/15 06:40:04
+
+00:00:04  3337MB         |  running on fromage, pid=13332
+
+00:00:04  3337MB         |   1 x Intel(R) Core(TM) i7-14700F (28 cores, 28 logical) with 65285MB
+
+00:00:04  3337MB         |   NVIDIA driver version 595.95
+
+00:00:04  3337MB         |   GPU 0: NVIDIA GeForce RTX 4070 SUPER @ 2475MHz (compute 8.9) with 12281MB (6200MB available) (NVLink:0)
+
+00:00:04  3337MB         |   Windows 10 (version 10.0, build 26300)
+
+00:00:04  3337MB         |   soft limit for open files is set at 2048
+
+00:00:04  3337MB         |   
+
+00:00:04  3337MB         |  
+
+00:00:04  3337MB         |  authorizing with license manager: user ...
+
+00:00:05  3342MB         |  [user] authorized user "n01358429" in 0:00.89
+
+00:00:05  3342MB         |  [user] expiration date: 2027-04-12T19:59:59-04:00
+
+00:00:05  3342MB         |  
+
+00:00:05  3342MB         |  [color_manager] using color manager defaultColorMgtGlobals of type "color_manager_ocio"
+
+00:00:05  3344MB         |  [color_manager_ocio] defaultColorMgtGlobals : using OCIO configuration file C:/Program Files/Autodesk/Maya2027/resources/OCIO-configs/Maya2022-default/config.ocio
+
+00:00:05  3344MB         |  [color_manager] rendering color space is "ACEScg"
+
+00:00:05  3399MB         |   
+
+00:00:05  3399MB         |  there are 1 light and 3 objects:
+
+00:00:05  3399MB         |        1 persp_camera
+
+00:00:05  3399MB         |        1 distant_light
+
+00:00:05  3399MB         |        2 utility
+
+00:00:05  3399MB         |        1 toon
+
+00:00:05  3399MB         |        1 openpbr_surface
+
+00:00:05  3399MB         |        1 driver_exr
+00:00:05  3399MB         |        1 imager_denoiser_oidn
+
+00:00:05  3399MB         |        2 box_filter
+00:00:05  3399MB         |        1 contour_filter
+00:00:05  3399MB         |        2 polymesh
+
+00:00:05  3399MB         |        2 list_aggregate
+
+00:00:05  3399MB         |        3 color_manager_ocio
+
+00:00:05  3399MB         |   
+
+00:00:05  3399MB         |  rendering image at 160 x 90, 3 AA samples
+
+00:00:05  3399MB         |    AA samples max    12
+
+00:00:05  3399MB         |    AA adaptive threshold 0.02
+
+00:00:05  3399MB         |    AA sample clamp   <disabled>
+
+00:00:05  3399MB         |    diffuse           <disabled by samples>
+
+00:00:05  3399MB         |    specular          <disabled by samples>
+
+00:00:05  3399MB         |    transmission      <disabled by samples>
+
+00:00:05  3399MB         |    volume indirect   <disabled by samples>
+
+00:00:05  3399MB         |    total                          depth 10
+
+00:00:05  3399MB         |    bssrdf            <disabled>
+
+00:00:05  3399MB         |    light             <using per light samples>
+
+00:00:05  3399MB         |    transparency      depth 10
+
+00:00:05  3399MB         |  full scene initialize (15 nodes)
+
+00:00:05  3401MB         |   creating root object list ...
+
+00:00:05  3401MB         |  full scene initialize done in 0:00.00 (multithreaded)
+
+00:00:05  3401MB         |  fast scene update (15 of 16 nodes)
+
+00:00:05  3402MB         |   /directionalLight1/directionalLightShape1: distant_light using 1 sample, 2 volume samples
+
+00:00:05  3406MB         |   [color_manager_ocio] ai_default_color_manager_ocio : using builtin OCIO configuration file C:\Program Files\Autodesk\Arnold\Maya2027\bin\../ocio/configs/arnold/config.ocio
+
+00:00:05  3406MB         |   [OIDN]: gpu device 'NVIDIA GeForce RTX 4070 SUPER' created
+
+00:00:05  3494MB         |   [OIDN] smoke_denoiser_oidn: using 'NVIDIA GeForce RTX 4070 SUPER' for denoising
+
+00:00:05  3494MB         |   procedural instancing optimization done in 0:00.00 (0 object promoted)
+
+00:00:05  3494MB         |   scene bounds: (-4 0 -4) -> (4 1.5 4)
+
+00:00:05  3494MB         |  fast scene update done in 0:00.10 (multithreaded)
+
+00:00:05  3494MB         |  [light_sampler] Group 0: Total number of lights 1, sampled lights 0, fixed lights 1
+
+00:00:05  3494MB         |  [light_sampler] Group 0: Took 0.009000 ms to build the tree
+
+00:00:05  3494MB         |  [aov] parsing 1 drivers ...
+
+00:00:05  3494MB         |  [aov] parsing 1 render_outputs for driver: defaultArnoldDriver/driver_exr.RGBA
+
+00:00:05  3495MB         |  [aov] registered driver: "defaultArnoldDriver/driver_exr.RGBA" (driver_exr)
+
+00:00:05  3495MB         |  [aov]  * "RGBA" of type RGBA filtered by "defaultArnoldFilter/contour_filter" (contour_filter)
+
+00:00:05  3495MB         |  [aov] done preparing 14 AOVs for 3 outputs to 1 driver (0 deep AOVs)
+
+00:00:05  3495MB WARNING |  [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+
+00:00:05  3498MB         |  starting 28 bucket workers of size 64x64 ...
+
+00:00:05  4594MB         |     5% done - 23 rays/pixel
+
+00:00:05  4825MB         |    15% done - 20 rays/pixel
+
+00:00:05  5035MB         |    25% done - 14 rays/pixel
+
+00:00:05  5125MB         |    40% done - 29 rays/pixel
+
+00:00:05  5132MB         |    70% done - 18 rays/pixel
+
+00:00:05  5132MB         |   100% done - 2 rays/pixel
+
+00:00:05  5140MB         |  render done in 0:00.488
+
+00:00:05  5167MB         |  [driver_exr] writing file `C:/Users/froma/AppData/Local/Temp/film304_preflight/preflight.0001.exr'
+
+00:00:05  3586MB         | render done
+
+00:00:05  3586MB         |  
+
+00:00:05  3586MB         | -----------------------------------------------------------------------------------
+
+00:00:05  3586MB         | Outputs                  defaultArnoldDriver/driver_exr.RGBA frame time                    0:01.70    machine utilization (5.13%) 
+
+00:00:05  3586MB         |   license checkout time      0:00.89 
+
+00:00:05  3586MB         |   node init                  0:00.10 
+
+00:00:05  3586MB         |   driver init/close          0:00.07 
+
+00:00:05  3586MB         |   rendering                  0:00.48 
+
+00:00:05  3586MB         |    pixel rendering           0:00.48 
+
+00:00:05  3586MB         |   unaccounted                0:00.13 
+
+00:00:05  3586MB         |  -----------------------------------------------------------------------------------
+
+00:00:05  3586MB         |  top frame self-times by category 
+
+00:00:05  3586MB         |   RenderBucket                                                      0:00.21 (67.25%) 
+
+00:00:05  3586MB         |   sampleNextBatch                                                   0:00.05 (15.73%) 
+
+00:00:05  3586MB         |   processBucketSamples                                              0:00.01 ( 3.90%) 
+
+00:00:05  3586MB         |   TraceCameraRay                                                    0:00.00 ( 2.72%) 
+
+00:00:05  3586MB         |   sceneUpdate                                                       0:00.00 ( 1.03%) 
+
+00:00:05  3586MB         |   node_update (smoke_denoiser_oidn)                                 0:00.00 ( 1.03%) 
+
+00:00:05  3586MB         |  -----------------------------------------------------------------------------------
+
+00:00:05  3586MB         |  top frame self-times by node 
+
+00:00:05  3586MB         |   RenderBucket                                                      0:00.21 (67.25%) 
+
+00:00:05  3586MB         |   sampleNextBatch                                                   0:00.05 (15.73%) 
+
+00:00:05  3586MB         |   processBucketSamples                                              0:00.01 ( 3.90%) 
+
+00:00:05  3586MB         |   TraceCameraRay                                                    0:00.00 ( 2.72%) 
+
+00:00:05  3586MB         |   imager_denoiser_oidn:smoke_denoiser_oidn                          0:00.00 ( 1.88%) 
+
+00:00:05  3586MB         |    node_update                                                      0:00.00 ( 1.03%) 
+
+00:00:05  3586MB         |    imager_denoiser_oidn                                             0:00.00 ( 0.85%) 
+
+00:00:05  3586MB         |   openpbr_surface:openPBR_shader1                                   0:00.00 ( 1.52%) 
+
+00:00:05  3586MB         |    surface closure                                                  0:00.00 ( 0.69%) 
+
+00:00:05  3586MB         |  -----------------------------------------------------------------------------------
+
+00:00:05  3586MB         |  peak CPU memory used    5167.89MB 
+
+00:00:05  3586MB         |   at startup             2656.74MB 
+
+00:00:05  3586MB         |   AOV samples            1581.65MB 
+
+00:00:05  3586MB         |   output buffers            0.94MB 
+
+00:00:05  3586MB         |   framebuffers              0.94MB 
+
+00:00:05  3586MB         |   node overhead             0.00MB 
+
+00:00:05  3586MB         |   message passing           0.05MB 
+
+00:00:05  3586MB         |   memory pools             29.10MB 
+
+00:00:05  3586MB         |   geometry                  0.00MB 
+
+00:00:05  3586MB         |    top level                0.00MB 
+
+00:00:05  3586MB         |    polymesh                 0.00MB 
+
+00:00:05  3586MB         |     vertices                0.00MB 
+
+00:00:05  3586MB         |     vertex indices          0.00MB 
+
+00:00:05  3586MB         |     packed normals          0.00MB 
+
+00:00:05  3586MB         |     normal indices          0.00MB 
+
+00:00:05  3586MB         |     uv coords               0.00MB 
+
+00:00:05  3586MB         |     uv coords idxs          0.00MB 
+
+00:00:05  3586MB         |     uniform indices         0.00MB 
+
+00:00:05  3586MB         |     userdata                0.00MB 
+
+00:00:05  3586MB         |   accel structs             0.02MB 
+
+00:00:05  3586MB         |   strings                  24.50MB 
+
+00:00:05  3586MB         |   profiler                  0.01MB 
+
+00:00:05  3586MB         |   backtrace handler       335.26MB 
+
+00:00:05  3586MB         |   unaccounted             538.68MB 
+
+00:00:05  3586MB         |  -----------------------------------------------------------------------------------
+
+00:00:05  3586MB         |  ray counts                      ( /pixel, /sample) (% total) (avg. hits) (max hits)
+
+00:00:05  3586MB         |   camera                  272806 (  18.94,    1.00) ( 61.87%) (     0.62) (       2)
+
+00:00:05  3586MB         |   shadow                  168105 (  11.67,    0.62) ( 38.13%) (     0.11) (       1)
+
+00:00:05  3586MB         |   total                   440911 (  30.62,    1.62) (100.00%) (     0.42) (       2)
+
+00:00:05  3586MB         |  by ray depth:              0
+
+00:00:05  3586MB         |   total                   100.0% 
+
+00:00:05  3586MB         |  -----------------------------------------------------------------------------------
+
+00:00:05  3586MB         |  shader calls                    (  /pixel,  /sample) (% total)
+
+00:00:05  3586MB         |   primary                  168105 (   11.67,     0.62) (100.00%)
+
+00:00:05  3586MB         |   total                    168105 (   11.67,     0.62) (100.00%)
+
+00:00:05  3586MB         |  by ray depth:              0
+
+00:00:05  3586MB         |   total                   100.0% 
+
+00:00:05  3586MB         |  -----------------------------------------------------------------------------------
+
+00:00:05  3586MB         |  geometry                        (% hit ) (instances) (  init mem,  final mem)
+
+00:00:05  3586MB         |   top level                     1 (100.0%) (        0) (      0.00,       0.00)
+
+00:00:05  3586MB         |   polymeshes                    2 (100.0%) (        0) (      0.00,       0.00)
+
+00:00:05  3586MB         |  -----------------------------------------------------------------------------------
+
+00:00:05  3586MB         |  geometric elements              (      min) (       avg.) (      max)
+
+00:00:05  3586MB         |   objects (top level)           2 (        2) (        2.0) (        2)
+
+00:00:05  3586MB         |   polygons                    106 (        6) (       53.0) (      100)
+
+00:00:05  3586MB         |  -----------------------------------------------------------------------------------
+
+00:00:05  3586MB         |  triangle tessellation           (      min) (       avg.) (      max) (/ element) (% total)
+
+00:00:05  3586MB         |   polymeshes                 212 (       12) (      106.0) (      200) (     2.00) (100.00%)
+
+00:00:05  3586MB         |   unique triangles           212 
+
+00:00:05  3586MB         |   largest polymeshes by triangle count 
+
+00:00:05  3586MB         |         200 tris -- /LicenseTestGround/LicenseTestGroundShape
+
+00:00:05  3586MB         |          12 tris -- /LicenseTestGeo/LicenseTestGeoShape
+
+00:00:05  3586MB         |  -----------------------------------------------------------------------------------
+
+00:00:05  3586MB         |  number of warnings, warning type:
+
+00:00:05  3586MB         |      1:  %s: could not read %s parameter "%s"
+
+00:00:05  3586MB         |      1:  [imager] contour_filter is incompatible with the automatic FIS sampling mode enabled by denoiser imagers; skipping FIS setup to preserve contour anti-aliasing. Denoiser will still run but beauty AOV filtering quality may be reduced.
+
+00:00:05  3586MB         |  -----------------------------------------------------------------------------------
+
+00:00:05  3586MB         |  performance warnings:
+
+00:00:05  3586MB WARNING |   Rendering CPU utilization was only 5%. Your render may be bound by a single threaded process or I/O.
+
+00:00:05  3586MB         |  -----------------------------------------------------------------------------------
+
+Scene X:\Farm_Staging\overnight_readiness\tools\license_sanity.ma completed.
+
+00:00:06  3414MB         |    unloading 11 plugins
+
+00:00:06  3414MB         |     closing alembic_proc.dll ...
+
+00:00:06  3413MB         |     closing usd_proc.dll ...
+
+00:00:06  3407MB         |     closing hairPhysicalShader_shaders.dll ...
+
+00:00:06  3407MB         |     closing lookdevkit_shaders.dll ...
+
+00:00:06  3407MB         |     closing mtoa_shaders.dll ...
+
+00:00:06  3407MB         |     closing renderSetup_shaders.dll ...
+
+00:00:06  3407MB         |     closing xgenSpline_shaders.dll ...
+
+00:00:06  3407MB         |     closing mtoa_ParticleVolume_proc.dll ...
+
+00:00:06  3407MB         |     closing xgenSpline_procedural.dll ...
+
+00:00:06  3407MB         |     closing xgen_procedural.dll ...
+
+00:00:06  3407MB         |     closing arnold_bifrost.dll ...
+
+00:00:06  3407MB         |    unloading plugins done
+
+00:00:06  3406MB         |   Arnold shutdown
+
+00:00:06  3391MB         |   Installing system handler with mask 0
+

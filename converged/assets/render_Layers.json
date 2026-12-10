@@ -1,0 +1,181 @@
+{
+  "renderSetup": {
+    "name": "renderSetup",
+    "notes": "<Not a Render Setup template file>",
+    "renderLayers": [
+      {
+        "renderSetupLayer": {
+          "collections": [
+            {
+              "collection": {
+                "children": [
+                  {
+                    "materialOverride": {
+                      "attribute": "",
+                      "connectionStr": "aiAmbientOcclusion1SG.message",
+                      "localRender": false,
+                      "name": "materialOverride1",
+                      "selfEnabled": true
+                    }
+                  }
+                ],
+                "isolateSelected": false,
+                "name": "collection1",
+                "selector": {
+                  "simpleSelector": {
+                    "customFilterValue": "",
+                    "pattern": "",
+                    "previousPattern": "",
+                    "staticSelection": "|C_Guy:Group|C_Guy:Geometry\n|S_OfficeScene01_ENR:S_OfficeScene_ER:group1\n|S_OfficeScene01_ENR:pCube1\n|S_OfficeScene01_ENR:P_Bookshelf_PMB\n|S_OfficeScene01_ENR:P_FireExtinguisher_SY\n|S_OfficeScene01_ENR:P_Box_EF1\n|S_OfficeScene01_ENR:Vase_05\n|S_OfficeScene01_ENR:O_CoffeMug_ZMJ\n|S_OfficeScene01_ENR:O_Keyboard_KS\n|S_OfficeScene01_ENR:O_Keyboard_KS1\n|S_OfficeScene01_ENR:O_Keyboard_KS2\n|S_OfficeScene01_ENR:O_Keyboard_KS3\n|S_OfficeScene01_ENR:O_Keyboard_KS4\n|S_OfficeScene01_ENR:O_Keyboard_KS5\n|S_OfficeScene01_ENR:group3\n|S_OfficeScene01_ENR:P_Box_EF2\n|S_OfficeScene01_ENR:P_Book_PMB\n|S_OfficeScene01_ENR:group5\n|S_OfficeScene01_ENR:Pen\n|S_OfficeScene01_ENR:Pen1\n|S_OfficeScene01_ENR:Pen2\n|S_OfficeScene01_ENR:group6\n|S_OfficeScene01_ENR:P_Box_EF3\n|S_OfficeScene01_ENR:GRP_Canon_TrimSheet_CAD_Pass\n|S_OfficeScene01_ENR:LGT_Variations\n|S_OfficeScene01_ENR:P_Cubical_KMP:P_cubical_KMP\n|S_OfficeScene01_ENR:P_cubical_KMP\n|S_OfficeScene01_ENR:P_cubical_KMP025\n|S_OfficeScene01_ENR:P_cubical_KMP026\n|S_OfficeScene01_ENR:P_cubical_KMP027\n|S_OfficeScene01_ENR:P_cubical_KMP028\n|S_OfficeScene01_ENR:P_cubical_KMP029\n|S_OfficeScene01_ENR:P_cubical_KMP030\n|S_OfficeScene01_ENR:P_cubical_KMP031\n|S_OfficeScene01_ENR:P_cubical_KMP032\n|S_OfficeScene01_ENR:P_cubical_KMP033\n|S_OfficeScene01_ENR:P_cubical_KMP034\n|S_OfficeScene01_ENR:P_cubical_KMP035\n|S_OfficeScene01_ENR:P_cubical_KMP036\n|S_OfficeScene01_ENR:P_cubical_KMP037\n|S_OfficeScene01_ENR:P_cubical_KMP038\n|S_OfficeScene01_ENR:P_cubical_KMP039\n|S_OfficeScene01_ENR:P_cubical_KMP040\n|S_OfficeScene01_ENR:P_cubical_KMP041\n|S_OfficeScene01_ENR:P_cubical_KMP042\n|S_OfficeScene01_ENR:O_Printer_KS\n|S_OfficeScene01_ENR:S_Cactus_PMB\n|S_OfficeScene01_ENR:S_Cactus_PMB1\n|S_OfficeScene01_ENR:S_Whiteboard_SG\n|S_OfficeScene01_ENR:O_BreakRoomFloor_ZMJ\n|S_OfficeScene01_ENR:Calander\n|S_OfficeScene01_ENR:PencilHolder\n|S_OfficeScene01_ENR:PencilHolder1\n|S_OfficeScene01_ENR:O_Printer_KS2\n|S_OfficeScene01_ENR:P_Calendar_SG3\n|S_OfficeScene01_ENR:group\n|S_OfficeScene01_ENR:nurbsCylinder1",
+                    "typeFilter": 1
+                  }
+                },
+                "selfEnabled": true
+              }
+            }
+          ],
+          "expandedState": false,
+          "name": "AO_RLayers",
+          "renderable": true
+        }
+      },
+      {
+        "renderSetupLayer": {
+          "collections": [
+            {
+              "collection": {
+                "children": [],
+                "isolateSelected": false,
+                "name": "collection2",
+                "selector": {
+                  "simpleSelector": {
+                    "customFilterValue": "",
+                    "pattern": "",
+                    "previousPattern": "",
+                    "staticSelection": "|S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS\n|C_Guy:Group|C_Guy:Geometry",
+                    "typeFilter": 1
+                  }
+                },
+                "selfEnabled": true
+              }
+            }
+          ],
+          "expandedState": false,
+          "name": "Charater_Rlayer",
+          "renderable": true
+        }
+      },
+      {
+        "renderSetupLayer": {
+          "collections": [
+            {
+              "collection": {
+                "children": [
+                  {
+                    "collection": {
+                      "children": [
+                        {
+                          "absOverride": {
+                            "attrValue": {
+                              "connectable": true,
+                              "type": "Bool",
+                              "value": false
+                            },
+                            "attribute": "primaryVisibility",
+                            "localRender": false,
+                            "name": "primaryVisibility",
+                            "selfEnabled": true
+                          }
+                        }
+                      ],
+                      "isolateSelected": false,
+                      "name": "Characters_shapes",
+                      "selector": {
+                        "simpleSelector": {
+                          "customFilterValue": "",
+                          "pattern": "*",
+                          "previousPattern": "",
+                          "staticSelection": "",
+                          "typeFilter": 2
+                        }
+                      },
+                      "selfEnabled": true
+                    }
+                  }
+                ],
+                "isolateSelected": false,
+                "name": "Characters",
+                "selector": {
+                  "simpleSelector": {
+                    "customFilterValue": "",
+                    "pattern": "",
+                    "previousPattern": "",
+                    "staticSelection": "|C_Guy:Group|C_Guy:Geometry\n|S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:O_Chair_KS",
+                    "typeFilter": 1
+                  }
+                },
+                "selfEnabled": true
+              }
+            },
+            {
+              "collection": {
+                "children": [
+                  {
+                    "materialOverride": {
+                      "attribute": "",
+                      "connectionStr": "aiShadowMatte1SG.message",
+                      "localRender": false,
+                      "name": "materialOverride2",
+                      "selfEnabled": true
+                    }
+                  }
+                ],
+                "isolateSelected": false,
+                "name": "Shadow_Chatcher",
+                "selector": {
+                  "simpleSelector": {
+                    "customFilterValue": "",
+                    "pattern": "",
+                    "previousPattern": "",
+                    "staticSelection": "|S_OfficeScene01_ENR:S_OfficeScene_ER:group1|S_OfficeScene01_ENR:S_OfficeScene_ER:Desk\n|S_OfficeScene01_ENR:O_BreakRoomFloor_ZMJ\n|S_OfficeScene01_ENR:P_cubical_KMP029",
+                    "typeFilter": 1
+                  }
+                },
+                "selfEnabled": true
+              }
+            }
+          ],
+          "expandedState": false,
+          "name": "Shadow_Rlayer",
+          "renderable": true
+        }
+      },
+      {
+        "renderSetupLayer": {
+          "collections": [
+            {
+              "collection": {
+                "children": [],
+                "isolateSelected": false,
+                "name": "Background1",
+                "selector": {
+                  "simpleSelector": {
+                    "customFilterValue": "",
+                    "pattern": "",
+                    "previousPattern": "",
+                    "staticSelection": "|S_OfficeScene01_ENR:S_OfficeScene_ER:group1\n|S_OfficeScene01_ENR:pCube1\n|S_OfficeScene01_ENR:P_Bookshelf_PMB\n|S_OfficeScene01_ENR:P_FireExtinguisher_SY\n|S_OfficeScene01_ENR:P_Box_EF1\n|S_OfficeScene01_ENR:Vase_05\n|S_OfficeScene01_ENR:O_CoffeMug_ZMJ\n|S_OfficeScene01_ENR:O_Keyboard_KS\n|S_OfficeScene01_ENR:O_Keyboard_KS1\n|S_OfficeScene01_ENR:O_Keyboard_KS2\n|S_OfficeScene01_ENR:O_Keyboard_KS3\n|S_OfficeScene01_ENR:O_Keyboard_KS4\n|S_OfficeScene01_ENR:O_Keyboard_KS5\n|S_OfficeScene01_ENR:group3\n|S_OfficeScene01_ENR:P_Box_EF2\n|S_OfficeScene01_ENR:P_Book_PMB\n|S_OfficeScene01_ENR:group5\n|S_OfficeScene01_ENR:Pen\n|S_OfficeScene01_ENR:Pen1\n|S_OfficeScene01_ENR:Pen2\n|S_OfficeScene01_ENR:group6\n|S_OfficeScene01_ENR:P_Box_EF3\n|S_OfficeScene01_ENR:GRP_Canon_TrimSheet_CAD_Pass\n|S_OfficeScene01_ENR:LGT_Variations\n|S_OfficeScene01_ENR:P_Cubical_KMP:P_cubical_KMP\n|S_OfficeScene01_ENR:P_cubical_KMP\n|S_OfficeScene01_ENR:P_cubical_KMP025\n|S_OfficeScene01_ENR:P_cubical_KMP026\n|S_OfficeScene01_ENR:P_cubical_KMP027\n|S_OfficeScene01_ENR:P_cubical_KMP028\n|S_OfficeScene01_ENR:P_cubical_KMP029\n|S_OfficeScene01_ENR:P_cubical_KMP030\n|S_OfficeScene01_ENR:P_cubical_KMP031\n|S_OfficeScene01_ENR:P_cubical_KMP032\n|S_OfficeScene01_ENR:P_cubical_KMP033\n|S_OfficeScene01_ENR:P_cubical_KMP034\n|S_OfficeScene01_ENR:P_cubical_KMP035\n|S_OfficeScene01_ENR:P_cubical_KMP036\n|S_OfficeScene01_ENR:P_cubical_KMP037\n|S_OfficeScene01_ENR:P_cubical_KMP038\n|S_OfficeScene01_ENR:P_cubical_KMP039\n|S_OfficeScene01_ENR:P_cubical_KMP040\n|S_OfficeScene01_ENR:P_cubical_KMP041\n|S_OfficeScene01_ENR:P_cubical_KMP042\n|S_OfficeScene01_ENR:O_Printer_KS\n|S_OfficeScene01_ENR:S_Cactus_PMB\n|S_OfficeScene01_ENR:S_Cactus_PMB1\n|S_OfficeScene01_ENR:S_Whiteboard_SG\n|S_OfficeScene01_ENR:O_BreakRoomFloor_ZMJ\n|S_OfficeScene01_ENR:Calander\n|S_OfficeScene01_ENR:PencilHolder\n|S_OfficeScene01_ENR:PencilHolder1\n|S_OfficeScene01_ENR:O_Printer_KS2\n|S_OfficeScene01_ENR:P_Calendar_SG3\n|S_OfficeScene01_ENR:group\n|S_OfficeScene01_ENR:nurbsCylinder1",
+                    "typeFilter": 1
+                  }
+                },
+                "selfEnabled": true
+              }
+            }
+          ],
+          "expandedState": false,
+          "name": "Background",
+          "renderable": true
+        }
+      }
+    ]
+  }
+}

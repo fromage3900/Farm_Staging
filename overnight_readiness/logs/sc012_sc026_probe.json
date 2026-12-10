@@ -1,0 +1,56 @@
+[
+  {
+    "tag": "SC012",
+    "scene": "F:/Film304_SPIDER_RENDER_SAFE/scenes/SC012_Breakroom_AiToon_ShotReady.mb",
+    "exists": true,
+    "size_bytes": 1215004,
+    "playback_min": 1.0,
+    "playback_max": 87.0,
+    "render_start": 1.0,
+    "render_end": 87.0,
+    "cameras": [
+      {
+        "shape": "|camera1|cameraShape1",
+        "short": "cameraShape1",
+        "referenced": false,
+        "renderable": true
+      }
+    ],
+    "refs": [
+      "references/C_Guy.mb",
+      "references/C_Spider.mb",
+      "scenes/S_Breakroom_AiToonShaded_GoldenFlat.mb"
+    ],
+    "namespaces": [
+      "S_Breakroom_ZMJ1",
+      "UI",
+      "shared"
+    ]
+  },
+  {
+    "tag": "SC026",
+    "scene": "F:/film-304-toon-spine/Humber_FinalYear_Prep/Film304_SceneLibrary_2026-11-19/SC026/C_Scene26_AC.mb",
+    "exists": true,
+    "size_bytes": 71376,
+    "playback_min": 0.0,
+    "playback_max": 24.0,
+    "render_start": 1.0,
+    "render_end": 10.0,
+    "cameras": [
+      {
+        "shape": "|MainCam|MainCamShape",
+        "short": "MainCamShape",
+        "referenced": false,
+        "renderable": false
+      }
+    ],
+    "refs": [
+      "C:/Users/arian/Documents/maya/2027/projects/Cava_Arianna_ShortFilm_Layout//scenes/Sam Rig/C_Guy.mb",
+      "C:/Users/arian/Documents/maya/2027/projects/Cava_Arianna_ShortFilm_Layout//scenes/S_Breakroom_ZMJ1.mb"
+    ],
+    "namespaces": [
+      "UI",
+      "shared"
+    ]
+  }
+]
