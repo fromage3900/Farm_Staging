@@ -126,6 +126,47 @@ The scripts under `converged/pipeline/` are being adapted to add the VFX data st
 
 Until that bug is fixed and verified end-to-end, use the PDF workflow above for team final deliverables. Use `render_farm_commands.ps1` only for controlled experiments in the VFX lane, not as the authoritative final-render instructions.
 
+## Emergency backup rendering and alpha compositing
+
+A backup lane is available in `converged/pipeline/` for tonight's time-constraint scenario. It is additive and does not replace the canonical team PDF workflow.
+
+### Fast automated GPU presets
+
+```powershell
+# dry run: print exactly what would run
+python converged\pipelineackup_fast_render.py --shots C_Scene35_PMB_002 --preset emergency540 --max-frames 2
+
+# render a short emergency proof at 960x540 and make an mp4
+python converged\pipelineackup_fast_render.py --shots C_Scene35_PMB_002 --preset emergency540 --max-frames 2 --execute
+
+# render a broader backup at 1280x720
+python converged\pipelineackup_fast_render.py --shots "C_Scene35*" --preset backup720 --execute
+```
+
+Presets:
+
+| preset | resolution | render settings lane | use |
+|---|---:|---|---|
+| `emergency540` | 960x540 | fast: AA 2, ray depth 2 | fastest emergency backup |
+| `backup720` | 1280x720 | fast: AA 2, ray depth 2 | better backup quality |
+| `team1080` | 1920x1080 | balanced: AA 3, ray depth 3 | closer to team settings |
+
+The underlying `render_shot_gpu.py` uses two GPU passes because contour + Cryptomatte in one Arnold GPU render crashes: pass one writes contour beauty/RGBA plus Z/N; pass two writes Cryptomatte with lighting disabled. They are merged into one 23-channel EXR per frame. A merge validation has already produced a 23-channel EXR with a Cryptomatte manifest from real `C_Scene35_PMB_002` raw frames.
+
+### Reuse a background and composite animation over it
+
+Use `alpha_over_sequence.py` when you have one reusable background plate and a foreground/character RGBA sequence:
+
+```powershell
+python converged\pipelinelpha_over_sequence.py `
+  --bg "path	oackground_plate.exr" `
+  --fg-glob "path	o\character_sequence\*.exr" `
+  --out "converged\images_backup\composites\shotname" `
+  --mp4
+```
+
+The compositor compensates for Arnold contour alpha: if a character interior has zero alpha but visible RGB, it reconstructs enough matte for an emergency composite. It writes `comp.####.png` and optionally `composite_preview.mp4`. This is a backup/review path, not a substitute for final layered team renders.
+
 ## Opening the Maya project manually
 
 1. Open Maya 2027.

@@ -65,3 +65,9 @@ smoke_test/**/*.png
 smoke_test/**/*.jpg
 smoke_test/**/*.mp4
 smoke_test/**/*.tif
+
+# Two-pass render intermediates (merged finals live in images_backup)
+render_raw/
+
+# Per-frame preview stills are regenerable; sheets and preview videos stay tracked
+_preview_png/
