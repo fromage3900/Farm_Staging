@@ -1,0 +1,30 @@
+// Film 304 FX pass: volumes only (set sun shafts, steam plumes, cached Bifrost VDBs read by aiVolume).
+// Everything solid is a matte holdout, so the FX is already occluded correctly and comps as
+// fx.rgb + beauty * (1 - fx.a). Gaussian filter, RGBA only: no contour, no Cryptomatte.
+global proc f304_pass_fx()
+{
+    setAttr defaultArnoldRenderOptions.renderDevice 1;
+    setAttr defaultArnoldRenderOptions.enableAdaptiveSampling 0;
+    setAttr defaultArnoldRenderOptions.AASamples 3;
+    setAttr defaultArnoldRenderOptions.GITotalDepth 2;
+    setAttr defaultArnoldRenderOptions.aovMode 0;
+    setAttr defaultArnoldRenderOptions.ignoreAtmosphere 0;
+    setAttr -type "string" defaultArnoldFilter.aiTranslator "gaussian";
+    setAttr defaultArnoldDriver.halfPrecision 1;
+    string $aa = `getenv "F304_AA"`;
+    if ($aa != "") setAttr defaultArnoldRenderOptions.AASamples (int($aa));
+    int $n = 0;
+    string $shapes[] = `ls -type mesh -type nurbsSurface -noIntermediate`;
+    for ($s in $shapes) {
+        if (!`attributeExists "aiMatte" $s`) continue;
+        float $step = 0;
+        if (`attributeExists "aiStepSize" $s`) $step = `getAttr ($s + ".aiStepSize")`;
+        if ($step > 0) continue;            // polymesh volume (steam plume): keep
+        catch(`setAttr ($s + ".aiMatte") 1`);
+        $n++;
+    }
+    string $con[] = `listConnections -s 1 -d 0 -c 1 -p 1 defaultArnoldRenderOptions.imagers`;
+    int $i;
+    for ($i = 0; $i < size($con); $i += 2) catch(`disconnectAttr $con[$i+1] $con[$i]`);
+    print ("F304_PRERENDER f304_pass_fx applied, matte shapes=" + $n + "\n");
+}

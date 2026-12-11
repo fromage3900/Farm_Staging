@@ -36,3 +36,32 @@ desktop.ini
 
 # Temporary local setup/edit helpers
 _portability_edit.py
+
+# Embody / Envoy (auto-managed)
+Backup/
+logs/
+CrashAutoSave*
+.venv/
+.mcp.json
+.embody/*
+!.embody/project.json
+.claude/settings.local.json
+.claude/projects/
+
+# Render output payloads (reproducible via converged/pipeline; manifests and review sheets stay tracked)
+converged/images_backup/**/*.exr
+converged/images/**/*.exr
+converged/images/tmp/
+
+# TD runtime AOV caches (regenerated from the EXRs on load)
+converged/td/cache/
+
+# Pre-toonify backup set (originals remain in git history)
+converged/_pre_toon_swap_20261210/
+
+# Diagnostic render payloads (curated reports under logs/ stay tracked)
+smoke_test/**/*.exr
+smoke_test/**/*.png
+smoke_test/**/*.jpg
+smoke_test/**/*.mp4
+smoke_test/**/*.tif

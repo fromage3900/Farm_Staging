@@ -1,0 +1,66 @@
+// Film 304 GPU render passes (applied at render time through Render.exe -preRender).
+// GPU + contour filter + Cryptomatte in ONE render crashes Arnold 7.5.2 (access violation),
+// so the 23-channel VFX EXR is rendered as two GPU passes and merged by render_shot_gpu.py.
+proc f304_gpu_common()
+{
+    string $repath = `python("__import__('runpy').run_path(__import__('os').environ['F304_REPATH_SCRIPT'])['run']()")`;
+    print ($repath + "\n");
+    setAttr defaultArnoldRenderOptions.renderDevice 1;
+    setAttr defaultArnoldRenderOptions.enableAdaptiveSampling 0;
+    setAttr defaultArnoldRenderOptions.AASamples 3;
+    setAttr defaultArnoldRenderOptions.GITotalDepth 3;
+    setAttr defaultArnoldRenderOptions.aovMode 1;
+    setAttr defaultArnoldDriver.mergeAOVs 1;
+}
+proc f304_apply_env()
+{
+    // Preset toggles set by render_shot_gpu.py (environment variables).
+    if (`getenv "F304_NO_ATMOS"` == "1") setAttr defaultArnoldRenderOptions.ignoreAtmosphere 1;
+    if (`getenv "F304_NO_IMAGERS"` == "1") setAttr defaultArnoldRenderOptions.ignoreImagers 1;
+    string $aa = `getenv "F304_AA"`;
+    if ($aa != "") setAttr defaultArnoldRenderOptions.AASamples (int($aa));
+    if (`getenv "F304_ONE_DENOISER"` == "1") {
+        string $con[] = `listConnections -s 1 -d 0 -c 1 -p 1 defaultArnoldRenderOptions.imagers`;
+        int $seen = 0;
+        int $i;
+        for ($i = 0; $i < size($con); $i += 2) {
+            string $t = `nodeType (plugNode($con[$i+1]))`;
+            if ($t == "aiImagerDenoiserOidn" || $t == "aiImagerDenoiserOptix") {
+                if ($seen) disconnectAttr $con[$i+1] $con[$i];
+                $seen = 1;
+            }
+        }
+    }
+    print ("F304_ENV atmos_off=" + `getenv "F304_NO_ATMOS"` + " imagers_off=" + `getenv "F304_NO_IMAGERS"` + " aa=" + $aa + " one_denoiser=" + `getenv "F304_ONE_DENOISER"` + "\n");
+}
+proc f304_keep_aovs(string $keep[])
+{
+    string $a[] = `ls -type aiAOV`;
+    for ($n in $a) {
+        string $nm = `getAttr ($n + ".name")`;
+        int $k = 0;
+        if (!`referenceQuery -isNodeReferenced $n`) $k = stringArrayContains($nm, $keep);
+        catch(`setAttr ($n + ".enabled") $k`);
+        if ($k) print ("F304_AOV " + $nm + "\n");
+    }
+}
+global proc f304_pass_crypto()
+{
+    // Pass B: Cryptomatte only, gaussian filter, no lighting work.
+    f304_gpu_common();
+    setAttr -type "string" defaultArnoldFilter.aiTranslator "gaussian";
+    f304_keep_aovs({"crypto_object"});
+    setAttr defaultArnoldRenderOptions.ignoreLights 1;
+    setAttr defaultArnoldRenderOptions.ignoreShadows 1;
+    setAttr defaultArnoldRenderOptions.ignoreAtmosphere 1;
+    setAttr defaultArnoldRenderOptions.ignoreImagers 1;
+    f304_apply_env();
+    // Cryptomatte is an ID pass and must not run a beauty denoiser.
+    string $denoiseLinks[] = `listConnections -s 1 -d 0 -c 1 -p 1 defaultArnoldRenderOptions.imagers`;
+    int $i;
+    for ($i = 0; $i < size($denoiseLinks); $i += 2) {
+        if (`nodeType (plugNode($denoiseLinks[$i+1]))` == "aiImagerDenoiserOidn")
+            disconnectAttr $denoiseLinks[$i+1] $denoiseLinks[$i];
+    }
+    print "F304_PRERENDER f304_pass_crypto applied\n";
+}

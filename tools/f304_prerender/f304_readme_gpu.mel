@@ -1,0 +1,12 @@
+// OneDrive README render settings, applied at render time (no scene edits).
+global proc f304_readme_gpu()
+{
+    setAttr -type "string" defaultArnoldFilter.aiTranslator "gaussian";
+    catch(`setAttr defaultArnoldFilter.width 2.0`);
+    setAttr defaultArnoldRenderOptions.aovMode 0;
+    setAttr defaultArnoldRenderOptions.enableAdaptiveSampling 0;
+    setAttr defaultArnoldRenderOptions.AASamples 3;
+    setAttr defaultArnoldRenderOptions.GITotalDepth 3;
+    setAttr defaultArnoldRenderOptions.renderDevice 1;
+    print "F304_PRERENDER readme_gpu applied\n";
+}

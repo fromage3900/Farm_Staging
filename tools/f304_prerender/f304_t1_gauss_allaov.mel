@@ -1,0 +1,25 @@
+proc f304_gpu_common()
+{
+    setAttr defaultArnoldRenderOptions.enableAdaptiveSampling 0;
+    setAttr defaultArnoldRenderOptions.AASamples 3;
+    setAttr defaultArnoldRenderOptions.GITotalDepth 3;
+    setAttr defaultArnoldRenderOptions.renderDevice 1;
+    setAttr defaultArnoldRenderOptions.aovMode 1;
+}
+proc f304_keep_aovs(string $keep[])
+{
+    string $a[] = `ls -type aiAOV`;
+    for ($n in $a) {
+        if (!`getAttr ($n + ".enabled")`) continue;
+        string $nm = `getAttr ($n + ".name")`;
+        int $k = stringArrayContains($nm, $keep);
+        setAttr ($n + ".enabled") $k;
+        print ("F304_AOV " + $nm + " enabled=" + $k + "\n");
+    }
+}
+global proc f304_t1_gauss_allaov()
+{
+    f304_gpu_common();
+    setAttr -type "string" defaultArnoldFilter.aiTranslator "gaussian";
+    print "F304_PRERENDER f304_t1_gauss_allaov applied\n";
+}

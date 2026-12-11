@@ -1,0 +1,31 @@
+proc f304_gpu_common()
+{
+    setAttr defaultArnoldRenderOptions.enableAdaptiveSampling 0;
+    setAttr defaultArnoldRenderOptions.AASamples 3;
+    setAttr defaultArnoldRenderOptions.GITotalDepth 3;
+    setAttr defaultArnoldRenderOptions.renderDevice 1;
+    setAttr defaultArnoldRenderOptions.aovMode 1;
+}
+proc f304_keep_aovs(string $keep[])
+{
+    string $a[] = `ls -type aiAOV`;
+    for ($n in $a) {
+        if (!`getAttr ($n + ".enabled")`) continue;
+        string $nm = `getAttr ($n + ".name")`;
+        int $k = stringArrayContains($nm, $keep);
+        setAttr ($n + ".enabled") $k;
+        print ("F304_AOV " + $nm + " enabled=" + $k + "\n");
+    }
+}
+global proc f304_pass_crypto()
+{
+    // Pass B: Cryptomatte only, gaussian filter, no lighting work.
+    f304_gpu_common();
+    setAttr -type "string" defaultArnoldFilter.aiTranslator "gaussian";
+    f304_keep_aovs({"crypto_object"});
+    setAttr defaultArnoldRenderOptions.ignoreLights 1;
+    setAttr defaultArnoldRenderOptions.ignoreShadows 1;
+    setAttr defaultArnoldRenderOptions.ignoreAtmosphere 1;
+    setAttr defaultArnoldRenderOptions.ignoreImagers 1;
+    print "F304_PRERENDER f304_pass_crypto applied\n";
+}

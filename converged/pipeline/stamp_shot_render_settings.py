@@ -11,9 +11,19 @@ import traceback
 
 os.environ.setdefault("ARNOLD_DEFAULT_DENOISER", "0")
 
-import maya.standalone
-maya.standalone.initialize(name="python")
-import maya.cmds as cmds
+cmds = None
+
+
+def init_maya():
+    """Initialise Maya only when stamping is actually going to happen, so the
+    text-only --refs-only mode runs under plain python."""
+    global cmds
+    if cmds is None:
+        import maya.standalone
+        maya.standalone.initialize(name="python")
+        import maya.cmds as _cmds
+        cmds = _cmds
+        globals()["cmds"] = _cmds
 
 PIPELINE_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_ROOT = os.path.dirname(PIPELINE_DIR)
@@ -59,23 +69,38 @@ SKIP_SCENES = {
     "S_Scene57_KS.mb": "SKIP_DUPLICATE_OLDER (Dec 03; kept Dec 09 S_Scene57_YJJ.mb)",
 }
 
-# Approved exact reference filename remaps (DO NOT map legacy S_Breakroom_ZMJ1WithProps.mb or S_Breakroom_ZMJ1.mb)
+# Approved reference filename remaps. Keys are normalised basenames (lowercase,
+# trailing {N} stripped, incremental-save suffix .\\d{3,5} stripped, copy suffix " (N)" stripped).
 REF_BASENAME_MAP = {
     "dana_rig_v1.5.mb": "scenes/Refrences/Dana_Rig_v1.5.mb",
     "c_spider.ma": "scenes/Refrences/C_Spider.ma",
-    "c_spider.mb": "scenes/Refrences/C_Spider.mb",
+    "c_spider.mb": "scenes/Refrences/C_Spider.ma",
     "c_guy.mb": "scenes/Refrences/C_Guy.mb",
-    "sam_rig_v1.2.mb": "scenes/Refrences/Sam_Rig_v1.2.mb",
+    "sam_rig_v1.2.mb": "scenes/Refrences/C_Guy.mb",
     "flyswatter_kmp.mb": "scenes/Refrences/FlySwatter_KMP.mb",
     "s_breakroom.mb": "scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb",
     "s_breakroom_aitoonshaded_v002_20261203.mb": "scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb",
-    "s_breakroom_aitoonshaded_goldenflat.mb": "scenes/Refrences/S_Breakroom_AiToonShaded_GoldenFlat.mb",
+    "s_breakroom_aitoonshaded_goldenflat.mb": "scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb",
+    "s_breakroom_zmj1.mb": "scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb",
+    "s_breakroom_zmj1withprops.mb": "scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb",
+    "s_breakroom_standardpbrsurfaceshaded.mb": "scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb",
+    "s_officescene01_enr.mb": "scenes/Refrences/S_OfficeScene01_AiToonShaded.mb",
+    "s_officescene01_osc.mb": "scenes/Refrences/S_OfficeScene01_AiToonShaded.mb",
     "albert_rig.ma": "scenes/Refrences/Albert_Rig.ma",
     "s_officescene01_aitoonshaded.mb": "scenes/Refrences/S_OfficeScene01_AiToonShaded.mb",
+    "david_rig_v1.51.mb": "scenes/Refrences/David_Rig_v1.51.mb",
+    "p_swatter_ks.fbx": "scenes/Refrences/P_Swatter_KS.fbx",
+    "p_rigmop_kmp.ma": "scenes/Refrences/P_RigMop_KMP.ma",
+    "p_laptop_ks.ma": "scenes/Refrences/P_Laptop_KS.ma",
+    "o_coffeemuglarge_zmj.ma": "scenes/Refrences/O_CoffeeMugLarge_ZMJ.ma",
+    "p_bugspray_ks.fbx": "scenes/Refrences/P_BugSpray_KS.fbx",
+    "p_ lighter_kmp.fbx": "scenes/Refrences/P_ Lighter_KMP.fbx",
     "c_spiderwalk_superfast_pmb_001.mb": "scenes/Refrences/C_SpiderWalk_SuperFast_PMB_001.mb",
     "c_spiderwalk_superslow_pmb_003.mb": "scenes/Refrences/C_SpiderWalk_SuperSlow_PMB_003.mb",
+    "c_spiderwalk_fast_pmb_001.mb": "scenes/Refrences/C_SpiderWalk_Fast_PMB_001.mb",
+    "c_spiderwalk_medium_pmb_002.mb": "scenes/Refrences/C_SpiderWalk_Medium_PMB_002.mb",
 }
-FLAG_ZMJ1_BASENAMES = {"s_breakroom_zmj1withprops.mb", "s_breakroom_zmj1.mb"}
+# NOTE: p_laptoptwo_ks.ma has no file in the project - intentionally left unresolved.
 
 
 def norm(p):
@@ -431,6 +456,45 @@ def configure_arnold_core(start_f, end_f, is_locked_cam, export_locked_template=
         return "single_pass", ["defaultRenderLayer"], False
 
 
+def normalize_ref_key(path):
+    """Normalised lookup key: lowercase basename, trailing {N} stripped, then an
+    incremental-save suffix .\\d{3,5} immediately before the extension stripped, then a
+    copy suffix ' (N)' immediately before the extension stripped.
+    'S_OfficeScene01_OSC (1).00010.mb' -> 's_officescene01_osc.mb'"""
+    base = os.path.basename(norm(path)).lower()
+    base = re.sub(r"\{\d+\}$", "", base)
+    stem, ext = os.path.splitext(base)
+    stem = re.sub(r"\.\d{3,5}$", "", stem)
+    stem = re.sub(r"\s\(\d+\)$", "", stem)
+    return stem + ext
+
+
+TYP_FOR_EXT = {".mb": "mayaBinary", ".ma": "mayaAscii", ".fbx": "FBX"}
+
+
+def scan_ma_references(ma_path):
+    """Text scan of a .ma: every reference statement's namespace, path and disk existence."""
+    ref_stmt_re = re.compile(r'(?:^|\n)file\s+-r(?:di)?\b(?:[^;"]|"(?:[^"\\]|\\.)*")*;', re.MULTILINE)
+    path_re = re.compile(r'"([^"\r\n]+\.(?:ma|mb|fbx)(?:\{\d+\})?)"', re.IGNORECASE)
+    ns_re = re.compile(r'-ns\s+"([^"]*)"')
+    with open(ma_path, "r", encoding="utf-8", errors="replace") as f:
+        text = f.read()
+    out = []
+    for m in ref_stmt_re.finditer(text):
+        stmt = m.group(0)
+        pm = path_re.search(stmt)
+        if not pm:
+            continue
+        nsm = ns_re.search(stmt)
+        p = norm(re.sub(r"\{\d+\}$", "", pm.group(1)))
+        if re.match(r"^[A-Za-z]:(/|$)", p):
+            exists = os.path.isfile(p)
+        else:
+            exists = os.path.isfile(os.path.join(PROJECT_ROOT, p.replace("/", os.sep)))
+        out.append({"namespace": nsm.group(1) if nsm else "", "path": p, "exists": exists})
+    return out
+
+
 def rewrite_ma_reference_paths(ma_path):
     """Quote-aware multiline pass: strips -dr 1 deferral and remaps approved refs inside converged/."""
     remapped = []
@@ -443,30 +507,35 @@ def rewrite_ma_reference_paths(ma_path):
     with open(ma_path, "r", encoding="utf-8", errors="replace") as f:
         text = f.read()
 
-    def repl_path(m):
-        raw = m.group(2)
-        low_raw = norm(raw)
-        clean_path = re.sub(r"\{\d+\}$", "", low_raw)
-        bn = os.path.basename(clean_path).lower()
-        if bn in FLAG_ZMJ1_BASENAMES:
-            if clean_path not in zmj1_flagged:
-                zmj1_flagged.append(clean_path)
-            return m.group(0)
-        if bn in REF_BASENAME_MAP:
-            target_rel = REF_BASENAME_MAP[bn]
-            if clean_path != target_rel:
-                pair = {"from": clean_path, "to": target_rel}
-                if pair not in remapped:
-                    remapped.append(pair)
-            return m.group(1) + target_rel + m.group(3)
-        if re.match(r"^[A-Za-z]:(/|$)", clean_path):
-            if clean_path not in other_unresolved:
-                other_unresolved.append(clean_path)
-        return m.group(0)
-
     def repl_stmt(m):
         stmt = re.sub(r"\s+-dr\s+1\b", "", m.group(0))
-        return path_re.sub(repl_path, stmt)
+        state = {}
+
+        def repl_path(pm):
+            raw = pm.group(2)
+            low_raw = norm(raw)
+            tail_m = re.search(r"\{\d+\}$", low_raw)
+            tail = tail_m.group(0) if tail_m else ""
+            clean_path = re.sub(r"\{\d+\}$", "", low_raw)
+            key = normalize_ref_key(clean_path)
+            if key in REF_BASENAME_MAP:
+                target_rel = REF_BASENAME_MAP[key]
+                state["ext"] = os.path.splitext(target_rel)[1].lower()
+                if clean_path != target_rel:
+                    pair = {"from": clean_path, "to": target_rel}
+                    if pair not in remapped:
+                        remapped.append(pair)
+                return pm.group(1) + target_rel + tail + pm.group(3)
+            if re.match(r"^[A-Za-z]:(/|$)", clean_path):
+                if clean_path not in other_unresolved:
+                    other_unresolved.append(clean_path)
+            return pm.group(0)
+
+        stmt = path_re.sub(repl_path, stmt)
+        ext = state.get("ext")
+        if ext in TYP_FOR_EXT and re.search(r'-typ\s+"[^"]*"', stmt):
+            stmt = re.sub(r'(-typ\s+")[^"]*(")', r"\g<1>" + TYP_FOR_EXT[ext] + r"\g<2>", stmt)
+        return stmt
 
     text = ref_stmt_re.sub(repl_stmt, text)
     with open(ma_path, "w", encoding="utf-8", errors="replace") as f:
@@ -475,7 +544,42 @@ def rewrite_ma_reference_paths(ma_path):
     return remapped, zmj1_flagged, other_unresolved
 
 
-def main():
+def refs_only_main():
+    """Text-only pass: run rewrite_ma_reference_paths over every existing scenes/lighting/*.ma
+    and write a per-shot reference resolution report. No Maya required."""
+    report = {}
+    total_remapped = 0
+    for fn in sorted(os.listdir(LIGHTING_DIR)):
+        if not fn.lower().endswith(".ma"):
+            continue
+        ma_path = os.path.join(LIGHTING_DIR, fn)
+        shot_id = os.path.splitext(fn)[0]
+        remapped, _zmj1, other_unres = rewrite_ma_reference_paths(ma_path)
+        total_remapped += len(remapped)
+        refs = scan_ma_references(ma_path)
+        report[shot_id] = {
+            "remapped": remapped,
+            "other_unresolved": other_unres,
+            "references": refs,
+            "all_exist": all(r["exists"] for r in refs) if refs else True,
+        }
+    logs_dir = os.path.join(os.path.dirname(PROJECT_ROOT), "logs")
+    os.makedirs(logs_dir, exist_ok=True)
+    out_path = os.path.join(logs_dir, "ref_fix_report.json")
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(report, f, indent=2)
+    ok_count = sum(1 for v in report.values() if v["all_exist"])
+    print("REFS_ONLY_DONE " + json.dumps({
+        "shots": len(report),
+        "all_refs_exist": ok_count,
+        "total_remapped": total_remapped,
+        "report": norm(out_path),
+    }), flush=True)
+    return 0
+
+
+def stamp_main(only_ids=None):
+    init_maya()
     os.makedirs(LIGHTING_DIR, exist_ok=True)
     if os.path.isfile(OLD_TEMPLATE):
         try:
@@ -500,6 +604,12 @@ def main():
             "force_end": None,
         })
     candidates.extend(EXTRA_SOURCES)
+
+    if only_ids:
+        candidates = [c for c in candidates if sanitize_shot_id(c["source_name"]) in only_ids]
+        missing_ids = sorted(set(only_ids) - {sanitize_shot_id(c["source_name"]) for c in candidates})
+        if missing_ids:
+            print("STAMP_MISSING_SOURCES " + json.dumps(missing_ids), flush=True)
 
     stamped = []
     zmj1_scenes = []
@@ -589,6 +699,21 @@ def main():
             flush=True,
         )
 
+    if only_ids and os.path.isfile(SUMMARY_OUT):
+        # merge mode: replace/insert the stamped shots, keep all others
+        with open(SUMMARY_OUT, "r", encoding="utf-8") as f:
+            old_summary = json.load(f)
+        merged = {s["shot_id"]: s for s in old_summary.get("shots", [])}
+        for rec in stamped:
+            merged[rec["shot_id"]] = rec
+        stamped_all = [merged[k] for k in sorted(merged)]
+        old_skipped = old_summary.get("skipped", [])
+        skip_srcs = {s.get("source") for s in skipped}
+        merged_skipped = [s for s in old_skipped if s.get("source") not in skip_srcs] + \
+            [s for s in skipped if s.get("source") not in {x.get("source") for x in old_skipped}]
+        skipped = merged_skipped
+        stamped = stamped_all
+
     summary = {
         "stamped_count": len(stamped),
         "skipped_count": len(skipped),
@@ -620,6 +745,28 @@ def main():
     )
 
 
+def parse_cli(argv):
+    args = {"refs_only": False, "shots": None}
+    i = 0
+    while i < len(argv):
+        a = argv[i]
+        if a == "--refs-only":
+            args["refs_only"] = True
+        elif a == "--shots":
+            i += 1
+            args["shots"] = [s.strip() for s in argv[i].split(",") if s.strip()]
+        i += 1
+    return args
+
+
+def main():
+    args = parse_cli(sys.argv[1:])
+    if args["refs_only"]:
+        refs_only_main()
+        return
+    stamp_main(only_ids=args["shots"])
+
+
 if __name__ == "__main__":
     try:
         main()
@@ -627,7 +774,11 @@ if __name__ == "__main__":
         traceback.print_exc()
         sys.stdout.flush()
         sys.stderr.flush()
-        os._exit(1)
+        if cmds is not None:
+            os._exit(1)
+        sys.exit(1)
     sys.stdout.flush()
     sys.stderr.flush()
-    os._exit(0)
+    if cmds is not None:
+        os._exit(0)
+    sys.exit(0)

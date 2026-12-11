@@ -1,260 +1,53 @@
 {
-  "stamped_count": 64,
-  "skipped_count": 12,
+  "stamped_count": 65,
+  "skipped_count": 0,
   "locked_cam_count": 48,
-  "moving_cam_count": 16,
+  "moving_cam_count": 17,
   "glass_shot_count": 3,
-  "zmj1_flagged_count": 28,
-  "zmj1_flagged_scenes": [
-    {
-      "shot_id": "S_Sceen46_OSC",
-      "source": "S_Sceen46_OSC.mb",
-      "zmj1_refs": [
-        "D:/5TO SEMESTRE/animation/animation_Bloking//scenes/References/S_Breakroom_ZMJ1WithProps.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Sceen47_OSC",
-      "source": "S_Sceen47_OSC.mb",
-      "zmj1_refs": [
-        "D:/5TO SEMESTRE/animation/animation_Bloking//scenes/References/S_Breakroom_ZMJ1WithProps.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Sceen48_OSC",
-      "source": "S_Sceen48_OSC.mb",
-      "zmj1_refs": [
-        "D:/5TO SEMESTRE/animation/animation_Bloking//scenes/References/S_Breakroom_ZMJ1WithProps.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Sceen49_OSC",
-      "source": "S_Sceen49_OSC.mb",
-      "zmj1_refs": [
-        "D:/5TO SEMESTRE/animation/animation_Bloking//scenes/References/S_Breakroom_ZMJ1WithProps.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Sceen50_OSC",
-      "source": "S_Sceen50_OSC.mb",
-      "zmj1_refs": [
-        "D:/5TO SEMESTRE/animation/animation_Bloking//scenes/References/S_Breakroom_ZMJ1WithProps.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Sceen51_OSC",
-      "source": "S_Sceen51_OSC.mb",
-      "zmj1_refs": [
-        "D:/5TO SEMESTRE/animation/animation_Bloking//scenes/References/S_Breakroom_ZMJ1WithProps.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Sceen70_OSC",
-      "source": "S_Sceen70_OSC.mb",
-      "zmj1_refs": [
-        "D:/5TO SEMESTRE/animation/animation_Bloking//scenes/References/S_Breakroom_ZMJ1WithProps.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene11_JCF",
-      "source": "S_Scene11_JCF.mb",
-      "zmj1_refs": [
-        "D:/animation/office spider/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene21_YJJ",
-      "source": "S_Scene21_YJJ.mb",
-      "zmj1_refs": [
-        "C:/Users/Owner/Downloads/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene22_YJJ",
-      "source": "S_Scene22_YJJ.mb",
-      "zmj1_refs": [
-        "C:/Users/Owner/Downloads/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene29_KMP",
-      "source": "S_Scene29_KMP.ma",
-      "zmj1_refs": [
-        "C:/Users/Kane/Desktop/S_Breakroom_ZMJ1.mb",
-        "D:/Organized/5th semester/animation art/Blocking/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene32_KMP",
-      "source": "S_Scene32_KMP.ma",
-      "zmj1_refs": [
-        "C:/Users/Kane/Desktop/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene33_KMP",
-      "source": "S_Scene33_KMP.ma",
-      "zmj1_refs": [
-        "D:/Organized/5th semester/animation art/layoutscene33/layoutscene33//scenes/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene43_YJJ",
-      "source": "S_Scene43_YJJ.mb",
-      "zmj1_refs": [
-        "C:/Users/qper0/Desktop/Humber/7st/Animation/JoujouYeh_Scene_43//scenes/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene44_YJJ",
-      "source": "S_Scene44_YJJ.mb",
-      "zmj1_refs": [
-        "C:/Users/qper0/Desktop/Humber/7st/Animation/JoujouYeh_Scene_43//scenes/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene55_YJJ",
-      "source": "S_Scene55_YJJ.mb",
-      "zmj1_refs": [
-        "D:/5TO SEMESTRE/animation/Short_Film_Sceens_layout/Short_Film_Sceens_layout//scenes/References/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene58_YJJ",
-      "source": "S_Scene58_YJJ.mb",
-      "zmj1_refs": [
-        "F:/Sem 5/Movie/Scenes/C_Scene058_EF//assets/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene59_YJJ",
-      "source": "S_Scene59_YJJ.mb",
-      "zmj1_refs": [
-        "F:/Sem 5/Movie/Scenes/C_Scene059_EF//assets/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene60_YJJ_First",
-      "source": "S_Scene60_YJJ(First).mb",
-      "zmj1_refs": [
-        "F:/Sem 5/Movie/Scenes/C_Scene059_EF//assets/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene60_YJJ_Second",
-      "source": "S_Scene60_YJJ(Second).mb",
-      "zmj1_refs": [
-        "F:/Sem 5/Movie/Scenes/C_Scene059_EF//assets/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene63_CRP_Revised",
-      "source": "S_Scene63_CRP_Revised.mb",
-      "zmj1_refs": [
-        "C:/Users/arian/Documents/maya/2027/projects/Cava_Arianna_ShortFilm_Layout//scenes/S_Breakroom_ZMJ1WithProps.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene64_ENR",
-      "source": "S_Scene64_ENR.mb",
-      "zmj1_refs": [
-        "D:/Semester 5/Short Film/Sets/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene65_ENR",
-      "source": "S_Scene65_ENR.mb",
-      "zmj1_refs": [
-        "D:/Semester 5/Short Film/Sets/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene66_ENR",
-      "source": "S_Scene66_ENR.mb",
-      "zmj1_refs": [
-        "D:/Semester 5/Short Film/Sets/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene67_ENR",
-      "source": "S_Scene67_ENR.mb",
-      "zmj1_refs": [
-        "D:/Semester 5/Short Film/Sets/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene68_ENR",
-      "source": "S_Scene68_ENR.mb",
-      "zmj1_refs": [
-        "D:/Semester 5/Short Film/Sets/S_Breakroom_ZMJ1.mb"
-      ]
-    },
-    {
-      "shot_id": "S_Scene9_JCF",
-      "source": "S_Scene9_JCF.mb",
-      "zmj1_refs": [
-        "D:/animation/office spider/S_Breakroom_ZMJ1.mb"
-      ]
-    },
+  "zmj1_flagged_count": 0,
+  "zmj1_flagged_scenes": [],
+  "skipped": [],
+  "shots": [
     {
       "shot_id": "C_Scene26_AC",
-      "source": "C_Scene26_AC.mb",
-      "zmj1_refs": [
+      "source_file": "C_Scene26_AC.mb",
+      "source_location": "F:/film-304-toon-spine/Humber_FinalYear_Prep/Film304_SceneLibrary_2026-11-19/SC026/C_Scene26_AC.mb",
+      "lighting_file": "scenes/lighting/C_Scene26_AC.ma",
+      "camera": "|MainCam|MainCamShape",
+      "start_frame": 0,
+      "end_frame": 24,
+      "step": 2,
+      "is_locked_cam": true,
+      "render_mode": "hybrid_split",
+      "layers_enabled": [
+        "BG_Set",
+        "CHR_Beauty"
+      ],
+      "bg_aovs": [
+        "RGBA",
+        "Z",
+        "N",
+        "crypto_object"
+      ],
+      "chr_aovs": [
+        "RGBA"
+      ],
+      "is_glass_shot": false,
+      "is_glass_split": false,
+      "hidden_image_planes": 0,
+      "local_textures_repathed": 0,
+      "refs_remapped": [
+        {
+          "from": "C:/Users/arian/Documents/maya/2027/projects/Cava_Arianna_ShortFilm_Layout//scenes/Sam Rig/C_Guy.mb",
+          "to": "scenes/Refrences/C_Guy.mb"
+        }
+      ],
+      "zmj1_flagged": [
         "C:/Users/arian/Documents/maya/2027/projects/Cava_Arianna_ShortFilm_Layout//scenes/S_Breakroom_ZMJ1.mb"
-      ]
-    }
-  ],
-  "skipped": [
-    {
-      "source": "B_Scene23_KS.mb",
-      "reason": "SKIP_WIP_BLOCKING (no spline version yet)"
+      ],
+      "other_unresolved_refs": [],
+      "ma_size_mb": 0.04
     },
-    {
-      "source": "B_Scene24_KS.mb",
-      "reason": "SKIP_WIP_BLOCKING (superseded by S_Scene24_YJJ.mb)"
-    },
-    {
-      "source": "B_Scene62_AC.mb",
-      "reason": "SKIP_WIP_BLOCKING (superseded by S_Scene62_AC.mb)"
-    },
-    {
-      "source": "L_Scene30_KMP.0012.mb",
-      "reason": "SKIP_WIP_LAYOUT (no spline version yet)"
-    },
-    {
-      "source": "L_Scene31_KMP.0005.ma",
-      "reason": "SKIP_WIP_LAYOUT (no spline version yet)"
-    },
-    {
-      "source": "S_Sceen52_OSC.mb",
-      "reason": "BLOCKED: NO_CAMERA"
-    },
-    {
-      "source": "S_Scene38_JCF.mb",
-      "reason": "SKIP_DUPLICATE (kept C_Scene38_PMB_003.mb)"
-    },
-    {
-      "source": "S_Scene39_JCF.mb",
-      "reason": "SKIP_DUPLICATE (kept C_Scene39_PMB_002.mb)"
-    },
-    {
-      "source": "S_Scene39_YJJ.mb",
-      "reason": "SKIP_DUPLICATE (kept C_Scene39_PMB_002.mb)"
-    },
-    {
-      "source": "S_Scene56_KS.mb",
-      "reason": "SKIP_DUPLICATE_OLDER (Dec 02; kept Dec 08 S_Scene56_YJJ.mb)"
-    },
-    {
-      "source": "S_Scene57_KS.mb",
-      "reason": "SKIP_DUPLICATE_OLDER (Dec 03; kept Dec 09 S_Scene57_YJJ.mb)"
-    },
-    {
-      "source": "S_Scene63_CRP.mb.mb",
-      "reason": "SKIP_DUPLICATE (kept S_Scene63_CRP_Revised.mb)"
-    }
-  ],
-  "shots": [
     {
       "shot_id": "C_Scene35_PMB_002",
       "source_file": "C_Scene35_PMB_002.mb",
@@ -758,6 +551,106 @@
         "I:/HUMBER ANIMATION/SEMESTER 7/ANMN 5/SpiderStory_PMB//scenes/S_OfficeScene01/S_OfficeScene01/scenes/S_OfficeScene01_OSC (1).00010.mb"
       ],
       "ma_size_mb": 2.37
+    },
+    {
+      "shot_id": "R_Scene12_ENR",
+      "source_file": "R_Scene12_ENR.mb",
+      "source_location": "scenes/Spline animation/R_Scene12_ENR.mb",
+      "lighting_file": "scenes/lighting/R_Scene12_ENR.ma",
+      "camera": "|camera1|cameraShape1",
+      "start_frame": 1,
+      "end_frame": 87,
+      "step": 2,
+      "is_locked_cam": false,
+      "render_mode": "single_pass",
+      "layers_enabled": [
+        "defaultRenderLayer"
+      ],
+      "bg_aovs": [
+        "RGBA",
+        "Z",
+        "N",
+        "crypto_object"
+      ],
+      "chr_aovs": [
+        "RGBA",
+        "Z",
+        "N",
+        "crypto_object"
+      ],
+      "is_glass_shot": false,
+      "is_glass_split": false,
+      "hidden_image_planes": 0,
+      "local_textures_repathed": 0,
+      "refs_remapped": [
+        {
+          "from": "C:/Users/Owner/Downloads/S_BreakRoom/S_BreakRoom/S_BreakRooms/scenes/S_BreakRoom.mb",
+          "to": "scenes/Refrences/S_Breakroom_AiToonShaded_v002_20261203.mb"
+        },
+        {
+          "from": "D:/Semester 5/Short Film/Rigs/Sam_Rig_v1.2.mb",
+          "to": "scenes/Refrences/C_Guy.mb"
+        },
+        {
+          "from": "C:/Users/n01700105/Downloads/C_Spider.ma",
+          "to": "scenes/Refrences/C_Spider.ma"
+        },
+        {
+          "from": "C:/Users/Owner/Downloads/C_SpiderWalk_SuperSlow_PMB_003.mb",
+          "to": "scenes/Refrences/C_SpiderWalk_SuperSlow_PMB_003.mb"
+        }
+      ],
+      "zmj1_flagged": [],
+      "other_unresolved_refs": [],
+      "ma_size_mb": 1.08
+    },
+    {
+      "shot_id": "SC012_Breakroom_AiToon_ShotReady",
+      "source_file": "SC012_Breakroom_AiToon_ShotReady.mb",
+      "source_location": "F:/Film304_SPIDER_RENDER_SAFE/scenes/SC012_Breakroom_AiToon_ShotReady.mb",
+      "lighting_file": "scenes/lighting/SC012_Breakroom_AiToon_ShotReady.ma",
+      "camera": "|camera1|cameraShape1",
+      "start_frame": 1,
+      "end_frame": 87,
+      "step": 2,
+      "is_locked_cam": false,
+      "render_mode": "single_pass",
+      "layers_enabled": [
+        "defaultRenderLayer"
+      ],
+      "bg_aovs": [
+        "RGBA",
+        "Z",
+        "N",
+        "crypto_object"
+      ],
+      "chr_aovs": [
+        "RGBA",
+        "Z",
+        "N",
+        "crypto_object"
+      ],
+      "is_glass_shot": false,
+      "is_glass_split": false,
+      "hidden_image_planes": 0,
+      "local_textures_repathed": 0,
+      "refs_remapped": [
+        {
+          "from": "scenes/S_Breakroom_AiToonShaded_GoldenFlat.mb",
+          "to": "scenes/Refrences/S_Breakroom_AiToonShaded_GoldenFlat.mb"
+        },
+        {
+          "from": "references/C_Guy.mb",
+          "to": "scenes/Refrences/C_Guy.mb"
+        },
+        {
+          "from": "references/C_Spider.mb",
+          "to": "scenes/Refrences/C_Spider.mb"
+        }
+      ],
+      "zmj1_flagged": [],
+      "other_unresolved_refs": [],
+      "ma_size_mb": 0.96
     },
     {
       "shot_id": "S_Sceen46_OSC",
@@ -3154,94 +3047,6 @@
       ],
       "other_unresolved_refs": [],
       "ma_size_mb": 1.97
-    },
-    {
-      "shot_id": "SC012_Breakroom_AiToon_ShotReady",
-      "source_file": "SC012_Breakroom_AiToon_ShotReady.mb",
-      "source_location": "F:/Film304_SPIDER_RENDER_SAFE/scenes/SC012_Breakroom_AiToon_ShotReady.mb",
-      "lighting_file": "scenes/lighting/SC012_Breakroom_AiToon_ShotReady.ma",
-      "camera": "|camera1|cameraShape1",
-      "start_frame": 1,
-      "end_frame": 87,
-      "step": 2,
-      "is_locked_cam": false,
-      "render_mode": "single_pass",
-      "layers_enabled": [
-        "defaultRenderLayer"
-      ],
-      "bg_aovs": [
-        "RGBA",
-        "Z",
-        "N",
-        "crypto_object"
-      ],
-      "chr_aovs": [
-        "RGBA",
-        "Z",
-        "N",
-        "crypto_object"
-      ],
-      "is_glass_shot": false,
-      "is_glass_split": false,
-      "hidden_image_planes": 0,
-      "local_textures_repathed": 0,
-      "refs_remapped": [
-        {
-          "from": "scenes/S_Breakroom_AiToonShaded_GoldenFlat.mb",
-          "to": "scenes/Refrences/S_Breakroom_AiToonShaded_GoldenFlat.mb"
-        },
-        {
-          "from": "references/C_Guy.mb",
-          "to": "scenes/Refrences/C_Guy.mb"
-        },
-        {
-          "from": "references/C_Spider.mb",
-          "to": "scenes/Refrences/C_Spider.mb"
-        }
-      ],
-      "zmj1_flagged": [],
-      "other_unresolved_refs": [],
-      "ma_size_mb": 0.96
-    },
-    {
-      "shot_id": "C_Scene26_AC",
-      "source_file": "C_Scene26_AC.mb",
-      "source_location": "F:/film-304-toon-spine/Humber_FinalYear_Prep/Film304_SceneLibrary_2026-11-19/SC026/C_Scene26_AC.mb",
-      "lighting_file": "scenes/lighting/C_Scene26_AC.ma",
-      "camera": "|MainCam|MainCamShape",
-      "start_frame": 0,
-      "end_frame": 24,
-      "step": 2,
-      "is_locked_cam": true,
-      "render_mode": "hybrid_split",
-      "layers_enabled": [
-        "BG_Set",
-        "CHR_Beauty"
-      ],
-      "bg_aovs": [
-        "RGBA",
-        "Z",
-        "N",
-        "crypto_object"
-      ],
-      "chr_aovs": [
-        "RGBA"
-      ],
-      "is_glass_shot": false,
-      "is_glass_split": false,
-      "hidden_image_planes": 0,
-      "local_textures_repathed": 0,
-      "refs_remapped": [
-        {
-          "from": "C:/Users/arian/Documents/maya/2027/projects/Cava_Arianna_ShortFilm_Layout//scenes/Sam Rig/C_Guy.mb",
-          "to": "scenes/Refrences/C_Guy.mb"
-        }
-      ],
-      "zmj1_flagged": [
-        "C:/Users/arian/Documents/maya/2027/projects/Cava_Arianna_ShortFilm_Layout//scenes/S_Breakroom_ZMJ1.mb"
-      ],
-      "other_unresolved_refs": [],
-      "ma_size_mb": 0.04
     }
   ]
 }

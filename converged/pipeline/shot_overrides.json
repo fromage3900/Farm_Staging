@@ -1,0 +1,10 @@
+{
+ "S_Scene54_YJJ": {
+  "hide": ["*:DonutBox_Main_CTL"],
+  "why": "Lit Breakroom set has the donut box between the camera and the Spider (flat pink frames). The shot was animated against the animators' layout set."
+ },
+ "S_Scene56_YJJ": {
+  "hide": ["*:O_CoffeeSyrup_ZMJ*"],
+  "why": "Lit Breakroom set has a coffee syrup bottle 2 cm in front of the lens covering two thirds of the frame."
+ }
+}

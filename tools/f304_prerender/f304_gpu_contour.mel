@@ -1,0 +1,11 @@
+// GPU + contour filter ink lines, beauty only (README "Background layer" step).
+global proc f304_gpu_contour()
+{
+    setAttr -type "string" defaultArnoldFilter.aiTranslator "contour";
+    setAttr defaultArnoldRenderOptions.aovMode 0;
+    setAttr defaultArnoldRenderOptions.enableAdaptiveSampling 0;
+    setAttr defaultArnoldRenderOptions.AASamples 3;
+    setAttr defaultArnoldRenderOptions.GITotalDepth 3;
+    setAttr defaultArnoldRenderOptions.renderDevice 1;
+    print "F304_PRERENDER gpu_contour applied\n";
+}
