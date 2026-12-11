@@ -1,0 +1,47 @@
+{
+ "M_BR_C_windowSG": {
+  "surfaceShader": [
+   "S_Breakroom_ZMJ1:M_BR_C_window.outColor"
+  ],
+  "aiSurfaceShader": null,
+  "members": 2
+ },
+ "standardSurface6SG": {
+  "surfaceShader": [
+   "S_Breakroom_ZMJ1:AIT_F304_M_Sky_KMP.outColor"
+  ],
+  "aiSurfaceShader": null,
+  "members": 1
+ },
+ "SG_BR_SkyBackdrop": {
+  "surfaceShader": [
+   "S_Breakroom_ZMJ1:BR_SKY_StdMat.outColor"
+  ],
+  "aiSurfaceShader": null,
+  "members": 0
+ },
+ "M_BR_C_cabinetSG1": {
+  "surfaceShader": [
+   "S_Breakroom_ZMJ1:AIT_F304_M_BR_C_cabinet.outColor"
+  ],
+  "aiSurfaceShader": null,
+  "members": 3
+ },
+ "MAT_V2_BR_BrushedSteelSG": {
+  "surfaceShader": [
+   "S_Breakroom_ZMJ1:AIT_F304_MAT_V2_BR_BrushedSteel.outColor"
+  ],
+  "aiSurfaceShader": null,
+  "members": 27
+ },
+ "AIT_F304_M_BR_C_window": null,
+ "AIT_F304_M_Sky_KMP": [
+  "S_Breakroom_ZMJ1:standardSurface6SG.surfaceShader"
+ ],
+ "AIT_F304_M_BR_C_cabinet": [
+  "S_Breakroom_ZMJ1:M_BR_C_cabinetSG1.surfaceShader"
+ ],
+ "ref": "S_Breakroom_ZMJ1RN",
+ "edits_total": 96,
+ "edits_window_sky": []
+}

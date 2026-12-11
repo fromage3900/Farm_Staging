@@ -1,0 +1,141 @@
+{
+ "S_Scene63_CRP_Revised": {
+  "saved_time": 0.0,
+  "start": 0,
+  "evalMode": [
+   "off"
+  ],
+  "open_vs_setStart": 4,
+  "open_examples": [
+   [
+    "S_Breakroom_ZMJ1:O_BreakRoomFloor_ZMJ",
+    true,
+    true,
+    [
+     209.76,
+     0.0,
+     -34.28
+    ]
+   ],
+   [
+    "S_Breakroom_ZMJ1:O_Counter_KS",
+    true,
+    true,
+    [
+     -137.85,
+     6.91,
+     -126.74
+    ]
+   ],
+   [
+    "S_Breakroom_ZMJ1:O_Table_ZMJ",
+    true,
+    true,
+    [
+     82.19,
+     -16.6,
+     -32.65
+    ]
+   ],
+   [
+    "S_Breakroom_ZMJ1:areaLight1",
+    true,
+    true,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ],
+  "beforeJog_vs_afterJog": 0,
+  "examples": [],
+  "afterJog_vs_nextFrame": 1613
+ },
+ "C_Scene35_PMB_002": {
+  "saved_time": 1.0,
+  "start": 1,
+  "evalMode": [
+   "off"
+  ],
+  "open_vs_setStart": 3,
+  "open_examples": [
+   [
+    "S_BreakRoom:O_BreakRoomFloor_ZMJ",
+    true,
+    true,
+    [
+     209.76,
+     0.0,
+     -34.28
+    ]
+   ],
+   [
+    "S_BreakRoom:O_Counter_KS",
+    true,
+    true,
+    [
+     -137.85,
+     6.91,
+     -126.74
+    ]
+   ],
+   [
+    "S_BreakRoom:areaLight1",
+    true,
+    true,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ],
+  "beforeJog_vs_afterJog": 0,
+  "examples": [],
+  "afterJog_vs_nextFrame": 4051
+ },
+ "S_Scene43_YJJ": {
+  "saved_time": 1.0,
+  "start": 1,
+  "evalMode": [
+   "off"
+  ],
+  "open_vs_setStart": 3,
+  "open_examples": [
+   [
+    "S_Breakroom_ZMJ1:O_BreakRoomFloor_ZMJ",
+    true,
+    true,
+    [
+     209.76,
+     0.0,
+     -34.28
+    ]
+   ],
+   [
+    "S_Breakroom_ZMJ1:O_Counter_KS",
+    true,
+    true,
+    [
+     -137.85,
+     6.91,
+     -126.74
+    ]
+   ],
+   [
+    "S_Breakroom_ZMJ1:areaLight1",
+    true,
+    true,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  ],
+  "beforeJog_vs_afterJog": 0,
+  "examples": [],
+  "afterJog_vs_nextFrame": 2072
+ }
+}

@@ -1,0 +1,1 @@
+cam |camera1|cameraShape1 frame 61.0 960x540 11.4s device 1 filter contour

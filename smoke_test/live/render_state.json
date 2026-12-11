@@ -1,0 +1,152 @@
+{
+ "imagers": [
+  [
+   "film304_denoiser_oidn.message",
+   "aiImagerDenoiserOidn"
+  ],
+  [
+   "S_Breakroom_ZMJ1:IMG_Bloom_Halation.message",
+   "aiImagerLensEffects"
+  ]
+ ],
+ "opts": {
+  "renderDevice": 1,
+  "AASamples": 3,
+  "ignoreLights": false,
+  "ignoreShadows": false,
+  "ignoreAtmosphere": false,
+  "ignoreImagers": false,
+  "ignoreShaders": false,
+  "ignoreTextures": false,
+  "aovMode": 1,
+  "progressive_rendering": true,
+  "enableAdaptiveSampling": false,
+  "outputOverscan": null,
+  "denoiseBeauty": false
+ },
+ "filter": "contour",
+ "driver": "exr",
+ "aovs": [
+  [
+   "RGBA",
+   false
+  ],
+  [
+   "Z",
+   false
+  ],
+  [
+   "crypto_material",
+   false
+  ],
+  [
+   "crypto_object",
+   false
+  ],
+  [
+   "emission",
+   false
+  ],
+  [
+   "N",
+   true
+  ],
+  [
+   "Z",
+   true
+  ],
+  [
+   "crypto_object",
+   false
+  ]
+ ],
+ "layers": [
+  [
+   "C_Guy:defaultRenderLayer",
+   true
+  ],
+  [
+   "C_Spider:defaultRenderLayer",
+   true
+  ],
+  [
+   "C_Spider:defaultRenderLayer1",
+   true
+  ],
+  [
+   "C_Spider:defaultRenderLayer2",
+   true
+  ],
+  [
+   "C_Spider:defaultRenderLayer3",
+   true
+  ],
+  [
+   "C_Spider:defaultRenderLayer4",
+   true
+  ],
+  [
+   "C_Spider:defaultRenderLayer5",
+   true
+  ],
+  [
+   "C_Spider:defaultRenderLayer6",
+   true
+  ],
+  [
+   "C_Spider:defaultRenderLayer7",
+   true
+  ],
+  [
+   "C_Spider:defaultRenderLayer8",
+   true
+  ],
+  [
+   "C_Spider:defaultRenderLayer9",
+   true
+  ],
+  [
+   "C_Spider:defaultRenderLayer10",
+   true
+  ],
+  [
+   "C_Spider:defaultRenderLayer11",
+   true
+  ],
+  [
+   "C_Spider:defaultRenderLayer12",
+   true
+  ],
+  [
+   "C_Spider:defaultRenderLayer13",
+   true
+  ],
+  [
+   "C_SpiderWalk_SuperSlow_PMB_003:defaultRenderLayer",
+   true
+  ],
+  [
+   "S_Breakroom_ZMJ1:defaultRenderLayer",
+   true
+  ],
+  [
+   "defaultRenderLayer",
+   true
+  ]
+ ],
+ "cur_layer": "defaultRenderLayer",
+ "lights_visible": [
+  [
+   "directionalLightShape1",
+   true
+  ],
+  [
+   "areaLightShape1",
+   true
+  ],
+  [
+   "spotLightShape1",
+   true
+  ]
+ ]
+}

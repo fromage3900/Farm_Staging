@@ -71,3 +71,4 @@ render_raw/
 
 # Per-frame preview stills are regenerable; sheets and preview videos stay tracked
 _preview_png/
+converged/td/data/heartbeat.json

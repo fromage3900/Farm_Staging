@@ -1,0 +1,3 @@
+shot_id,render_mode,bg_path,chr_path,exr_path,start_frame,end_frame,step,is_locked_cam,is_glass_split
+S_Scene54_YJJ,single_pass,,,S_Scene54_YJJ/S_Scene54_YJJ.####.exr,16,16,2,false,false
+S_Scene56_YJJ,single_pass,,,S_Scene56_YJJ/S_Scene56_YJJ.####.exr,3520,3520,2,false,false

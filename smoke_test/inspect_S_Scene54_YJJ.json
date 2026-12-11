@@ -1,0 +1,197 @@
+{
+ "camera": "|camera_scene54|camera_sceneShape54",
+ "exists": true,
+ "all_cameras": [
+  [
+   "|S_BreakRoom:BR2_PX34|S_BreakRoom:BR2_PX34Shape",
+   false
+  ],
+  [
+   "|S_BreakRoom:BR2_PX|S_BreakRoom:BR2_PXShape",
+   false
+  ],
+  [
+   "|S_BreakRoom:BR3_NZ34|S_BreakRoom:BR3_NZ34Shape",
+   false
+  ],
+  [
+   "|S_BreakRoom:BR3_PX34|S_BreakRoom:BR3_PX34Shape",
+   false
+  ],
+  [
+   "|S_BreakRoom:BR_Detail|S_BreakRoom:BR_DetailShape",
+   false
+  ],
+  [
+   "|S_BreakRoom:BR_Hero|S_BreakRoom:BR_HeroShape",
+   false
+  ],
+  [
+   "|S_BreakRoom:BR_Wide|S_BreakRoom:BR_WideShape",
+   false
+  ],
+  [
+   "|camera_scene54|camera_sceneShape54",
+   true
+  ],
+  [
+   "|front|frontShape",
+   false
+  ],
+  [
+   "|persp|perspShape",
+   false
+  ],
+  [
+   "|side|sideShape",
+   false
+  ],
+  [
+   "|top|topShape",
+   false
+  ]
+ ],
+ "hier": [
+  "|camera_scene54|camera_sceneShape54"
+ ],
+ "imagePlanes": [],
+ "near/far/focal": [
+  0.1,
+  10000.0,
+  333.0
+ ],
+ "frames": {
+  "0": {
+   "pos": [
+    -114.3,
+    33.6,
+    -83.7
+   ],
+   "dir": [
+    -0.0,
+    -0.271,
+    -0.963
+   ],
+   "nearest_hits": [
+    [
+     3.228,
+     "S_BreakRoom:O_DonutBoxLid_KSShape",
+     true,
+     true
+    ],
+    [
+     3.348,
+     "S_BreakRoom:O_DonutBoxBase_KSShape",
+     true,
+     true
+    ],
+    [
+     6.834,
+     "C_Spider:wolfSpider_Body_geoShape",
+     true,
+     true
+    ],
+    [
+     6.835,
+     "C_Spider:wolfSpider_Body_Torso_LOWRES_geoShape",
+     true,
+     true
+    ],
+    [
+     6.85,
+     "C_Spider:wolfSpider_FrontEye_Top_L_geoShape",
+     true,
+     true
+    ]
+   ]
+  },
+  "16": {
+   "pos": [
+    -114.32,
+    32.79,
+    -86.42
+   ],
+   "dir": [
+    -0.0,
+    -0.271,
+    -0.963
+   ],
+   "nearest_hits": [
+    [
+     0.4,
+     "S_BreakRoom:O_DonutBoxLid_KSShape",
+     true,
+     true
+    ],
+    [
+     0.521,
+     "S_BreakRoom:O_DonutBoxBase_KSShape",
+     true,
+     true
+    ],
+    [
+     3.968,
+     "C_Spider:wolfSpider_Body_Torso_LOWRES_geoShape",
+     true,
+     true
+    ],
+    [
+     3.968,
+     "C_Spider:wolfSpider_Body_geoShape",
+     true,
+     true
+    ],
+    [
+     5.083,
+     "C_Spider:wolfSpider_Body_Thorax_LOWRES_geoShape",
+     true,
+     true
+    ]
+   ]
+  },
+  "30": {
+   "pos": [
+    -114.32,
+    32.72,
+    -86.65
+   ],
+   "dir": [
+    -0.0,
+    -0.271,
+    -0.963
+   ],
+   "nearest_hits": [
+    [
+     0.168,
+     "S_BreakRoom:O_DonutBoxLid_KSShape",
+     true,
+     true
+    ],
+    [
+     0.289,
+     "S_BreakRoom:O_DonutBoxBase_KSShape",
+     true,
+     true
+    ],
+    [
+     3.733,
+     "C_Spider:wolfSpider_Body_geoShape",
+     true,
+     true
+    ],
+    [
+     3.734,
+     "C_Spider:wolfSpider_Body_Torso_LOWRES_geoShape",
+     true,
+     true
+    ],
+    [
+     4.853,
+     "C_Spider:wolfSpider_Body_Thorax_LOWRES_geoShape",
+     true,
+     true
+    ]
+   ]
+  }
+ }
+}

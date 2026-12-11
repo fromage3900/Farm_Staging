@@ -1,0 +1,18 @@
+{
+ "toon": {
+  "base": 0.05000000074505806,
+  "transmission": 0.7799999713897705,
+  "IOR": 1.0
+ },
+ "opaque": [
+  false,
+  false
+ ],
+ "M_BR_C_windowSG": {
+  "was": [
+   "S_Breakroom_ZMJ1:M_BR_C_window.outColor"
+  ],
+  "orig_exists": true,
+  "ai": null
+ }
+}

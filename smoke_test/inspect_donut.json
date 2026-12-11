@@ -1,0 +1,87 @@
+{
+ "C_SpiderRN": {
+  "file": "C_Spider.ma",
+  "ok": 400,
+  "failed": 0,
+  "failed_sample": [],
+  "donut_edits": []
+ },
+ "S_BreakRoomRN": {
+  "file": "S_Breakroom_AiToonShaded_v002_20261203.mb",
+  "ok": 0,
+  "failed": 0,
+  "failed_sample": [],
+  "donut_edits": []
+ },
+ "O_DonutBoxLid_KS": {
+  "path": "|S_BreakRoom:DonutBox_Main_CTL|S_BreakRoom:Donutbox_TopGRPwswwd|S_BreakRoom:Lid_CTL|S_BreakRoom:Lid|S_BreakRoom:O_DonutBoxLid_KS",
+  "ws_t": [
+   -118.55,
+   34.35,
+   -103.08
+  ],
+  "ws_ro": [
+   -91.0,
+   0.0,
+   0.0
+  ],
+  "bbox": [
+   -129.9,
+   30.7,
+   -103.2,
+   -107.2,
+   34.7,
+   -86.7
+  ],
+  "vis": true,
+  "shader": [
+   "S_BreakRoom:AIT_F304_M_DounutBox_KMP",
+   "aiToon"
+  ],
+  "anim": true,
+  "opaque": true
+ },
+ "O_DonutBoxBase_KS": {
+  "path": "|S_BreakRoom:DonutBox_Main_CTL|S_BreakRoom:Donutbox_TopGRPwswwd|S_BreakRoom:Dontubox_Baseqw|S_BreakRoom:O_DonutBoxBase_KS",
+  "ws_t": [
+   -118.55,
+   34.35,
+   -103.08
+  ],
+  "ws_ro": [
+   -90.0,
+   0.0,
+   0.0
+  ],
+  "bbox": [
+   -129.4,
+   30.6,
+   -103.2,
+   -107.7,
+   34.5,
+   -86.9
+  ],
+  "vis": true,
+  "shader": [
+   "S_BreakRoom:AIT_F304_M_DounutBox_KMP",
+   "aiToon"
+  ],
+  "anim": true,
+  "opaque": true
+ },
+ "orig_shader": {
+  "type": "aiStandardSurface",
+  "opacity": [
+   [
+    1.0,
+    1.0,
+    1.0
+   ]
+  ],
+  "opacity_src": null,
+  "transmission": 0.0,
+  "baseColor_src": [
+   "S_BreakRoom:aiMultiply18.outColor"
+  ]
+ }
+}
