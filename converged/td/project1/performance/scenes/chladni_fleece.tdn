@@ -1,0 +1,140 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.2.toe
+exported_at: '2026-12-10T22:35:23Z'
+network_path: /project1/performance/scenes/chladni_fleece
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  nullTOP:
+    size: [130, 90]
+    color: [0.72, 0.67, 0.85]
+type: baseCOMP
+color: [0.58, 0.42, 0.72]
+tags:
+- capstone
+- choral_sheep
+- tdn
+comment: SOURCE-BUILT ROOT_C Chladni Fleece generator. Import/verify live before claiming runtime completion.
+operators:
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+  flags:
+  - display
+  - viewer
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - OUT_MAIN
+- name: OUT_MAIN
+  type: nullTOP
+  position: [200, 0]
+  inputs:
+  - field_grade
+- name: OUT_ALPHA
+  type: nullTOP
+  position: [200, -200]
+  inputs:
+  - field_grade
+- name: OUT_DEBUG
+  type: nullTOP
+  position: [200, -400]
+  inputs:
+  - chladni_field
+- name: OUT_FIELD
+  type: nullTOP
+  position: [200, 200]
+  inputs:
+  - field_grade
+- name: field_grade
+  type: levelTOP
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - chladni_field
+- name: chladni_frag
+  type: textDAT
+  parameters:
+    file: project1/performance/scenes/chladni_fleece/chladni_field.frag
+    syncfile: true
+    language: glsl
+    extension: frag
+  position: [-400, -200]
+  size: [130, 90]
+  color: [0.85, 0.55, 0.75]
+  tags:
+  - frag
+  - glsl
+- name: chladni_field
+  type: glslTOP
+  parameters:
+    pixeldat: chladni_frag
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  sequences:
+    vec:
+    - name: uMode
+      valuex: 2
+      valuey: 3
+      valuez: =op('state_fixture')['amplitude']
+      valuew: =op('state_fixture')['harmonize_active']
+    - name: uMotion
+      valuex: =op('canonical_rhythm')['rhythm/beat_phase'] if op('canonical_rhythm')['rhythm/beat_phase'] is not None else op('state_fixture')['beat_phase']
+      valuey: =op('canonical_rhythm')['rhythm/beat_pulse'] if op('canonical_rhythm')['rhythm/beat_pulse'] is not None else op('state_fixture')['beat_pulse']
+      valuez: =op('state_fixture')['motif_phase']
+      valuew: 1
+    - name: uPearl
+      valuex: 0.96
+      valuey: 0.91
+      valuez: 0.96
+      valuew: 1
+    - name: uLilac
+      valuex: 0.58
+      valuey: 0.4
+      valuez: 0.72
+      valuew: 1
+  position: [-200, 0]
+  size: [130, 90]
+  color: [0.55, 0.4, 0.75]
+  comment: ROOT_C default low-order 2,3 standing-wave field. Wire semantic expressions live after import.
+- name: state_fixture
+  type: constantCHOP
+  parameters:
+    rate: =me.time.rate
+    autoexportroot: =parent()
+  sequences:
+    const:
+    - name: state_id
+      value: 1
+    - name: pitch_class
+    - name: harmonize_active
+      value: 1
+    - name: amplitude
+      value: 0.65
+    - name: beat_phase
+    - name: beat_pulse
+    - name: motif_phase
+    - name: harmony_tension
+    - name: harmony_resolved
+  position: [-600, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  comment: Deterministic ROOT_C fixture only. Replace values with the canonical semantic bus after live import.
+- name: canonical_rhythm
+  type: selectCHOP
+  parameters:
+    chops: /project1/osc/in_battle
+    channames: rhythm/beat_phase rhythm/beat_pulse
+    autoexportroot: =parent()
+  position: [-600, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  comment: Read-only canonical Melodia rhythm consumer on the existing :9000 lane.

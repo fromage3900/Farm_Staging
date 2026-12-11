@@ -1,0 +1,30 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:34Z'
+network_path: /project1/water_vfx/geo_surface
+options:
+  include_dat_content: false
+  include_storage: true
+type: geometryCOMP
+parameters:
+  ty: -3
+  material: /project1/water_vfx/mat_surface
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: torus1
+  type: torusPOP
+  parameters:
+    scale: 4
+  flags:
+  - bypass
+  - display
+  - render
+  - viewer
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]

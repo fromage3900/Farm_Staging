@@ -1,0 +1,470 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:40Z'
+network_path: /project1/river_sanctuary/contract
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  textDAT:
+    parameters:
+      syncfile: true
+      language: python
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+    tags:
+    - py
+  pbrMAT:
+    parameters:
+      metallic: 0
+      skelrootpath: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  scriptCHOP:
+    parameters:
+      callbacks: ch_callbacks
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  geometryCOMP:
+    parameters:
+      instancing: true
+      instancetx: tx
+      instancety: ty
+      instancetz: tz
+      instancerx: rx
+      instancery: ry
+      instancerz: rz
+      instancesx: sx
+      instancesy: sy
+      instancesz: sz
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  moviefileinTOP:
+    parameters:
+      index: =me.time.frame
+      timecodeop: =tdu.Timecode()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: loader
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/contract/loader.py
+  position: [-600, 0]
+- name: ts_proof
+  type: baseCOMP
+  flags:
+  - -allowCooking
+  position: [400, -2800]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/river_sanctuary/contract/ts_proof.tdn
+- name: mat_banks
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.3
+    basecolorg: 0.32
+    basecolorb: 0.38
+    roughness: 0.78
+  position: [-600, -600]
+- name: ts_status
+  type: tableDAT
+  parameters:
+    file: project1/river_sanctuary/contract/ts_status.tsv
+    syncfile: true
+  position: [-600, -3000]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - tsv
+- name: mat_heroes
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.66
+    basecolorg: 0.63
+    basecolorb: 0.57
+    roughness: 0.6
+  position: [-600, -800]
+- name: mat_meadow
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.17
+    basecolorg: 0.4
+    basecolorb: 0.13
+    roughness: 0.72
+  position: [-600, -1200]
+- name: mat_terrain
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.4
+    basecolorg: 0.42
+    basecolorb: 0.36
+    roughness: 0.82
+  position: [-600, -1400]
+- name: ch_callbacks
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/contract/ch_callbacks.py
+  position: [-600, -200]
+- name: mat_dressing
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.58
+    basecolorg: 0.58
+    basecolorb: 0.52
+    roughness: 0.6
+  position: [-600, -1000]
+- name: mat_banks_zentrim
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.7
+    basecolorg: 0.63
+    basecolorb: 0.56
+    basecolormap: ts_zentrim_basecolor
+    roughnessmap: ts_zentrim_roughness_est
+  position: [200, -3000]
+- name: mat_zentrim_proof
+  type: pbrMAT
+  parameters:
+    roughness: 0.75
+    basecolormap: ts_zentrim_basecolor
+  position: [-200, -3200]
+- name: c_heroes__Mesh_008
+  type: scriptCHOP
+  position: [4000, -1200]
+- name: g_heroes__Mesh_008
+  type: geometryCOMP
+  parameters:
+    instanceop: c_heroes__Mesh_008
+    material: mat_heroes
+  position: [4000, -1400]
+  tdn_ref: project1/river_sanctuary/contract/g_heroes__Mesh_008.tdn
+- name: mat_heroes_zentrim
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.84
+    basecolorg: 0.8
+    basecolorb: 0.78
+    basecolormap: ts_zentrim_basecolor
+    roughnessmap: ts_zentrim_roughness_est
+  position: [-200, -2800]
+- name: c_dressing__Mesh_006
+  type: scriptCHOP
+  position: [1600, -600]
+- name: g_dressing__Mesh_006
+  type: geometryCOMP
+  parameters:
+    instanceop: c_dressing__Mesh_006
+    material: mat_dressing
+  position: [1600, -800]
+  tdn_ref: project1/river_sanctuary/contract/g_dressing__Mesh_006.tdn
+- name: mat_dressing_zentrim
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.74
+    basecolorg: 0.69
+    basecolorb: 0.62
+    basecolormap: ts_zentrim_basecolor
+    roughnessmap: ts_zentrim_roughness_est
+  position: [-200, -3000]
+- name: ts_zentrim_basecolor
+  type: moviefileinTOP
+  parameters:
+    file: =project.folder.replace('\\', '/') + '/assets/trimsheets/zentrim/ZenTrim_Base4K_BaseColor.png'
+    inputcolorspace: srgb
+  position: [-600, -2800]
+- name: c_heroes__HERO_obelisk_0
+  type: scriptCHOP
+  position: [1200, -1200]
+- name: g_heroes__HERO_obelisk_0
+  type: geometryCOMP
+  parameters:
+    instanceop: c_heroes__HERO_obelisk_0
+    material: mat_heroes_zentrim
+  position: [1200, -1400]
+  tdn_ref: project1/river_sanctuary/contract/g_heroes__HERO_obelisk_0.tdn
+- name: ts_zentrim_roughness_est
+  type: moviefileinTOP
+  parameters:
+    file: =project.folder.replace('\\', '/') + '/assets/trimsheets/zentrim/ZenTrim_Base4K_Roughness_EST.png'
+    inputcolorspace: passthrough
+  position: [-600, -3200]
+- name: c_heroes__HERO_moon_gate_0
+  type: scriptCHOP
+  position: [800, -1200]
+- name: c_heroes__HERO_zen_torii_0
+  type: scriptCHOP
+  position: [3600, -1200]
+- name: g_heroes__HERO_moon_gate_0
+  type: geometryCOMP
+  parameters:
+    instanceop: c_heroes__HERO_moon_gate_0
+    material: mat_heroes_zentrim
+  position: [800, -1400]
+  tdn_ref: project1/river_sanctuary/contract/g_heroes__HERO_moon_gate_0.tdn
+- name: g_heroes__HERO_zen_torii_0
+  type: geometryCOMP
+  parameters:
+    instanceop: c_heroes__HERO_zen_torii_0
+    material: mat_heroes_zentrim
+  position: [3600, -1400]
+  tdn_ref: project1/river_sanctuary/contract/g_heroes__HERO_zen_torii_0.tdn
+- name: c_banks__HEROMESH_bank_crag
+  type: scriptCHOP
+- name: c_heroes__HERO_zen_pagoda_0
+  type: scriptCHOP
+  position: [2800, -1200]
+- name: g_banks__HEROMESH_bank_crag
+  type: geometryCOMP
+  parameters:
+    instanceop: c_banks__HEROMESH_bank_crag
+    material: mat_banks_zentrim
+  position: [0, -200]
+  tdn_ref: project1/river_sanctuary/contract/g_banks__HEROMESH_bank_crag.tdn
+- name: g_heroes__HERO_zen_pagoda_0
+  type: geometryCOMP
+  parameters:
+    instanceop: c_heroes__HERO_zen_pagoda_0
+    material: mat_heroes_zentrim
+  position: [2800, -1400]
+  tdn_ref: project1/river_sanctuary/contract/g_heroes__HERO_zen_pagoda_0.tdn
+- name: c_heroes__HERO_zen_lantern_0
+  type: scriptCHOP
+  position: [2400, -1200]
+- name: g_heroes__HERO_zen_lantern_0
+  type: geometryCOMP
+  parameters:
+    instanceop: c_heroes__HERO_zen_lantern_0
+    material: mat_heroes_zentrim
+  position: [2400, -1400]
+  tdn_ref: project1/river_sanctuary/contract/g_heroes__HERO_zen_lantern_0.tdn
+- name: c_heroes__HERO_boulder_pile_0
+  type: scriptCHOP
+  position: [0, -1200]
+- name: c_heroes__HERO_chime_pillar_0
+  type: scriptCHOP
+  position: [400, -1200]
+- name: c_heroes__HERO_oracle_stone_0
+  type: scriptCHOP
+  position: [1600, -1200]
+- name: g_heroes__HERO_boulder_pile_0
+  type: geometryCOMP
+  parameters:
+    instanceop: c_heroes__HERO_boulder_pile_0
+    material: mat_heroes_zentrim
+  position: [0, -1400]
+  tdn_ref: project1/river_sanctuary/contract/g_heroes__HERO_boulder_pile_0.tdn
+- name: g_heroes__HERO_chime_pillar_0
+  type: geometryCOMP
+  parameters:
+    instanceop: c_heroes__HERO_chime_pillar_0
+    material: mat_heroes_zentrim
+  position: [400, -1400]
+  tdn_ref: project1/river_sanctuary/contract/g_heroes__HERO_chime_pillar_0.tdn
+- name: g_heroes__HERO_oracle_stone_0
+  type: geometryCOMP
+  parameters:
+    instanceop: c_heroes__HERO_oracle_stone_0
+    material: mat_heroes_zentrim
+  position: [1600, -1400]
+  tdn_ref: project1/river_sanctuary/contract/g_heroes__HERO_oracle_stone_0.tdn
+- name: c_dressing__HEROMESH_bank_spire
+  type: scriptCHOP
+  position: [0, -600]
+- name: c_dressing__HERO_chime_pillar_0
+  type: scriptCHOP
+  position: [400, -600]
+- name: c_dressing__HERO_oracle_stone_0
+  type: scriptCHOP
+  position: [800, -600]
+- name: g_dressing__HEROMESH_bank_spire
+  type: geometryCOMP
+  parameters:
+    instanceop: c_dressing__HEROMESH_bank_spire
+    material: mat_dressing_zentrim
+  position: [0, -800]
+  tdn_ref: project1/river_sanctuary/contract/g_dressing__HEROMESH_bank_spire.tdn
+- name: g_dressing__HERO_chime_pillar_0
+  type: geometryCOMP
+  parameters:
+    instanceop: c_dressing__HERO_chime_pillar_0
+    material: mat_dressing_zentrim
+  position: [400, -800]
+  tdn_ref: project1/river_sanctuary/contract/g_dressing__HERO_chime_pillar_0.tdn
+- name: g_dressing__HERO_oracle_stone_0
+  type: geometryCOMP
+  parameters:
+    instanceop: c_dressing__HERO_oracle_stone_0
+    material: mat_dressing_zentrim
+  position: [800, -800]
+  tdn_ref: project1/river_sanctuary/contract/g_dressing__HERO_oracle_stone_0.tdn
+- name: c_banks__HEROMESH_bank_spire__v2
+  type: scriptCHOP
+  position: [400, 0]
+- name: g_banks__HEROMESH_bank_spire__v2
+  type: geometryCOMP
+  parameters:
+    instanceop: c_banks__HEROMESH_bank_spire__v2
+    material: mat_banks_zentrim
+  position: [400, -200]
+  tdn_ref: project1/river_sanctuary/contract/g_banks__HEROMESH_bank_spire__v2.tdn
+- name: c_heroes__HERO_zen_stone_garden_0
+  type: scriptCHOP
+  position: [3200, -1200]
+- name: g_heroes__HERO_zen_stone_garden_0
+  type: geometryCOMP
+  parameters:
+    instanceop: c_heroes__HERO_zen_stone_garden_0
+    material: mat_heroes_zentrim
+  position: [3200, -1400]
+  tdn_ref: project1/river_sanctuary/contract/g_heroes__HERO_zen_stone_garden_0.tdn
+- name: c_heroes__HERO_resonance_crystal_0
+  type: scriptCHOP
+  position: [2000, -1200]
+- name: g_heroes__HERO_resonance_crystal_0
+  type: geometryCOMP
+  parameters:
+    instanceop: c_heroes__HERO_resonance_crystal_0
+    material: mat_heroes_zentrim
+  position: [2000, -1400]
+  tdn_ref: project1/river_sanctuary/contract/g_heroes__HERO_resonance_crystal_0.tdn
+- name: c_dressing__HERO_processional_mark_0
+  type: scriptCHOP
+  position: [1200, -600]
+- name: g_dressing__HERO_processional_mark_0
+  type: geometryCOMP
+  parameters:
+    instanceop: c_dressing__HERO_processional_mark_0
+    material: mat_dressing_zentrim
+  position: [1200, -800]
+  tdn_ref: project1/river_sanctuary/contract/g_dressing__HERO_processional_mark_0.tdn
+- name: c_meadow__SM_Melodia_Grass_Dry_01_Mesh
+  type: scriptCHOP
+  position: [800, -1800]
+- name: g_meadow__SM_Melodia_Grass_Dry_01_Mesh
+  type: geometryCOMP
+  parameters:
+    sx: 1.5
+    instanceop: c_meadow__SM_Melodia_Grass_Dry_01_Mesh
+    material: mat_meadow
+  position: [800, -2000]
+  tdn_ref: project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Dry_01_Mesh.tdn
+- name: c_meadow__SM_Melodia_Grass_Note_01_Mesh
+  type: scriptCHOP
+  position: [1200, -1800]
+- name: c_meadow__SM_Melodia_Grass_Reed_01_Mesh
+  type: scriptCHOP
+  position: [1600, -1800]
+- name: c_meadow__SM_Melodia_Grass_Tuft_01_Mesh
+  type: scriptCHOP
+  position: [2000, -1800]
+- name: g_meadow__SM_Melodia_Grass_Note_01_Mesh
+  type: geometryCOMP
+  parameters:
+    sx: 1.5
+    instanceop: c_meadow__SM_Melodia_Grass_Note_01_Mesh
+    material: mat_meadow
+  position: [1200, -2000]
+  tdn_ref: project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Note_01_Mesh.tdn
+- name: g_meadow__SM_Melodia_Grass_Reed_01_Mesh
+  type: geometryCOMP
+  parameters:
+    sx: 1.5
+    instanceop: c_meadow__SM_Melodia_Grass_Reed_01_Mesh
+    material: mat_meadow
+  position: [1600, -2000]
+  tdn_ref: project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Reed_01_Mesh.tdn
+- name: g_meadow__SM_Melodia_Grass_Tuft_01_Mesh
+  type: geometryCOMP
+  parameters:
+    sx: 1.5
+    instanceop: c_meadow__SM_Melodia_Grass_Tuft_01_Mesh
+    material: mat_meadow
+  position: [2000, -2000]
+  tdn_ref: project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Tuft_01_Mesh.tdn
+- name: c_meadow__SM_Melodia_Grass_Bloom_01_Mesh
+  type: scriptCHOP
+  position: [0, -1800]
+- name: g_meadow__SM_Melodia_Grass_Bloom_01_Mesh
+  type: geometryCOMP
+  parameters:
+    sx: 1.5
+    instanceop: c_meadow__SM_Melodia_Grass_Bloom_01_Mesh
+    material: mat_meadow
+  position: [0, -2000]
+  tdn_ref: project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Bloom_01_Mesh.tdn
+- name: c_meadow__SM_Melodia_Grass_Clover_01_Mesh
+  type: scriptCHOP
+  position: [400, -1800]
+- name: g_meadow__SM_Melodia_Grass_Clover_01_Mesh
+  type: geometryCOMP
+  parameters:
+    sx: 1.5
+    instanceop: c_meadow__SM_Melodia_Grass_Clover_01_Mesh
+    material: mat_meadow
+  position: [400, -2000]
+  tdn_ref: project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Clover_01_Mesh.tdn
+annotations:
+- name: ann_zentrim
+  mode: annotate
+  title: ZenTrim_Base4K trimsheet (assumed sheet)
+  text: 16 (layer,source) groups repacked to *_trim*.obj and on mat_{banks,heroes,dressing}_zentrim (BaseColor sRGB + ESTIMATED roughness, no normal). 6 grass + Mesh.006/008 stay on flat FALLBACK mats. See ts_status. ts_proof = isolated check render (not cooking).
+  position: [-670, -3270]
+  size: [1300, 652]
+  color: [0.35, 0.28, 0.5]
+  opacity: 0.35
+- name: annotate1
+  mode: annotate
+  title: CONTRACT LOADER
+  text: Reads artistic_view_instances.csv (verified Blender instance contract), converts quaternions to TD instance euler (rotate X, then Y, then Z; empirically verified) and serves one array per (layer, source). Also projects the river centreline for the names path.
+  position: [-670, -270]
+  size: [270, 530]
+  color: [0.25, 0.25, 0.3]
+- name: annotate2
+  mode: annotate
+  title: CONTRACT MATERIALS
+  text: Own PBR materials for the contract layers (colours sampled from the Blender final_work frame). The legacy mat_* in river_sanctuary are untouched.
+  position: [-670, -1470]
+  size: [270, 1130]
+  color: [0.25, 0.3, 0.25]
+- name: annotate3
+  mode: annotate
+  title: 'LAYER: BANKS (144 inst)'
+  text: 'Bank rocks: 2 sources. Script CHOP (c_) feeds each instanced Geo COMP (g_).'
+  position: [-70, -270]
+  size: [700, 530]
+  color: [0.28, 0.3, 0.36]
+- name: annotate4
+  mode: annotate
+  title: 'LAYER: DRESSING (399 inst)'
+  text: Spires, chime pillars, oracle stones, lotus pads, processional marks. Script CHOP (c_) feeds each instanced Geo COMP (g_).
+  position: [-70, -870]
+  size: [1900, 530]
+  color: [0.28, 0.3, 0.36]
+- name: annotate5
+  mode: annotate
+  title: 'LAYER: HEROES (74 inst)'
+  text: 'Set pieces: pagoda, moon gate, torii, lantern, garden, obelisk, crystals, sun discs. Script CHOP (c_) feeds each instanced Geo COMP (g_).'
+  position: [-70, -1470]
+  size: [4300, 530]
+  color: [0.28, 0.3, 0.36]
+- name: annotate6
+  mode: annotate
+  title: 'LAYER: MEADOW (51,576 inst)'
+  text: Six grass/flower sources, 8,596 instances each. Parent scale 1.5,1,1 is the Blender ground matrix. Script CHOP (c_) feeds each instanced Geo COMP (g_).
+  position: [-70, -2070]
+  size: [2300, 530]
+  color: [0.28, 0.3, 0.36]

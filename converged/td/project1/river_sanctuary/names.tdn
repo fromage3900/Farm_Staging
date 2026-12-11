@@ -1,0 +1,454 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:40Z'
+network_path: /project1/river_sanctuary/names
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+  tableDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+    tags:
+    - tsv
+  textTOP:
+    parameters:
+      text: ''
+      font: Georgia
+      fontfile: =project.folder + '/assets/fonts/Inter-SemiBold.ttf'
+      fontsizex: 64
+      fontsizexunit: pixels
+      trackingx: 1.5
+      linespacing: 2.55
+      alignx: left
+      aligny: top
+      bgalpha: 1
+      outputresolution: custom
+      resolutionw: 1984
+      resolutionh: 15312
+      format: mono8fixed
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  choptoTOP:
+    parameters:
+      dataformat: rgba
+      format: rgba32float
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+storage:
+  cfg:
+    NL: 3
+    LP: 104
+    Ltot: 376476
+    EM: 64
+    PAGEW: 1984
+    ATLW: 15872
+    ATLH: 15312
+    pitch: 80.0009964802
+    capC: 20.5
+    WCAP: 1250
+    x_height: 35
+    cap: 47
+    font: Inter SemiBold
+  path_stats:
+    csv_z_span:
+      $type: tuple
+      $value: [0.0978, 2.2]
+    x0: 484.7584499802
+    x1: 4385.9718951642
+    zref: 14.4865451742
+    NL: 3
+    LP: 104
+    size: 1.1000000238
+operators:
+- name: pg0
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/names/pg0.py
+    language: python
+  position: [0, 1800]
+  tags:
+  - py
+- name: pg1
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/names/pg1.py
+    language: python
+  position: [200, 1800]
+  tags:
+  - py
+- name: pg2
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/names/pg2.py
+    language: python
+  position: [400, 1800]
+  tags:
+  - py
+- name: pg3
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/names/pg3.py
+    language: python
+  position: [600, 1800]
+  tags:
+  - py
+- name: pg4
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/names/pg4.py
+    language: python
+  position: [800, 1800]
+  tags:
+  - py
+- name: pg5
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/names/pg5.py
+    language: python
+  position: [1000, 1800]
+  tags:
+  - py
+- name: pg6
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/names/pg6.py
+    language: python
+  position: [1200, 1800]
+  tags:
+  - py
+- name: pg7
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/names/pg7.py
+    language: python
+  position: [1400, 1800]
+  tags:
+  - py
+- name: ctrl
+  type: constantCHOP
+  parameters:
+    rate: =me.time.rate
+    autoexportroot: =parent()
+  sequences:
+    const:
+    - name: speed
+      value: 60
+    - name: bright
+      value: 1
+    - name: glow
+      value: 0.59873
+    - name: size
+      value: 1.1
+    - name: emph
+      value: 0.1
+    - name: win1
+      value: 0.3
+    - name: win2
+      value: 0.72
+    - name: winw
+      value: 0.07
+    - name: smooth
+      value: 150
+  position: [200, 2200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: meta
+  type: tableDAT
+  parameters:
+    file: project1/river_sanctuary/names/meta.tsv
+  position: [3000, 1800]
+- name: atlas
+  type: layoutTOP
+  parameters:
+    fit: fill
+    maxrows: 1
+    outputresolution: custom
+    resolutionw: 15872
+    resolutionh: 15312
+    format: mono8fixed
+  position: [2200, 1600]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - page0
+  - page1
+  - page2
+  - page3
+  - page4
+  - page5
+  - page6
+  - page7
+- name: names
+  type: tableDAT
+  parameters:
+    file: project1/river_sanctuary/names/names.tsv
+  position: [0, 2200]
+  comment: SYNTHETIC placeholder names (not real people). A live feed only has to rewrite this table.
+- name: page0
+  type: textTOP
+  parameters:
+    dat: pg0
+  position: [0, 1600]
+- name: page1
+  type: textTOP
+  parameters:
+    dat: pg1
+  position: [200, 1600]
+- name: page2
+  type: textTOP
+  parameters:
+    dat: pg2
+  position: [400, 1600]
+- name: page3
+  type: textTOP
+  parameters:
+    dat: pg3
+  position: [600, 1600]
+- name: page4
+  type: textTOP
+  parameters:
+    dat: pg4
+  position: [800, 1600]
+- name: page5
+  type: textTOP
+  parameters:
+    dat: pg5
+  position: [1000, 1600]
+- name: page6
+  type: textTOP
+  parameters:
+    dat: pg6
+  position: [1200, 1600]
+- name: page7
+  type: textTOP
+  parameters:
+    dat: pg7
+  position: [1400, 1600]
+- name: scroll
+  type: speedCHOP
+  parameters:
+    limittype: loop
+    max: 376476
+    resetonstart: false
+    autoexportroot: =parent()
+  position: [600, 2200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sel_speed
+- name: path_cb
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/names/path_cb.py
+    language: python
+  position: [-600, -2400]
+  tags:
+  - py
+- name: names_gl
+  type: glslTOP
+  parameters:
+    pixeldat: names_glsl
+    computedat: names_gl_compute
+    outputresolution: custom
+    resolutionw: 4590
+    resolutionh: 960
+    inputfiltertype: mipmap
+    format: rgba8fixed
+  sequences:
+    vec:
+    - name: uP
+      valuex: =op('scroll')['speed']
+      valuey: =op('ctrl')['bright']
+      valuez: =op('ctrl')['glow']
+      valuew: 1.0e-05
+    - name: uA
+      valuex: 15872
+      valuey: 15312
+      valuez: 1984
+      valuew: 80.001
+    - name: uB
+      valuex: 376476
+      valuey: 3
+      valuez: 20.5
+      valuew: 3.4
+    - name: uC
+      valuex: 1250
+      valuey: 7
+      valuez: 2400
+      valuew: 104
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - atlas
+  - path_top
+  - stream_top
+- name: path_top
+  type: choptoTOP
+  parameters:
+    chop: path_chop
+  position: [-200, -2200]
+- name: out_names
+  type: nullTOP
+  position: [1000, -1800]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - names_gl
+- name: path_chop
+  type: scriptCHOP
+  parameters:
+    callbacks: path_cb
+    autoexportroot: =parent()
+  position: [-400, -2200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  storage:
+    xrange:
+      $type: tuple
+      $value: [484.7584499802, 4385.9718951642]
+    zref: 14.4865451742
+- name: sel_speed
+  type: selectCHOP
+  parameters:
+    chops: ctrl
+    channames: speed
+    autoexportroot: =parent()
+  position: [400, 2200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: names_glsl
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/names/names_glsl.py
+    language: python
+  position: [0, 200]
+  tags:
+  - py
+- name: sel_beauty
+  type: selectTOP
+  parameters:
+    top: ../out_beauty
+  position: [1000, -1600]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: stream_tbl
+  type: tableDAT
+  parameters:
+    file: project1/river_sanctuary/names/stream_tbl.tsv
+  position: [3000, 1600]
+- name: stream_top
+  type: choptoTOP
+  parameters:
+    chop: stream_chop
+  position: [3400, 1600]
+- name: stream_chop
+  type: dattoCHOP
+  parameters:
+    dat: stream_tbl
+    rowindexend: 504
+    rowexpr: =re.match('.*',me.inputCell.val) != None
+    colindexend: 23
+    colexpr: =re.match('.*',me.inputCell.val) != None
+    output: chanpercol
+    firstrow: names
+    firstcolumn: values
+    autoexportroot: =parent()
+  position: [3200, 1600]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: comp_preview
+  type: compositeTOP
+  parameters:
+    operand: over
+  position: [1200, -1800]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - out_names
+  - sel_beauty
+- name: names_gl_info
+  type: infoDAT
+  parameters:
+    op: names_gl
+  flags:
+  - viewer
+  position: [250, 80]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  dock: names_gl
+- name: names_gl_pixel
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/names/names_gl_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [400, 80]
+  tags:
+  - glsl
+  dock: names_gl
+- name: names_gl_compute
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/names/names_gl_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [550, 80]
+  tags:
+  - glsl
+  dock: names_gl
+annotations:
+- name: annotate1
+  mode: annotate
+  title: NAME LIST -> INTER PAGES -> ATLAS (+ scroll)
+  text: 'names table (col 1; the live feed rewrites it, then runs tools/td/names_build.py) -> 8 Inter SemiBold text pages (64 px em, pitch 80) -> 15872x15312 mipmapped atlas. ctrl: speed (glyph units/s), bright, glow (shadow), size, emph (reading-window swell), win1/win2/winw, smooth (path sigma px). sel_speed -> scroll (Speed CHOP, loops at the lane length) = exact, wrap-safe stream phase.'
+  position: [-70, 1530]
+  size: [2470, 930]
+  color: [0.25, 0.3, 0.25]
+- name: annotate2
+  mode: annotate
+  title: LANE STREAMS + PER-NAME METRICS
+  text: 'meta = per-name lane/start/ink width/shrink. stream_tbl -> stream_chop -> stream_top: 3 lanes of uniform-gap, equal-length streams (golden-ratio stagger). Row 2j = start, width, atlas x, baseline y; row 2j+1 = shrink, idx, phase, raw width.'
+  position: [2930, 1530]
+  size: [670, 530]
+  color: [0.3, 0.28, 0.25]
+- name: annotate3
+  mode: annotate
+  title: REAL RIVER PATH (on the water)
+  text: 'Blender centreline laid ON the water (CSV z floats 0.1-2.2 m above it), projected through cam_panoramic, smoothed, then lane arc-lengths, perspective glyph scale kE, window swell and clear-water fade. 5-row texture: 0 centreline, 1 cov/win/shift, 2+j lanes. Re-cook path_chop after moving the camera.'
+  position: [-670, -2470]
+  size: [670, 530]
+  color: [0.25, 0.28, 0.35]
+- name: annotate4
+  mode: annotate
+  title: NAMES SHADER (bend-following)
+  text: 'Foot-point Newton onto the centreline, nearest of 3 lanes, binary search in that lane''s stream, mip-filtered atlas with ink outline + soft shadow. Inputs: 0 atlas, 1 path_top, 2 stream_top. Source: tools/td/names_river.glsl. Uniforms uP/uA/uB/uC. uP.w = 1 -> glyph fill only (metrics).'
+  position: [-70, 10]
+  size: [820, 450]
+  color: [0.35, 0.28, 0.25]
+- name: annotate5
+  mode: annotate
+  title: OUTPUT
+  text: out_names (RGBA) feeds river_sanctuary/out_donors for the lookdev HUD. comp_preview = names over out_beauty, for judging only.
+  position: [930, -1870]
+  size: [470, 530]
+  color: [0.3, 0.25, 0.3]

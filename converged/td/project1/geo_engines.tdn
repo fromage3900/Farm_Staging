@@ -1,0 +1,894 @@
+format: tdn
+version: '2.0'
+build: 23
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.2.toe
+exported_at: '2026-12-10T22:35:17Z'
+network_path: /project1/geo_engines
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  nullCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  geometryCOMP:
+    size: [160, 130]
+  cameraCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  lightCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  outTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  renderTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  rampTOP:
+    parameters:
+      type: vertical
+      resolutionw: 1920
+      resolutionh: 1080
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  levelTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  glslMAT:
+    parameters:
+      skelrootpath: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  selectCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  selectTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  baseCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  overTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+  compositeTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  tableDAT:
+    parameters:
+      syncfile: true
+    flags:
+    - viewer
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+    tags:
+    - tsv
+  infoDAT:
+    flags:
+    - viewer
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+color: [0.3, 0.18, 0.42]
+tags:
+- tdn
+comment: "\U0001F4D0 GEOMETRY ENGINES — Procedural SOP geometry generators & lattice transforms"
+operators:
+- name: cam_look
+  type: nullCOMP
+  tdn_ref: project1/geo_engines/cam_look.tdn
+- name: harp_bow
+  type: geometryCOMP
+  parameters:
+    tx: =(math.sin(absTime.seconds * 0.8) * 0.15) * (1.0 - op('lag_hand_bow')['hand/0/present'].eval()) + ((((op('lag_hand_bow')['hand/0/wrist1'].eval() - 0.5) * 2.5)) * op('lag_hand_bow')['hand/0/present'].eval())
+    ty: =(math.cos(absTime.seconds * 1.1) * 0.12) * (1.0 - op('lag_hand_bow')['hand/0/present'].eval()) + ((((op('lag_hand_bow')['hand/0/wrist2'].eval() - 0.5) * 2.0)) * op('lag_hand_bow')['hand/0/present'].eval())
+    tz: =(0.6 + math.sin(absTime.seconds * 0.5) * 0.08) * (1.0 - op('lag_hand_bow')['hand/0/present'].eval()) + (1.2 * op('lag_hand_bow')['hand/0/present'].eval())
+    ry: =(-15.0 + math.sin(absTime.seconds * 0.6) * 6.0) * (1.0 - op('lag_hand_bow')['hand/0/present'].eval()) + ((op('lag_hand_bow')['hand/0/wrist1'].eval() - 0.5) * 40.0 * op('lag_hand_bow')['hand/0/present'].eval())
+    rz: =(op('chop_bow_conduction')['aim_angle'].eval()) if (op('chop_bow_conduction').par.Simulate.eval() or (op('lag_hand_bow')['hand/0/present'].eval() > 0.5 and op('lag_hand_bow')['hand/1/present'].eval() > 0.5)) else (math.sin(absTime.seconds * 0.7) * 4.0)
+    sx: 0.7
+    sy: 0.7
+    sz: 0.7
+    material: ./pbr_bow
+  position: [400, 0]
+  color: [0.67, 0.67, 0.67]
+  comment: Siren Harp-Bow 3D Prop with 7 Aqua Strings & PBR Shading
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/harp_bow.tdn
+- name: cam_sheep
+  type: cameraCOMP
+  parameters:
+    tx: 3.65
+    ty: 1.38
+    tz: 4.85
+    rx: -6.5
+    ry: 30
+    lookat: /project1/geo_engines/null_cam_target
+    fov: 34
+    fog: linear
+    fognear: 20
+    fogfar: 90
+    fogcolorr: 0.45
+    fogcolorg: 0.62
+    fogcolorb: 0.85
+  flags:
+  - render
+  position: [0, 400]
+  tdn_ref: project1/geo_engines/cam_sheep.tdn
+- name: env_light
+  type: environmentlightCOMP
+  parameters:
+    dimmer: 0.75
+    envlightmap: comp_sky_master
+  position: [200, -200]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/env_light.tdn
+- name: geo_arrow
+  type: geometryCOMP
+  parameters:
+    tx: =op('harp_bow').par.tx.eval()
+    ty: =op('harp_bow').par.ty.eval()
+    tz: =op('harp_bow').par.tz.eval()
+    rx: =op('harp_bow').par.rx.eval()
+    ry: =op('harp_bow').par.ry.eval()
+    rz: =op('harp_bow').par.rz.eval()
+    sx: 0.7
+    sy: 0.7
+    sz: 0.7
+    material: /project1/geo_engines/geo_arrow/mat_arrow_crystal
+  position: [-200, -1200]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/geo_arrow.tdn
+- name: water_sim
+  type: geometryCOMP
+  parameters:
+    ty: -3
+    material: /project1/magical_visuals/water_sim/water_mat
+  flags:
+  - -render
+  position: [400, -200]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/water_sim.tdn
+- name: fill_light
+  type: lightCOMP
+  parameters:
+    rx: 15
+    ry: -40
+    dimmer: 0.7
+    lighttype: distant
+  position: [800, 200]
+  tdn_ref: project1/geo_engines/fill_light.tdn
+- name: nuke_light
+  type: lightCOMP
+  parameters:
+    ty: 5
+    tz: 20
+    dimmer: 2
+  position: [0, -400]
+  tdn_ref: project1/geo_engines/nuke_light.tdn
+- name: out_orrery
+  type: outTOP
+  position: [1400, 0]
+  comment: Orrery scene output -> postfx
+  inputs:
+  - /project1/geo_engines/cosmic_orrery/out1
+- name: render_bow
+  type: renderTOP
+  parameters:
+    camera: /project1/geo_engines/cam_bow_tracking
+    geometry: harp_bow geo_arrow geo_bowstring
+    lights: light_bow_key light_bow_fill light_bow_rim env_light
+    resolutionw: 1920
+    resolutionh: 1080
+  flags:
+  - render
+  position: [400, -800]
+- name: render_cam
+  type: cameraCOMP
+  parameters:
+    tx: -0.524154
+    ty: 1.86802
+    tz: 1.70286
+    lookat: /project1/geo_engines/cam_look
+    fov: 50
+  position: [600, 400]
+  tdn_ref: project1/geo_engines/render_cam.tdn
+- name: sky_clouds
+  type: noiseTOP
+  parameters:
+    type: hermite
+    period: 0.65
+    harmon: 4
+    rough: 0.55
+    amp: 0.45
+    offset: 0.4
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [200, -600]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: sky_meadow
+  type: rampTOP
+  parameters:
+    dat: /project1/geo_engines/sky_meadow_keys
+  position: [0, -200]
+- name: clouds_tint
+  type: levelTOP
+  parameters:
+    brightness1: 1.25
+    opacity: 0.35
+  position: [400, -600]
+  inputs:
+  - sky_clouds
+- name: main_render
+  type: renderTOP
+  parameters:
+    camera: render_cam
+    geometry: /project1/geo_engines/houdini_flip
+    lights: render_light fill_light
+  flags:
+  - display
+  position: [200, -400]
+- name: mat_mel_cel
+  type: glslMAT
+  parameters:
+    vdat: /project1/geo_engines/shd_mel_cel_vertex
+    pdat: /project1/geo_engines/shd_mel_cel_pixel
+  sequences:
+    mattr:
+    - comps: 2
+      cols: 2
+    sampler:
+    - name: sBaseColor
+    vec:
+    - name: uCameraPos
+      valuex: 0
+      valuey: 0.22
+      valuez: 5.85
+      valuew: 0
+    - name: uLightPos
+      valuex: 2.5
+      valuey: 3
+      valuez: 2.5
+    - name: uBaseColor
+      valuex: 0.94
+      valuey: 0.76
+      valuez: 0.7
+    - name: uShadowColor
+      valuex: 0.208
+      valuey: 0.176
+      valuez: 0.251
+    - name: uHighlightColor
+      valuex: 0.91
+      valuey: 0.706
+      valuez: 0.784
+    - name: uRimColor
+      valuex: 0.969
+      valuey: 0.878
+      valuez: 0.259
+    - name: uCelParams
+      valuex: 3
+      valuey: 0.15
+      valuez: 0.45
+      valuew: 0
+    - name: uHalftoneParams
+      valuex: 110
+      valuey: 45
+      valuez: 0.85
+      valuew: 0.06
+    - name: uRimParams
+      valuex: 2.8
+      valuey: 0.8
+      valuez: 0.25
+      valuew: =0
+    - name: uResolution
+      valuex: 1920
+      valuey: 1080
+    - name: uUseTex
+- name: select_beat
+  type: selectCHOP
+  parameters:
+    chops: /project1/audio/preview_trail
+  position: [-400, -200]
+- name: choral_sheep
+  type: geometryCOMP
+  parameters:
+    sx: 1.3
+    sy: 1.3
+    sz: 1.3
+    material: ./mat_wool_master
+  position: [200, 0]
+  color: [0.67, 0.67, 0.67]
+  comment: Choral Sheep Hero Companion with Authoritative M_Chorus_Wool_Master PBR Shader
+  tags:
+  - choral_sheep
+  - wool_master
+  - tdn
+  tdn_ref: project1/geo_engines/choral_sheep.tdn
+- name: haze_horizon
+  type: rampTOP
+  parameters:
+    dat: /project1/geo_engines/haze_horizon_keys
+    phase: 0.05
+    format: rgba8fixed
+  position: [400, -400]
+- name: houdini_flip
+  type: geometryCOMP
+  parameters:
+    tx: 0.85
+    ty: 0.5
+    tz: -0.25
+    sx: 2.2
+    sy: 1.4
+    sz: 2.2
+    material: ./phong_water
+  position: [600, 0]
+  color: [0.3, 0.5, 0.9]
+  comment: Houdini FLIP Fluid Veil & Melusina Water Hair Alembic Simulation
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/houdini_flip.tdn
+- name: lag_hand_bow
+  type: lagCHOP
+  parameters:
+    lag1: 0.08
+    lag2: 0.2
+    autoexportroot: =parent()
+  position: [0, 1000]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sel_hand_bow
+- name: mat_test_red
+  type: glslMAT
+  parameters:
+    vdat: /project1/geo_engines/shd_test_vertex
+    pdat: /project1/geo_engines/shd_test_pixel
+  sequences:
+    mattr:
+    - comps: 2
+      cols: 2
+- name: nikki_shrine
+  type: geometryCOMP
+  flags:
+  - -render
+  position: [400, -400]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/nikki_shrine.tdn
+- name: render_light
+  type: lightCOMP
+  parameters:
+    tx: 1
+    ty: 2
+    tz: 5
+    rx: -25
+    ry: 30
+    dimmer: 1.1
+    lighttype: distant
+  position: [600, 200]
+  tdn_ref: project1/geo_engines/render_light.tdn
+- name: render_sheep
+  type: renderTOP
+  parameters:
+    camera: /project1/geo_engines/cam_sheep
+    geometry: choral_sheep geo_grassy_field geo_sheep_shadow geo_grass_tufts
+    lights: /project1/geo_engines/light_sheep_sun /project1/geo_engines/light_sheep_sky /project1/geo_engines/light_sheep_rim /project1/geo_engines/env_light
+    resolutionw: 1920
+    resolutionh: 1080
+  sequences:
+    image:
+    - depth: 1
+  flags:
+  - render
+  position: [200, -800]
+- name: sel_hand_bow
+  type: selectCHOP
+  parameters:
+    chops: /project1/hand_osc
+    channames: hand/0/wrist1 hand/0/wrist2 hand/0/wrist3 hand/1/wrist1 hand/1/wrist2 hand/1/wrist3 hand/0/present hand/1/present hand/1/pinch hand/0/open hand/1/vel hand/1/open
+  position: [-200, 1000]
+- name: sel_stage_bg
+  type: selectTOP
+  parameters:
+    top: /project1/concert_stage/out1
+  position: [600, -200]
+- name: star_emitter
+  type: gridSOP
+  position: [0, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: cosmic_orrery
+  type: baseCOMP
+  position: [800, -400]
+  comment: 'COSMIC ORRERY — integrated scene: audio-reactive planets, emissive sun, star shell. Rebuilt by build_orrery_scene.py — do not hand-edit.'
+  tdn_ref: project1/geo_engines/cosmic_orrery.tdn
+- name: geo_bowstring
+  type: geometryCOMP
+  parameters:
+    tx: =op('harp_bow').par.tx.eval()
+    ty: =op('harp_bow').par.ty.eval()
+    tz: =op('harp_bow').par.tz.eval()
+    rx: =op('harp_bow').par.rx.eval()
+    ry: =op('harp_bow').par.ry.eval()
+    rz: =op('harp_bow').par.rz.eval()
+    sx: 0.7
+    sy: 0.7
+    sz: 0.7
+    material: ./mat_laser_string
+  position: [100, -1200]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/geo_bowstring.tdn
+- name: light_bow_key
+  type: lightCOMP
+  parameters:
+    tx: 1.5
+    ty: 1.8
+    tz: 3.5
+    dimmer: 3.4
+    wcolorg: 0.94
+    wcolorb: 0.88
+  position: [-200, 800]
+  tdn_ref: project1/geo_engines/light_bow_key.tdn
+- name: light_bow_rim
+  type: lightCOMP
+  parameters:
+    tx: 0.5
+    ty: 2.5
+    tz: -2.5
+    dimmer: 3.8
+    wcolorr: 0
+    wcolorg: 0.95
+    wcolorb: 0.85
+  position: [-200, 400]
+  tdn_ref: project1/geo_engines/light_bow_rim.tdn
+- name: sel_water_vfx
+  type: selectTOP
+  parameters:
+    top: /project1/water_vfx/out1
+  position: [200, -400]
+- name: comp_sky_final
+  type: overTOP
+  position: [800, -600]
+  inputs:
+  - haze_horizon
+  - comp_sky_master
+- name: iridescent_mat
+  type: phongMAT
+  parameters:
+    diffr: 0.85
+    diffg: 0.65
+    diffb: 0.95
+    specr: 0.4
+    specg: 0.8
+    specb: 1
+    skelrootpath: =parent()
+  position: [-400, -400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: light_bow_fill
+  type: lightCOMP
+  parameters:
+    tx: -2.5
+    ty: 0.8
+    tz: 2.8
+    dimmer: 1.15
+    wcolorr: 0.85
+    wcolorg: 0.75
+    wcolorb: 0.95
+  position: [-400, 600]
+  tdn_ref: project1/geo_engines/light_bow_fill.tdn
+- name: shd_test_pixel
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/shd_test_pixel.py
+    language: python
+  tags:
+  - py
+- name: star_particles
+  type: particleSOP
+  parameters:
+    timeinc: =1/me.time.rate
+  position: [200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - star_emitter
+- name: comp_sky_master
+  type: compositeTOP
+  parameters:
+    operand: screen
+  position: [1300, -475]
+  inputs:
+  - sky_meadow
+  - clouds_tint
+- name: geo_grass_tufts
+  type: geometryCOMP
+  parameters:
+    instancing: true
+    instanceop: ./null_instances
+    instancetx: tx
+    instancety: ty
+    instancetz: tz
+    instancerop: ./null_instances
+    instancery: ry
+    instancesop: ./null_instances
+    instancesx: scale
+    instancesy: scale
+    instancesz: scale
+    material: ./mat_anime_grass
+  position: [-600, -1200]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/geo_grass_tufts.tdn
+- name: instanced_stars
+  type: geometryCOMP
+  parameters:
+    instancing: true
+    instanceop: /project1/geo_engines/instanced_stars/star_null
+    instancetx: tx
+    instancety: ty
+    instancetz: tz
+    instancesx: scale
+    instancesy: scale
+    instancesz: scale
+    material: /project1/geo_engines/iridescent_mat
+  flags:
+  - -render
+  position: [-200, 200]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/instanced_stars.tdn
+- name: level_water_vfx
+  type: levelTOP
+  parameters:
+    gamma1: 1.05
+    opacity: 0.8
+  position: [400, -400]
+  inputs:
+  - sel_water_vfx
+- name: light_sheep_rim
+  type: lightCOMP
+  parameters:
+    tx: -3
+    ty: 4
+    tz: -4
+    lookat: choral_sheep
+    cg: 0.84
+    cb: 0.68
+    dimmer: 1.65
+    wcolorr: 0.88
+    wcolorg: 0.65
+  position: [400, 200]
+  tdn_ref: project1/geo_engines/light_sheep_rim.tdn
+- name: light_sheep_sky
+  type: lightCOMP
+  parameters:
+    tx: -4
+    ty: 2.5
+    tz: 4
+    lookat: choral_sheep
+    cg: 0.96
+    cb: 0.9
+    dimmer: 0.95
+    wcolorr: 0.65
+    wcolorg: 0.82
+  position: [200, -1000]
+  tdn_ref: project1/geo_engines/light_sheep_sky.tdn
+- name: light_sheep_sun
+  type: lightCOMP
+  parameters:
+    tx: 3.5
+    ty: 3.2
+    tz: 4.8
+    rx: -40
+    ry: -30
+    lookat: choral_sheep
+    cg: 0.96
+    cb: 0.86
+    dimmer: 1.95
+    coneangle: 65
+    conedelta: 15
+    wcolorg: 0.95
+    wcolorb: 0.88
+  position: [0, -800]
+  tdn_ref: project1/geo_engines/light_sheep_sun.tdn
+- name: null_cam_target
+  type: nullCOMP
+  parameters:
+    ty: 0.841514
+  position: [-200, -400]
+  tdn_ref: project1/geo_engines/null_cam_target.tdn
+- name: shd_test_vertex
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/shd_test_vertex.py
+    language: python
+  tags:
+  - py
+- name: sky_meadow_keys
+  type: tableDAT
+  parameters:
+    file: project1/geo_engines/sky_meadow_keys.tsv
+  position: [-200, -200]
+  dock: sky_meadow
+- name: cam_bow_tracking
+  type: cameraCOMP
+  parameters:
+    tx: 0.337747
+    ty: 0.052748
+    tz: 3.6
+    lookat: harp_bow
+    fov: 34
+  position: [200, 400]
+  tdn_ref: project1/geo_engines/cam_bow_tracking.tdn
+- name: comp_bow_tracked
+  type: overTOP
+  parameters:
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [400, -600]
+  inputs:
+  - render_bow
+  - sel_stage_bg
+- name: comp_stage_water
+  type: compositeTOP
+  parameters:
+    operand: over
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [600, -300]
+  inputs:
+  - level_water_vfx
+  - sel_stage_bg
+- name: escher_sanctuary
+  type: baseCOMP
+  position: [1000, -400]
+  comment: "\U0001F3DB️ ESCHER SANCTUARY — Recursive Impossible PBR Architecture (Nikki x ATLUS)"
+  tdn_ref: project1/geo_engines/escher_sanctuary.tdn
+- name: geo_grassy_field
+  type: geometryCOMP
+  parameters:
+    material: /project1/geo_engines/geo_grassy_field/mat_grass
+  position: [0, -600]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/geo_grassy_field.tdn
+- name: geo_sheep_shadow
+  type: geometryCOMP
+  parameters:
+    material: /project1/geo_engines/geo_sheep_shadow/mat_contact_shadow
+  position: [0, -600]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/geo_sheep_shadow.tdn
+- name: mat_mel_cel_info
+  type: infoDAT
+  parameters:
+    op: mat_mel_cel
+  position: [320, -120]
+  dock: mat_mel_cel
+- name: haze_horizon_keys
+  type: tableDAT
+  parameters:
+    file: project1/geo_engines/haze_horizon_keys.tsv
+  position: [400, -520]
+  dock: haze_horizon
+- name: mat_mel_cel_pixel
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/mat_mel_cel_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [160, -120]
+  tags:
+  - glsl
+  dock: mat_mel_cel
+- name: mat_test_red_info
+  type: infoDAT
+  parameters:
+    op: mat_test_red
+  position: [320, -120]
+  dock: mat_test_red
+- name: shd_mel_cel_pixel
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/shd_mel_cel_pixel.py
+    language: python
+  tags:
+  - py
+- name: starfield_bubbles
+  type: geometryCOMP
+  parameters:
+    instancing: true
+    instanceop: /project1/geo_engines/instanced_stars/star_noise
+    instancetx: tx
+    instancety: ty
+    instancetz: tz
+  flags:
+  - -render
+  position: [600, -400]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/starfield_bubbles.tdn
+- name: mat_mel_cel_vertex
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/mat_mel_cel_vertex.glsl
+    language: glsl
+    extension: vert
+  flags:
+  - viewer
+  position: [0, -120]
+  tags:
+  - glsl
+  dock: mat_mel_cel
+- name: mat_test_red_pixel
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/mat_test_red_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [160, -120]
+  tags:
+  - glsl
+  dock: mat_test_red
+- name: shd_mel_cel_vertex
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/shd_mel_cel_vertex.py
+    language: python
+  tags:
+  - py
+- name: chop_bow_conduction
+  type: scriptCHOP
+  parameters:
+    callbacks: chop_bow_conduction_callbacks
+    autoexportroot: =parent()
+  custom_pars:
+    BowConduction:
+    - name: Simulate
+      style: Toggle
+      label: Simulate Loop
+    - name: Simrate
+      style: Float
+      label: Sim Rate
+      value: 1
+    - name: Forcerelease
+      style: Pulse
+      label: Force Release Shoot
+  position: [200, 1000]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  storage:
+    bow_state:
+      state: 0
+      prev_tension: 0
+      prev_pinch: 0.9999049902
+      release_time: 1095.6833333333
+      release_tension: 0.35
+      release_speed: 21.25
+      hand_role: 0
+  inputs:
+  - lag_hand_bow
+- name: fit_webcam_tracking
+  type: fitTOP
+  parameters:
+    resolutionw: 1280
+    resolutionh: 720
+  position: [925, -775]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: mat_test_red_vertex
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/mat_test_red_vertex.glsl
+    language: glsl
+    extension: vert
+  flags:
+  - viewer
+  position: [0, -120]
+  tags:
+  - glsl
+  dock: mat_test_red
+- name: comp_sheep_sanctuary
+  type: overTOP
+  position: [200, -600]
+  inputs:
+  - render_sheep
+  - comp_sky_final
+- name: bubbles_and_stars_geo
+  type: geometryCOMP
+  parameters:
+    material: /project1/magical_visuals/iridescent_mat
+  flags:
+  - -render
+  position: [-400, 0]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/bubbles_and_stars_geo.tdn
+- name: OUT_RENDER_REVIEW_theme
+  type: outTOP
+  flags:
+  - viewer
+  position: [1225, -725]
+  inputs:
+  - main_render
+- name: chop_bow_conduction_callbacks
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/chop_bow_conduction_callbacks.py
+    language: python
+  flags:
+  - viewer
+  position: [200, 880]
+  tags:
+  - py
+  dock: chop_bow_conduction
+annotations:
+- name: annotate1
+  mode: annotate
+  title: Bow Conduction & Ballistics Engine
+  position: [-240, 940]
+  size: [382, 288]
+  color: [0.0, 0.75, 0.65]
+- name: annotate2
+  mode: annotate
+  title: Bow Conduction & Ballistics Engine
+  position: [-240, 940]
+  size: [382, 288]
+  color: [0.0, 0.75, 0.65]
+- name: annotate3
+  mode: annotate
+  title: Bow Conduction & Ballistics Engine
+  position: [-240, 940]
+  size: [382, 288]
+  color: [0.0, 0.75, 0.65]
+- name: annotate4
+  mode: annotate
+  title: Bow Conduction & Ballistics Engine
+  position: [-240, 940]
+  size: [382, 288]
+  color: [0.0, 0.75, 0.65]

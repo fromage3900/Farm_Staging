@@ -1,0 +1,699 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.2.toe
+exported_at: '2026-12-10T22:35:17Z'
+network_path: /project1/portfolio_delivery
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  inTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  transformTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textTOP:
+    parameters:
+      fontsizex: 20
+      fontsizey: 20
+      alignx: left
+      aligny: top
+      borderspace1: 16
+      borderspace2: 14
+      fontcolorr: 0.96
+      fontcolorg: 0.86
+      fontcolorb: 0.56
+      outputresolution: custom
+      resolutionw: =op('in_final').width
+      resolutionh: =op('in_final').height
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  selectTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+  overTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  glslmultiTOP:
+    parameters:
+      format: rgba8fixed
+    size: [130, 90]
+    color: [0.24, 0.56, 0.72]
+  switchTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  infoDAT:
+    flags:
+    - viewer
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+custom_pars:
+  CurateExport:
+  - name: Preset
+    style: Menu
+    label: Curated Look Preset
+    startSection: true
+    default: 08_Melodia_Full_Stack_Showcase
+    menuNames:
+    - 01_Clean_Plate_Neutral
+    - 02_Filmic_Cinematic_Grade
+    - 03_Nikki_Couture_Dream
+    - 04_Nikki_Heart_Magic
+    - 05_Water_Sanctuary_Caustics
+    - 06_Chladni_Cymatics_Hero
+    - 07_Arcane_Painterly_Toon
+    - 08_Melodia_Full_Stack_Showcase
+    - 09_Film304_Arcane_Painterly
+    - 10_Film304_Kyprianidis_Impasto
+    - 11_Film304_Watercolor_Dailies
+    - 12_Film304_Golden_Dailies
+    - 13_Film304_Noir_Rain
+    - 14_Film304_Nikki_Dream
+    - 15_Film304_Clay_Sculpt
+    - 16_Film304_Anime_Print
+    - 17_Shot12_Spider_Reveal
+    - 18_Shot38_Spider_Macro
+    - 19_Shot21_Spider_Eye_Flicker
+    - 20_Shot26_Crash_Impact_Glints
+    - 21_Shot35_Floor_Chase_Calibrated
+    - 22_Shot54_Ceiling_Stalk_HaloGuard
+    - 23_Shots41_43_47_Frosted_Glass
+    - 24_Shots13_17_Coffee_Pour_Hero
+    - 25_Shot48_Daylight_Backsplash
+    - 26_Shot55_Spider_Macro_Escalation
+    menuLabels:
+    - 01 Clean Plate Neutral
+    - 02 Filmic Cinematic Grade
+    - 03 Nikki Couture Dream
+    - 04 Nikki Heart Magic
+    - 05 Water Sanctuary Caustics
+    - 06 Chladni Cymatics Hero
+    - 07 Arcane Painterly Toon
+    - 08 Melodia Full Stack Showcase
+    - 09 Film304 Arcane Painterly
+    - 10 Film304 Kyprianidis Impasto
+    - 11 Film304 Watercolor Dailies
+    - 12 Film304 Golden Dailies
+    - 13 Film304 Noir Rain
+    - 14 Film304 Nikki Dream
+    - 15 Film304 Clay Sculpt
+    - 16 Film304 Anime Print
+    - 17 Shot12 Spider Reveal
+    - 18 Shot38 Spider Macro
+    - 19 Shot21 Spider Eye Flicker
+    - 20 Shot26 Crash Impact Glints
+    - 21 Shot35 Floor Chase Calibrated
+    - 22 Shot54 Ceiling Stalk HaloGuard
+    - 23 Shots 41/43/47 Frosted Glass
+    - 24 Shots 13/17/18 Coffee Pour Hero (Espresso & Carafe Steam)
+    - 25 Shot48 Daylight Backsplash
+    - 26 Shot55 Spider Macro Escalation
+    help: Recall any JSON preset from presets/*.json across Water VFX, Toon, Nikki, and Film Grade.
+    value: 09_Film304_Arcane_Painterly
+  - name: Presetname
+    style: Str
+    label: Save Preset As
+    default: my_portfolio_look
+    help: Filename ID used when clicking Save Current Preset JSON.
+  - name: Savepreset
+    style: Pulse
+    label: Save Current Preset JSON
+    help: Saves all current Water, Toon, Nikki, and Film Grade sliders into presets/<Presetname>.json.
+  - name: Deletepreset
+    style: Pulse
+    label: Delete Custom Preset
+    help: Deletes the currently selected custom JSON preset (protects 01_Clean_Plate_Neutral).
+  - name: Reloadpresets
+    style: Pulse
+    label: Refresh Preset Library
+    help: Rescans presets/*.json on disk and updates the Curated Look Preset dropdown.
+  - name: Resetneutral
+    style: Pulse
+    label: Reset All Stacks Neutral
+    help: Loads 01_Clean_Plate_Neutral so every stack passes through untouched.
+  - name: Viewmode
+    style: Menu
+    label: Viewport Display Mode
+    startSection: true
+    default: final
+    menuNames:
+    - final
+    - ab_wipe
+    - quad_breakdown
+    - aov_inspect
+    menuLabels:
+    - Final Portfolio Render
+    - A / B Raw vs Final Split Wipe
+    - 2x2 4-Pass Breakdown (Raw | +Water | +Nikki | Final)
+    - Pass / AOV Inspector
+    help: Switches live viewport between Final, Raw-vs-Final A/B Wipe, 2x2 Breakdown, and individual AOV/Stage inspection.
+  - name: Wipemode
+    style: Menu
+    label: A/B Split Style
+    default: vertical
+    menuNames:
+    - vertical
+    - horizontal
+    - side_by_side
+    menuLabels:
+    - Vertical Wipe (Left=Raw | Right=Final)
+    - Horizontal Wipe
+    - Side-by-Side 50/50
+    help: Layout for A/B Split Wipe view mode and Export A/B Split.
+  - name: Wipesplit
+    style: Float
+    label: A/B Wipe Position
+    default: 0.5
+    clampMin: true
+    clampMax: true
+    help: Slider position for the Raw vs Final wipe divider.
+    value: 0.5180000067
+  - name: Inspectpass
+    style: Menu
+    label: Inspector Pass / AOV
+    default: raw_source
+    menuNames:
+    - raw_source
+    - after_water
+    - water_mask
+    - water_caustics
+    - chladni_field
+    - after_toon
+    - toon_ink
+    - after_nikki
+    - nikki_velvet
+    - nikki_glints
+    - nikki_sparkles
+    - depth_aov
+    - normal_aov
+    - id_matte
+    - false_color_ire
+    menuLabels:
+    - 01 Raw Source Beauty
+    - 02 After Water VFX Stage
+    - 03 Water Surface Mask
+    - 04 Water Caustics Buffer
+    - 05 Chladni Cymatics Field
+    - 06 After Arcane / Toon Stage
+    - 07 Toon Ink Contours
+    - 08 After Nikki Couture Stage
+    - 09 Nikki Velvet Sheen Pass
+    - 10 Nikki Starlight Glints Pass
+    - 11 Nikki Kira & Hearts Pass
+    - 12 Depth AOV
+    - 13 World/Camera Normal AOV
+    - 14 Semantic ID Matte AOV
+    - 15 IRE False Color Exposure Scope
+    help: Selects which intermediate render pass or AOV is displayed in Pass / AOV Inspector mode.
+  - name: Showlabels
+    style: Toggle
+    label: Show 2x2 Breakdown Labels
+    default: true
+    help: Toggle corner labels on the 2x2 Breakdown view and export.
+  - name: Shotname
+    style: Str
+    label: Portfolio Shot Name
+    startSection: true
+    default: melodia_portfolio_shot
+    help: Subfolder name under exports/portfolio/<Shotname>/ for rendered portfolio packs.
+    value: SC012_Breakroom_AiToon_ShotReady
+  - name: Loopframes
+    style: Int
+    label: Loop Length (Frames)
+    default: 48
+    min: 16.0
+    max: 240.0
+    clampMin: true
+    clampMax: true
+    normMin: 16.0
+    normMax: 240.0
+    help: Number of frames rendered by Export Loop / Export Full Portfolio Pack.
+  - name: Loopfps
+    style: Int
+    label: Loop FPS
+    default: 24
+    min: 12.0
+    max: 60.0
+    clampMin: true
+    clampMax: true
+    normMin: 12.0
+    normMax: 60.0
+    help: Playback framerate for encoded MP4 and animated WebP loops.
+  - name: Exportstill
+    style: Pulse
+    label: Export Final Still (.png)
+    help: Saves final_still.png into exports/portfolio/<Shotname>/.
+  - name: Exportab
+    style: Pulse
+    label: Export A/B Raw-vs-Final (.png)
+    help: Saves ab_split.png into exports/portfolio/<Shotname>/.
+  - name: Exportbreakdown
+    style: Pulse
+    label: Export 2x2 4-Pass Breakdown (.png)
+    help: Saves breakdown_2x2.png (Raw | +Water | +Nikki | Final) into exports/portfolio/<Shotname>/.
+  - name: Exportloop
+    style: Pulse
+    label: Export MP4 + WebP Loop
+    help: Captures Loopframes and encodes loop.mp4 + loop.webp via ffmpeg.
+  - name: Exportpack
+    style: Pulse
+    label: Export Full Portfolio Pack
+    help: Exports Final Still + A/B Split + 2x2 Breakdown + MP4/WebP Loop + shot_manifest.json in one click.
+  - name: Spoutactive
+    style: Toggle
+    label: Broadcast Spout Output (TD_Portfolio_Output)
+    default: true
+    help: Enables live Spout broadcasting on /project1/spoutout1.
+color: [0.5, 0.4, 0.14]
+tags:
+- tdn
+comment: 'Stage 6: A/B Wipe, 2x2 Breakdown, AOV Inspector, JSON Presets & Portfolio Pack Exporter'
+operators:
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+  flags:
+  - bypass
+  - display
+  - viewer
+  position: [800, 200]
+  size: [130, 90]
+  color: [0.55, 0.45, 0.14]
+  inputs:
+  - sw_view_mode
+- name: in_raw
+  type: inTOP
+  position: [-600, 600]
+- name: in_final
+  type: inTOP
+  position: [-600, -200]
+- name: xf_lbl_2
+  type: transformTOP
+  parameters:
+    tx: 0.5
+  position: [-200, 0]
+  inputs:
+  - quad_lbl_2
+- name: xf_lbl_4
+  type: transformTOP
+  parameters:
+    tx: 0.5
+  position: [0, -200]
+  inputs:
+  - quad_lbl_4
+- name: quad_lbl_1
+  type: textTOP
+  parameters:
+    text: '  [1] RAW SOURCE'
+  position: [-400, 200]
+- name: quad_lbl_2
+  type: textTOP
+  parameters:
+    text: '  [2] + WATER VFX'
+  position: [-400, 0]
+- name: quad_lbl_3
+  type: textTOP
+  parameters:
+    text: '  [3] + STYLIZE & NIKKI'
+  position: [-400, -200]
+- name: quad_lbl_4
+  type: textTOP
+  parameters:
+    text: '  [4] FINAL FILM GRADE'
+  position: [-200, -200]
+- name: sel_chladni
+  type: selectTOP
+  parameters:
+    top: /project1/water_vfx_stack/out_chladni_field
+  position: [-600, -800]
+- name: shd_ab_wipe
+  type: textDAT
+  parameters:
+    file: project1/portfolio_delivery/shd_ab_wipe.py
+    language: python
+  position: [0, 800]
+  tags:
+  - py
+- name: over_lbl_bot
+  type: overTOP
+  position: [0, -400]
+  inputs:
+  - quad_lbl_3
+  - xf_lbl_4
+- name: over_lbl_top
+  type: overTOP
+  position: [-200, 200]
+  inputs:
+  - quad_lbl_1
+  - xf_lbl_2
+- name: pass_ab_wipe
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/portfolio_delivery/shd_ab_wipe
+    computedat: pass_ab_wipe_compute
+  sequences:
+    vec:
+    - name: uWipe
+      valuex: =parent().par.Wipemode.menuIndex
+      valuey: =float(parent().par.Wipesplit.eval())
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [0, 600]
+  inputs:
+  - in_raw
+  - in_final
+- name: sel_id_matte
+  type: selectTOP
+  parameters:
+    top: /project1/source_ingest/out_id_matte
+  position: [-400, -1000]
+- name: sel_toon_ink
+  type: selectTOP
+  parameters:
+    top: /project1/arcane_toon_stack/out_ink
+  position: [-600, -1000]
+- name: sw_view_mode
+  type: switchTOP
+  parameters:
+    index: =parent().par.Viewmode.menuIndex
+  position: [600, 200]
+  inputs:
+  - in_final
+  - pass_ab_wipe
+  - sw_quad_labels
+  - sw_aov_inspect
+- name: in_after_toon
+  type: inTOP
+  position: [-600, 200]
+- name: sel_depth_aov
+  type: selectTOP
+  parameters:
+    top: /project1/source_ingest/out_depth
+  position: [-400, -600]
+- name: sel_nk_glints
+  type: selectTOP
+  parameters:
+    top: /project1/nikki_film_comp/out_glints
+  position: [-600, -1400]
+- name: sel_nk_velvet
+  type: selectTOP
+  parameters:
+    top: /project1/nikki_film_comp/out_velvet
+  position: [-600, -1200]
+- name: in_after_nikki
+  type: inTOP
+  position: [-600, 0]
+- name: in_after_water
+  type: inTOP
+  position: [-600, 400]
+- name: preset_manager
+  type: textDAT
+  parameters:
+    file: project1/portfolio_delivery/preset_manager.py
+    language: python
+  position: [-400, 800]
+  tags:
+  - py
+- name: sel_normal_aov
+  type: selectTOP
+  parameters:
+    top: /project1/source_ingest/out_normal
+  position: [-400, -800]
+- name: sel_water_caus
+  type: selectTOP
+  parameters:
+    top: /project1/water_vfx_stack/out_caustics
+  position: [-600, -600]
+- name: sel_water_mask
+  type: selectTOP
+  parameters:
+    top: /project1/water_vfx_stack/out_water_mask
+  position: [-600, -400]
+- name: sw_aov_inspect
+  type: switchTOP
+  parameters:
+    index: =parent().par.Inspectpass.menuIndex
+  position: [200, -400]
+  inputs:
+  - in_raw
+  - in_after_water
+  - sel_water_mask
+  - sel_water_caus
+  - sel_chladni
+  - in_after_toon
+  - sel_toon_ink
+  - in_after_nikki
+  - sel_nk_velvet
+  - sel_nk_glints
+  - sel_nk_sparkles
+  - sel_depth_aov
+  - sel_normal_aov
+  - sel_id_matte
+  - sel_false_color
+- name: sw_quad_labels
+  type: switchTOP
+  parameters:
+    index: =1 if int(parent().par.Showlabels.eval()) else 0
+  position: [400, 200]
+  inputs:
+  - pass_quad_breakdown
+  - comp_quad_labeled
+- name: sel_false_color
+  type: selectTOP
+  parameters:
+    top: /project1/film_grade_stack/out_false_color
+  position: [-400, -1200]
+- name: sel_nk_sparkles
+  type: selectTOP
+  parameters:
+    top: /project1/nikki_film_comp/out_sparkles
+  position: [-400, -400]
+- name: xform_labels_bot
+  type: transformTOP
+  parameters:
+    ty: -0.5
+  inputs:
+  - over_lbl_bot
+- name: comp_quad_labeled
+  type: overTOP
+  position: [200, 200]
+  inputs:
+  - comp_quad_labels_only
+  - pass_quad_breakdown
+- name: delivery_exporter
+  type: textDAT
+  parameters:
+    file: project1/portfolio_delivery/delivery_exporter.py
+    language: python
+  position: [-200, 800]
+  tags:
+  - py
+- name: pass_ab_wipe_info
+  type: infoDAT
+  parameters:
+    op: pass_ab_wipe
+  position: [0, 480]
+  dock: pass_ab_wipe
+- name: exec_preset_master
+  type: parameterexecuteDAT
+  parameters:
+    fromop: =parent()
+    op: ..
+    pars: Preset
+    file: project1/portfolio_delivery/exec_preset_master.py
+    syncfile: true
+  position: [1600, -400]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+- name: pass_ab_wipe_pixel
+  type: textDAT
+  parameters:
+    file: project1/portfolio_delivery/pass_ab_wipe_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [0, 480]
+  tags:
+  - glsl
+  dock: pass_ab_wipe
+- name: shd_quad_breakdown
+  type: textDAT
+  parameters:
+    file: project1/portfolio_delivery/shd_quad_breakdown.py
+    language: python
+  position: [0, 400]
+  tags:
+  - py
+- name: pass_quad_breakdown
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/portfolio_delivery/shd_quad_breakdown
+    computedat: pass_quad_breakdown_compute
+  sequences:
+    vec:
+    - {}
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [0, 200]
+  inputs:
+  - in_raw
+  - in_after_water
+  - in_after_nikki
+  - in_final
+- name: pass_ab_wipe_compute
+  type: textDAT
+  parameters:
+    file: project1/portfolio_delivery/pass_ab_wipe_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [0, 480]
+  tags:
+  - glsl
+  dock: pass_ab_wipe
+- name: comp_quad_labels_only
+  type: overTOP
+  position: [200, 0]
+  inputs:
+  - over_lbl_top
+  - xform_labels_bot
+- name: pass_quad_breakdown_info
+  type: infoDAT
+  parameters:
+    op: pass_quad_breakdown
+  position: [0, 80]
+  dock: pass_quad_breakdown
+- name: pass_quad_breakdown_pixel
+  type: textDAT
+  parameters:
+    file: project1/portfolio_delivery/pass_quad_breakdown_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [0, 80]
+  tags:
+  - glsl
+  dock: pass_quad_breakdown
+- name: pass_quad_breakdown_compute
+  type: textDAT
+  parameters:
+    file: project1/portfolio_delivery/pass_quad_breakdown_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [0, 80]
+  tags:
+  - glsl
+  dock: pass_quad_breakdown
+annotations:
+- name: annotate1
+  mode: annotate
+  title: 'STAGE 6: PORTFOLIO DELIVERY, INSPECTOR & PRESETS'
+  text: Switches Final / A-B Wipe / 2x2 Breakdown / 15-Slot AOV Inspector + manages JSON presets & 1-click Portfolio Packs.
+  position: [-680, -1520]
+  size: [1680, 2560]
+  color: [0.45, 0.36, 0.14]
+  backAlpha: 0.22
+  titleHeight: 26
+  bodyFontSize: 11

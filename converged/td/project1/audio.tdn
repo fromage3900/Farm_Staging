@@ -1,0 +1,375 @@
+format: tdn
+version: '2.0'
+build: 8
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:24Z'
+network_path: /project1/audio
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  lagCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  outCHOP:
+    parameters:
+      label: =me.name
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  audiofilterCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  analyzeCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  audiofileinCHOP:
+    parameters:
+      file: C:/Program Files/Derivative/TouchDesigner/Samples/Audio/JeremyCaulfield_www.dumb-unit.com.mp3
+      index: =me.time.frame / root.time.rate
+      timecodeop: =tdu.Timecode()
+      autoexportroot: =parent()
+    size: [130, 90]
+  renameCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  mergeCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  scriptCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+      language: python
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+    tags:
+    - py
+type: baseCOMP
+color: [0.14, 0.36, 0.28]
+tags:
+- tdn
+comment: "\U0001F3B5 AUDIO ENGINE — Melusina vocal pitch, amplitude & FFT beat analysis → OSC/CHOP"
+operators:
+- name: lag
+  type: lagCHOP
+  position: [200, 0]
+  inputs:
+  - analyze
+- name: aout
+  type: audiodeviceoutCHOP
+  parameters:
+    autoexportroot: =parent()
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - afilter
+- name: out1
+  type: outCHOP
+  position: [600, 0]
+  inputs:
+  - lag
+- name: afilter
+  type: audiofilterCHOP
+  parameters:
+    filter: highpass
+  position: [0, -200]
+  inputs:
+  - src_select
+- name: analyze
+  type: analyzeCHOP
+  parameters:
+    function: minimum
+  position: [200, -200]
+  inputs:
+  - afilter
+- name: ain_file
+  type: audiofileinCHOP
+  color: [0.15, 0.85, 0.7]
+  comment: OFFLINE bypass source (was the only source pre-Phase1)
+- name: ain_live
+  type: audiodeviceinCHOP
+  parameters:
+    device: '{0.0.1.00000000}.{f07c577f-4ab2-4d84-98a8-ffc390799b02}||Voicemeeter_Out_B1_(VB-Audio_Voicemeeter_VAIO)||10'
+    autoexportroot: =parent()
+  position: [-400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  comment: 'LIVE source: FL Studio via Voicemeeter Input (VAIO), 48 kHz'
+- name: hsv_math
+  type: mathCHOP
+  parameters:
+    gain: 10
+    autoexportroot: =parent()
+  position: [1050, -110]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - bands_merge
+- name: use_file
+  type: constantCHOP
+  parameters:
+    rate: =me.time.rate
+    autoexportroot: =parent()
+  sequences:
+    const:
+    - value: 1
+  position: [-200, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  comment: 'BYPASS TOGGLE: 1=file, 0=live FL conduction'
+- name: band1_lag
+  type: lagCHOP
+  parameters:
+    lag1: 0.01
+    lag2: 0.5
+  position: [2550, 0]
+  inputs:
+  - band1_analyze
+- name: band2_lag
+  type: lagCHOP
+  parameters:
+    lag1: 0.01
+    lag2: 0.5
+  position: [2700, 0]
+  inputs:
+  - band2_analyze
+- name: band3_lag
+  type: lagCHOP
+  parameters:
+    lag1: 0.01
+    lag2: 0.5
+  position: [2850, 0]
+  inputs:
+  - band3_analyze
+- name: band4_lag
+  type: lagCHOP
+  parameters:
+    lag1: 0.01
+    lag2: 0.5
+  position: [600, -110]
+  inputs:
+  - band4_analyze
+- name: band5_lag
+  type: lagCHOP
+  parameters:
+    lag1: 0.01
+    lag2: 0.5
+  position: [750, -110]
+  inputs:
+  - band5_analyze
+- name: final_out
+  type: outCHOP
+  position: [1350, -110]
+  inputs:
+  - rename_hsv
+- name: rename_hsv
+  type: renameCHOP
+  parameters:
+    renamefrom: band1 band2 band3 band4 band5
+    renameto: beat h s v onset
+  position: [1200, -110]
+  inputs:
+  - hsv_math
+- name: src_select
+  type: switchCHOP
+  parameters:
+    index: =op('/project1/audio/use_file')['chan1']
+    autoexportroot: =parent()
+  position: [-200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  comment: 'AUDIO SOURCE: 0=live FL via Voicemeeter, 1=file bypass'
+  inputs:
+  - ain_live
+  - ain_file
+- name: bands_merge
+  type: mergeCHOP
+  position: [900, -110]
+  inputs:
+  - band1_lag
+  - band2_lag
+  - band3_lag
+  - band4_lag
+  - band5_lag
+- name: melusina_in
+  type: audiofileinCHOP
+  position: [400, -200]
+  color: [0.67, 0.67, 0.67]
+  comment: Load Melusina WAV from VoiceSynthResearch/
+- name: band1_filter
+  type: audiofilterCHOP
+  parameters:
+    cutofflog: 1.903
+  position: [1050, 0]
+  inputs:
+  - src_select
+- name: band2_filter
+  type: audiofilterCHOP
+  parameters:
+    filter: bandpass
+    cutofflog: 2.397
+  position: [1200, 0]
+  inputs:
+  - src_select
+- name: band3_filter
+  type: audiofilterCHOP
+  parameters:
+    filter: bandpass
+    cutofflog: 3
+  position: [1350, 0]
+  inputs:
+  - src_select
+- name: band4_filter
+  type: audiofilterCHOP
+  parameters:
+    filter: bandpass
+    cutofflog: 3.602
+  position: [1500, 0]
+  inputs:
+  - src_select
+- name: band5_filter
+  type: audiofilterCHOP
+  parameters:
+    filter: highpass
+    cutofflog: 3.903
+  position: [1650, 0]
+  inputs:
+  - src_select
+- name: rename_chord
+  type: renameCHOP
+  parameters:
+    renamefrom: chan1 chan2
+    renameto: chord_root chord_quality
+  position: [800, -120]
+  inputs:
+  - chord_detector
+- name: rename_pitch
+  type: renameCHOP
+  parameters:
+    renamefrom: chan1 chan2
+    renameto: fundamental_pitch pitch_note
+  position: [550, 120]
+  inputs:
+  - pitch_analyzer
+- name: band1_analyze
+  type: analyzeCHOP
+  parameters:
+    function: rmspower
+    renameto: band1
+  position: [1800, 0]
+  inputs:
+  - band1_filter
+- name: band2_analyze
+  type: analyzeCHOP
+  parameters:
+    function: rmspower
+    renameto: band2
+  position: [1950, 0]
+  inputs:
+  - band2_filter
+- name: band3_analyze
+  type: analyzeCHOP
+  parameters:
+    function: rmspower
+    renameto: band3
+  position: [2100, 0]
+  inputs:
+  - band3_filter
+- name: band4_analyze
+  type: analyzeCHOP
+  parameters:
+    function: rmspower
+    renameto: band4
+  position: [2250, 0]
+  inputs:
+  - band4_filter
+- name: band5_analyze
+  type: analyzeCHOP
+  parameters:
+    function: rmspower
+    renameto: band5
+  position: [2400, 0]
+  inputs:
+  - band5_filter
+- name: preview_trail
+  type: trailCHOP
+  parameters:
+    rate: =me.time.rate
+    autoexportroot: =parent()
+  flags:
+  - viewer
+  position: [1250, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - audio_feature_merge
+- name: chord_detector
+  type: scriptCHOP
+  parameters:
+    callbacks: chord_detector_callbacks
+  position: [550, -120]
+  inputs:
+  - spectral_analyzer
+- name: pitch_analyzer
+  type: scriptCHOP
+  parameters:
+    callbacks: pitch_analyzer_callbacks
+  position: [300, 120]
+  inputs:
+  - src_select
+- name: fl_audio_status
+  type: textDAT
+  parameters:
+    file: project1/audio/fl_audio_status.py
+  position: [-400, -200]
+  comment: Phase 1 FL->TD audio lane status
+- name: spectral_analyzer
+  type: audiospectrumCHOP
+  parameters:
+    autoexportroot: =parent()
+  position: [300, -120]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - src_select
+- name: audio_feature_merge
+  type: mergeCHOP
+  position: [1000, 0]
+  inputs:
+  - rename_hsv
+  - rename_pitch
+  - rename_chord
+- name: chord_detector_callbacks
+  type: textDAT
+  parameters:
+    file: project1/audio/chord_detector_callbacks.py
+  flags:
+  - viewer
+  position: [550, -240]
+  dock: chord_detector
+- name: pitch_analyzer_callbacks
+  type: textDAT
+  parameters:
+    file: project1/audio/pitch_analyzer_callbacks.py
+  flags:
+  - viewer
+  position: [0, -120]
+  dock: pitch_analyzer

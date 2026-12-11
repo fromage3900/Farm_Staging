@@ -1,0 +1,112 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:36Z'
+network_path: /project1/scenes/poitou_dawn_template
+options:
+  include_dat_content: false
+  include_storage: true
+type: baseCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+comment: Modular Melodia Scene (poitou_dawn_template) -- Edit inside and wire into out1
+operators:
+- name: cam1
+  type: cameraCOMP
+  position: [0, 200]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/scenes/poitou_dawn_template/cam1.tdn
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+  flags:
+  - display
+  - viewer
+  position: [800, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - comp_stage
+- name: render1
+  type: renderTOP
+  parameters:
+    geometry: geo_stage
+    lights: light_key
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: geo_stage
+  type: geometryCOMP
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/scenes/poitou_dawn_template/geo_stage.tdn
+- name: light_key
+  type: lightCOMP
+  parameters:
+    tx: 2.2
+    ty: 3.2
+    tz: 3.8
+    cg: 0.88
+    cb: 0.72
+  position: [0, 400]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/scenes/poitou_dawn_template/light_key.tdn
+- name: comp_stage
+  type: overTOP
+  parameters:
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [600, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - render1
+  - bg_atmosphere
+- name: bg_atmosphere
+  type: rampTOP
+  parameters:
+    dat: bg_atmosphere_keys
+    type: radial
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [0, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: bg_atmosphere_keys
+  type: tableDAT
+  parameters:
+    file: project1/scenes/poitou_dawn_template/bg_atmosphere_keys.tsv
+    syncfile: true
+  flags:
+  - viewer
+  position: [0, -120]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - tsv
+  dock: bg_atmosphere
+annotations:
+- name: annotate1
+  mode: annotate
+  title: 'SCENE: POITOU_DAWN_TEMPLATE (200-UNIT TEMPLATE)'
+  text: Replace geo_stage or add moviefilein/GLSL TOPs and feed comp_stage -> out1.
+  position: [-100, -320]
+  size: [1080, 880]
+  color: [0.45, 0.45, 0.45]

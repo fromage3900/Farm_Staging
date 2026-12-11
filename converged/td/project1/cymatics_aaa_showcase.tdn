@@ -1,0 +1,592 @@
+format: tdn
+version: '2.0'
+build: 3
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:30Z'
+network_path: /project1/cymatics_aaa_showcase
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  compositeTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  levelTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  blurTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  moviefileinTOP:
+    parameters:
+      index: =me.time.frame
+      timecodeop: =tdu.Timecode()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  selectTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  fitTOP:
+    parameters:
+      resolutionw: 1920
+      resolutionh: 1080
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  overTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+type: baseCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+  flags:
+  - display
+  position: [3000, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - FINAL_SHOWCASE_OUT
+- name: bg_midnight
+  type: constantTOP
+  parameters:
+    colorr: 0.0196078
+    colorg: 0.0117647
+    colorb: 0.0392157
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [0, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: comp_s3_pre
+  type: compositeTOP
+  parameters:
+    operand: add
+  position: [1900, 100]
+  inputs:
+  - fit_s3_twilight
+  - fit_s3_fluids
+- name: level_blur5
+  type: levelTOP
+  parameters:
+    brightness1: 0.4
+    opacity: 0.4
+  position: [1200, 400]
+  inputs:
+  - blur_micro_5
+- name: level_grade
+  type: levelTOP
+  parameters:
+    gamma1: 1.04
+    contrast: 1.06
+  position: [2400, 200]
+  inputs:
+  - sw_showcase_scenes
+- name: blur_micro_5
+  type: blurTOP
+  parameters:
+    size: 5
+  position: [1000, 400]
+  inputs:
+  - bloom_threshold
+- name: level_blur15
+  type: levelTOP
+  parameters:
+    brightness1: 0.25
+    opacity: 0.25
+  position: [1200, 200]
+  inputs:
+  - blur_penumbra_15
+- name: level_blur35
+  type: levelTOP
+  parameters:
+    brightness1: 0.1
+    opacity: 0.1
+  position: [1200, 0]
+  inputs:
+  - blur_atmosphere_35
+- name: level_s1_cym
+  type: levelTOP
+  parameters:
+    brightness1: 0.45
+  position: [1800, 500]
+  inputs:
+  - comp_bloom_over
+- name: plate_fluids
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/faraway_proofs/proof_vfx_buffer_caustics.png
+- name: sel_vignette
+  type: selectTOP
+  parameters:
+    top: /project1/postfx/vignette
+  position: [2400, 0]
+- name: comp_s2_under
+  type: compositeTOP
+  parameters:
+    operand: over
+  position: [1900, 300]
+  inputs:
+  - comp_bloom_over
+  - bg_midnight
+- name: comp_s3_solid
+  type: compositeTOP
+  parameters:
+    operand: over
+  position: [1950, 50]
+  inputs:
+  - comp_s3_under
+  - bg_midnight
+- name: comp_s3_under
+  type: compositeTOP
+  parameters:
+    operand: add
+  position: [1950, 100]
+  inputs:
+  - comp_s3_pre
+  - level_s1_cym
+- name: comp_s4_under
+  type: compositeTOP
+  parameters:
+    operand: add
+  position: [1900, -200]
+  inputs:
+  - fit_s1_cathedral
+  - fit_s3_fluids
+  - level_s1_cym
+- name: comp_vignette
+  type: compositeTOP
+  parameters:
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [2600, 200]
+  inputs:
+  - level_grade
+  - ramp_vignette
+- name: fit_s3_fluids
+  type: fitTOP
+  position: [1800, 0]
+  inputs:
+  - plate_fluids
+- name: ramp_vignette
+  type: rampTOP
+  parameters:
+    dat: ramp_vignette_keys
+    type: radial
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [2400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: comp_bloom_add
+  type: compositeTOP
+  parameters:
+    operand: add
+  position: [1400, 200]
+  inputs:
+  - level_blur5
+  - level_blur15
+  - level_blur35
+- name: comp_s4_master
+  type: overTOP
+  position: [2000, -200]
+  inputs:
+  - fit_s2_melusina
+  - comp_s4_under
+- name: level_cymatics
+  type: levelTOP
+  parameters:
+    gamma1: 1.15
+    contrast: 1.25
+  position: [600, 200]
+  inputs:
+  - glsl_cymatics_hero
+- name: plate_melusina
+  type: moviefileinTOP
+  parameters:
+    file: C:/EnvironmentPortfolio/BS_GodFile/Saved/Staging/MelusinaV3_AnimeModel_20261029/Blender/MelusinaV3_BJD_DollJoint_Hero_Render.png
+  position: [0, 400]
+- name: plate_twilight
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/faraway_proofs/proof_faraway_4_melusina_bioluminescent.png
+  position: [0, 200]
+- name: bloom_threshold
+  type: thresholdTOP
+  parameters:
+    threshold: 0.88
+    soften: 0.08
+  position: [800, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - level_cymatics
+- name: comp_bloom_over
+  type: compositeTOP
+  parameters:
+    operand: add
+  position: [1600, 200]
+  inputs:
+  - level_cymatics
+  - level_bloom_gain
+- name: fit_s2_melusina
+  type: fitTOP
+  position: [1800, 400]
+  inputs:
+  - plate_melusina
+- name: fit_s3_twilight
+  type: fitTOP
+  parameters:
+    fit: fitoutside
+  position: [1800, 100]
+  inputs:
+  - plate_twilight
+- name: plate_cathedral
+  type: moviefileinTOP
+  parameters:
+    file: C:/EnvironmentPortfolio/BS_GodFile/Saved/Staging/FarawayHero_20261102/plates/plate_01_hero_34.png
+  position: [0, 600]
+- name: blur_penumbra_15
+  type: blurTOP
+  parameters:
+    size: 15
+  position: [1000, 200]
+  inputs:
+  - bloom_threshold
+- name: comp_s2_melusina
+  type: overTOP
+  position: [2000, 300]
+  inputs:
+  - fit_s2_melusina
+  - comp_s2_under
+- name: comp_s3_twilight
+  type: overTOP
+  position: [2000, 100]
+  inputs:
+  - fit_s2_melusina
+  - comp_s3_solid
+- name: fit_s1_cathedral
+  type: fitTOP
+  position: [1800, 600]
+  inputs:
+  - plate_cathedral
+- name: level_bloom_gain
+  type: levelTOP
+  parameters:
+    brightness1: 0.35
+    opacity: 0.35
+  position: [1500, 200]
+  inputs:
+  - comp_bloom_add
+- name: comp_s1_cathedral
+  type: compositeTOP
+  parameters:
+    operand: add
+  position: [2000, 600]
+  inputs:
+  - fit_s1_cathedral
+  - level_s1_cym
+- name: shd_cymatics_code
+  type: textDAT
+  parameters:
+    file: project1/cymatics_aaa_showcase/shd_cymatics_code.py
+    language: python
+  position: [200, 200]
+  tags:
+  - py
+- name: FINAL_SHOWCASE_OUT
+  type: nullTOP
+  position: [2800, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - comp_vignette
+- name: blur_atmosphere_35
+  type: blurTOP
+  parameters:
+    size: 35
+  position: [1000, 0]
+  inputs:
+  - bloom_threshold
+- name: glsl_cymatics_hero
+  type: glslTOP
+  parameters:
+    pixeldat: /project1/cymatics_aaa_showcase/shd_cymatics_code
+    computedat: glsl_cymatics_hero_compute
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+    format: rgba16float
+  sequences:
+    vec:
+    - name: uModes
+      valuex: 3
+      valuey: 5
+      valuez: 0.25
+      valuew: 3900
+    - name: uMotion
+      valuex: =absTime.seconds * 0.15
+      valuey: =0.75 + 0.25 * math.sin(absTime.seconds * 3.0)
+      valuez: =absTime.seconds * 0.08
+      valuew: 1
+    - name: uAudioParams
+      valuex: 0.95
+      valuey: 0.12
+      valuez: 1
+      valuew: 0.9
+    - name: uCameraFrame
+      valuex: 1.77778
+      valuey: 1
+      valuez: 1
+      valuew: =absTime.seconds
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sel_chladni_fleece
+- name: ramp_vignette_keys
+  type: tableDAT
+  parameters:
+    file: project1/cymatics_aaa_showcase/ramp_vignette_keys.tsv
+    syncfile: true
+    rows: 4
+    cols: 5
+  flags:
+  - viewer
+  position: [2400, -100]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - tsv
+  dock: ramp_vignette
+- name: sel_chladni_fleece
+  type: selectTOP
+  parameters:
+    top: /project1/performance/scenes/chladni_fleece/OUT_MAIN
+  position: [200, 400]
+- name: spout_aaa_showcase
+  type: syphonspoutoutTOP
+  parameters:
+    sendername: Melodia_Cymatics_Showcase_AAA
+  position: [3000, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - FINAL_SHOWCASE_OUT
+- name: sw_showcase_scenes
+  type: switchTOP
+  parameters:
+    index: 3
+  position: [2200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - comp_s1_cathedral
+  - comp_s2_melusina
+  - comp_s3_twilight
+  - comp_s4_master
+- name: spout_loopback_verify
+  type: syphonspoutinTOP
+  parameters:
+    sendername: Melodia_Cymatics_Showcase_AAA
+  position: [3000, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: glsl_cymatics_hero_info
+  type: infoDAT
+  parameters:
+    op: glsl_cymatics_hero
+  flags:
+  - viewer
+  position: [550, 80]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  dock: glsl_cymatics_hero
+- name: glsl_cymatics_hero_pixel
+  type: textDAT
+  parameters:
+    file: project1/cymatics_aaa_showcase/glsl_cymatics_hero_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [400, 80]
+  tags:
+  - glsl
+  dock: glsl_cymatics_hero
+- name: glsl_cymatics_hero_compute
+  type: textDAT
+  parameters:
+    file: project1/cymatics_aaa_showcase/glsl_cymatics_hero_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [250, 80]
+  tags:
+  - glsl
+  dock: glsl_cymatics_hero
+annotations:
+- name: annotate1
+  mode: annotate
+  title: 1. CANDIDATE INPUT PLATES
+  position: [-50, -250]
+  size: [220, 750]
+  color: [0.45, 0.45, 0.45]
+- name: annotate10
+  mode: annotate
+  title: 5. SPOUT OUTPUTS & DELIVERY
+  position: [2350, -250]
+  size: [350, 550]
+  color: [0.45, 0.45, 0.45]
+- name: annotate11
+  mode: annotate
+  title: 1. CANDIDATE INPUT PLATES
+  position: [-50, -250]
+  size: [220, 750]
+  color: [0.45, 0.45, 0.45]
+- name: annotate12
+  mode: annotate
+  title: 2. CYMATICS RESONATOR ENGINE
+  position: [150, 100]
+  size: [550, 400]
+  color: [0.45, 0.45, 0.45]
+- name: annotate13
+  mode: annotate
+  title: 3. MULTI-SCENE COMPOSITING MATRIX
+  position: [750, -250]
+  size: [350, 750]
+  color: [0.45, 0.45, 0.45]
+- name: annotate14
+  mode: annotate
+  title: 4. AAA POST-PROCESSING & BLOOM LIGHTING
+  position: [1150, -50]
+  size: [1150, 550]
+  color: [0.45, 0.45, 0.45]
+- name: annotate15
+  mode: annotate
+  title: 5. SPOUT OUTPUTS & DELIVERY
+  position: [2350, -250]
+  size: [350, 550]
+  color: [0.45, 0.45, 0.45]
+- name: annotate16
+  mode: annotate
+  title: 1. CANDIDATE INPUT PLATES
+  position: [-50, -250]
+  size: [220, 950]
+  color: [0.45, 0.45, 0.45]
+- name: annotate17
+  mode: annotate
+  title: 2. CYMATICS RESONATOR ENGINE
+  position: [150, 100]
+  size: [550, 400]
+  color: [0.45, 0.45, 0.45]
+- name: annotate18
+  mode: annotate
+  title: 3. CALIBRATED EMISSIVE BLOOM PIPELINE
+  position: [750, -50]
+  size: [950, 550]
+  color: [0.45, 0.45, 0.45]
+- name: annotate19
+  mode: annotate
+  title: 4. MULTI-SCENE COMPOSITION MATRIX
+  position: [1750, -250]
+  size: [550, 950]
+  color: [0.45, 0.45, 0.45]
+- name: annotate2
+  mode: annotate
+  title: 2. CYMATICS RESONATOR ENGINE
+  position: [150, 100]
+  size: [550, 400]
+  color: [0.45, 0.45, 0.45]
+- name: annotate20
+  mode: annotate
+  title: 5. FINAL GRADE, SPOUT & OUTPUT DELIVERY
+  position: [2350, -250]
+  size: [750, 550]
+  color: [0.45, 0.45, 0.45]
+- name: annotate21
+  mode: annotate
+  title: 1. CANDIDATE INPUT PLATES
+  position: [-50, -250]
+  size: [220, 950]
+  color: [0.45, 0.45, 0.45]
+- name: annotate22
+  mode: annotate
+  title: 2. CYMATICS RESONATOR ENGINE
+  position: [150, 100]
+  size: [550, 400]
+  color: [0.45, 0.45, 0.45]
+- name: annotate23
+  mode: annotate
+  title: 3. CALIBRATED EMISSIVE BLOOM PIPELINE
+  position: [750, -50]
+  size: [950, 550]
+  color: [0.45, 0.45, 0.45]
+- name: annotate24
+  mode: annotate
+  title: 4. MULTI-SCENE COMPOSITION MATRIX
+  position: [1750, -250]
+  size: [550, 950]
+  color: [0.45, 0.45, 0.45]
+- name: annotate25
+  mode: annotate
+  title: 5. FINAL GRADE, SPOUT & OUTPUT DELIVERY
+  position: [2350, -250]
+  size: [750, 550]
+  color: [0.45, 0.45, 0.45]
+- name: annotate3
+  mode: annotate
+  title: 3. MULTI-SCENE COMPOSITING MATRIX
+  position: [750, -250]
+  size: [350, 750]
+  color: [0.45, 0.45, 0.45]
+- name: annotate4
+  mode: annotate
+  title: 4. AAA POST-PROCESSING & BLOOM LIGHTING
+  position: [1150, -50]
+  size: [1150, 550]
+  color: [0.45, 0.45, 0.45]
+- name: annotate5
+  mode: annotate
+  title: 5. SPOUT OUTPUTS & DELIVERY
+  position: [2350, -250]
+  size: [350, 550]
+  color: [0.45, 0.45, 0.45]
+- name: annotate6
+  mode: annotate
+  title: 1. CANDIDATE INPUT PLATES
+  position: [-50, -250]
+  size: [220, 750]
+  color: [0.45, 0.45, 0.45]
+- name: annotate7
+  mode: annotate
+  title: 2. CYMATICS RESONATOR ENGINE
+  position: [150, 100]
+  size: [550, 400]
+  color: [0.45, 0.45, 0.45]
+- name: annotate8
+  mode: annotate
+  title: 3. MULTI-SCENE COMPOSITING MATRIX
+  position: [750, -250]
+  size: [350, 750]
+  color: [0.45, 0.45, 0.45]
+- name: annotate9
+  mode: annotate
+  title: 4. AAA POST-PROCESSING & BLOOM LIGHTING
+  position: [1150, -50]
+  size: [1150, 550]
+  color: [0.45, 0.45, 0.45]

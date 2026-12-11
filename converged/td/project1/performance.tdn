@@ -1,0 +1,36 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.2.toe
+exported_at: '2026-12-10T22:35:19Z'
+network_path: /project1/performance
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  baseCOMP:
+    size: [160, 130]
+type: baseCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: scenes
+  type: baseCOMP
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/performance/scenes.tdn
+- name: arrow_launch_bubbles
+  type: baseCOMP
+  position: [180, 0]
+  color: [0.67, 0.67, 0.67]
+  comment: Arrow Launch with Dual-Hand Water Bubble Globulation and Wool Master Harmonize Trigger
+  tags:
+  - water_bubbles
+  - tdn
+  - arrow_launch
+  - choral_sheep_harmonize
+  tdn_ref: project1/performance/arrow_launch_bubbles.tdn

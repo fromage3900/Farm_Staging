@@ -1,0 +1,882 @@
+format: tdn
+version: '2.0'
+build: 21
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:28Z'
+network_path: /project1/water_vfx
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  outTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  selectTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  compositeTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  overTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  blurTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  levelTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  geometryCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  phongMAT:
+    parameters:
+      skelrootpath: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  rampTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  circleTOP:
+    parameters:
+      outputresolution: custom
+      resolutionw: 1920
+      resolutionh: 1080
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  thresholdTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  nullTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  selectCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  mathCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  transformTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  feedbackTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  renderTOP:
+    parameters:
+      camera: /project1/water_vfx/cam_surface
+      resolutionw: 1024
+      resolutionh: 1024
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  tableDAT:
+    parameters:
+      syncfile: true
+    flags:
+    - viewer
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+    tags:
+    - tsv
+  displaceTOP:
+    parameters:
+      offsetweight: =1 - me.par.uvweight.eval()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+type: baseCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+comment: "\U0001F30A WATER VFX ENGINE — 3-Layer GPU water: Layer A (Waves & Interference), Layer B (Fluid Droplet POPs), Layer C (Optical Refract & Godrays)"
+operators:
+- name: out1
+  type: outTOP
+  parameters:
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  flags:
+  - display
+  - viewer
+  position: [2000, 200]
+  inputs:
+  - comp_final
+- name: sel_cam
+  type: selectTOP
+  parameters:
+    top: /project1/hand_hud/out1
+  position: [-1200, -400]
+- name: comp_fog
+  type: compositeTOP
+  parameters:
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [1400, 200]
+  inputs:
+  - comp_depth
+  - fog_radial
+- name: bloom_add
+  type: compositeTOP
+  parameters:
+    operand: add
+  position: [1800, 400]
+  inputs:
+  - bloom_blur_5
+  - bloom_blur_15
+  - bloom_blur_30
+- name: burst_pop
+  type: particlePOP
+  parameters:
+    maxparticles: 2000
+    birthrate: =op('select_audio')['onset'] * 300.0 + op('select_hand')['hand/0/pinch'] * 500.0
+    life: 2.5
+    lifevariance: 0.5
+    jitterbirthpos: 0.8
+    initvelocityy: =(0.2 + op('select_audio')['onset'] * 0.8) * (op('select_audio')['band1'] + op('select_audio')['band5']) * 0.5 * (1.0 + op('select_hand')['hand/0/vel'] * 2.0)
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - emitter_grid
+- name: comp_foam
+  type: overTOP
+  parameters:
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [1200, 200]
+  inputs:
+  - foam_tint
+  - river_composite
+- name: flow_blur
+  type: blurTOP
+  parameters:
+    size: 1
+  position: [1200, -200]
+  inputs:
+  - flow_transform
+- name: foam_tint
+  type: levelTOP
+  parameters:
+    opacity: 0.2
+  position: [1000, 400]
+  inputs:
+  - foam_thresh
+- name: geo_burst
+  type: geometryCOMP
+  parameters:
+    instancing: true
+    instanceop: /project1/water_vfx/burst_pop
+    instancetx: P(0)
+    instancety: P(1)
+    instancetz: P(2)
+    material: /project1/water_vfx/mat_burst
+  position: [400, 0]
+  tdn_ref: project1/water_vfx/geo_burst.tdn
+- name: mat_burst
+  type: phongMAT
+  parameters:
+    diffr: 0.55
+    diffg: 0.45
+    diffb: 0.27
+    constantr: 0.6
+    constantg: 0.42
+    constantb: 0.5
+  position: [200, 0]
+- name: sel_rings
+  type: selectTOP
+  parameters:
+    top: /project1/melusina_rings/out1
+  position: [-1200, -800]
+- name: bloom_gate
+  type: levelTOP
+  parameters:
+    blacklevel: 0.92
+  position: [1400, 400]
+  inputs:
+  - comp_refract
+- name: comp_depth
+  type: compositeTOP
+  parameters:
+    operand: over
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [1200, 0]
+  inputs:
+  - comp_foam
+  - depth_absorb_ramp
+- name: comp_final
+  type: compositeTOP
+  parameters:
+    operand: screen
+    size: input1
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [1800, 200]
+  inputs:
+  - comp_refract
+  - comp_caustic_bloom
+- name: fog_radial
+  type: rampTOP
+  parameters:
+    dat: fog_radial_keys
+    type: radial
+    resolutionw: 1024
+    resolutionh: 1024
+  position: [1200, 400]
+- name: ripple_map
+  type: circleTOP
+  parameters:
+    radiusx: =0.05 + (op('wrist_ripple_uv')['hand/0/open'] * 0.15)
+    radiusy: =0.05 + (op('wrist_ripple_uv')['hand/0/open'] * 0.15)
+    centerx: =op('wrist_ripple_uv')['hand/0/wrist1'] - 0.5
+    centery: =op('wrist_ripple_uv')['hand/0/wrist2'] - 0.5
+    fillalpha: =(op('wrist_ripple_uv')['hand/0/present'] if 'hand/0/present' in [c.name for c in op('wrist_ripple_uv').chans()] else 1.0) * 0.12
+    borderr: 1
+    borderg: 1
+    borderb: 1
+    borderalpha: =(op('wrist_ripple_uv')['hand/0/present'] if 'hand/0/present' in [c.name for c in op('wrist_ripple_uv').chans()] else 1.0) * (0.35 + op('wrist_ripple_uv')['hand/0/open'] * 0.65)
+    borderwidth: 0.02
+    softness: 0.04
+  position: [-200, 600]
+- name: cam_surface
+  type: cameraCOMP
+  parameters:
+    ty: 3.8
+    tz: 30
+    fov: =tdu.clamp(48.0 + (op('/project1/hand_osc')['hand/0/spread'] * 5.0 + op('/project1/hand_osc')['hand/0/open'] * 3.0 - op('/project1/hand_osc')['hand/0/pinch'] * 6.0) * op('/project1/hand_osc')['hand/0/present'], 42.0, 56.0)
+  position: [400, 600]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/water_vfx/cam_surface.tdn
+- name: foam_thresh
+  type: thresholdTOP
+  parameters:
+    threshold: 0.78
+    soften: 0.08
+  position: [800, 400]
+  inputs:
+  - surface_heightmap
+- name: geo_surface
+  type: geometryCOMP
+  parameters:
+    ty: -3
+    material: /project1/water_vfx/mat_surface
+  position: [400, 200]
+  tdn_ref: project1/water_vfx/geo_surface.tdn
+- name: in_cam_flip
+  type: nullTOP
+  position: [-800, -200]
+  inputs:
+  - sel_cam_flip
+- name: level_decay
+  type: levelTOP
+  parameters:
+    opacity: 0.96
+  position: [1400, -200]
+  inputs:
+  - flow_blur
+- name: mat_surface
+  type: phongMAT
+  parameters:
+    diffr: 0.15
+    diffg: 0.7
+    diffb: 0.9
+    specr: 0.8
+    specg: 0.95
+    specb: 1
+    normalmap: /project1/water_vfx/surface_normal
+  position: [400, -200]
+- name: select_hand
+  type: selectCHOP
+  parameters:
+    chops: /project1/hand_osc
+    channames: hand/0/wrist1 hand/0/wrist2 hand/0/wrist3 hand/1/wrist1 hand/1/wrist2 hand/0/open hand/1/open hand/0/pinch hand/0/spread hand/0/vel hand/0/present hand/1/present hand/1/vel hand/1/pinch hand/1/spread
+  position: [-800, 400]
+- name: bloom_blur_5
+  type: blurTOP
+  parameters:
+    size: 5
+  position: [1600, 600]
+  inputs:
+  - bloom_gate
+- name: comp_refract
+  type: overTOP
+  parameters:
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [1400, 600]
+  inputs:
+  - comp_fog
+  - chromatic_split
+- name: emitter_grid
+  type: gridPOP
+  parameters:
+    sizex: 3
+    sizey: 3
+  position: [-200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: godrays_tint
+  type: levelTOP
+  parameters:
+    opacity: =max(0.04, 0.16 - (op('hand_deadzone')['hand/0/vel']) * 1.1)
+  position: [1400, 800]
+  inputs:
+  - godrays_radial
+- name: qos_governor
+  type: mathCHOP
+  position: [-600, 200]
+  inputs:
+  - select_audio
+- name: sel_cam_flip
+  type: selectTOP
+  parameters:
+    top: /project1/hand_hud/out1
+  position: [-1000, -200]
+- name: select_audio
+  type: selectCHOP
+  parameters:
+    chops: /project1/audio/final_out /project1/audio/bands_merge
+    channames: band1 band2 band3 band4 band5 beat h s v onset
+  position: [-800, 200]
+- name: surface_grid
+  type: gridSOP
+  parameters:
+    orient: yz
+    sizex: 40
+    sizey: 40
+    rows: 100
+    cols: 100
+  position: [-200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: bloom_blur_15
+  type: blurTOP
+  parameters:
+    size: 15
+  position: [1600, 400]
+  inputs:
+  - bloom_gate
+- name: bloom_blur_30
+  type: blurTOP
+  parameters:
+    size: 30
+  position: [1600, 200]
+  inputs:
+  - bloom_gate
+- name: hand_deadzone
+  type: mathCHOP
+  position: [-600, 400]
+  inputs:
+  - select_hand
+- name: houdini_hand0
+  type: transformTOP
+  parameters:
+    tx: =op('select_hand')['hand/0/wrist1'] - 0.5
+    ty: =op('select_hand')['hand/0/wrist2'] - 0.5
+    sx: =(0.35 + op('select_hand')['hand/0/open'] * 0.35) * op('select_hand')['hand/0/present']
+    sy: =me.par.sx
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [0, 1000]
+  inputs:
+  - houdini_flip_seq
+- name: houdini_hand1
+  type: transformTOP
+  parameters:
+    tx: =op('select_hand')['hand/1/wrist1'] - 0.5
+    ty: =op('select_hand')['hand/1/wrist2'] - 0.5
+    sx: =(0.35 + op('select_hand')['hand/1/open'] * 0.35) * op('select_hand')['hand/1/present']
+    sy: =me.par.sx
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [0, 800]
+  inputs:
+  - houdini_flip_seq
+- name: light_surface
+  type: lightCOMP
+  parameters:
+    tx: 2
+    ty: 5
+  position: [600, 600]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/water_vfx/light_surface.tdn
+- name: sel_stage_env
+  type: selectTOP
+  parameters:
+    top: /project1/concert_stage/out1
+  position: [-1200, -600]
+- name: surface_facet
+  type: facetSOP
+  parameters:
+    cusp: true
+  position: [200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - surface_grid
+- name: surface_noise
+  type: noiseTOP
+  parameters:
+    period: 1.1
+    rough: 0.48
+    amp: =0.18 + (op('select_hand')['hand/0/vel'] * 0.45 if 'hand/0/vel' in [c.name for c in op('select_hand').chans()] else 0.0) + (op('select_hand')['hand/0/open'] * 0.50 if 'hand/0/open' in [c.name for c in op('select_hand').chans()] else 0.0) + ((op('select_audio')['band2'] + op('select_audio')['band3']) * 0.20 if op('select_audio') is not None else 0.0)
+    tx: =absTime.seconds * 0.06
+    ty: =absTime.seconds * 0.04
+    tz: =absTime.seconds * 0.25 + (op('select_hand')['hand/0/vel'] * 0.5 if 'hand/0/vel' in [c.name for c in op('select_hand').chans()] else 0.0)
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [-200, 400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: feedback_river
+  type: feedbackTOP
+  parameters:
+    top: /project1/water_vfx/feedback_limiter
+  position: [800, -200]
+  inputs:
+  - comp_surface_particles
+- name: flow_transform
+  type: transformTOP
+  parameters:
+    ty: =0.001 * (1.0 + op('select_hand')['hand/0/spread'] * 0.5 + (op('select_audio')['band2'] + op('select_audio')['band3']) * 0.25)
+    rotate: 0.5
+  position: [1000, -200]
+  inputs:
+  - feedback_river
+- name: godrays_radial
+  type: blurTOP
+  parameters:
+    size: 25
+  position: [1200, 800]
+  inputs:
+  - caustic_extract
+- name: in_stage_scene
+  type: nullTOP
+  position: [-800, -400]
+  inputs:
+  - sel_stage_scene
+- name: render_surface
+  type: renderTOP
+  parameters:
+    geometry: /project1/water_vfx/geo_surface
+  flags:
+  - bypass
+  position: [600, 200]
+- name: surface_normal
+  type: normalmapTOP
+  position: [200, 400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - surface_heightmap
+- name: bloom_attenuate
+  type: levelTOP
+  parameters:
+    opacity: 0.16
+  position: [2000, 400]
+  inputs:
+  - bloom_add
+- name: caustic_extract
+  type: thresholdTOP
+  parameters:
+    threshold: 0.542
+    soften: 0.04
+  position: [1000, 800]
+  inputs:
+  - surface_normal
+- name: chromatic_split
+  type: levelTOP
+  parameters:
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [1200, 600]
+  inputs:
+  - optical_refract
+- name: comp_trail_loop
+  type: compositeTOP
+  parameters:
+    operand: maximum
+    size: input1
+  position: [200, 1200]
+  inputs:
+  - comp_trail_emitters
+  - feedback_hand_trails
+- name: fog_radial_keys
+  type: tableDAT
+  parameters:
+    file: project1/water_vfx/fog_radial_keys.tsv
+    rows: 1
+    cols: 1
+  position: [1200, 280]
+  dock: fog_radial
+- name: optical_refract
+  type: displaceTOP
+  parameters:
+    displaceweightx: =0.012 + max(op('hand_deadzone')['hand/0/vel'], op('hand_deadzone')['hand/1/vel']) * 0.08
+    displaceweighty: =0.012 + max(op('hand_deadzone')['hand/0/vel'], op('hand_deadzone')['hand/1/vel']) * 0.08
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [1000, 600]
+  inputs:
+  - glsl_toon_lights
+  - comp_flip_normal
+- name: river_composite
+  type: compositeTOP
+  parameters:
+    operand: add
+  position: [1000, 200]
+  inputs:
+  - comp_surface_particles
+  - level_decay
+- name: sel_stage_scene
+  type: selectTOP
+  parameters:
+    top: /project1/hand_hud/out1
+  position: [-1000, -400]
+- name: wrist_ripple_uv
+  type: selectCHOP
+  parameters:
+    channames: hand/0/wrist1 hand/0/wrist2 hand/0/open hand/0/present
+  position: [-400, 600]
+  inputs:
+  - hand_deadzone
+- name: blur_hand_trails
+  type: blurTOP
+  parameters:
+    size: 11
+  position: [400, 1200]
+  inputs:
+  - comp_trail_loop
+- name: comp_flip_normal
+  type: overTOP
+  position: [400, 400]
+  inputs:
+  - comp_trails_normal
+  - surface_normal
+- name: feedback_limiter
+  type: levelTOP
+  parameters:
+    opacity: 0.96
+  position: [1600, -200]
+  inputs:
+  - level_decay
+- name: glsl_toon_lights
+  type: glslTOP
+  parameters:
+    pixeldat: /project1/water_vfx/glsl_toon_lights_pixel
+    computedat: glsl_toon_lights_compute
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  sequences:
+    vec:
+    - name: uHand0
+      valuex: =op('select_hand')['hand/0/wrist1']
+      valuey: =op('select_hand')['hand/0/wrist2']
+      valuez: =op('select_hand')['hand/0/open']
+      valuew: =op('select_hand')['hand/0/present']
+    - name: uHand1
+      valuex: =op('select_hand')['hand/1/wrist1']
+      valuey: =op('select_hand')['hand/1/wrist2']
+      valuez: =op('select_hand')['hand/1/open']
+      valuew: =op('select_hand')['hand/1/present']
+    - name: uAudio
+      valuex: =op('select_audio')['band1'] if op('select_audio') and 'band1' in [c.name for c in op('select_audio').chans()] else 0.0
+      valuey: =op('select_audio')['band2'] if op('select_audio') and 'band2' in [c.name for c in op('select_audio').chans()] else 0.0
+      valuez: =op('select_audio')['band3'] if op('select_audio') and 'band3' in [c.name for c in op('select_audio').chans()] else 0.0
+      valuew: =op('select_audio')['onset'] if op('select_audio') and 'onset' in [c.name for c in op('select_audio').chans()] else 0.0
+  position: [-800, -800]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sel_cam
+  - sel_stage_env
+  - level_hand_trails
+- name: houdini_flip_seq
+  type: moviefileinTOP
+  parameters:
+    file: =f'{project.folder}/td/grandmaster_melodia/assets/houdini_flip/houdini_flip_{(int(absTime.frame * 0.5) % 60) + 1:04d}.png'
+    index: =me.time.frame
+    timecodeop: =tdu.Timecode()
+  position: [-200, 1000]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: render_particles
+  type: renderTOP
+  parameters:
+    geometry: /project1/water_vfx/geo_burst
+  position: [600, 0]
+- name: surface_displace
+  type: displaceTOP
+  position: [0, 200]
+  inputs:
+  - surface_heightmap
+  - cam_silhouette_thresh
+- name: trail_emitter_h0
+  type: circleTOP
+  parameters:
+    radiusx: =0.055 + op('hand_deadzone')['hand/0/vel'] * 0.30
+    radiusy: =0.055 + op('hand_deadzone')['hand/0/vel'] * 0.30
+    centerx: =op('select_hand')['hand/0/wrist1'] - 0.5
+    centery: =op('select_hand')['hand/0/wrist2'] - 0.5
+    fillcolorr: 0.658824
+    fillcolorg: 0.835294
+    fillcolorb: 0.784314
+    fillalpha: =min(1, op('select_hand')['hand/0/present'] * (0.45 + op('hand_deadzone')['hand/0/vel'] * 2.2))
+    softness: 0.035
+  position: [-600, 1200]
+- name: trail_emitter_h1
+  type: circleTOP
+  parameters:
+    radiusx: =0.055 + op('hand_deadzone')['hand/1/vel'] * 0.30
+    radiusy: =0.055 + op('hand_deadzone')['hand/1/vel'] * 0.30
+    centerx: =op('select_hand')['hand/1/wrist1'] - 0.5
+    centery: =op('select_hand')['hand/1/wrist2'] - 0.5
+    fillcolorr: 0.909804
+    fillcolorg: 0.705882
+    fillcolorb: 0.784314
+    fillalpha: =min(1, op('select_hand')['hand/1/present'] * (0.45 + op('hand_deadzone')['hand/1/vel'] * 2.2))
+    softness: 0.035
+  position: [-400, 1200]
+- name: wrist1_ripple_uv
+  type: selectCHOP
+  parameters:
+    channames: hand/1/wrist1 hand/1/wrist2 hand/1/open hand/1/present
+  position: [-400, 800]
+  inputs:
+  - select_dual_wrist
+- name: depth_absorb_ramp
+  type: rampTOP
+  parameters:
+    dat: depth_absorb_ramp_keys
+    type: vertical
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [1000, 0]
+- name: level_hand_trails
+  type: levelTOP
+  parameters:
+    opacity: =op('/project1').par.Traildecay.eval() if hasattr(op('/project1').par, 'Traildecay') else 0.85
+  position: [600, 1200]
+  inputs:
+  - blur_hand_trails
+- name: select_dual_wrist
+  type: selectCHOP
+  parameters:
+    channames: hand/0/wrist1 hand/0/wrist2 hand/1/wrist1 hand/1/wrist2 hand/0/open hand/1/open hand/0/present hand/1/present
+  position: [-600, 600]
+  inputs:
+  - hand_deadzone
+- name: surface_heightmap
+  type: compositeTOP
+  parameters:
+    operand: add
+  position: [0, 400]
+  inputs:
+  - surface_noise
+  - wave_interference
+  - silhouette_displace_mask
+- name: wave_interference
+  type: compositeTOP
+  parameters:
+    operand: add
+  position: [0, 600]
+  inputs:
+  - ripple_map
+  - wrist1_ripple_map
+- name: wrist1_ripple_map
+  type: circleTOP
+  parameters:
+    radiusx: =0.05 + (op('wrist1_ripple_uv')['hand/1/open'] * 0.15)
+    radiusy: =0.05 + (op('wrist1_ripple_uv')['hand/1/open'] * 0.15)
+    centerx: =op('wrist1_ripple_uv')['hand/1/wrist1'] - 0.5
+    centery: =op('wrist1_ripple_uv')['hand/1/wrist2'] - 0.5
+    fillalpha: =(op('wrist1_ripple_uv')['hand/1/present'] if 'hand/1/present' in [c.name for c in op('wrist1_ripple_uv').chans()] else 1.0) * 0.12
+    borderr: 1
+    borderg: 1
+    borderb: 1
+    borderalpha: =(op('wrist1_ripple_uv')['hand/1/present'] if 'hand/1/present' in [c.name for c in op('wrist1_ripple_uv').chans()] else 1.0) * (0.35 + op('wrist1_ripple_uv')['hand/1/open'] * 0.65)
+    borderwidth: 0.02
+    softness: 0.04
+  position: [-200, 800]
+- name: comp_caustic_bloom
+  type: compositeTOP
+  parameters:
+    operand: add
+  position: [1800, 600]
+  inputs:
+  - bloom_add
+  - godrays_tint
+- name: comp_houdini_hands
+  type: overTOP
+  position: [200, 1000]
+  inputs:
+  - houdini_hand0
+  - houdini_hand1
+- name: comp_trails_normal
+  type: compositeTOP
+  parameters:
+    operand: screen
+  position: [400, 800]
+  inputs:
+  - level_hand_trails
+  - comp_houdini_hands
+- name: out_river_portrait
+  type: outTOP
+  position: [2000, -200]
+  inputs:
+  - comp_final
+- name: comp_trail_emitters
+  type: overTOP
+  position: [-200, 1200]
+  inputs:
+  - trail_emitter_h0
+  - trail_emitter_h1
+- name: out_water_cathedral
+  type: outTOP
+  position: [2000, 0]
+  inputs:
+  - comp_final
+- name: feedback_hand_trails
+  type: feedbackTOP
+  parameters:
+    top: level_hand_trails
+  position: [0, 1200]
+  inputs:
+  - level_hand_trails
+- name: cam_silhouette_thresh
+  type: thresholdTOP
+  position: [-600, -200]
+  inputs:
+  - in_cam_flip
+- name: glsl_toon_lights_info
+  type: infoDAT
+  parameters:
+    op: glsl_toon_lights
+  flags:
+  - viewer
+  position: [-725, -920]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  dock: glsl_toon_lights
+- name: comp_surface_particles
+  type: overTOP
+  parameters:
+    resolutionw: 1024
+    resolutionh: 1024
+  position: [800, 200]
+  inputs:
+  - render_particles
+  - render_surface
+- name: depth_absorb_ramp_keys
+  type: tableDAT
+  parameters:
+    file: project1/water_vfx/depth_absorb_ramp_keys.tsv
+  position: [1000, -120]
+  dock: depth_absorb_ramp
+- name: glsl_toon_lights_pixel
+  type: textDAT
+  parameters:
+    file: project1/water_vfx/glsl_toon_lights_pixel.py
+    language: python
+  position: [-600, -800]
+  tags:
+  - py
+- name: glsl_toon_lights_compute
+  type: textDAT
+  parameters:
+    file: project1/water_vfx/glsl_toon_lights_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [-875, -920]
+  tags:
+  - glsl
+  dock: glsl_toon_lights
+- name: silhouette_displace_mask
+  type: levelTOP
+  parameters:
+    opacity: =0.15 + (op('/project1/hand_osc')['hand/0/open'] * 0.20 + op('/project1/hand_osc')['hand/0/vel'] * 0.15) * op('/project1/hand_osc')['hand/0/present']
+  position: [-400, -200]
+  inputs:
+  - cam_silhouette_thresh
+annotations:
+- name: annotate_bloom_postfx
+  mode: annotate
+  title: Accent-Only Volumetric Bloom & Composite (W08, W16)
+  position: [1350, 150]
+  size: [520, 550]
+  color: [0.45, 0.45, 0.45]
+- name: annotate_inputs
+  mode: annotate
+  title: Control, Audio & Stage Ingest
+  position: [-850, -450]
+  size: [320, 950]
+  color: [0.45, 0.45, 0.45]
+- name: annotate_layer_a
+  mode: annotate
+  title: Layer A — Surface Displace & Bi-Manual Wave Interference (W02, W03, W05, W09)
+  position: [-450, 150]
+  size: [1120, 750]
+  color: [0.45, 0.45, 0.45]
+- name: annotate_layer_b
+  mode: annotate
+  title: Layer B — Droplet Particles Instancing (W04, W12)
+  position: [-250, -50]
+  size: [920, 150]
+  color: [0.45, 0.45, 0.45]
+- name: annotate_layer_c_feedback
+  mode: annotate
+  title: Layer C — Feedback River Flow Loop & Anti-Blowout Limiter (W01)
+  position: [750, -250]
+  size: [920, 150]
+  color: [0.45, 0.45, 0.45]
+- name: annotate_optics_godrays
+  mode: annotate
+  title: Optical Refraction & Volumetric Caustic Godrays (W10, W11)
+  position: [950, 550]
+  size: [520, 350]
+  color: [0.45, 0.45, 0.45]
+- name: annotate_outputs
+  mode: annotate
+  title: Final Engine Outputs & Slot Feeds
+  position: [1950, -250]
+  size: [300, 550]
+  color: [0.45, 0.45, 0.45]
+- name: annotate_shading_foam_fog
+  mode: annotate
+  title: Toon Foam, Edge Fog & Depth Absorption (W06, W07, W13)
+  position: [750, -50]
+  size: [720, 550]
+  color: [0.45, 0.45, 0.45]

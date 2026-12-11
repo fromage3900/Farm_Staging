@@ -1,0 +1,376 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:30Z'
+network_path: /studio_ui/quick_bar
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  parameterCOMP:
+    parameters:
+      labels: false
+      builtin: false
+      h: 38
+      resizecomp: =me
+      repocomp: =me
+      bgcolorr: =ui.colors['parms.dialog.bg'][0]
+      bgcolorg: =ui.colors['parms.dialog.bg'][1]
+      bgcolorb: =ui.colors['parms.dialog.bg'][2]
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  buttonCOMP:
+    parameters:
+      fontsize: 12
+      h: 38
+      resizecomp: =me
+      repocomp: =me
+      bgcolorg: 0.16
+      clone: =op.TDTox.op('defaultCOMPs/button')
+    size: [160, 134]
+  outCHOP:
+    parameters:
+      label: =me.name
+      autoexportroot: =parent()
+    flags:
+    - viewer
+    size: [130, 90]
+  parameterCHOP:
+    parameters:
+      parameters: value0
+      custom: false
+      builtin: true
+      renameto: v1
+      autoexportroot: =parent()
+    flags:
+    - viewer
+    size: [130, 90]
+  textCOMP:
+    parameters:
+      text: =parent().par.label
+      type: multiline
+      legacyfontselection: true
+      scaletofit: =parent().par[me.curPar.name] or me.curPar.val
+      fontsize: =parent().par[me.curPar.name] or me.curPar.val
+      linespacing: =parent().par[me.curPar.name] or me.curPar.val
+      fontcolorr: =[c/.5 for c in [.1, .3]][parent().par.value0] * parent().par.colorr + .5
+      fontcolorg: =[c/.5 for c in [.1, .3]][parent().par.value0] * parent().par.colorg + .5
+      fontcolorb: =[c/.5 for c in [.1, .3]][parent().par.value0] * parent().par.colorb + .5
+      textpaddingl: =parent().par[me.curPar.name] or me.curPar.val
+      textpaddingr: =parent().par[me.curPar.name] or me.curPar.val
+      textpaddingb: =parent().par[me.curPar.name] or me.curPar.val
+      textpaddingt: =parent().par[me.curPar.name] or me.curPar.val
+      hmode: fill
+      vmode: fill
+      clickthrough: true
+      resizecomp: =me
+      repocomp: =me
+      bgcolorr: =[c/.5 for c in [.2, .4, .15, .35]][parent().par.value0 + 2*(r:=parent().panel.rollover)] * parent().par.colorr + r * 0.1
+      bgcolorg: =[c/.5 for c in [.2, .4, .15, .35]][parent().par.value0 + 2*(r:=parent().panel.rollover)] * parent().par.colorg + r * 0.1
+      bgcolorb: =[c/.5 for c in [.2, .4, .15, .35]][parent().par.value0 + 2*(r:=parent().panel.rollover)] * parent().par.colorb + r * 0.1
+      bgalpha: 1
+      borderar: =[c/.5 for c in [.23, .4, .3, .6]][parent().par.value0 + 2*parent().panel.rollover] * parent().par.colorr + .2
+      borderag: =[c/.5 for c in [.23, .4, .3, .6]][parent().par.value0 + 2*parent().panel.rollover] * parent().par.colorg + .2
+      borderab: =[c/.5 for c in [.23, .4, .3, .6]][parent().par.value0 + 2*parent().panel.rollover] * parent().par.colorb + .2
+      leftborder: bordera
+      rightborder: bordera
+      bottomborder: bordera
+      topborder: bordera
+      borderover: false
+    flags:
+    - viewer
+    size: [113, 96]
+  parameterexecuteDAT:
+    parameters:
+      fromop: =parent()
+      op: ..
+      pars: value0
+      onpulse: false
+      defaultreadencoding: cp1252
+      loadonstart: true
+    flags:
+    - viewer
+    size: [128, 66]
+  panelexecuteDAT:
+    parameters:
+      fromop: =parent()
+type: containerCOMP
+parameters:
+  x: 210
+  y: 476
+  w: 1110
+  h: 44
+  display: =op('/project1/HERO_OUTPUT_SWITCH').par.index.eval() == 0
+  enable: =op('/project1/HERO_OUTPUT_SWITCH').par.index.eval() == 0
+  resizecomp: =me
+  repocomp: =me
+  bgcolorr: 0.08
+  bgcolorg: 0.09
+  bgcolorb: 0.15
+  bgalpha: 1
+  borderar: 0.3
+  borderag: 0.26
+  borderab: 0.45
+  borderaalpha: 0.75
+  bottomborder: bordera
+  align: horizlr
+  spacing: 4
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: q_view
+  type: parameterCOMP
+  parameters:
+    op: /project1
+    parscope: Viewmode
+    w: 180
+    alignorder: 4
+  position: [800, 200]
+  tdn_ref: studio_ui/quick_bar/q_view.tdn
+- name: q_wipe
+  type: parameterCOMP
+  parameters:
+    op: /project1
+    parscope: Wipesplit
+    w: 155
+    alignorder: 5
+  position: [1000, 200]
+  tdn_ref: studio_ui/quick_bar/q_wipe.tdn
+- name: qb_toon
+  type: buttonCOMP
+  parameters:
+    label: Toon
+    value0: ~op('/project1').par.Toonenable
+    colorr: 0.9
+    colorg: 0.92
+    colorb: 0.98
+    w: 82
+    alignorder: 1
+    bgcolorr: 0.14
+    bgcolorb: 0.26
+  position: [200, 200]
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    parameters:
+      panels: =parent()
+      panelvalue: state
+      offtoon: false
+      valuechange: true
+      defaultreadencoding: cp1252
+      loadonstart: true
+    flags:
+    - viewer
+    position: [247, -81]
+    size: [126, 62]
+- name: q_export
+  type: parameterCOMP
+  parameters:
+    op: /project1
+    parscope: Exportstill
+    w: 135
+    alignorder: 7
+    display: false
+    enable: false
+  position: [1400, 200]
+  tdn_ref: studio_ui/quick_bar/q_export.tdn
+- name: q_preset
+  type: parameterCOMP
+  parameters:
+    op: /project1/portfolio_delivery
+    parscope: Preset
+    w: 225
+    alignorder: 6
+  position: [1200, 200]
+  tdn_ref: studio_ui/quick_bar/q_preset.tdn
+- name: qb_grade
+  type: buttonCOMP
+  parameters:
+    label: Film Grade
+    value0: ~op('/project1').par.Gradeenable
+    colorr: 0.9
+    colorg: 0.92
+    colorb: 0.98
+    w: 98
+    alignorder: 3
+    bgcolorr: 0.14
+    bgcolorb: 0.26
+  position: [600, 200]
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    parameters:
+      panels: =parent()
+      panelvalue: state
+      offtoon: false
+      valuechange: true
+      defaultreadencoding: cp1252
+      loadonstart: true
+    flags:
+    - viewer
+    position: [247, -81]
+    size: [126, 62]
+- name: qb_nikki
+  type: buttonCOMP
+  parameters:
+    label: Nikki
+    value0: ~op('/project1').par.Nikkimode
+    colorr: 0.9
+    colorg: 0.92
+    colorb: 0.98
+    w: 88
+    alignorder: 2
+    bgcolorr: 0.14
+    bgcolorb: 0.26
+  position: [400, 200]
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    parameters:
+      panels: =parent()
+      panelvalue: state
+      offtoon: false
+      valuechange: true
+      defaultreadencoding: cp1252
+      loadonstart: true
+    flags:
+    - viewer
+    position: [247, -81]
+    size: [126, 62]
+- name: qb_water
+  type: buttonCOMP
+  parameters:
+    label: Water VFX
+    value0: ~op('/project1').par.Waterenable
+    colorr: 0.9
+    colorg: 0.92
+    colorb: 0.98
+    w: 98
+    bgcolorr: 0.14
+    bgcolorb: 0.26
+  position: [0, 200]
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    parameters:
+      panels: =parent()
+      panelvalue: state
+      offtoon: false
+      valuechange: true
+      defaultreadencoding: cp1252
+      loadonstart: true
+    flags:
+    - viewer
+    position: [247, -81]
+    size: [126, 62]
+- name: qb_export_still1
+  type: buttonCOMP
+  parameters:
+    label: Export PNG
+    buttontype: momentary
+    w: 135
+    alignorder: 7
+    bgcolorr: 0.18
+    bgcolorb: 0.1
+  position: [1400, 200]
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    parameters:
+      panels: =parent()
+      panelvalue: state
+      offtoon: false
+      valuechange: true
+      defaultreadencoding: cp1252
+      loadonstart: true
+    flags:
+    - viewer
+    position: [247, -81]
+    size: [126, 62]
+- name: quick_export_exec
+  type: panelexecuteDAT
+  parameters:
+    panels: qb_export_still1
+    file: studio_ui/quick_bar/quick_export_exec.py
+    syncfile: true
+  position: [1600, 200]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py

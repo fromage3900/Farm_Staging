@@ -1,0 +1,23 @@
+{
+  ".claude/rules/mcp-safety.md": "c28897280a18757c",
+  ".claude/rules/multi-session.md": "f586ced401faa5e5",
+  ".claude/rules/network-layout.md": "7bdba45b4a760f8d",
+  ".claude/rules/parameters.md": "0982f254352621df",
+  ".claude/rules/performance.md": "44d68fdef6a90af2",
+  ".claude/rules/td-connectivity.md": "97182d1cec8ae537",
+  ".claude/rules/td-python.md": "92342d32376470b4",
+  ".claude/skills/create-extension/SKILL.md": "400f9552351d4b3e",
+  ".claude/skills/create-operator/SKILL.md": "c7853d4f8fd1d268",
+  ".claude/skills/debug-operator/SKILL.md": "c2f622fe1813e8e1",
+  ".claude/skills/externalize-operator/SKILL.md": "ce33496e22c93228",
+  ".claude/skills/manage-annotations/SKILL.md": "42189a71ae53a68f",
+  ".claude/skills/mcp-tools-reference/SKILL.md": "4210a9e4ca2c1585",
+  ".claude/skills/movie-export/SKILL.md": "2180381ef3e17edc",
+  ".claude/skills/multi-session-etiquette/SKILL.md": "addfe37d7b9d15c4",
+  ".claude/skills/parameter-design/SKILL.md": "2eae4802ee4a19b1",
+  ".claude/skills/pop-networks/SKILL.md": "1f0bd4b8bf261c96",
+  ".claude/skills/td-api-reference/SKILL.md": "eef752a11aa16035",
+  ".claude/skills/td-recovery/SKILL.md": "d4cb011f784799cd",
+  ".claude/skills/visual-aesthetics/SKILL.md": "f22af6f1c041de55",
+  "AGENTS.md": "27b42a6ffd286a94"
+}

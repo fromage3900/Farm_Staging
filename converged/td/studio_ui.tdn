@@ -1,0 +1,212 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:23Z'
+network_path: /studio_ui
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  containerCOMP:
+    parameters:
+      resizecomp: =me
+      repocomp: =me
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+type: containerCOMP
+custom_pars:
+  Studio:
+  - name: Activetab
+    style: Str
+    label: Active Tab
+    value: Film304
+parameters:
+  w: 1320
+  h: 880
+  resizecomp: =me
+  repocomp: =me
+  bgcolorr: 0.05
+  bgcolorg: 0.06
+  bgcolorb: 0.1
+  bgalpha: 1
+color: [0.34, 0.18, 0.34]
+tags:
+- tdn
+comment: 'Melodia Studio UI v2: Blender-style 6-Tab Panel + Live Viewport + Quick-Toggle Bar'
+operators:
+- name: rail
+  type: containerCOMP
+  parameters:
+    w: 210
+    h: 880
+    bgcolorr: 0.07
+    bgcolorg: 0.08
+    bgcolorb: 0.13
+    bgalpha: 1
+    align: verttb
+  position: [0, 200]
+  tdn_ref: studio_ui/rail.tdn
+- name: params
+  type: parameterCOMP
+  parameters:
+    op: =op('/project1/hero_studio') if parent().par.Activetab.eval() == 'HeroStudio' else op('/project1')
+    builtin: false
+    pagescope: =parent().par.Activetab.eval()
+    parscope: ="Manualframe Seasonscrub Frameidx Cymaticsmix Iridescence Audiogain Chladniamp Chladnidamp Poprelax Poptrail Popscale" if parent().par.Activetab.eval() == "HeroStudio" else "*"
+    x: 210
+    w: 1110
+    h: 444
+    display: =op('/project1/HERO_OUTPUT_SWITCH').par.index.eval() == 0
+    enable: =op('/project1/HERO_OUTPUT_SWITCH').par.index.eval() == 0
+    resizecomp: =me
+    repocomp: =me
+    bgcolorr: =ui.colors['parms.dialog.bg'][0]
+    bgcolorg: =ui.colors['parms.dialog.bg'][1]
+    bgcolorb: =ui.colors['parms.dialog.bg'][2]
+  position: [800, 200]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: studio_ui/params.tdn
+- name: preview
+  type: containerCOMP
+  parameters:
+    x: 210
+    y: 520
+    w: 1110
+    h: 360
+    bgcolorr: 0.03
+    bgcolorg: 0.04
+    bgcolorb: 0.07
+    bgalpha: 1
+    top: /project1/out1
+    topfill: best
+    borderar: 0.28
+    borderag: 0.24
+    borderab: 0.45
+    borderaalpha: 0.85
+    bottomborder: bordera
+  position: [200, 200]
+  tdn_ref: studio_ui/preview.tdn
+- name: hero_bar
+  type: containerCOMP
+  parameters:
+    x: 210
+    y: 476
+    w: 1110
+    h: 44
+    display: =op('/project1/HERO_OUTPUT_SWITCH').par.index.eval() == 1
+    enable: =op('/project1/HERO_OUTPUT_SWITCH').par.index.eval() == 1
+    bgcolorr: 0.08
+    bgcolorg: 0.09
+    bgcolorb: 0.15
+    borderar: 0.42
+    borderag: 0.36
+    borderab: 0.14
+    borderaalpha: 0.8
+    bottomborder: bordera
+    align: horizlr
+    spacing: 4
+  position: [600, 200]
+  comment: 'Contextual Hero Graph quick controls: visible only when /project1/out1 is routed to hero_studio.'
+  tdn_ref: studio_ui/hero_bar.tdn
+- name: tab_exec
+  type: panelexecuteDAT
+  parameters:
+    fromop: =parent()
+    panels: rail/tab_*
+    panelvalue: state
+    valuechange: true
+    file: studio_ui/tab_exec.py
+    syncfile: true
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+- name: quick_bar
+  type: containerCOMP
+  parameters:
+    x: 210
+    y: 476
+    w: 1110
+    h: 44
+    display: =op('/project1/HERO_OUTPUT_SWITCH').par.index.eval() == 0
+    enable: =op('/project1/HERO_OUTPUT_SWITCH').par.index.eval() == 0
+    bgcolorr: 0.08
+    bgcolorg: 0.09
+    bgcolorb: 0.15
+    bgalpha: 1
+    borderar: 0.3
+    borderag: 0.26
+    borderab: 0.45
+    borderaalpha: 0.75
+    bottomborder: bordera
+    align: horizlr
+    spacing: 4
+  position: [400, 200]
+  tdn_ref: studio_ui/quick_bar.tdn
+- name: status_bar
+  type: textCOMP
+  parameters:
+    text: '=''MODE: '' + (''HERO AOV GRAPH'' if op(''/project1/HERO_OUTPUT_SWITCH'').par.index.eval() else ''FILM PIPELINE'') + '' | TAB: '' + parent().par.Activetab.eval() + '' | '' + ((''STACK '' + op(''/project1/hero_studio'').par.Stackview.eval() + '' | PASS '' + op(''/project1/hero_studio'').par.Inspectpass.eval() + '' | PRESET '' + op(''/project1/hero_studio'').par.Lookpreset.eval()) if op(''/project1/HERO_OUTPUT_SWITCH'').par.index.eval() else (''PRESET '' + op(''/project1'').par.Preset.eval() + '' | VIEW '' + op(''/project1'').par.Viewmode.eval())) + '' | '' + str(op(''/project1/out1'').width) + ''x'' + str(op(''/project1/out1'').height) + '' | '' + str(int(round(project.cookRate))) + ''fps'''
+    callbacks: status_bar_callbacks
+    fontsize: 12
+    fontcolorr: 0.9
+    fontcolorg: 0.8
+    fontcolorb: 0.56
+    x: 210
+    y: 444
+    w: 1110
+    h: 32
+    resizecomp: =me
+    repocomp: =me
+    bgcolorr: 0.1
+    bgcolorg: 0.12
+    bgcolorb: 0.2
+    bgalpha: 1
+    borderar: 0.35
+    borderag: 0.3
+    borderab: 0.48
+    borderaalpha: 0.7
+    bottomborder: bordera
+  position: [1000, 200]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: studio_ui/status_bar.tdn
+- name: hero_tune_panel
+  type: containerCOMP
+  parameters:
+    x: 210
+    w: 1110
+    h: 444
+    display: =op('/project1/HERO_OUTPUT_SWITCH').par.index.eval() == 1
+    enable: =op('/project1/HERO_OUTPUT_SWITCH').par.index.eval() == 1
+    bgcolorr: 0.055
+    bgcolorg: 0.06
+    bgcolorb: 0.085
+    bgalpha: 1
+  position: [600, 0]
+  comment: 'Hero Graph fine-tuning panel: visible only in Hero AOV Graph mode; quick view actions stay in hero_bar.'
+  tdn_ref: studio_ui/hero_tune_panel.tdn
+- name: status_bar_callbacks
+  type: textDAT
+  parameters:
+    file: studio_ui/status_bar_callbacks.py
+    syncfile: true
+    language: python
+  flags:
+  - viewer
+  position: [200, 0]
+  size: [160, 130]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+  dock: status_bar

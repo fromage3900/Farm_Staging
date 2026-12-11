@@ -1,0 +1,78 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:40Z'
+network_path: /project1/lookdev_comp/melusina_rings
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  circleTOP:
+    parameters:
+      centerx: =0.5
+      centery: =0.5
+      fillalpha: =0
+      borderr: =0.85
+      borderg: =0.62
+      borderb: =0.28
+      borderwidth: =0.006
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: containerCOMP
+parameters:
+  resizecomp: =me
+  repocomp: =me
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: ring1
+  type: circleTOP
+  parameters:
+    radiusx: =0.12 + op('/project1/audio/band1_lag')['band1']*0.35
+    radiusy: =0.12 + op('/project1/audio/band1_lag')['band1']*0.35
+    borderalpha: =0.15 + op('/project1/audio/band1_lag')['band1']*0.85
+- name: ring2
+  type: circleTOP
+  parameters:
+    radiusx: =0.12 + op('/project1/audio/band2_lag')['band2']*0.35
+    radiusy: =0.12 + op('/project1/audio/band2_lag')['band2']*0.35
+    borderalpha: =0.15 + op('/project1/audio/band2_lag')['band2']*0.85
+  position: [150, 0]
+- name: ring3
+  type: circleTOP
+  parameters:
+    radiusx: =0.12 + op('/project1/audio/band3_lag')['band3']*0.35
+    radiusy: =0.12 + op('/project1/audio/band3_lag')['band3']*0.35
+    borderalpha: =0.15 + op('/project1/audio/band3_lag')['band3']*0.85
+  position: [300, 0]
+- name: ring4
+  type: circleTOP
+  parameters:
+    radiusx: =0.12 + op('/project1/audio/band4_lag')['band4']*0.35
+    radiusy: =0.12 + op('/project1/audio/band4_lag')['band4']*0.35
+    borderalpha: =0.15 + op('/project1/audio/band4_lag')['band4']*0.85
+  position: [450, 0]
+- name: ring5
+  type: circleTOP
+  parameters:
+    radiusx: =0.12 + op('/project1/audio/band5_lag')['band5']*0.35
+    radiusy: =0.12 + op('/project1/audio/band5_lag')['band5']*0.35
+    borderalpha: =0.15 + op('/project1/audio/band5_lag')['band5']*0.85
+  position: [600, 0]
+- name: rings_comp
+  type: compositeTOP
+  parameters:
+    operand: over
+  position: [750, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - ring5
+  - ring2
+  - ring3
+  - ring4
+  - ring5

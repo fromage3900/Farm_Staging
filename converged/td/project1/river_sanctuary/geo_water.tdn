@@ -1,0 +1,69 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:40Z'
+network_path: /project1/river_sanctuary/geo_water
+options:
+  include_dat_content: false
+  include_storage: true
+type: geometryCOMP
+parameters:
+  material: /project1/river_sanctuary/mat_water
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: null1
+  type: nullSOP
+  flags:
+  - display
+  - render
+  position: [800, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - attr_tangents
+- name: tex_uv
+  type: textureSOP
+  parameters:
+    type: xyzposition
+    axis: y
+    su: 0.05
+    sv: 0.05
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - noise_wave
+- name: filein1
+  type: fileinSOP
+  parameters:
+    file: =project.folder.replace('\\', '/') + '/assets/blender_export/artistic_view_water_ribbon.obj'
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: noise_wave
+  type: noiseSOP
+  parameters:
+    period: 2.8
+    rough: 0.65
+    amp: 0.05
+    tx: -25845.5
+    tz: 6526.64
+  position: [200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - filein1
+- name: attr_tangents
+  type: attributecreateSOP
+  parameters:
+    comptang: true
+    mikktspace: true
+  position: [600, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - tex_uv

@@ -1,0 +1,96 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:46Z'
+network_path: /project1/geo_engines/escher_sanctuary/geo_wish_crystals
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  textDAT:
+    parameters:
+      syncfile: true
+      language: python
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+    tags:
+    - py
+type: geometryCOMP
+parameters:
+  instancing: true
+  instanceop: ./null_instances
+  instancetx: tx
+  instancety: ty
+  instancetz: tz
+  instancery: ry
+  instancesx: sx
+  instancesy: sy
+  instancesz: sz
+  material: ../mat_wish_crystal
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: null1
+  type: nullSOP
+  flags:
+  - display
+  - render
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - crys_facet
+- name: crys_facet
+  type: facetSOP
+  parameters:
+    cusp: true
+    postnml: true
+  position: [200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - crystal_shape
+- name: crystal_shape
+  type: superquadSOP
+  parameters:
+    radx: 0.35
+    rady: 0.35
+    radz: 0.65
+    expxy: 0.4
+    expz: 0.4
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: crys_instances
+  type: scriptCHOP
+  parameters:
+    callbacks: gen_crystal_instances
+    autoexportroot: =parent()
+  position: [200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: null_instances
+  type: nullCHOP
+  parameters:
+    autoexportroot: =parent()
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - crys_instances
+- name: gen_crystal_instances
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/escher_sanctuary/geo_wish_crystals/gen_crystal_instances.py
+  position: [0, 200]
+- name: crys_instances_callbacks
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/escher_sanctuary/geo_wish_crystals/crys_instances_callbacks.py
+  flags:
+  - viewer
+  position: [0, -120]
+  dock: crys_instances

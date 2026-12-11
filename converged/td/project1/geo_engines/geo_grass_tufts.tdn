@@ -1,0 +1,243 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:38Z'
+network_path: /project1/geo_engines/geo_grass_tufts
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  noiseCHOP:
+    parameters:
+      rate: =me.time.rate
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+  noiseSOP:
+    parameters:
+      type: hermite
+      tz: =absTime.seconds
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: geometryCOMP
+parameters:
+  instancing: true
+  instanceop: ./null_instances
+  instancetx: tx
+  instancety: ty
+  instancetz: tz
+  instancerop: ./null_instances
+  instancery: ry
+  instancesop: ./null_instances
+  instancesx: scale
+  instancesy: scale
+  instancesz: scale
+  material: ./mat_anime_grass
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: noise_rot
+  type: noiseCHOP
+  parameters:
+    period: 120
+    amp: 180
+    offset: 180
+    channelname: ry
+  position: [400, -400]
+  inputs:
+  - sopto_tufts
+- name: null_tuft
+  type: nullSOP
+  flags:
+  - display
+  - render
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - xform_tuft
+- name: grass_frag
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/geo_grass_tufts/grass_frag.py
+    language: python
+  position: [-200, -50]
+  tags:
+  - py
+- name: grass_vert
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/geo_grass_tufts/grass_vert.py
+    language: python
+  position: [-200, 50]
+  tags:
+  - py
+- name: noise_elev
+  type: noiseSOP
+  parameters:
+    period: 28
+    rough: 0.45
+    amp: 0.85
+  position: [200, -200]
+  inputs:
+  - noise_jitter
+- name: xform_tuft
+  type: transformSOP
+  parameters:
+    sx: 2.4
+    sy: 0.95
+    sz: 2.4
+  position: [200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - filein_tuft
+- name: filein_tuft
+  type: fileinSOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/props/anime_grass_tuft.obj
+  position: [0, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: noise_scale
+  type: noiseCHOP
+  parameters:
+    period: 80
+    rough: 0.4
+    amp: 0.4
+    offset: 1.05
+    channelname: scale
+  position: [400, -600]
+  inputs:
+  - sopto_tufts
+- name: sopto_tufts
+  type: soptoCHOP
+  parameters:
+    sop: noise_elev
+    rate: =me.time.rate
+    autoexportroot: =parent()
+  position: [400, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: grid_anchors
+  type: gridSOP
+  parameters:
+    orient: zx
+    sizex: 42
+    sizey: 42
+    ty: -0.05
+    rows: 95
+    cols: 95
+  position: [0, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: noise_jitter
+  type: noiseSOP
+  parameters:
+    period: 0.85
+    rough: 0.7
+    amp: 0.55
+  position: [100, -200]
+  inputs:
+  - grid_anchors
+- name: null_instances
+  type: nullCHOP
+  parameters:
+    autoexportroot: =parent()
+  position: [800, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - merge_instances
+- name: mat_anime_grass
+  type: glslMAT
+  parameters:
+    vdat: grass_vert
+    pdat: grass_frag
+    skelrootpath: =parent()
+  sequences:
+    mattr:
+    - comps: 2
+      cols: 2
+    vec:
+    - name: uLightDir
+      valuex: 0.45
+      valuey: 0.85
+      valuez: 0.35
+    - name: uColorSunlit
+      valuex: 0.35
+      valuey: 0.68
+      valuez: 0.28
+    - name: uColorShadow
+      valuex: 0.08
+      valuey: 0.22
+      valuez: 0.12
+    - name: uColorTip
+      valuex: 0.68
+      valuey: 0.88
+      valuez: 0.42
+    - name: uWindDir
+      valuex: 0.707
+      valuey: 0
+      valuez: 0.707
+    - name: uWindParams
+      valuex: =absTime.seconds
+      valuey: 1.8
+      valuez: 0.1
+      valuew: 0
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: merge_instances
+  type: mergeCHOP
+  parameters:
+    autoexportroot: =parent()
+  position: [600, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sopto_tufts
+  - noise_rot
+  - noise_scale
+- name: mat_anime_grass_info
+  type: infoDAT
+  parameters:
+    op: mat_anime_grass
+  flags:
+  - viewer
+  position: [320, -120]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  dock: mat_anime_grass
+- name: mat_anime_grass_pixel
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/geo_grass_tufts/mat_anime_grass_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [160, -120]
+  tags:
+  - glsl
+  dock: mat_anime_grass
+- name: mat_anime_grass_vertex
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/geo_grass_tufts/mat_anime_grass_vertex.glsl
+    language: glsl
+    extension: vert
+  flags:
+  - viewer
+  position: [0, -120]
+  tags:
+  - glsl
+  dock: mat_anime_grass

@@ -1,0 +1,252 @@
+format: tdn
+version: '2.0'
+build: 8
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:25Z'
+network_path: /project1/starfield
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  levelTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  noiseTOP:
+    parameters:
+      outputresolution: custom
+      resolutionw: 1920
+      resolutionh: 1080
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  compositeTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  transformTOP:
+    parameters:
+      extend: repeat
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  thresholdTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+color: [0.3, 0.18, 0.42]
+tags:
+- tdn
+comment: "\U0001FA90 STARFIELD GENERATOR — 3D Celestial backdrop, cosmic nebula & parallax star cluster"
+operators:
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+  position: [1000, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - null_final
+- name: neb_ramp
+  type: rampTOP
+  parameters:
+    dat: neb_ramp_keys
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [-800, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: neb_level
+  type: levelTOP
+  parameters:
+    gamma1: 1.15
+    opacity: 0.8
+  inputs:
+  - neb_lookup
+- name: neb_noise
+  type: noiseTOP
+  parameters:
+    type: perlin3d
+    period: 2.2
+    harmon: 5
+    gain: 0.62
+    tz: =absTime.seconds * 0.02
+  position: [-600, 0]
+- name: comp_final
+  type: compositeTOP
+  parameters:
+    operand: screen
+  position: [600, 0]
+  inputs:
+  - comp_deep_mid
+  - fore_parallax
+- name: neb_lookup
+  type: lookupTOP
+  position: [-200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - neb_melt_displace
+  - neb_ramp
+- name: null_final
+  type: nullTOP
+  position: [800, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - comp_final
+- name: fore_twinkle
+  type: noiseTOP
+  parameters:
+    period: 0.12
+    tz: =absTime.seconds * 0.65
+  position: [-400, -600]
+- name: mid_parallax
+  type: transformTOP
+  parameters:
+    tx: =(op('/project1/hand_osc')['hand/0/wrist1'] - 0.5) * 0.05 if op('/project1/hand_osc') and op('/project1/hand_osc')['hand/0/wrist1'] is not None else 0.0
+    ty: =-((absTime.seconds * 0.008) % 1.0) + ((op('/project1/hand_osc')['hand/0/wrist2'] - 0.5) * 0.05 if op('/project1/hand_osc') and op('/project1/hand_osc')['hand/0/wrist2'] is not None else 0.0)
+  position: [200, 0]
+  inputs:
+  - neb_level
+- name: comp_deep_mid
+  type: compositeTOP
+  parameters:
+    operand: screen
+  position: [400, 200]
+  inputs:
+  - deep_parallax
+  - mid_parallax
+- name: deep_parallax
+  type: transformTOP
+  parameters:
+    tx: =(op('/project1/hand_osc')['hand/0/wrist1'] - 0.5) * 0.02 if op('/project1/hand_osc') and op('/project1/hand_osc')['hand/0/wrist1'] is not None else 0.0
+    ty: =(op('/project1/hand_osc')['hand/0/wrist2'] - 0.5) * 0.02 if op('/project1/hand_osc') and op('/project1/hand_osc')['hand/0/wrist2'] is not None else 0.0
+  position: [0, 400]
+  inputs:
+  - deep_stars_level
+- name: fore_parallax
+  type: transformTOP
+  parameters:
+    tx: =(op('/project1/hand_osc')['hand/0/wrist1'] - 0.5) * 0.12 if op('/project1/hand_osc') and op('/project1/hand_osc')['hand/0/wrist1'] is not None else 0.0
+    ty: =(op('/project1/hand_osc')['hand/0/wrist2'] - 0.5) * 0.12 if op('/project1/hand_osc') and op('/project1/hand_osc')['hand/0/wrist2'] is not None else 0.0
+  position: [200, -400]
+  inputs:
+  - fore_stars_tint
+- name: neb_melt_flow
+  type: noiseTOP
+  parameters:
+    period: 1.4
+    harmon: 4
+    gain: 0.65
+    tz: =absTime.seconds * 0.04
+  position: [-600, -200]
+- name: neb_ramp_keys
+  type: tableDAT
+  parameters:
+    file: project1/starfield/neb_ramp_keys.tsv
+    syncfile: true
+    rows: 6
+    cols: 5
+  flags:
+  - viewer
+  position: [-800, -120]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - tsv
+  dock: neb_ramp
+- name: fore_stars_mult
+  type: compositeTOP
+  position: [-200, -400]
+  inputs:
+  - fore_stars_thresh
+  - fore_twinkle
+- name: fore_stars_tint
+  type: levelTOP
+  parameters:
+    highr: 0.98
+    highg: 0.94
+    highb: 0.88
+  position: [0, -400]
+  inputs:
+  - fore_stars_mult
+- name: deep_stars_level
+  type: levelTOP
+  parameters:
+    highr: 0.8
+    highg: 0.85
+    highb: 0.98
+    opacity: =0.30 + ((op('/project1').par.Stardensity.eval() if hasattr(op('/project1').par, 'Stardensity') else 0.5) * 0.70)
+  position: [-200, 400]
+  inputs:
+  - deep_stars_thresh
+- name: deep_stars_noise
+  type: noiseTOP
+  parameters:
+    period: 0.5
+    harmon: 3
+    rough: 0.8
+    tz: =absTime.seconds * 0.004
+  position: [-600, 400]
+- name: fore_stars_noise
+  type: noiseTOP
+  parameters:
+    period: 0.35
+    harmon: 4
+    rough: 0.7
+    tz: =absTime.seconds * 0.015
+  position: [-600, -400]
+- name: deep_stars_thresh
+  type: thresholdTOP
+  parameters:
+    threshold: =0.995 - ((op('/project1').par.Stardensity.eval() if hasattr(op('/project1').par, 'Stardensity') else 0.5) * 0.02)
+    soften: 0.008
+  position: [-400, 400]
+  inputs:
+  - deep_stars_noise
+- name: fore_stars_thresh
+  type: thresholdTOP
+  parameters:
+    threshold: =0.990 - ((op('/project1').par.Stardensity.eval() if hasattr(op('/project1').par, 'Stardensity') else 0.5) * 0.03)
+    soften: 0.012
+  position: [-400, -400]
+  inputs:
+  - fore_stars_noise
+- name: neb_melt_displace
+  type: displaceTOP
+  parameters:
+    displaceweightx: 0.08
+    displaceweighty: 0.14
+    offsetweight: =1 - me.par.uvweight.eval()
+  position: [-400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - neb_noise
+  - neb_melt_flow
+annotations:
+- name: annotate1
+  mode: annotate
+  title: 'TIER 1: DEEP COSMIC ANCHOR STARS (PARALLAX 0.02)'
+  position: [-700, 300]
+  size: [800, 250]
+  color: [0.45, 0.45, 0.45]
+- name: annotate2
+  mode: annotate
+  title: 'TIER 2: LIQUID MELTING NEBULA WITH CURL FLOW DISPLACEMENT (PARALLAX 0.05)'
+  position: [-1100, -300]
+  size: [1400, 450]
+  color: [0.45, 0.45, 0.45]
+- name: annotate3
+  mode: annotate
+  title: 'TIER 3: FOREGROUND TWINKLING STARS & DUST MOTES (PARALLAX 0.12)'
+  position: [-700, -700]
+  size: [1000, 450]
+  color: [0.45, 0.45, 0.45]
+- name: annotate4
+  mode: annotate
+  title: 3-TIER PARALLAX COMPOSITING & 1080P MASTER OUTPUT
+  position: [300, -100]
+  size: [800, 450]
+  color: [0.45, 0.45, 0.45]

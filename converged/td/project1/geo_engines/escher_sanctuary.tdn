@@ -1,0 +1,404 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:38Z'
+network_path: /project1/geo_engines/escher_sanctuary
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  boxSOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  geometryCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  lightCOMP:
+    parameters:
+      lookat: geo_stairs
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  facetSOP:
+    parameters:
+      cusp: true
+      postnml: true
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  pbrMAT:
+    parameters:
+      skelrootpath: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+      language: python
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+    tags:
+    - py
+type: baseCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+comment: "\U0001F3DB️ ESCHER SANCTUARY — Recursive Impossible PBR Architecture (Nikki x ATLUS)"
+operators:
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+  flags:
+  - display
+  position: [1600, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - bloom_escher
+- name: box_core
+  type: boxSOP
+  parameters:
+    sizex: 0.45
+    sizey: 11.5
+    sizez: 0.45
+  position: [-200, -400]
+- name: box_step
+  type: boxSOP
+  parameters:
+    sizex: 0.85
+    sizey: 0.22
+    sizez: 1.45
+  position: [-200, -200]
+- name: geo_core
+  type: geometryCOMP
+  parameters:
+    ry: =-absTime.seconds * 2.0
+    material: ../mat_nikki_filigree
+  position: [400, 0]
+  inputs:
+  - facet_core
+  tdn_ref: project1/geo_engines/escher_sanctuary/geo_core.tdn
+- name: light_key
+  type: lightCOMP
+  parameters:
+    tx: 8
+    ty: 12
+    tz: 9
+    dimmer: 0.7
+    lighttype: cone
+    coneangle: 55
+    conedelta: 20
+    shadowtype: soft2d
+    wcolorg: 0.95
+    wcolorb: 0.85
+  position: [600, 400]
+  tdn_ref: project1/geo_engines/escher_sanctuary/light_key.tdn
+- name: light_rim
+  type: lightCOMP
+  parameters:
+    tx: -10
+    ty: 14
+    tz: -14
+    dimmer: 0.8
+    wcolorr: 0
+    wcolorg: 0.95
+    wcolorb: 0.85
+  position: [600, 0]
+  tdn_ref: project1/geo_engines/escher_sanctuary/light_rim.tdn
+- name: cam_escher
+  type: cameraCOMP
+  parameters:
+    tx: 9.5
+    ty: 6.8
+    tz: 11.2
+    rx: -18
+    ry: 38
+    lookat: geo_stairs
+    fov: 48
+    fogdensity: 0.003
+    fogcolorr: 0.035
+    fogcolorg: 0.026
+    fogcolorb: 0.053
+  position: [600, -200]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/escher_sanctuary/cam_escher.tdn
+- name: facet_core
+  type: facetSOP
+  parameters:
+    angle: 32
+  position: [0, -400]
+  inputs:
+  - box_core
+- name: facet_step
+  type: facetSOP
+  parameters:
+    angle: 45
+  position: [0, -200]
+  inputs:
+  - box_step
+- name: geo_oculus
+  type: geometryCOMP
+  parameters:
+    ty: 7.8
+    ry: =absTime.seconds * 1.5
+    material: ../mat_nikki_filigree
+  position: [400, -600]
+  tdn_ref: project1/geo_engines/escher_sanctuary/geo_oculus.tdn
+- name: geo_stairs
+  type: geometryCOMP
+  parameters:
+    ry: =absTime.seconds * 3.5
+    instancing: true
+    instanceop: null_instances
+    instancetx: tx
+    instancety: ty
+    instancetz: tz
+    instancery: ry
+    instancesop: null_instances
+    instancesx: sx
+    instancesy: sy
+    instancesz: sz
+    instancecolorop: null_instances
+    instancer: cr
+    instanceg: cg
+    instanceb: cb
+    material: ../mat_escher_pbr
+  position: [400, 200]
+  inputs:
+  - facet_step
+  tdn_ref: project1/geo_engines/escher_sanctuary/geo_stairs.tdn
+- name: light_fill
+  type: lightCOMP
+  parameters:
+    tx: -12
+    ty: 4
+    tz: -8
+    dimmer: 1.1
+    wcolorr: 0.65
+    wcolorg: 0.6
+    wcolorb: 0.9
+  position: [600, 200]
+  tdn_ref: project1/geo_engines/escher_sanctuary/light_fill.tdn
+- name: bloom_escher
+  type: bloomTOP
+  parameters:
+    minbloomradius: 0.12
+    maxbloomradius: 0.75
+    bloomthreshold: 0.95
+    bloomintensity: 0.04
+  position: [1400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - grade_escher
+- name: grade_escher
+  type: levelTOP
+  parameters:
+    blacklevel: 0.005
+    gamma1: 1.05
+    contrast: 1.02
+  position: [1200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - over_sanctuary_final
+- name: filter_motion
+  type: filterCHOP
+  parameters:
+    width: 0.3
+    widthunit: samples
+    ramprate: =me.time.rate
+    timeslice: false
+    autoexportroot: =parent()
+  position: [-200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - script_instances
+- name: geo_astrolabe
+  type: geometryCOMP
+  parameters:
+    material: ../mat_nikki_filigree
+  position: [400, -200]
+  tdn_ref: project1/geo_engines/escher_sanctuary/geo_astrolabe.tdn
+- name: render_escher
+  type: renderTOP
+  parameters:
+    camera: cam_escher
+    antialias: aa8
+    resolutionw: 1920
+    resolutionh: 1080
+    format: rgba16float
+  position: [800, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: mat_escher_pbr
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.94
+    basecolorg: 0.93
+    basecolorb: 0.91
+    metallic: 0.05
+    roughness: 0.48
+    emitr: 0.06
+    emitg: 0.08
+    emitb: 0.16
+  sequences:
+    rimlight:
+    - enable: true
+      colorr: 0
+      colorg: 0.92
+      colorb: 0.85
+      width: 0.38
+      strength: 0.35
+  position: [200, -200]
+- name: null_instances
+  type: nullCHOP
+  parameters:
+    autoexportroot: =parent()
+  position: [0, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - filter_motion
+- name: mat_wish_crystal
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.45
+    basecolorg: 0.85
+    basecolorb: 0.98
+    metallic: 0.1
+    roughness: 0.18
+    emitr: 0.65
+    emitg: 0.9
+    emitb: 1
+  sequences:
+    rimlight:
+    - enable: true
+      colorr: 0.95
+      colorg: 0.75
+      colorb: 0.9
+      strength: 0.8
+  position: [200, -600]
+- name: script_instances
+  type: scriptCHOP
+  parameters:
+    callbacks: gen_penrose_instances
+    autoexportroot: =parent()
+  position: [-400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: sky_starry_night
+  type: baseCOMP
+  position: [600, -400]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  comment: ✨ ADVANCED STARRY NIGHT SKY — Multi-scale nebula, micro-stars, and twinkling hero stars
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/escher_sanctuary/sky_starry_night.tdn
+- name: geo_wish_crystals
+  type: geometryCOMP
+  parameters:
+    instancing: true
+    instanceop: ./null_instances
+    instancetx: tx
+    instancety: ty
+    instancetz: tz
+    instancery: ry
+    instancesx: sx
+    instancesy: sy
+    instancesz: sz
+    material: ../mat_wish_crystal
+  position: [400, -400]
+  tdn_ref: project1/geo_engines/escher_sanctuary/geo_wish_crystals.tdn
+- name: mat_nikki_filigree
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.94
+    basecolorg: 0.78
+    basecolorb: 0.62
+    metallic: 0.68
+    roughness: 0.28
+    emitr: 0.12
+    emitg: 0.08
+    emitb: 0.04
+  sequences:
+    rimlight:
+    - enable: true
+      colorr: 0.98
+      colorg: 0.88
+      colorb: 0.7
+      width: 0.35
+      strength: 0.45
+  position: [200, -400]
+- name: over_sanctuary_final
+  type: overTOP
+  parameters:
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [1000, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - render_escher
+  - /project1/geo_engines/escher_sanctuary/sky_starry_night/out1
+- name: gen_penrose_instances
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/escher_sanctuary/gen_penrose_instances.py
+  position: [-600, 200]
+- name: script_instances_callbacks
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/escher_sanctuary/script_instances_callbacks.py
+  flags:
+  - viewer
+  position: [-400, 0]
+  dock: script_instances
+annotations:
+- name: annotate1
+  mode: annotate
+  title: GPU INSTANCE GENERATION (PENROSE & NIKKI MATH)
+  position: [-640, -40]
+  size: [680, 360]
+  color: [0.22, 0.4, 0.65]
+  opacity: 0.18
+- name: annotate2
+  mode: annotate
+  title: PROCEDURAL GEOMETRY ENGINES & COMPs
+  position: [-240, -640]
+  size: [680, 880]
+  color: [0.65, 0.45, 0.25]
+  opacity: 0.18
+- name: annotate3
+  mode: annotate
+  title: NIKKI PBR MATERIAL FAMILIES
+  position: [160, -640]
+  size: [280, 680]
+  color: [0.55, 0.3, 0.6]
+  opacity: 0.18
+- name: annotate4
+  mode: annotate
+  title: 3-POINT CELESTIAL RIG & CAM
+  position: [560, -440]
+  size: [280, 880]
+  color: [0.7, 0.6, 0.2]
+  opacity: 0.18
+- name: annotate5
+  mode: annotate
+  title: HDR COMPOSITING, GRADE & BLOOM OUT
+  position: [760, -80]
+  size: [880, 280]
+  color: [0.2, 0.6, 0.45]
+  opacity: 0.18

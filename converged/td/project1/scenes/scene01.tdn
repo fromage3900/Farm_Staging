@@ -1,0 +1,157 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:36Z'
+network_path: /project1/scenes/scene01
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  lightCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+type: baseCOMP
+custom_pars:
+  Scene:
+  - name: Spin
+    style: Toggle
+  - name: Speed
+    style: Float
+    label: Spin Speed
+    default: 1
+    normMax: 5.0
+  - name: Scale
+    style: Float
+    label: Object Scale
+    default: 1
+    normMin: 0.1
+    normMax: 4.0
+  - name: Lightdim
+    style: Float
+    label: Light Intensity
+    default: 1
+    normMax: 3.0
+  - name: Bgr
+    style: Float
+    label: Background R
+    default: 0.02
+  - name: Bgg
+    style: Float
+    label: Background G
+    default: 0.02
+  - name: Bbb
+    style: Float
+    label: Background B
+    default: 0.06
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: cam
+  type: cameraCOMP
+  parameters:
+    ty: 1.7
+    tz: 6.5
+    rx: -12
+    bgcolorr: =parent(1).par.Bgr
+    bgcolorg: =parent(1).par.Bgg
+    bgcolorb: =parent(1).par.Bbb
+  position: [-800, 400]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/scenes/scene01/cam.tdn
+- name: geo
+  type: geometryCOMP
+  parameters:
+    ry: =parent(1).par.Spin * (absTime.seconds * 60 * parent(1).par.Speed) % 360
+    sx: =parent(1).par.Scale
+    sy: =parent(1).par.Scale
+    sz: =parent(1).par.Scale
+  position: [-600, 200]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  comment: scene content - copy a library piece in here
+  tags:
+  - tdn
+  tdn_ref: project1/scenes/scene01/geo.tdn
+- name: comp
+  type: nullTOP
+  position: [-200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - render
+- name: fill
+  type: lightCOMP
+  parameters:
+    tx: -3
+    ty: 1.5
+    tz: -2
+    dimmer: 0.3
+  position: [-800, 0]
+  tdn_ref: project1/scenes/scene01/fill.tdn
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  flags:
+  - display
+  position: [0, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  comment: THE output of this scene - the only one
+  inputs:
+  - comp
+- name: light
+  type: lightCOMP
+  parameters:
+    ty: 3
+    tz: 2
+    dimmer: 0.9
+  position: [-800, 200]
+  tdn_ref: project1/scenes/scene01/light.tdn
+- name: render
+  type: renderTOP
+  parameters:
+    camera: /project1/scenes/scene01/cam
+    bgcolorr: =parent(1).par.Bgr
+    bgcolorg: =parent(1).par.Bgg
+    bgcolorb: =parent(1).par.Bbb
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [-400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: export_mp4
+  type: moviefileoutTOP
+  parameters:
+    file: scene01.mp4
+    fps: =me.time.rate
+  position: [-200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - comp
+annotations:
+- name: annotate_scene_readme
+  mode: annotate
+  title: SCENE 01 - the template
+  text: |-
+    Copy this whole COMP into /project1/scenes/ for each new shot.
+    out1 is the ONLY output. Set display flag on out1.
+    Tweak the Scene page on the base COMP - never dive inside.
+    export_mp4 writes the MP4 that means DONE.
+  position: [-1000, -300]
+  size: [1530, 1030]
+  color: [0.2, 0.16, 0.35]
+  opacity: 0.9

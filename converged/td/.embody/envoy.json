@@ -1,0 +1,11 @@
+{
+  "active": "Film304_Compositor.2",
+  "td_executable": "C:/Program Files/Derivative/TouchDesigner/bin/TouchDesigner.exe",
+  "instances": {
+    "Film304_Compositor.2": {
+      "toe_path": "Film304_Compositor.2.toe",
+      "port": 9870,
+      "td_pid": 46828
+    }
+  }
+}

@@ -1,0 +1,72 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:28Z'
+network_path: /project1/_loop_cap
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  selectTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: rec
+  type: moviefileoutTOP
+  parameters:
+    videocodec: vp9
+    imagefiletype: png
+    file: X:/EnvironmentPortfolio/_temp/tdloop/WP_SakuraDream.webm
+    moviecontainer: webm
+    fps: 24
+    limitlength: true
+    length: 180
+  sequences:
+    input:
+    - top: /project1/_loop_cap/sakura_hue
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sakura_hue
+- name: sel_water
+  type: selectTOP
+  parameters:
+    top: /project1/water_vfx/comp_final
+  position: [0, -600]
+- name: sakura_hue
+  type: hsvadjustTOP
+  parameters:
+    hueoffset: 115
+    saturationmult: 1.1
+    valuemult: 1.05
+  position: [200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sel_starfield
+- name: sel_escher
+  type: selectTOP
+  parameters:
+    top: /project1/geo_engines/escher_sanctuary/bloom_escher
+  position: [0, -200]
+- name: sel_orrery
+  type: selectTOP
+  parameters:
+    top: /project1/geo_engines/cosmic_orrery/render1
+- name: sel_cymatics
+  type: selectTOP
+  parameters:
+    top: /project1/cymatics_aaa_showcase/level_cymatics
+  position: [0, -400]
+- name: sel_starfield
+  type: selectTOP
+  parameters:
+    top: /project1/starfield/null_final

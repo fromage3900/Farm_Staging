@@ -1,0 +1,1623 @@
+{
+ "source_exr": "F:/Film304_CONVERGED_RENDER_SAFE/td_motion_proof/renders/scene65_crypto_seq/scene65_crypto_motion.0048.exr",
+ "crypto_layer": "crypto_object",
+ "manifest_key": "f834d0a",
+ "total_entries": 313,
+ "groups": {
+  "spider": {
+   "count": 3,
+   "entries": {
+    "C_Spider:wolfSpider_Body_geoShape": {
+     "hex": "8e5fd810",
+     "uint": 2388645904,
+     "name": "C_Spider:wolfSpider_Body_geoShape"
+    },
+    "C_Spider:wolfSpider_fang_L_geoShape": {
+     "hex": "4569d8c1",
+     "uint": 1164564673,
+     "name": "C_Spider:wolfSpider_fang_L_geoShape"
+    },
+    "C_Spider:wolfSpider_fang_R_geoShape": {
+     "hex": "b122aef2",
+     "uint": 2971840242,
+     "name": "C_Spider:wolfSpider_fang_R_geoShape"
+    }
+   }
+  },
+  "spider_eyes": {
+   "count": 8,
+   "entries": {
+    "C_Spider:wolfSpider_TopEye_R_geoShape": {
+     "hex": "7e76c9c2",
+     "uint": 2121714114,
+     "name": "C_Spider:wolfSpider_TopEye_R_geoShape"
+    },
+    "C_Spider:wolfSpider_FrontEye_Bottom_A_R_geoShape": {
+     "hex": "fe6909a6",
+     "uint": 4268296614,
+     "name": "C_Spider:wolfSpider_FrontEye_Bottom_A_R_geoShape"
+    },
+    "C_Spider:wolfSpider_FrontEye_Top_L_geoShape": {
+     "hex": "e80bfb5a",
+     "uint": 3893099354,
+     "name": "C_Spider:wolfSpider_FrontEye_Top_L_geoShape"
+    },
+    "C_Spider:wolfSpider_FrontEye_Bottom_B_L_geoShape": {
+     "hex": "d575a52c",
+     "uint": 3581257004,
+     "name": "C_Spider:wolfSpider_FrontEye_Bottom_B_L_geoShape"
+    },
+    "C_Spider:wolfSpider_FrontEye_Top_R_geoShape": {
+     "hex": "d586615d",
+     "uint": 3582353757,
+     "name": "C_Spider:wolfSpider_FrontEye_Top_R_geoShape"
+    },
+    "C_Spider:wolfSpider_FrontEye_Bottom_B_R_geoShape": {
+     "hex": "595b6fad",
+     "uint": 1499164589,
+     "name": "C_Spider:wolfSpider_FrontEye_Bottom_B_R_geoShape"
+    },
+    "C_Spider:wolfSpider_TopEye_L_geoShape": {
+     "hex": "7469de78",
+     "uint": 1953095288,
+     "name": "C_Spider:wolfSpider_TopEye_L_geoShape"
+    },
+    "C_Spider:wolfSpider_FrontEye_Bottom_A_L_geoShape": {
+     "hex": "9215c520",
+     "uint": 2450900256,
+     "name": "C_Spider:wolfSpider_FrontEye_Bottom_A_L_geoShape"
+    }
+   }
+  },
+  "sam": {
+   "count": 19,
+   "entries": {
+    "C_Guy:Sam_Hair_Main_GEOShape": {
+     "hex": "926b561d",
+     "uint": 2456507933,
+     "name": "C_Guy:Sam_Hair_Main_GEOShape"
+    },
+    "C_Guy:Sam_EyeInt_Rt_GEOShape": {
+     "hex": "607b99cd",
+     "uint": 1618713037,
+     "name": "C_Guy:Sam_EyeInt_Rt_GEOShape"
+    },
+    "C_Guy:Sam_Eyebrows_GEOShapeOrig": {
+     "hex": "5f72eff8",
+     "uint": 1601368056,
+     "name": "C_Guy:Sam_Eyebrows_GEOShapeOrig"
+    },
+    "C_Guy:Sam_Cornea_Lf_GEOShape": {
+     "hex": "83f89e6f",
+     "uint": 2214108783,
+     "name": "C_Guy:Sam_Cornea_Lf_GEOShape"
+    },
+    "C_Guy:SamHairStrands_GEOShape": {
+     "hex": "9cd2365d",
+     "uint": 2631022173,
+     "name": "C_Guy:SamHairStrands_GEOShape"
+    },
+    "C_Guy:Sam_BodyPartial_GEOShape": {
+     "hex": "96af0793",
+     "uint": 2528053139,
+     "name": "C_Guy:Sam_BodyPartial_GEOShape"
+    },
+    "C_Guy:Sam_Shoe_Lf_GEOShape": {
+     "hex": "c1a1d282",
+     "uint": 3248607874,
+     "name": "C_Guy:Sam_Shoe_Lf_GEOShape"
+    },
+    "C_Guy:Sam_Pants_GEOShape": {
+     "hex": "46538476",
+     "uint": 1179878518,
+     "name": "C_Guy:Sam_Pants_GEOShape"
+    },
+    "C_Guy:Sam_Eye_Lf_GEOShape": {
+     "hex": "c518ee4e",
+     "uint": 3306745422,
+     "name": "C_Guy:Sam_Eye_Lf_GEOShape"
+    },
+    "C_Guy:Sam_EyeInt_Lf_GEOShape": {
+     "hex": "ab7d1adf",
+     "uint": 2877102815,
+     "name": "C_Guy:Sam_EyeInt_Lf_GEOShape"
+    },
+    "C_Guy:Sam_Eye_Rt_GEOShape": {
+     "hex": "39f57c28",
+     "uint": 972389416,
+     "name": "C_Guy:Sam_Eye_Rt_GEOShape"
+    },
+    "C_Guy:Sam_Cornea_Rt_GEOShape": {
+     "hex": "f7a46f52",
+     "uint": 4154748754,
+     "name": "C_Guy:Sam_Cornea_Rt_GEOShape"
+    },
+    "C_Guy:Sam_Eyelash_Lf_GEOShape": {
+     "hex": "7ac17ad7",
+     "uint": 2059500247,
+     "name": "C_Guy:Sam_Eyelash_Lf_GEOShape"
+    },
+    "C_Guy:Sam_Eyelash_Rt_GEOShape": {
+     "hex": "d43f3c28",
+     "uint": 3560913960,
+     "name": "C_Guy:Sam_Eyelash_Rt_GEOShape"
+    },
+    "C_Guy:Sam_Tongue_GEOShape": {
+     "hex": "31d7d780",
+     "uint": 836228992,
+     "name": "C_Guy:Sam_Tongue_GEOShape"
+    },
+    "C_Guy:Sam_Lower_Teeth_GEOShape": {
+     "hex": "a1d41202",
+     "uint": 2715030018,
+     "name": "C_Guy:Sam_Lower_Teeth_GEOShape"
+    },
+    "C_Guy:Sam_UpperTeeth_GEOShape": {
+     "hex": "8b1dcea0",
+     "uint": 2333986464,
+     "name": "C_Guy:Sam_UpperTeeth_GEOShape"
+    },
+    "C_Guy:Sam_Shirt_GEOShape": {
+     "hex": "54ea9261",
+     "uint": 1424659041,
+     "name": "C_Guy:Sam_Shirt_GEOShape"
+    },
+    "C_Guy:Sam_Shoe_Rt_GEOShape": {
+     "hex": "4ae49bae",
+     "uint": 1256496046,
+     "name": "C_Guy:Sam_Shoe_Rt_GEOShape"
+    }
+   }
+  },
+  "dana": {
+   "count": 20,
+   "entries": {
+    "Dana_Rig_v1_5:Dana_Shirt_GEOShape": {
+     "hex": "9938c9aa",
+     "uint": 2570635690,
+     "name": "Dana_Rig_v1_5:Dana_Shirt_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_EyeInt_Rt_GEOShape": {
+     "hex": "36b2f2fc",
+     "uint": 917697276,
+     "name": "Dana_Rig_v1_5:Dana_EyeInt_Rt_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_Eyelashes_Rt_GEOShape": {
+     "hex": "efe07079",
+     "uint": 4024463481,
+     "name": "Dana_Rig_v1_5:Dana_Eyelashes_Rt_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_Jeans_GEOShape": {
+     "hex": "115b0769",
+     "uint": 291178345,
+     "name": "Dana_Rig_v1_5:Dana_Jeans_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_UpperTeeth_GEOShape": {
+     "hex": "253e9436",
+     "uint": 624858166,
+     "name": "Dana_Rig_v1_5:Dana_UpperTeeth_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_EyeInt_Lf_GEOShape": {
+     "hex": "3f1cd17e",
+     "uint": 1058853246,
+     "name": "Dana_Rig_v1_5:Dana_EyeInt_Lf_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_Shoe_Rt_GEOShape": {
+     "hex": "f49accfd",
+     "uint": 4103785725,
+     "name": "Dana_Rig_v1_5:Dana_Shoe_Rt_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_PartialBody_GEOShape": {
+     "hex": "05e7313c",
+     "uint": 99037500,
+     "name": "Dana_Rig_v1_5:Dana_PartialBody_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_Eyebrows_GEO_ShapeOrig": {
+     "hex": "bf74b2fb",
+     "uint": 3212096251,
+     "name": "Dana_Rig_v1_5:Dana_Eyebrows_GEO_ShapeOrig"
+    },
+    "Dana_Rig_v1_5:Dana_Eye_Lf_GEOShape": {
+     "hex": "2f3bbda6",
+     "uint": 792444326,
+     "name": "Dana_Rig_v1_5:Dana_Eye_Lf_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_Cornea_Lf_GEOShape": {
+     "hex": "0a249aa0",
+     "uint": 170171040,
+     "name": "Dana_Rig_v1_5:Dana_Cornea_Lf_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_Eye_Rt_GEOShape": {
+     "hex": "3377c944",
+     "uint": 863488324,
+     "name": "Dana_Rig_v1_5:Dana_Eye_Rt_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_Cornea_Rt_GEOShape": {
+     "hex": "4d0d07f4",
+     "uint": 1292699636,
+     "name": "Dana_Rig_v1_5:Dana_Cornea_Rt_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_Shoe_Lf_GEOShape": {
+     "hex": "23bd949e",
+     "uint": 599626910,
+     "name": "Dana_Rig_v1_5:Dana_Shoe_Lf_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_Eyelashes_Lf_GEOShape": {
+     "hex": "725409c2",
+     "uint": 1918110146,
+     "name": "Dana_Rig_v1_5:Dana_Eyelashes_Lf_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_Lower_Teeth_GEO1Shape": {
+     "hex": "f43a5797",
+     "uint": 4097464215,
+     "name": "Dana_Rig_v1_5:Dana_Lower_Teeth_GEO1Shape"
+    },
+    "Dana_Rig_v1_5:Dana_Tongue_GEOShape": {
+     "hex": "b22010e7",
+     "uint": 2988445927,
+     "name": "Dana_Rig_v1_5:Dana_Tongue_GEOShape"
+    },
+    "Dana_Rig_v1_5:PantsButton_GEOShape": {
+     "hex": "d86f938d",
+     "uint": 3631190925,
+     "name": "Dana_Rig_v1_5:PantsButton_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_LongHair_Bang_GEOShape": {
+     "hex": "a320cf47",
+     "uint": 2736836423,
+     "name": "Dana_Rig_v1_5:Dana_LongHair_Bang_GEOShape"
+    },
+    "Dana_Rig_v1_5:Dana_LongHair_Main_GEOShape": {
+     "hex": "352a8f8a",
+     "uint": 891981706,
+     "name": "Dana_Rig_v1_5:Dana_LongHair_Main_GEOShape"
+    }
+   }
+  },
+  "albert": {
+   "count": 28,
+   "entries": {
+    "Albert_Rig:RT_Eye_Spec_GeoShape": {
+     "hex": "2dbae5fa",
+     "uint": 767223290,
+     "name": "Albert_Rig:RT_Eye_Spec_GeoShape"
+    },
+    "Albert_Rig:LF_Eyeball_GeoShape": {
+     "hex": "ba5bbd2d",
+     "uint": 3126574381,
+     "name": "Albert_Rig:LF_Eyeball_GeoShape"
+    },
+    "Albert_Rig:Tear_GeoShape": {
+     "hex": "8c672267",
+     "uint": 2355569255,
+     "name": "Albert_Rig:Tear_GeoShape"
+    },
+    "Albert_Rig:LF_Eye_Spec_GeoShape": {
+     "hex": "5abd723f",
+     "uint": 1522364991,
+     "name": "Albert_Rig:LF_Eye_Spec_GeoShape"
+    },
+    "Albert_Rig:Low_Gum_01_GeoShape": {
+     "hex": "d9c9167d",
+     "uint": 3653834365,
+     "name": "Albert_Rig:Low_Gum_01_GeoShape"
+    },
+    "Albert_Rig:RT_Iris_GeoShape": {
+     "hex": "ed941f3f",
+     "uint": 3985907519,
+     "name": "Albert_Rig:RT_Iris_GeoShape"
+    },
+    "Albert_Rig:RT_Shoe_01_GeoShape": {
+     "hex": "dc281e58",
+     "uint": 3693616728,
+     "name": "Albert_Rig:RT_Shoe_01_GeoShape"
+    },
+    "Albert_Rig:Eye_Inner_GeoShape": {
+     "hex": "074e18f9",
+     "uint": 122558713,
+     "name": "Albert_Rig:Eye_Inner_GeoShape"
+    },
+    "Albert_Rig:RT_Eyeball_GeoShape": {
+     "hex": "9cc33f76",
+     "uint": 2630041462,
+     "name": "Albert_Rig:RT_Eyeball_GeoShape"
+    },
+    "Albert_Rig:Eye_Shadow_GeoShape": {
+     "hex": "a2535f69",
+     "uint": 2723372905,
+     "name": "Albert_Rig:Eye_Shadow_GeoShape"
+    },
+    "Albert_Rig:Beard_02_GeoShape": {
+     "hex": "c6275961",
+     "uint": 3324467553,
+     "name": "Albert_Rig:Beard_02_GeoShape"
+    },
+    "Albert_Rig:Hair_01_GeoShape": {
+     "hex": "17b5cccd",
+     "uint": 397790413,
+     "name": "Albert_Rig:Hair_01_GeoShape"
+    },
+    "Albert_Rig:LF_Iris_GeoShape": {
+     "hex": "a4b0dd39",
+     "uint": 2763054393,
+     "name": "Albert_Rig:LF_Iris_GeoShape"
+    },
+    "Albert_Rig:Up_Teeth_01_GeoShape": {
+     "hex": "e0dbceb5",
+     "uint": 3772501685,
+     "name": "Albert_Rig:Up_Teeth_01_GeoShape"
+    },
+    "Albert_Rig:Up_Gum_01_GeoShape": {
+     "hex": "99f5fff8",
+     "uint": 2583035896,
+     "name": "Albert_Rig:Up_Gum_01_GeoShape"
+    },
+    "Albert_Rig:Low_Teeth_01_GeoShape": {
+     "hex": "fd489aa4",
+     "uint": 4249393828,
+     "name": "Albert_Rig:Low_Teeth_01_GeoShape"
+    },
+    "Albert_Rig:Tongue_01_GeoShape": {
+     "hex": "7b760884",
+     "uint": 2071332996,
+     "name": "Albert_Rig:Tongue_01_GeoShape"
+    },
+    "Albert_Rig:Eyelash_GeoShape": {
+     "hex": "0f3cad2e",
+     "uint": 255634734,
+     "name": "Albert_Rig:Eyelash_GeoShape"
+    },
+    "Albert_Rig:Body_GeoShape": {
+     "hex": "9e1e8ab2",
+     "uint": 2652801714,
+     "name": "Albert_Rig:Body_GeoShape"
+    },
+    "Albert_Rig:Glasses_GeoShape": {
+     "hex": "2d1dcf63",
+     "uint": 756928355,
+     "name": "Albert_Rig:Glasses_GeoShape"
+    },
+    "Albert_Rig:Brow_01_GeoShape": {
+     "hex": "35b96ac5",
+     "uint": 901343941,
+     "name": "Albert_Rig:Brow_01_GeoShape"
+    },
+    "Albert_Rig:Buckle_01_GeoShape": {
+     "hex": "541be123",
+     "uint": 1411113251,
+     "name": "Albert_Rig:Buckle_01_GeoShape"
+    },
+    "Albert_Rig:Belt_01_GeoShape": {
+     "hex": "6d93d76b",
+     "uint": 1838405483,
+     "name": "Albert_Rig:Belt_01_GeoShape"
+    },
+    "Albert_Rig:LF_Shoe_01_GeoShape": {
+     "hex": "2cdda056",
+     "uint": 752722006,
+     "name": "Albert_Rig:LF_Shoe_01_GeoShape"
+    },
+    "Albert_Rig:Pants_GeoShape": {
+     "hex": "423584e6",
+     "uint": 1110803686,
+     "name": "Albert_Rig:Pants_GeoShape"
+    },
+    "Albert_Rig:Tie_01_GeoShape": {
+     "hex": "730f4009",
+     "uint": 1930379273,
+     "name": "Albert_Rig:Tie_01_GeoShape"
+    },
+    "Albert_Rig:Shirt_GeoShape": {
+     "hex": "d1e527f1",
+     "uint": 3521456113,
+     "name": "Albert_Rig:Shirt_GeoShape"
+    },
+    "Albert_Rig:Suit_GeoShape": {
+     "hex": "2421bb54",
+     "uint": 606190420,
+     "name": "Albert_Rig:Suit_GeoShape"
+    }
+   }
+  },
+  "lights_bulbs": {
+   "count": 17,
+   "entries": {
+    "S_Breakroom_ZMJ1:O_Light_ZMJ001Shape": {
+     "hex": "61ebb351",
+     "uint": 1642836817,
+     "name": "S_Breakroom_ZMJ1:O_Light_ZMJ001Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Light_ZMJ007Shape": {
+     "hex": "02760d22",
+     "uint": 41291042,
+     "name": "S_Breakroom_ZMJ1:O_Light_ZMJ007Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Light_ZMJ006Shape": {
+     "hex": "87f99fc4",
+     "uint": 2281283524,
+     "name": "S_Breakroom_ZMJ1:O_Light_ZMJ006Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Light_ZMJ005Shape": {
+     "hex": "cf3e54a3",
+     "uint": 3476968611,
+     "name": "S_Breakroom_ZMJ1:O_Light_ZMJ005Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Light_ZMJ004Shape": {
+     "hex": "609fa115",
+     "uint": 1621074197,
+     "name": "S_Breakroom_ZMJ1:O_Light_ZMJ004Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Light_ZMJ003Shape": {
+     "hex": "4faa99ea",
+     "uint": 1336580586,
+     "name": "S_Breakroom_ZMJ1:O_Light_ZMJ003Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Light_ZMJ002Shape": {
+     "hex": "a6f83559",
+     "uint": 2801284441,
+     "name": "S_Breakroom_ZMJ1:O_Light_ZMJ002Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Light_ZMJShape": {
+     "hex": "863ebeeb",
+     "uint": 2252259051,
+     "name": "S_Breakroom_ZMJ1:O_Light_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:BR_Bulb_00Shape": {
+     "hex": "cf760e00",
+     "uint": 3480620544,
+     "name": "S_Breakroom_ZMJ1:BR_Bulb_00Shape"
+    },
+    "S_Breakroom_ZMJ1:BR_Bulb_01Shape": {
+     "hex": "e48c8bfe",
+     "uint": 3834416126,
+     "name": "S_Breakroom_ZMJ1:BR_Bulb_01Shape"
+    },
+    "S_Breakroom_ZMJ1:BR_Bulb_02Shape": {
+     "hex": "4388c54c",
+     "uint": 1133036876,
+     "name": "S_Breakroom_ZMJ1:BR_Bulb_02Shape"
+    },
+    "S_Breakroom_ZMJ1:BR_Bulb_03Shape": {
+     "hex": "c260d104",
+     "uint": 3261124868,
+     "name": "S_Breakroom_ZMJ1:BR_Bulb_03Shape"
+    },
+    "S_Breakroom_ZMJ1:BR_Bulb_04Shape": {
+     "hex": "e6dd9cb1",
+     "uint": 3873283249,
+     "name": "S_Breakroom_ZMJ1:BR_Bulb_04Shape"
+    },
+    "S_Breakroom_ZMJ1:BR_Bulb_05Shape": {
+     "hex": "de50e49e",
+     "uint": 3729843358,
+     "name": "S_Breakroom_ZMJ1:BR_Bulb_05Shape"
+    },
+    "S_Breakroom_ZMJ1:BR_Bulb_06Shape": {
+     "hex": "426488bd",
+     "uint": 1113884861,
+     "name": "S_Breakroom_ZMJ1:BR_Bulb_06Shape"
+    },
+    "S_Breakroom_ZMJ1:BR_Bulb_07Shape": {
+     "hex": "6998fa10",
+     "uint": 1771633168,
+     "name": "S_Breakroom_ZMJ1:BR_Bulb_07Shape"
+    },
+    "S_Breakroom_ZMJ1:P_FBXASC032Lighter_KMPShape": {
+     "hex": "8f1c7e23",
+     "uint": 2401009187,
+     "name": "S_Breakroom_ZMJ1:P_FBXASC032Lighter_KMPShape"
+    }
+   }
+  },
+  "steam_fx": {
+   "count": 3,
+   "entries": {
+    "S_Breakroom_ZMJ1:VOL_SteamPlume_01Shape": {
+     "hex": "55777eda",
+     "uint": 1433894618,
+     "name": "S_Breakroom_ZMJ1:VOL_SteamPlume_01Shape"
+    },
+    "S_Breakroom_ZMJ1:VOL_SteamPlume_00Shape": {
+     "hex": "c53dd33d",
+     "uint": 3309163325,
+     "name": "S_Breakroom_ZMJ1:VOL_SteamPlume_00Shape"
+    },
+    "S_Breakroom_ZMJ1:BIF_DustMotesShape": {
+     "hex": "7c193d45",
+     "uint": 2082028869,
+     "name": "S_Breakroom_ZMJ1:BIF_DustMotesShape"
+    }
+   }
+  },
+  "set_breakroom": {
+   "count": 210,
+   "entries": {
+    "S_Breakroom_ZMJ1:O_BreakRoomWall_ZMJ001Shape": {
+     "hex": "6a80daa0",
+     "uint": 1786829472,
+     "name": "S_Breakroom_ZMJ1:O_BreakRoomWall_ZMJ001Shape"
+    },
+    "S_Breakroom_ZMJ1:P_Bin02_SYShape": {
+     "hex": "96d9a629",
+     "uint": 2530846249,
+     "name": "S_Breakroom_ZMJ1:P_Bin02_SYShape"
+    },
+    "S_Breakroom_ZMJ1:O_TeaHolder_ZMJShape": {
+     "hex": "c487561f",
+     "uint": 3297203743,
+     "name": "S_Breakroom_ZMJ1:O_TeaHolder_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_BreakRoomFloor_ZMJ002Shape": {
+     "hex": "52682d83",
+     "uint": 1382559107,
+     "name": "S_Breakroom_ZMJ1:O_BreakRoomFloor_ZMJ002Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ51Shape": {
+     "hex": "0fb374fe",
+     "uint": 263419134,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ51Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EspressoMachine_ZMJShape": {
+     "hex": "3da6860b",
+     "uint": 1034323467,
+     "name": "S_Breakroom_ZMJ1:O_EspressoMachine_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_BreakRoomFloor_ZMJ001Shape": {
+     "hex": "d4ae3355",
+     "uint": 3568186197,
+     "name": "S_Breakroom_ZMJ1:O_BreakRoomFloor_ZMJ001Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Chair_ZMJ002Shape": {
+     "hex": "ce01736c",
+     "uint": 3456201580,
+     "name": "S_Breakroom_ZMJ1:O_Chair_ZMJ002Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Chair_ZMJ001Shape": {
+     "hex": "b2a88eaa",
+     "uint": 2997391018,
+     "name": "S_Breakroom_ZMJ1:O_Chair_ZMJ001Shape"
+    },
+    "S_Breakroom_ZMJ1:O_CoffeeTin_ZMJ1Shape": {
+     "hex": "4ca3b0ee",
+     "uint": 1285796078,
+     "name": "S_Breakroom_ZMJ1:O_CoffeeTin_ZMJ1Shape"
+    },
+    "S_Breakroom_ZMJ1:O_HighChair_ZMJ003Shape": {
+     "hex": "6cb51240",
+     "uint": 1823806016,
+     "name": "S_Breakroom_ZMJ1:O_HighChair_ZMJ003Shape"
+    },
+    "S_Breakroom_ZMJ1:O_HighChair_ZMJ002Shape": {
+     "hex": "e1186f42",
+     "uint": 3776474946,
+     "name": "S_Breakroom_ZMJ1:O_HighChair_ZMJ002Shape"
+    },
+    "S_Breakroom_ZMJ1:O_CoffeeTin_ZMJ3Shape": {
+     "hex": "9017229f",
+     "uint": 2417435295,
+     "name": "S_Breakroom_ZMJ1:O_CoffeeTin_ZMJ3Shape"
+    },
+    "S_Breakroom_ZMJ1:P_FEBodyShape": {
+     "hex": "9028bc33",
+     "uint": 2418588723,
+     "name": "S_Breakroom_ZMJ1:P_FEBodyShape"
+    },
+    "S_Breakroom_ZMJ1:O_HighChair_ZMJ001Shape": {
+     "hex": "3fbb971d",
+     "uint": 1069258525,
+     "name": "S_Breakroom_ZMJ1:O_HighChair_ZMJ001Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Cabinet_ZMJShape": {
+     "hex": "b776d0d4",
+     "uint": 3078017236,
+     "name": "S_Breakroom_ZMJ1:O_Cabinet_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_Backsplash_ZMJShape": {
+     "hex": "51e54abe",
+     "uint": 1373981374,
+     "name": "S_Breakroom_ZMJ1:O_Backsplash_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_Sink_ZMJShape": {
+     "hex": "71d53759",
+     "uint": 1909798745,
+     "name": "S_Breakroom_ZMJ1:O_Sink_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:Box039Shape": {
+     "hex": "1a6515eb",
+     "uint": 442832363,
+     "name": "S_Breakroom_ZMJ1:Box039Shape"
+    },
+    "S_Breakroom_ZMJ1:TableShape": {
+     "hex": "d2e789fa",
+     "uint": 3538389498,
+     "name": "S_Breakroom_ZMJ1:TableShape"
+    },
+    "S_Breakroom_ZMJ1:O_Cabinet_ZMJ_ncl1_2Shape": {
+     "hex": "b4f056c0",
+     "uint": 3035649728,
+     "name": "S_Breakroom_ZMJ1:O_Cabinet_ZMJ_ncl1_2Shape"
+    },
+    "S_Breakroom_ZMJ1:O_WallWindow_ZMJShape": {
+     "hex": "e04f773e",
+     "uint": 3763304254,
+     "name": "S_Breakroom_ZMJ1:O_WallWindow_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:Box012Shape": {
+     "hex": "08e7f19e",
+     "uint": 149418398,
+     "name": "S_Breakroom_ZMJ1:Box012Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Chair_ZMJ005Shape": {
+     "hex": "e7d44860",
+     "uint": 3889449056,
+     "name": "S_Breakroom_ZMJ1:O_Chair_ZMJ005Shape"
+    },
+    "S_Breakroom_ZMJ1:O_HighChair_ZMJShape": {
+     "hex": "b7e018b7",
+     "uint": 3084916919,
+     "name": "S_Breakroom_ZMJ1:O_HighChair_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_CoffeeBag_ZMJ1Shape": {
+     "hex": "74d95256",
+     "uint": 1960399446,
+     "name": "S_Breakroom_ZMJ1:O_CoffeeBag_ZMJ1Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Chair_ZMJShape": {
+     "hex": "eda4b455",
+     "uint": 3986994261,
+     "name": "S_Breakroom_ZMJ1:O_Chair_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_BreakRoomWall_ZMJShape": {
+     "hex": "dd5eb906",
+     "uint": 3713972486,
+     "name": "S_Breakroom_ZMJ1:O_BreakRoomWall_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_CabinetDoor4_ZMJShape": {
+     "hex": "87e8e172",
+     "uint": 2280186226,
+     "name": "S_Breakroom_ZMJ1:O_CabinetDoor4_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ63Shape": {
+     "hex": "52ede552",
+     "uint": 1391322450,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ63Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Window_ZMJShape": {
+     "hex": "2aa74a2c",
+     "uint": 715606572,
+     "name": "S_Breakroom_ZMJ1:O_Window_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_Knob4_ZMJShape": {
+     "hex": "2659292c",
+     "uint": 643377452,
+     "name": "S_Breakroom_ZMJ1:O_Knob4_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:P_Laptop_KS:O_LaptopLid_KSShape": {
+     "hex": "714298cb",
+     "uint": 1900189899,
+     "name": "S_Breakroom_ZMJ1:P_Laptop_KS:O_LaptopLid_KSShape"
+    },
+    "S_Breakroom_ZMJ1:O_HighTable_ZMJShape": {
+     "hex": "9ff24d38",
+     "uint": 2683456824,
+     "name": "S_Breakroom_ZMJ1:O_HighTable_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_Cabinet_ZMJ_ncl1_1Shape": {
+     "hex": "93fd0c50",
+     "uint": 2482834512,
+     "name": "S_Breakroom_ZMJ1:O_Cabinet_ZMJ_ncl1_1Shape"
+    },
+    "S_Breakroom_ZMJ1:O_BreakRoomFloor_ZMJShape": {
+     "hex": "584ab081",
+     "uint": 1481289857,
+     "name": "S_Breakroom_ZMJ1:O_BreakRoomFloor_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:DishSoapShape": {
+     "hex": "f60fb836",
+     "uint": 4128225334,
+     "name": "S_Breakroom_ZMJ1:DishSoapShape"
+    },
+    "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ11Shape": {
+     "hex": "293e1077",
+     "uint": 691933303,
+     "name": "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ11Shape"
+    },
+    "S_Breakroom_ZMJ1:O_BreakRoomShelf_ZMJ1Shape": {
+     "hex": "ea5a0619",
+     "uint": 3931768345,
+     "name": "S_Breakroom_ZMJ1:O_BreakRoomShelf_ZMJ1Shape"
+    },
+    "S_Breakroom_ZMJ1:P_File_EFShape": {
+     "hex": "1d443023",
+     "uint": 491008035,
+     "name": "S_Breakroom_ZMJ1:P_File_EFShape"
+    },
+    "S_Breakroom_ZMJ1:O_Knob1_ZMJShape": {
+     "hex": "1a8c0123",
+     "uint": 445382947,
+     "name": "S_Breakroom_ZMJ1:O_Knob1_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:P_FEGaugeShape": {
+     "hex": "3940ea65",
+     "uint": 960555621,
+     "name": "S_Breakroom_ZMJ1:P_FEGaugeShape"
+    },
+    "S_Breakroom_ZMJ1:O_Chair_ZMJ004Shape": {
+     "hex": "4029c557",
+     "uint": 1076479319,
+     "name": "S_Breakroom_ZMJ1:O_Chair_ZMJ004Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Kettle_ZMJShape": {
+     "hex": "acb5d10f",
+     "uint": 2897596687,
+     "name": "S_Breakroom_ZMJ1:O_Kettle_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ12Shape": {
+     "hex": "cbaa9d36",
+     "uint": 3416956214,
+     "name": "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ12Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Knob6_ZMJShape": {
+     "hex": "53b8f513",
+     "uint": 1404630291,
+     "name": "S_Breakroom_ZMJ1:O_Knob6_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_Knob5_ZMJShape": {
+     "hex": "63222712",
+     "uint": 1663182610,
+     "name": "S_Breakroom_ZMJ1:O_Knob5_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_Knob3_ZMJShape": {
+     "hex": "cef5d850",
+     "uint": 3472218192,
+     "name": "S_Breakroom_ZMJ1:O_Knob3_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_CounterDrawer_KSShape": {
+     "hex": "2ddce4b5",
+     "uint": 769451189,
+     "name": "S_Breakroom_ZMJ1:O_CounterDrawer_KSShape"
+    },
+    "S_Breakroom_ZMJ1:O_Knob2_ZMJShape": {
+     "hex": "fd9d1035",
+     "uint": 4254928949,
+     "name": "S_Breakroom_ZMJ1:O_Knob2_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_SucculentPlant_PMB1Shape": {
+     "hex": "0a44f275",
+     "uint": 172290677,
+     "name": "S_Breakroom_ZMJ1:O_SucculentPlant_PMB1Shape"
+    },
+    "S_Breakroom_ZMJ1:O_CabinetDoor6_ZMJShape": {
+     "hex": "3a8338c1",
+     "uint": 981678273,
+     "name": "S_Breakroom_ZMJ1:O_CabinetDoor6_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_CabinetDoor5_ZMJShape": {
+     "hex": "aedf7a48",
+     "uint": 2933881416,
+     "name": "S_Breakroom_ZMJ1:O_CabinetDoor5_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ24Shape": {
+     "hex": "8ff7cd4a",
+     "uint": 2415381834,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ24Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ86Shape": {
+     "hex": "c3ba8438",
+     "uint": 3283780664,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ86Shape"
+    },
+    "S_Breakroom_ZMJ1:O_CabinetDoor3_ZMJShape": {
+     "hex": "735f21da",
+     "uint": 1935614426,
+     "name": "S_Breakroom_ZMJ1:O_CabinetDoor3_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_CabinetDoor2_ZMJShape": {
+     "hex": "c71832ba",
+     "uint": 3340251834,
+     "name": "S_Breakroom_ZMJ1:O_CabinetDoor2_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_Fridge_ZMJShape": {
+     "hex": "b4924a67",
+     "uint": 3029486183,
+     "name": "S_Breakroom_ZMJ1:O_Fridge_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_CabnetDoor_ZMJShape": {
+     "hex": "9462e206",
+     "uint": 2489508358,
+     "name": "S_Breakroom_ZMJ1:O_CabnetDoor_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_BreakRoomShelf_ZMJShape": {
+     "hex": "0a8c4203",
+     "uint": 176964099,
+     "name": "S_Breakroom_ZMJ1:O_BreakRoomShelf_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_Cabinet2_ZMJShape": {
+     "hex": "a58e8fba",
+     "uint": 2777583546,
+     "name": "S_Breakroom_ZMJ1:O_Cabinet2_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_CoffeeSyrup_ZMJShape": {
+     "hex": "c5c7143e",
+     "uint": 3318158398,
+     "name": "S_Breakroom_ZMJ1:O_CoffeeSyrup_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ61Shape": {
+     "hex": "ff7559a7",
+     "uint": 4285880743,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ61Shape"
+    },
+    "S_Breakroom_ZMJ1:O_CoffeeBag_ZMJShape": {
+     "hex": "35b93166",
+     "uint": 901329254,
+     "name": "S_Breakroom_ZMJ1:O_CoffeeBag_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_CoffeeTin_ZMJShape": {
+     "hex": "257a6837",
+     "uint": 628779063,
+     "name": "S_Breakroom_ZMJ1:O_CoffeeTin_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_CoffeeTin_ZMJ2Shape": {
+     "hex": "89949f0f",
+     "uint": 2308218639,
+     "name": "S_Breakroom_ZMJ1:O_CoffeeTin_ZMJ2Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ15Shape": {
+     "hex": "3597d418",
+     "uint": 899142680,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ15Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ33Shape": {
+     "hex": "89123e09",
+     "uint": 2299674121,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ33Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ42Shape": {
+     "hex": "33ee739d",
+     "uint": 871265181,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ42Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ87Shape": {
+     "hex": "c271485b",
+     "uint": 3262203995,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ87Shape"
+    },
+    "S_Breakroom_ZMJ1:O_CoffeeSyrup_ZMJ1Shape": {
+     "hex": "e6722614",
+     "uint": 3866240532,
+     "name": "S_Breakroom_ZMJ1:O_CoffeeSyrup_ZMJ1Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ84Shape": {
+     "hex": "9326bc2d",
+     "uint": 2468789293,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ84Shape"
+    },
+    "S_Breakroom_ZMJ1:O_CoffeeSyrup_ZMJ2Shape": {
+     "hex": "70d7c829",
+     "uint": 1893189673,
+     "name": "S_Breakroom_ZMJ1:O_CoffeeSyrup_ZMJ2Shape"
+    },
+    "S_Breakroom_ZMJ1:O_CoffeeTin_ZMJ4Shape": {
+     "hex": "27da402f",
+     "uint": 668614703,
+     "name": "S_Breakroom_ZMJ1:O_CoffeeTin_ZMJ4Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Chair_ZMJ003Shape": {
+     "hex": "008875a3",
+     "uint": 8943011,
+     "name": "S_Breakroom_ZMJ1:O_Chair_ZMJ003Shape"
+    },
+    "S_Breakroom_ZMJ1:OUT3Shape": {
+     "hex": "2a4dce05",
+     "uint": 709742085,
+     "name": "S_Breakroom_ZMJ1:OUT3Shape"
+    },
+    "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ2Shape": {
+     "hex": "4ad14005",
+     "uint": 1255227397,
+     "name": "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ2Shape"
+    },
+    "S_Breakroom_ZMJ1:OUT2Shape": {
+     "hex": "8ec13987",
+     "uint": 2395027847,
+     "name": "S_Breakroom_ZMJ1:OUT2Shape"
+    },
+    "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ3Shape": {
+     "hex": "ceba1d2c",
+     "uint": 3468303660,
+     "name": "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ3Shape"
+    },
+    "S_Breakroom_ZMJ1:OUT5Shape": {
+     "hex": "e3f004f8",
+     "uint": 3824157944,
+     "name": "S_Breakroom_ZMJ1:OUT5Shape"
+    },
+    "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ4Shape": {
+     "hex": "50d6d456",
+     "uint": 1356256342,
+     "name": "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ4Shape"
+    },
+    "S_Breakroom_ZMJ1:OUT4Shape": {
+     "hex": "d7f5a57d",
+     "uint": 3623200125,
+     "name": "S_Breakroom_ZMJ1:OUT4Shape"
+    },
+    "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ5Shape": {
+     "hex": "9d55e90b",
+     "uint": 2639653131,
+     "name": "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ5Shape"
+    },
+    "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ6Shape": {
+     "hex": "3dd55b13",
+     "uint": 1037392659,
+     "name": "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ6Shape"
+    },
+    "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ7Shape": {
+     "hex": "deaad6ed",
+     "uint": 3735738093,
+     "name": "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ7Shape"
+    },
+    "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ8Shape": {
+     "hex": "cd976064",
+     "uint": 3449249892,
+     "name": "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ8Shape"
+    },
+    "S_Breakroom_ZMJ1:O_CoffeeMugLarge_ZMJ6Shape": {
+     "hex": "0bac7daa",
+     "uint": 195853738,
+     "name": "S_Breakroom_ZMJ1:O_CoffeeMugLarge_ZMJ6Shape"
+    },
+    "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ9Shape": {
+     "hex": "7ddc547e",
+     "uint": 2111591550,
+     "name": "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ9Shape"
+    },
+    "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ10Shape": {
+     "hex": "48e8f2f0",
+     "uint": 1223226096,
+     "name": "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ10Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Door_KSShape": {
+     "hex": "38a75536",
+     "uint": 950490422,
+     "name": "S_Breakroom_ZMJ1:O_Door_KSShape"
+    },
+    "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ13Shape": {
+     "hex": "39949ed2",
+     "uint": 966041298,
+     "name": "S_Breakroom_ZMJ1:O_MicrowavePillar_ZMJ13Shape"
+    },
+    "S_Breakroom_ZMJ1:O_BreakRoomWall_ZMJ002Shape": {
+     "hex": "d3a9a82c",
+     "uint": 3551111212,
+     "name": "S_Breakroom_ZMJ1:O_BreakRoomWall_ZMJ002Shape"
+    },
+    "S_Breakroom_ZMJ1:O_BreakRoomWall_ZMJ003Shape": {
+     "hex": "bfe79c85",
+     "uint": 3219627141,
+     "name": "S_Breakroom_ZMJ1:O_BreakRoomWall_ZMJ003Shape"
+    },
+    "S_Breakroom_ZMJ1:O_BreakRoomWall_ZMJ004Shape": {
+     "hex": "540d1eb6",
+     "uint": 1410145974,
+     "name": "S_Breakroom_ZMJ1:O_BreakRoomWall_ZMJ004Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Cabinet_ZMJ_ncl1_3Shape": {
+     "hex": "cfb75294",
+     "uint": 3484897940,
+     "name": "S_Breakroom_ZMJ1:O_Cabinet_ZMJ_ncl1_3Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ52Shape": {
+     "hex": "0be45a6e",
+     "uint": 199514734,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ52Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ53Shape": {
+     "hex": "309775bf",
+     "uint": 815232447,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ53Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ54Shape": {
+     "hex": "0218c125",
+     "uint": 35176741,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ54Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ55Shape": {
+     "hex": "ae966b81",
+     "uint": 2929093505,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ55Shape"
+    },
+    "S_Breakroom_ZMJ1:O_MopHead_OSCShape": {
+     "hex": "b48df7ad",
+     "uint": 3029202861,
+     "name": "S_Breakroom_ZMJ1:O_MopHead_OSCShape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ56Shape": {
+     "hex": "58d84393",
+     "uint": 1490568083,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ56Shape"
+    },
+    "S_Breakroom_ZMJ1:nurbsCylinderShape1": {
+     "hex": "5e8f2154",
+     "uint": 1586438484,
+     "name": "S_Breakroom_ZMJ1:nurbsCylinderShape1"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ57Shape": {
+     "hex": "2cc66c6b",
+     "uint": 751201387,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ57Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ58Shape": {
+     "hex": "d1945ef1",
+     "uint": 3516161777,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ58Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ59Shape": {
+     "hex": "28ba3a1c",
+     "uint": 683293212,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ59Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ60Shape": {
+     "hex": "9125e4cb",
+     "uint": 2435179723,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ60Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ62Shape": {
+     "hex": "d9275b3d",
+     "uint": 3643235133,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ62Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ64Shape": {
+     "hex": "1c20a6ce",
+     "uint": 471901902,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ64Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ65Shape": {
+     "hex": "7f40aa47",
+     "uint": 2134944327,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ65Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ66Shape": {
+     "hex": "c1ae1f04",
+     "uint": 3249413892,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ66Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ67Shape": {
+     "hex": "f6a2c31b",
+     "uint": 4137861915,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ67Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ68Shape": {
+     "hex": "24343804",
+     "uint": 607401988,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ68Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ69Shape": {
+     "hex": "123312e5",
+     "uint": 305337061,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ69Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ70Shape": {
+     "hex": "4476deed",
+     "uint": 1148641005,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ70Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ71Shape": {
+     "hex": "eeaf1483",
+     "uint": 4004451459,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ71Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ72Shape": {
+     "hex": "63385157",
+     "uint": 1664635223,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ72Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ73Shape": {
+     "hex": "3a734e71",
+     "uint": 980635249,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ73Shape"
+    },
+    "S_Breakroom_ZMJ1:O_CerealBox_KMPShape": {
+     "hex": "4e634bf0",
+     "uint": 1315130352,
+     "name": "S_Breakroom_ZMJ1:O_CerealBox_KMPShape"
+    },
+    "S_Breakroom_ZMJ1:P_Box_EFShape": {
+     "hex": "62fc19b5",
+     "uint": 1660688821,
+     "name": "S_Breakroom_ZMJ1:P_Box_EFShape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ74Shape": {
+     "hex": "8df655fe",
+     "uint": 2381731326,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ74Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ75Shape": {
+     "hex": "77469951",
+     "uint": 2001115473,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ75Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ76Shape": {
+     "hex": "abc4a675",
+     "uint": 2881791605,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ76Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ77Shape": {
+     "hex": "d8d727df",
+     "uint": 3637979103,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ77Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ78Shape": {
+     "hex": "10e572d4",
+     "uint": 283472596,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ78Shape"
+    },
+    "S_Breakroom_ZMJ1:BR_SeamGuard_CornerBackShape": {
+     "hex": "2a045ea1",
+     "uint": 704929441,
+     "name": "S_Breakroom_ZMJ1:BR_SeamGuard_CornerBackShape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ79Shape": {
+     "hex": "d04a2c46",
+     "uint": 3494521926,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ79Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ2Shape": {
+     "hex": "1895412f",
+     "uint": 412434735,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ2Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ80Shape": {
+     "hex": "673778a8",
+     "uint": 1731688616,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ80Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ81Shape": {
+     "hex": "d77884b6",
+     "uint": 3614999734,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ81Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ82Shape": {
+     "hex": "c427848a",
+     "uint": 3290924170,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ82Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ83Shape": {
+     "hex": "f6cbf77c",
+     "uint": 4140562300,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ83Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ85Shape": {
+     "hex": "661fee87",
+     "uint": 1713368711,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ85Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ88Shape": {
+     "hex": "90ffdc46",
+     "uint": 2432687174,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ88Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ89Shape": {
+     "hex": "11cc7055",
+     "uint": 298610773,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ89Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ90Shape": {
+     "hex": "89b3c69a",
+     "uint": 2310260378,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ90Shape"
+    },
+    "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ91Shape": {
+     "hex": "c9c6b5f9",
+     "uint": 3385243129,
+     "name": "S_Breakroom_ZMJ1:O_EsspressoPlate_ZMJ91Shape"
+    },
+    "S_Breakroom_ZMJ1:O_BreakRoomWall_ZMJ005Shape": {
+     "hex": "13f9dd86",
+     "uint": 335142278,
+     "name": "S_Breakroom_ZMJ1:O_BreakRoomWall_ZMJ005Shape"
+    },
+    "S_Breakroom_ZMJ1:P_Bin01_SYShape": {
+     "hex": "8c0f9cea",
+     "uint": 2349833450,
+     "name": "S_Breakroom_ZMJ1:P_Bin01_SYShape"
+    },
+    "S_Breakroom_ZMJ1:P_Bin03_SYShape": {
+     "hex": "498ff8a6",
+     "uint": 1234172070,
+     "name": "S_Breakroom_ZMJ1:P_Bin03_SYShape"
+    },
+    "S_Breakroom_ZMJ1:SM_Paper_PMB001Shape": {
+     "hex": "247d33b9",
+     "uint": 612185017,
+     "name": "S_Breakroom_ZMJ1:SM_Paper_PMB001Shape"
+    },
+    "S_Breakroom_ZMJ1:O_DonutBoxLid_KSShape": {
+     "hex": "c607353d",
+     "uint": 3322361149,
+     "name": "S_Breakroom_ZMJ1:O_DonutBoxLid_KSShape"
+    },
+    "S_Breakroom_ZMJ1:SM_Book_PMB001Shape": {
+     "hex": "086e9649",
+     "uint": 141465161,
+     "name": "S_Breakroom_ZMJ1:SM_Book_PMB001Shape"
+    },
+    "S_Breakroom_ZMJ1:O_DoorHinge_KSShape": {
+     "hex": "ec1524ba",
+     "uint": 3960808634,
+     "name": "S_Breakroom_ZMJ1:O_DoorHinge_KSShape"
+    },
+    "S_Breakroom_ZMJ1:P_File_EF1Shape": {
+     "hex": "fed0c1e1",
+     "uint": 4275093985,
+     "name": "S_Breakroom_ZMJ1:P_File_EF1Shape"
+    },
+    "S_Breakroom_ZMJ1:P_File_EF2Shape": {
+     "hex": "09405698",
+     "uint": 155211416,
+     "name": "S_Breakroom_ZMJ1:P_File_EF2Shape"
+    },
+    "S_Breakroom_ZMJ1:P_File_EF3Shape": {
+     "hex": "e0bb605f",
+     "uint": 3770376287,
+     "name": "S_Breakroom_ZMJ1:P_File_EF3Shape"
+    },
+    "S_Breakroom_ZMJ1:BR_Baseboard_EastSShape": {
+     "hex": "f82cee34",
+     "uint": 4163694132,
+     "name": "S_Breakroom_ZMJ1:BR_Baseboard_EastSShape"
+    },
+    "S_Breakroom_ZMJ1:BR_SeamGuard_RoofCapShape": {
+     "hex": "7a1dad02",
+     "uint": 2048765186,
+     "name": "S_Breakroom_ZMJ1:BR_SeamGuard_RoofCapShape"
+    },
+    "S_Breakroom_ZMJ1:P_File_EF4Shape": {
+     "hex": "bc500102",
+     "uint": 3159359746,
+     "name": "S_Breakroom_ZMJ1:P_File_EF4Shape"
+    },
+    "S_Breakroom_ZMJ1:P_File_EF5Shape": {
+     "hex": "64f19add",
+     "uint": 1693555421,
+     "name": "S_Breakroom_ZMJ1:P_File_EF5Shape"
+    },
+    "S_Breakroom_ZMJ1:P_File_EF6Shape": {
+     "hex": "f3807ac0",
+     "uint": 4085283520,
+     "name": "S_Breakroom_ZMJ1:P_File_EF6Shape"
+    },
+    "S_Breakroom_ZMJ1:P_File_EF7Shape": {
+     "hex": "96e08f56",
+     "uint": 2531299158,
+     "name": "S_Breakroom_ZMJ1:P_File_EF7Shape"
+    },
+    "S_Breakroom_ZMJ1:P_FEHandleDownShape": {
+     "hex": "70042d67",
+     "uint": 1879321959,
+     "name": "S_Breakroom_ZMJ1:P_FEHandleDownShape"
+    },
+    "S_Breakroom_ZMJ1:P_FEHandleUpShape": {
+     "hex": "65bdb1f5",
+     "uint": 1706930677,
+     "name": "S_Breakroom_ZMJ1:P_FEHandleUpShape"
+    },
+    "S_Breakroom_ZMJ1:CapShape": {
+     "hex": "27542ca0",
+     "uint": 659827872,
+     "name": "S_Breakroom_ZMJ1:CapShape"
+    },
+    "S_Breakroom_ZMJ1:P_FEHoseShape": {
+     "hex": "a1f5f3f4",
+     "uint": 2717250548,
+     "name": "S_Breakroom_ZMJ1:P_FEHoseShape"
+    },
+    "S_Breakroom_ZMJ1:Pen1Shape": {
+     "hex": "390322ce",
+     "uint": 956506830,
+     "name": "S_Breakroom_ZMJ1:Pen1Shape"
+    },
+    "S_Breakroom_ZMJ1:Pen5Shape": {
+     "hex": "ac92a009",
+     "uint": 2895290377,
+     "name": "S_Breakroom_ZMJ1:Pen5Shape"
+    },
+    "S_Breakroom_ZMJ1:O_CaneMop_OSCShape": {
+     "hex": "f1012993",
+     "uint": 4043385235,
+     "name": "S_Breakroom_ZMJ1:O_CaneMop_OSCShape"
+    },
+    "S_Breakroom_ZMJ1:O_CaneMop_OSC1Shape": {
+     "hex": "b4e0c6ee",
+     "uint": 3034629870,
+     "name": "S_Breakroom_ZMJ1:O_CaneMop_OSC1Shape"
+    },
+    "S_Breakroom_ZMJ1:O_MopHead_OSC1Shape": {
+     "hex": "80d51b51",
+     "uint": 2161449809,
+     "name": "S_Breakroom_ZMJ1:O_MopHead_OSC1Shape"
+    },
+    "S_Breakroom_ZMJ1:O_PaperSheet_OSCShape": {
+     "hex": "a9b9e97a",
+     "uint": 2847533434,
+     "name": "S_Breakroom_ZMJ1:O_PaperSheet_OSCShape"
+    },
+    "S_Breakroom_ZMJ1:O_PaperTowels_OSCShape": {
+     "hex": "8c711838",
+     "uint": 2356222008,
+     "name": "S_Breakroom_ZMJ1:O_PaperTowels_OSCShape"
+    },
+    "S_Breakroom_ZMJ1:P_FBXASC032Pen_KMPShape": {
+     "hex": "9444b59f",
+     "uint": 2487530911,
+     "name": "S_Breakroom_ZMJ1:P_FBXASC032Pen_KMPShape"
+    },
+    "S_Breakroom_ZMJ1:P_FBXASC032Pen_KMP1Shape": {
+     "hex": "247ce87e",
+     "uint": 612165758,
+     "name": "S_Breakroom_ZMJ1:P_FBXASC032Pen_KMP1Shape"
+    },
+    "S_Breakroom_ZMJ1:P_FBXASC032Pen_KMP2Shape": {
+     "hex": "e6cbccf8",
+     "uint": 3872115960,
+     "name": "S_Breakroom_ZMJ1:P_FBXASC032Pen_KMP2Shape"
+    },
+    "S_Breakroom_ZMJ1:P_FBXASC032Pen_KMP3Shape": {
+     "hex": "b850b950",
+     "uint": 3092298064,
+     "name": "S_Breakroom_ZMJ1:P_FBXASC032Pen_KMP3Shape"
+    },
+    "S_Breakroom_ZMJ1:P_FBXASC032Pen_KMP4Shape": {
+     "hex": "fb5bb0a6",
+     "uint": 4217090214,
+     "name": "S_Breakroom_ZMJ1:P_FBXASC032Pen_KMP4Shape"
+    },
+    "S_Breakroom_ZMJ1:O_SucculentPlant_PMBShape": {
+     "hex": "ed69282c",
+     "uint": 3983091756,
+     "name": "S_Breakroom_ZMJ1:O_SucculentPlant_PMBShape"
+    },
+    "S_Breakroom_ZMJ1:O_SucculentPot_PMB001Shape": {
+     "hex": "b5310596",
+     "uint": 3039888790,
+     "name": "S_Breakroom_ZMJ1:O_SucculentPot_PMB001Shape"
+    },
+    "S_Breakroom_ZMJ1:SM_StickyNote_PMB_004Shape": {
+     "hex": "befe8a8d",
+     "uint": 3204352653,
+     "name": "S_Breakroom_ZMJ1:SM_StickyNote_PMB_004Shape"
+    },
+    "S_Breakroom_ZMJ1:O_SucculentPot_PMB002Shape": {
+     "hex": "e62770b4",
+     "uint": 3861344436,
+     "name": "S_Breakroom_ZMJ1:O_SucculentPot_PMB002Shape"
+    },
+    "S_Breakroom_ZMJ1:O_IncenseBottle_OSCShape": {
+     "hex": "9ae18b76",
+     "uint": 2598472566,
+     "name": "S_Breakroom_ZMJ1:O_IncenseBottle_OSCShape"
+    },
+    "S_Breakroom_ZMJ1:O_Wands_OSCShape": {
+     "hex": "d7c924ce",
+     "uint": 3620283598,
+     "name": "S_Breakroom_ZMJ1:O_Wands_OSCShape"
+    },
+    "S_Breakroom_ZMJ1:O_IncenseBottle_OSC1Shape": {
+     "hex": "3ac02dd4",
+     "uint": 985673172,
+     "name": "S_Breakroom_ZMJ1:O_IncenseBottle_OSC1Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Wands_OSC1Shape": {
+     "hex": "19f12253",
+     "uint": 435233363,
+     "name": "S_Breakroom_ZMJ1:O_Wands_OSC1Shape"
+    },
+    "S_Breakroom_ZMJ1:O_IncenseBottle_OSC2Shape": {
+     "hex": "fd2b72ad",
+     "uint": 4247483053,
+     "name": "S_Breakroom_ZMJ1:O_IncenseBottle_OSC2Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Wands_OSC2Shape": {
+     "hex": "421e9b95",
+     "uint": 1109302165,
+     "name": "S_Breakroom_ZMJ1:O_Wands_OSC2Shape"
+    },
+    "S_Breakroom_ZMJ1:O_IncenseBottle_OSC3Shape": {
+     "hex": "6b590e4d",
+     "uint": 1800998477,
+     "name": "S_Breakroom_ZMJ1:O_IncenseBottle_OSC3Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Wands_OSC3Shape": {
+     "hex": "8e0c72d7",
+     "uint": 2383180503,
+     "name": "S_Breakroom_ZMJ1:O_Wands_OSC3Shape"
+    },
+    "S_Breakroom_ZMJ1:O_DonutBoxBase_KSShape": {
+     "hex": "cbec1e66",
+     "uint": 3421249126,
+     "name": "S_Breakroom_ZMJ1:O_DonutBoxBase_KSShape"
+    },
+    "S_Breakroom_ZMJ1:CoffeMug1Shape": {
+     "hex": "963c9d43",
+     "uint": 2520554819,
+     "name": "S_Breakroom_ZMJ1:CoffeMug1Shape"
+    },
+    "S_Breakroom_ZMJ1:CoffeSmall1Shape": {
+     "hex": "e728570e",
+     "uint": 3878180622,
+     "name": "S_Breakroom_ZMJ1:CoffeSmall1Shape"
+    },
+    "S_Breakroom_ZMJ1:BR_SeamGuard_CornerSouthShape": {
+     "hex": "3dba7e6f",
+     "uint": 1035632239,
+     "name": "S_Breakroom_ZMJ1:BR_SeamGuard_CornerSouthShape"
+    },
+    "S_Breakroom_ZMJ1:BR_SeamGuard_RoofCap1Shape": {
+     "hex": "c7dca27e",
+     "uint": 3353125502,
+     "name": "S_Breakroom_ZMJ1:BR_SeamGuard_RoofCap1Shape"
+    },
+    "S_Breakroom_ZMJ1:BR_SKY_BackdropShape": {
+     "hex": "e07f5a01",
+     "uint": 3766442497,
+     "name": "S_Breakroom_ZMJ1:BR_SKY_BackdropShape"
+    },
+    "S_Breakroom_ZMJ1:OUT1Shape": {
+     "hex": "a8663743",
+     "uint": 2825271107,
+     "name": "S_Breakroom_ZMJ1:OUT1Shape"
+    },
+    "S_Breakroom_ZMJ1:BR_DoorJamb_NorthShape": {
+     "hex": "b5664d59",
+     "uint": 3043380569,
+     "name": "S_Breakroom_ZMJ1:BR_DoorJamb_NorthShape"
+    },
+    "S_Breakroom_ZMJ1:BR_DoorJamb_SouthShape": {
+     "hex": "23dcc30e",
+     "uint": 601670414,
+     "name": "S_Breakroom_ZMJ1:BR_DoorJamb_SouthShape"
+    },
+    "S_Breakroom_ZMJ1:BR_DoorHeaderShape": {
+     "hex": "c0c7eea9",
+     "uint": 3234328233,
+     "name": "S_Breakroom_ZMJ1:BR_DoorHeaderShape"
+    },
+    "S_Breakroom_ZMJ1:BR_Baseboard_NorthShape": {
+     "hex": "c38ace78",
+     "uint": 3280653944,
+     "name": "S_Breakroom_ZMJ1:BR_Baseboard_NorthShape"
+    },
+    "S_Breakroom_ZMJ1:BR_Baseboard_SouthShape": {
+     "hex": "919ed55e",
+     "uint": 2443105630,
+     "name": "S_Breakroom_ZMJ1:BR_Baseboard_SouthShape"
+    },
+    "S_Breakroom_ZMJ1:BR_Baseboard_EastNShape": {
+     "hex": "324a1b90",
+     "uint": 843717520,
+     "name": "S_Breakroom_ZMJ1:BR_Baseboard_EastNShape"
+    },
+    "S_Breakroom_ZMJ1:BR_Pilaster_BackRightShape": {
+     "hex": "2491387d",
+     "uint": 613496957,
+     "name": "S_Breakroom_ZMJ1:BR_Pilaster_BackRightShape"
+    },
+    "S_Breakroom_ZMJ1:BR_Pilaster_EastMidShape": {
+     "hex": "938a031b",
+     "uint": 2475295515,
+     "name": "S_Breakroom_ZMJ1:BR_Pilaster_EastMidShape"
+    },
+    "S_Breakroom_ZMJ1:BR_Pilaster_SouthMidShape": {
+     "hex": "4c71e858",
+     "uint": 1282533464,
+     "name": "S_Breakroom_ZMJ1:BR_Pilaster_SouthMidShape"
+    },
+    "S_Breakroom_ZMJ1:BR_DuctFascia_NorthShape": {
+     "hex": "13eb78c1",
+     "uint": 334198977,
+     "name": "S_Breakroom_ZMJ1:BR_DuctFascia_NorthShape"
+    },
+    "S_Breakroom_ZMJ1:BR_DuctFascia_EastShape": {
+     "hex": "3cc4adc4",
+     "uint": 1019522500,
+     "name": "S_Breakroom_ZMJ1:BR_DuctFascia_EastShape"
+    },
+    "S_Breakroom_ZMJ1:BR_DuctFascia_SouthShape": {
+     "hex": "6ed0abb3",
+     "uint": 1859169203,
+     "name": "S_Breakroom_ZMJ1:BR_DuctFascia_SouthShape"
+    },
+    "S_Breakroom_ZMJ1:O_CerealBox_KMP1Shape": {
+     "hex": "324a04e9",
+     "uint": 843711721,
+     "name": "S_Breakroom_ZMJ1:O_CerealBox_KMP1Shape"
+    },
+    "S_Breakroom_ZMJ1:O_CounterTop_ZMJ_group1Shape": {
+     "hex": "3d82441b",
+     "uint": 1031947291,
+     "name": "S_Breakroom_ZMJ1:O_CounterTop_ZMJ_group1Shape"
+    },
+    "S_Breakroom_ZMJ1:P_Laptop_KS:O_Laptop_KSShape": {
+     "hex": "bfbb4d11",
+     "uint": 3216723217,
+     "name": "S_Breakroom_ZMJ1:P_Laptop_KS:O_Laptop_KSShape"
+    },
+    "S_Breakroom_ZMJ1:O_Table_ZMJShape": {
+     "hex": "703b0439",
+     "uint": 1882915897,
+     "name": "S_Breakroom_ZMJ1:O_Table_ZMJShape"
+    },
+    "S_Breakroom_ZMJ1:O_BugSpray_KSShape": {
+     "hex": "ce373f95",
+     "uint": 3459727253,
+     "name": "S_Breakroom_ZMJ1:O_BugSpray_KSShape"
+    },
+    "S_Breakroom_ZMJ1:OUTShape": {
+     "hex": "08d25945",
+     "uint": 148003141,
+     "name": "S_Breakroom_ZMJ1:OUTShape"
+    },
+    "S_Breakroom_ZMJ1:O_Counter_KSShape": {
+     "hex": "91bd608a",
+     "uint": 2445107338,
+     "name": "S_Breakroom_ZMJ1:O_Counter_KSShape"
+    },
+    "S_Breakroom_ZMJ1:O_WallWindow_ZMJ1Shape": {
+     "hex": "80d24edb",
+     "uint": 2161266395,
+     "name": "S_Breakroom_ZMJ1:O_WallWindow_ZMJ1Shape"
+    },
+    "S_Breakroom_ZMJ1:O_Window_ZMJ1Shape": {
+     "hex": "5e7d7b62",
+     "uint": 1585281890,
+     "name": "S_Breakroom_ZMJ1:O_Window_ZMJ1Shape"
+    },
+    "S_Breakroom_ZMJ1:FlySwatter_KMP1:BrokenNetMeshShape": {
+     "hex": "29b5d142",
+     "uint": 699781442,
+     "name": "S_Breakroom_ZMJ1:FlySwatter_KMP1:BrokenNetMeshShape"
+    },
+    "S_Breakroom_ZMJ1:FlySwatter_KMP1:BrokenHandleMeshShape": {
+     "hex": "4c6b6391",
+     "uint": 1282106257,
+     "name": "S_Breakroom_ZMJ1:FlySwatter_KMP1:BrokenHandleMeshShape"
+    }
+   }
+  },
+  "props": {
+   "count": 3,
+   "entries": {
+    "P_RigMop_KMP:O_CaneMop_OSCShape": {
+     "hex": "432eb7b3",
+     "uint": 1127135155,
+     "name": "P_RigMop_KMP:O_CaneMop_OSCShape"
+    },
+    "P_RigMop_KMP:O_EdjMop_OSCShape": {
+     "hex": "e12e2379",
+     "uint": 3777897337,
+     "name": "P_RigMop_KMP:O_EdjMop_OSCShape"
+    },
+    "P_RigMop_KMP:O_MopHead_OSCShape": {
+     "hex": "17aeae49",
+     "uint": 397323849,
+     "name": "P_RigMop_KMP:O_MopHead_OSCShape"
+    }
+   }
+  },
+  "other": {
+   "count": 2,
+   "entries": {
+    "C_Guy:PantsButton_GEOShape": {
+     "hex": "ec0bee5c",
+     "uint": 3960204892,
+     "name": "C_Guy:PantsButton_GEOShape"
+    },
+    "input0_0_0_graph_outputs_0_points": {
+     "hex": "01e7df3a",
+     "uint": 31973178,
+     "name": "input0_0_0_graph_outputs_0_points"
+    }
+   }
+  }
+ }
+}

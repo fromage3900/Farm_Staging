@@ -1,0 +1,50 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:46Z'
+network_path: /project1/geo_engines/escher_sanctuary/geo_oculus
+options:
+  include_dat_content: false
+  include_storage: true
+type: geometryCOMP
+parameters:
+  ty: 7.8
+  ry: =absTime.seconds * 1.5
+  material: ../mat_nikki_filigree
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: null1
+  type: nullSOP
+  flags:
+  - display
+  - render
+  position: [200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - facet_oculus
+- name: facet_oculus
+  type: facetSOP
+  parameters:
+    cusp: true
+    angle: 30
+    postnml: true
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - torus_oculus
+- name: torus_oculus
+  type: torusSOP
+  parameters:
+    radx: 6.4
+    rady: 0.18
+    rows: 72
+    cols: 36
+  position: [-200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]

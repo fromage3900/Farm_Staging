@@ -1,0 +1,335 @@
+format: tdn
+version: '2.0'
+build: 10
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:23Z'
+network_path: /project1/osc
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  oscoutCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  oscinCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  selectCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  mergeCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  constantCHOP:
+    parameters:
+      rate: =me.time.rate
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  renameCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  nullCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+      language: python
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+    tags:
+    - py
+type: baseCOMP
+color: [0.14, 0.36, 0.28]
+tags:
+- tdn
+comment: 'OSC ROUTING HUB - Multi-app telemetry: TD <-> Blender (:9001) <-> Unreal Engine (:9003)'
+operators:
+- name: out_ue
+  type: oscoutCHOP
+  parameters:
+    netaddress: 127.0.0.1
+    port: 9003
+  position: [400, -200]
+  inputs:
+  - OUT_SEMANTIC_BUS
+- name: in_battle
+  type: oscinCHOP
+  parameters:
+    port: 9000
+  position: [200, 200]
+- name: in_touchosc
+  type: oscinCHOP
+  parameters:
+    port: 7005
+  position: [0, -400]
+- name: out_blender
+  type: oscoutCHOP
+  parameters:
+    netaddress: 127.0.0.1
+    port: 9001
+  position: [1400, 200]
+  inputs:
+  - osc_out_merge
+- name: ue_band_sel
+  type: selectCHOP
+  parameters:
+    chops: /project1/audio/bands_merge
+    channames: band1 band2 band3
+  position: [-400, -800]
+- name: ue_beat_sel
+  type: selectCHOP
+  parameters:
+    chops: /project1/osc/in_battle
+    channames: rhythm/beat_pulse rhythm/beat_phase
+  position: [-400, -1000]
+- name: dat_touchosc
+  type: oscinDAT
+  parameters:
+    port: 7005
+    callbacks: dat_touchosc_callbacks
+    fromop: =parent()
+  position: [200, -400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  dock: script_touchosc_dispatcher
+- name: out_touchosc
+  type: oscoutDAT
+  parameters:
+    port: 7006
+    fromop: =parent()
+  position: [600, -400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: osc_out_merge
+  type: mergeCHOP
+  position: [1200, 0]
+  inputs:
+  - audio_bands_rename
+  - preset_signal
+- name: preset_matrix
+  type: tableDAT
+  parameters:
+    file: project1/osc/preset_matrix.tsv
+    syncfile: true
+    rows: 6
+    cols: 14
+  position: [-400, 200]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - tsv
+- name: preset_signal
+  type: constantCHOP
+  sequences:
+    const:
+    - name: bloom_intensity
+      value: 5
+    - name: bloom_threshold
+      value: 0.75
+    - name: sparkle_pulse
+      value: 0.8
+    - name: dream_intensity
+      value: 0.7
+    - name: wind_strength
+      value: 0.4
+    - name: global_opacity
+      value: 0.9
+    - name: shadow_tint_r
+      value: 0.21
+    - name: shadow_tint_b
+      value: 0.25
+    - name: magical_transform
+      value: 0.25
+    - name: saturation
+      value: 0.9
+    - name: diffuse_wrap
+      value: 0.5
+    - name: sparkle_visibility
+      value: 0.8
+  position: [0, 200]
+- name: beat_phase_sel
+  type: selectCHOP
+  parameters:
+    channames: rhythm/beat_phase
+  position: [200, 0]
+  inputs:
+  - in_battle
+- name: beat_pulse_map
+  type: expressionCHOP
+  parameters:
+    autoexportroot: =parent()
+  sequences:
+    expr:
+    - expr: =me.inputVal * 0.8 + 0.2
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - beat_pulse_sel
+- name: beat_pulse_sel
+  type: selectCHOP
+  parameters:
+    channames: rhythm/beat_pulse
+  inputs:
+  - in_battle
+- name: ue_band_rename
+  type: renameCHOP
+  parameters:
+    renamefrom: band1 band2 band3
+    renameto: faraway/audio/bass faraway/audio/mid faraway/audio/treble
+  position: [-200, -800]
+  inputs:
+  - ue_band_sel
+- name: ue_beat_rename
+  type: renameCHOP
+  parameters:
+    renamefrom: rhythm/beat_pulse rhythm/beat_phase
+    renameto: faraway/audio/beat_pulse faraway/audio/beat_phase
+  position: [-200, -1000]
+  inputs:
+  - ue_beat_sel
+- name: audio_bands_sel
+  type: selectCHOP
+  parameters:
+    chops: /project1/audio/bands_merge
+    channames: band1 band2 band3 band4 band5
+  position: [-400, 0]
+- name: sel_ipad_meters
+  type: selectCHOP
+  parameters:
+    chops: audio_bands_rename
+  position: [400, -600]
+- name: switch_semantic
+  type: switchCHOP
+  parameters:
+    index: =0 if op('in_battle').numChans > 0 else 1
+    autoexportroot: =parent()
+  position: [800, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - in_battle
+  - fallback_semantic
+- name: OUT_SEMANTIC_BUS
+  type: nullCHOP
+  position: [1000, 0]
+  inputs:
+  - switch_semantic
+- name: beat_pulse_driver
+  type: nullCHOP
+  position: [600, 0]
+  inputs:
+  - beat_pulse_sel
+- name: fallback_semantic
+  type: constantCHOP
+  sequences:
+    const:
+    - name: beat_pulse
+    - name: beat_phase
+    - name: pitch_class
+    - name: amplitude
+      value: 1
+    - name: harmony_tension
+    - name: harmony_resolved
+      value: 1
+    - name: state
+      value: 1
+  position: [600, -200]
+- name: out_touchosc_chop
+  type: oscoutCHOP
+  parameters:
+    port: 7006
+  position: [800, -400]
+  inputs:
+  - rename_ipad_meters
+- name: audio_bands_rename
+  type: renameCHOP
+  parameters:
+    renamefrom: band1 band2 band3 band4 band5
+    renameto: audio/band/sub audio/band/low audio/band/mid audio/band/high audio/band/air
+  position: [-200, 0]
+  inputs:
+  - audio_bands_sel
+- name: preset_matrix_chop
+  type: dattoCHOP
+  parameters:
+    dat: /project1/osc/preset_matrix
+    rowindexend: =me.inputTable.numRows - 1
+    rowexpr: =re.match('.*',me.inputCell.val) != None
+    colindexend: =me.inputTable.numCols - 1
+    colexpr: =re.match('.*',me.inputCell.val) != None
+    firstrow: ignored
+    autoexportroot: =parent()
+  position: [-200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: rename_ipad_meters
+  type: renameCHOP
+  parameters:
+    renameto: /melodia/meter/sub /melodia/meter/low /melodia/meter/mid /melodia/meter/high /melodia/meter/air
+  position: [600, -600]
+  inputs:
+  - sel_ipad_meters
+- name: ue_telemetry_merge
+  type: mergeCHOP
+  position: [0, -800]
+  inputs:
+  - ue_band_rename
+  - ue_beat_rename
+- name: dat_touchosc_callbacks
+  type: textDAT
+  parameters:
+    file: project1/osc/dat_touchosc_callbacks.py
+  flags:
+  - viewer
+  position: [0, -120]
+  dock: dat_touchosc
+- name: script_touchosc_dispatcher
+  type: textDAT
+  parameters:
+    file: project1/osc/script_touchosc_dispatcher.py
+  position: [400, -400]
+annotations:
+- name: annotate1
+  mode: annotate
+  title: OSC INBOUND (PORT 9000) & STYLE PRESET MATRIX
+  position: [-440, 160]
+  size: [680, 280]
+  color: [0.22, 0.4, 0.65]
+  opacity: 0.18
+- name: annotate2
+  mode: annotate
+  title: SEMANTIC AUDIO RHYTHM BUS
+  position: [-440, -40]
+  size: [1480, 280]
+  color: [0.65, 0.45, 0.25]
+  opacity: 0.18
+- name: annotate3
+  mode: annotate
+  title: MULTI-ENGINE OSC OUT (UE PORT 8000 / BLENDER PORT 9001)
+  position: [1160, -240]
+  size: [480, 480]
+  color: [0.2, 0.6, 0.45]
+  opacity: 0.18
+- name: annotate4
+  mode: annotate
+  title: Annotate
+  position: [-460, -1060]
+  size: [382, 288]
+  color: [0.45, 0.45, 0.45]

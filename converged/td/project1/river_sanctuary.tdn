@@ -1,0 +1,2508 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.2.toe
+exported_at: '2026-12-10T22:35:19Z'
+network_path: /project1/river_sanctuary
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  baseCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  geometryCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  lightCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  pbrMAT:
+    parameters:
+      skelrootpath: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  outTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  rampTOP:
+    parameters:
+      dat: dat_sky_keys
+      type: vertical
+      outputresolution: custom
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  cameraCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  textTOP:
+    parameters:
+      font: Segoe UI
+      positionunit: fraction
+      fontcolorr: 0.96
+      fontcolorg: 0.98
+      fontalpha: 0.88
+      outputresolution: custom
+      resolutionw: 4590
+      resolutionh: 960
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  tableDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+    tags:
+    - tsv
+  compositeTOP:
+    parameters:
+      resolutionw: 4590
+      resolutionh: 960
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+  noiseTOP:
+    parameters:
+      outputresolution: custom
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  syphonspoutoutTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+custom_pars:
+  River Sanctuary:
+  - name: Sourcemode
+    style: Menu
+    label: Source Mode
+    default: procedural
+    menuNames:
+    - procedural
+    - blender_spout
+    menuLabels:
+    - Procedural 3D Engine
+    - Blender Live Spout
+  - name: Watercolor
+    style: RGBA
+    label: Water Color
+    values: [0.04, 0.42, 0.52, 0.85]
+  - name: Causticsintensity
+    style: Float
+    label: Caustics Intensity
+    max: 2.0
+    value: 0.65
+  - name: Donortextalpha
+    style: Float
+    label: Donor Text Alpha
+    value: 0.9
+  - name: Refraction
+    style: Float
+    label: Water Refraction
+    max: 0.1
+    normMax: 0.08
+    value: 0.035
+  Sanctuary:
+  - name: Camera
+    style: Menu
+    label: Active Camera
+    default: panoramic
+    menuNames:
+    - panoramic
+    - topdown
+    - orbit
+    menuLabels:
+    - Panoramic 4590x960
+    - Top-Down Layout
+    - Basin Orbit Inspect
+  - name: Showdonors
+    style: Toggle
+    label: Show Donor HUD
+    value: true
+  - name: Wavespeed
+    style: Float
+    label: Water Wave Speed
+    value: 0.25
+  Camera:
+  - name: Activecamera
+    style: Menu
+    label: Active Camera
+    default: cam_panoramic
+    menuNames:
+    - cam_panoramic
+    - cam_waterline_macro
+    - cam_moon_gate
+    - cam_pagoda_reverse
+    menuLabels:
+    - 1. Hero Panoramic Overview
+    - 2. Intimate Waterline Macro Dolly
+    - 3. Moon Gate Oblique
+    - 4. Pagoda Sanctuary Reverse
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: feed
+  type: baseCOMP
+  position: [0, -4600]
+  storage:
+    nn: 1495
+    stride: 577
+    t_last: 61439.45
+    err_count: 0
+    t_watch: 1796942115.2652278
+    gate: 1
+    mode: typo
+    job: null
+    next_poll: 1796938534.3091297
+    bright0: null
+    max_step_ms: 4408.2304999902
+    last_good:
+    - Emeka Lemaire
+    - Zoë Whitfield
+    - Gabriel Zhang
+    - José Abernathy
+    - Angèle R. Alvarez-Nuñez
+    - Noor Alvarez-Nuñez
+    - Quentin Grayson
+    - Margaret Eleanor Thistlethwaite-Montgomery
+    - Delphine Castellanos
+    - Eleanor Lemaire
+    - Callum Petrov
+    - María Haddad
+    - Marcus Bianchi
+    - Josephine Ferreira
+    - Zainab Zhang
+    - Uma Vance
+    - José Okafor
+    - Percival Lindqvist
+    - Isidore Haddad
+    - Harriet Bianchi
+    - Søren Moreau
+    - Ibrahim Alvarez-Nuñez
+    - Soren Müller
+    - Emeka Holloway
+    - Camille Quinlan
+    - Wesley H. Ivanova
+    - Orla Grayson
+    - Anders Lemaire
+    - Tamsin Rosenthal
+    - Josephine Delacroix
+    - Zoë Yamamoto
+    - Renée Vance
+    - Björn Montoya
+    - The Sandoval Family
+    - Zoë Hartley
+    - Delphine T. Vance
+    - The Kapoor Family
+    - Dmitri Whitfield
+    - The Castellanos Family
+    - Rania Castellanos
+    - Quentin F. Petrov
+    - Delphine Rahman
+    - Dmitri Ferreira
+    - Theodora Moreau
+    - The Quinlan Family
+    - Camille Grayson
+    - Noor Nguyen
+    - Hannah G. Lindqvist
+    - Jun Park
+    - Farah Nakamura
+    - The Ferreira Family
+    - Noor Tremblay
+    - Søren T. Underwood
+    - Camille Lemaire
+    - Rania G. Kapoor
+    - Zoë Underwood
+    - Noor Lindqvist
+    - Winifred Zhang
+    - Søren Haddad
+    - Dr. Samuel & Théo Montoya
+    - Valentina Rosenthal
+    - Yusuf Delacroix
+    - María Vance
+    - The Park Family
+    - Rania Jankowski
+    - Marcus K. Zielinski
+    - The Dubois Family
+    - Viktor Rahman
+    - The Montoya Family
+    - Angèle Nakamura
+    - Théo Whitfield
+    - Émile Nakamura
+    - Noor K. Vance
+    - Zachary Müller
+    - Angèle Yamamoto
+    - María Grayson
+    - Aiden Ferreira
+    - Jun L. Sutherland
+    - Farah Nguyen
+    - Camille Kapoor
+    - Leopold Haddad
+    - Priya Rahman
+    - Percival Delacroix
+    - Harriet M. Haddad
+    - Eleanor Underwood
+    - Gabriel Nakamura
+    - Callum Rosenthal
+    - Ibrahim Bianchi
+    - Bridget Vasquez
+    - Camille S. Müller
+    - Renée Zhang
+    - José Lindqvist
+    - Leopold Whitfield
+    - The Moreau Family
+    - Beatrice Brennan
+    - In memory of Lucia Ashworth
+    - The Kowalski Family
+    - Isidore Alvarez-Nuñez
+    - Bridget Park
+    - The Zielinski Family
+    - Oliver Tremblay
+    - Soren Novak
+    - Percival H. Haddad
+    - Anders Bianchi
+    - Maria-Fernanda de los Ángeles Castellanos
+    - In memory of Anders Mukherjee
+    - Beatrice Jankowski
+    - Valentina Mukherjee
+    - Hannah L. Brennan
+    - Viktor Sutherland
+    - Soren Ivanova
+    - Søren Nguyen
+    - Zoë Nguyen
+    - Siobhán Vasquez
+    - Kenji Lemaire
+    - Zachary Ivanova
+    - The Vasquez Family
+    - Ximena Lindqvist
+    - Josephine Lindqvist
+    - Dr. Viktor & Noor Underwood
+    - Ximena Ashworth
+    - Farah Lemaire
+    - Callum Delacroix
+    - Wesley E. Dubois
+    - The Ó Briain Family
+    - Angèle Dubois
+    - Yara Jankowski
+    - Ulrich Ó Briain
+    - Dr. Emeka & Quentin Iyer
+    - Beatrice Ivanova
+    - Ximena K. Holloway
+    - Théo T. Montoya
+    - Zoë H. Montoya
+    - Priya Rosenthal
+    - Rania Kowalski
+    - Émile Ashworth
+    - Yusuf T. Ferreira
+    - François Jankowski
+    - Zachary Iyer
+    - Nadia Ferreira
+    - Renée J. Bianchi
+    - Percival Bianchi
+    - Viktor Park
+    - Eleanor M. Montoya
+    - Delphine Fitzgerald
+    - Uma Zielinski
+    - Winifred Delacroix
+    - Mei Zielinski
+    - The Tremblay Family
+    - Josephine Grayson
+    - Isidore Jankowski
+    - Björn Oyelaran
+    - Jun Ferreira
+    - Siobhán Fitzgerald
+    - Renée Ostrander
+    - Gideon C. Ivanova
+    - The Brennan Family
+    - The Haddad Family
+    - In memory of Valentina Underwood
+    - Aiden Ostrander
+    - Émile Fitzgerald
+    - Dmitri Underwood
+    - Aiden Sutherland
+    - Léa Jankowski
+    - Siobhán Müller
+    - Emeka Lindqvist
+    - François Novak
+    - Eleanor Park
+    - François Yamamoto
+    - Valentina Tremblay
+    - The Delacroix Family
+    - Tamsin Tremblay
+    - Théo Tanaka
+    - Zoë Vance
+    - Rosalind Ivanova
+    - The Thorne Family
+    - Delphine Ó Briain
+    - María Holloway
+    - Marcus Zielinski
+    - Kenji K. Wójcik
+    - Winifred Kowalski
+    - Priya Ivanova
+    - Mei Montoya
+    - Dr. Delphine & Fiona Whitfield
+    - Rosalind Oyelaran
+    - Léa B. Mukherjee
+    - Callum Nakamura
+    - The Grayson Family
+    - Zachary Quinlan
+    - Noor L. Iyer
+    - Josephine Müller
+    - María Oyelaran
+    - Ulrich Müller
+    - Valentina Tanaka
+    - Soren Tanaka
+    - Valentina Ó Briain
+    - Lucia G. Ó Briain
+    - Zoë Ó Briain
+    - Winifred Bianchi
+    - Anders Montoya
+    - Emeka Nguyen
+    - The Wilhelmina & Bartholomew Featherstonehaugh Trust
+    - Björn Wójcik
+    - Viktor Whitfield
+    - Isidore Ostrander
+    - Beatrice E. Dubois
+    - Winifred Thorne
+    - Eleanor Moreau
+    - In memory of Zachary Rosenthal
+    - Søren A. Castellanos
+    - Rania Whitfield
+    - François Quinlan
+    - Renée Delacroix
+    - Delphine Okafor
+    - Zachary Moreau
+    - Fiona Ostrander
+    - Rania Grayson
+    - Zachary M. Kapoor
+    - Isidore Fitzgerald
+    - Dr. Rosalind & Émile Wójcik
+    - Eleanor Sandoval
+    - In memory of François Petrov
+    - María Ostrander
+    - Delphine Moreau
+    - Björn Kowalski
+    - Angèle Castellanos
+    - Tamsin Lemaire
+    - Eleanor Alvarez-Nuñez
+    - Quentin K. Lindqvist
+    - María Rahman
+    - Kenji Zhang
+    - Orla Moreau
+    - Quentin D. Fitzgerald
+    - In memory of Oliver Alvarez-Nuñez
+    - Zoë G. Zhang
+    - Priya Moreau
+    - Yusuf Park
+    - Zainab Abernathy
+    - Gideon Wójcik
+    - Yara Whitfield
+    - Uma Kapoor
+    - Kenji Abernathy
+    - Théo Lindqvist
+    - Tamsin Dubois
+    - Soren Zielinski
+    - Léa Haddad
+    - Yara Holloway
+    - Viktor Fitzgerald
+    - The Sutherland Family
+    - Katarina Underwood
+    - In memory of Zainab Montoya
+    - Callum F. Tanaka
+    - Beatrice Novak
+    - Björn Thorne
+    - Leopold M. Ashworth
+    - Wesley K. Holloway
+    - Uma Haddad
+    - Yara Moreau
+    - Léa Grayson
+    - Dmitri J. Ostrander
+    - Lucia Montoya
+    - Hannah Sandoval
+    - Rosalind Okafor
+    - Gideon Brennan
+    - Hannah Lindqvist
+    - Anders Brennan
+    - Søren Wójcik
+    - Dmitri F. Ó Briain
+    - Delphine Ostrander
+    - Josephine Tremblay
+    - Rania Hartley
+    - Aiden Underwood
+    - Delphine Nguyen
+    - Hannah Hartley
+    - María Fitzgerald
+    - Noor Rosenthal
+    - Marcus Ivanova
+    - Gideon Okafor
+    - Rosalind Thorne
+    - Josephine Sutherland
+    - Tamsin Whitfield
+    - Hannah Lemaire
+    - Orla Jankowski
+    - Harriet Oyelaran
+    - Kenji Bianchi
+    - Percival Tremblay
+    - Léa Fitzgerald
+    - In memory of Björn Ashworth
+    - Lucia Ó Briain
+    - Isidore Rosenthal
+    - Rania Yamamoto
+    - Siobhán Rosenthal
+    - Dr. Wesley & Zoë Bianchi
+    - María A. Rahman
+    - Nadia Haddad
+    - Gideon Haddad
+    - Camille Haddad
+    - María Ó Briain
+    - Anonymous
+    - Renée Mukherjee
+    - Theodora Tremblay
+    - Rania Ivanova
+    - Samuel Holloway
+    - Ulrich Jankowski
+    - Dr. Samuel & Oliver Müller
+    - Percival Ó Briain
+    - Quentin Iyer
+    - Théo Ostrander
+    - François Bianchi
+    - Zachary Abernathy
+    - Wesley M. Castellanos
+    - Theodora Sandoval
+    - Samuel Thorne
+    - Fiona Haddad
+    - Tamsin Castellanos
+    - Percival Müller
+    - Siobhán Zielinski
+    - François K. Okafor
+    - Samuel Sutherland
+    - Ulrich Zielinski
+    - Fiona Delacroix
+    - The Holloway Family
+    - Callum Nguyen
+    - Leopold Castellanos
+    - In memory of Yusuf Oyelaran
+    - The Rosenthal Family
+    - Tamsin E. Vasquez
+    - The Wójcik Family
+    - Yara Wójcik
+    - In memory of Harriet Lemaire
+    - Farah Kapoor
+    - Renée Ashworth
+    - Zainab Vance
+    - Dr. Yara & José Bianchi
+    - Rosalind S. Müller
+    - Camille Ashworth
+    - Noor P. Kowalski
+    - Tamsin Thorne
+    - Soren B. Ivanova
+    - Valentina Oyelaran
+    - Katarina Ferreira
+    - The Nakamura Family
+    - Aiden H. Tanaka
+    - Harriet Delacroix
+    - Émile J. Brennan
+    - Percival Hartley
+    - In memory of Émile Whitfield
+    - Oliver Rahman
+    - In memory of Hannah Kowalski
+    - Dmitri Lindqvist
+    - Emeka S. Ó Briain
+    - Isidore Dubois
+    - Dr. Theodora & Quentin Ferreira
+    - Yara Lindqvist
+    - Siobhán Okafor
+    - José Haddad
+    - Anders E. Zielinski
+    - Tamsin Zielinski
+    - Rosalind G. Ivanova
+    - Rosalind F. Haddad
+    - Bridget Ostrander
+    - Isidore Oyelaran
+    - Anders Grayson
+    - Beatrice Thorne
+    - Samuel Sandoval
+    - Angèle Lindqvist
+    - Rosalind L. Lindqvist
+    - Siobhán Park
+    - Theodora Ó Briain
+    - Zoë Tanaka
+    - Soren Bianchi
+    - Noor Iyer
+    - Wesley Nakamura
+    - Zoë Montoya
+    - Delphine Sandoval
+    - Fiona Yamamoto
+    - Theodora Alvarez-Nuñez
+    - Zainab Lindqvist
+    - Quentin Tremblay
+    - Fiona Sutherland
+    - Hannah Delacroix
+    - Dr. Katarina & Tamsin Vasquez
+    - François Zhang
+    - Samuel Okafor
+    - Theodora Zielinski
+    - Dmitri Park
+    - Percival Grayson
+    - Zachary Zielinski
+    - Isidore Novak
+    - Josephine Nguyen
+    - Siobhán Novak
+    - Harriet Moreau
+    - Eleanor Tremblay
+    - Delphine Quinlan
+    - Ximena Kapoor
+    - Ng
+    - Siobhán G. Haddad
+    - Nadia Nguyen
+    - Zainab Tanaka
+    - Priya Müller
+    - Angèle Delacroix
+    - Émile Montoya
+    - Aiden Yamamoto
+    - Ibrahim Ó Briain
+    - Marcus Nakamura
+    - Priya Lemaire
+    - Zoë Alvarez-Nuñez
+    - Harriet Alvarez-Nuñez
+    - Emeka Petrov
+    - Delphine Underwood
+    - Dr. Viktor & Uma Vance
+    - José Vance
+    - Fiona Castellanos
+    - Winifred Sandoval
+    - Soren Ostrander
+    - Beatrice Wójcik
+    - Marcus Vasquez
+    - María Novak
+    - Lucia J. Novak
+    - Farah Bianchi
+    - Zachary Zhang
+    - In memory of Leopold Ivanova
+    - Samuel Vance
+    - François Moreau
+    - Theodora Montoya
+    - Hannah Zielinski
+    - Uma Iyer
+    - Orla Rahman
+    - María T. Moreau
+    - Fiona Nguyen
+    - José Alvarez-Nuñez
+    - Soren Abernathy
+    - Callum Ashworth
+    - Dr. Émile & Søren Zhang
+    - Rania Moreau
+    - The Müller Family
+    - Yara Vance
+    - Ulrich Vasquez
+    - Björn Zielinski
+    - Noor Zielinski
+    - Angèle Müller
+    - Siobhán Delacroix
+    - Eleanor Kapoor
+    - Quentin B. Nguyen
+    - Søren Vasquez
+    - Camille Underwood
+    - Camille Ostrander
+    - Emeka Park
+    - Ulrich Ostrander
+    - Beatrice T. Kapoor
+    - The Iyer Family
+    - Josephine Zhang
+    - Søren Mukherjee
+    - Dr. Viktor & Isidore Lemaire
+    - Oliver J. Ó Briain
+    - Dr. Fiona & François Holloway
+    - Dmitri Nguyen
+    - Björn Hartley
+    - Marcus Mukherjee
+    - Siobhán Underwood
+    - Percival Vasquez
+    - Samuel Brennan
+    - Theodora Petrov
+    - Gideon R. Holloway
+    - François Tanaka
+    - Wesley Ivanova
+    - Søren Ostrander
+    - Marcus Sutherland
+    - Uma Ostrander
+    - Dr. Tamsin & Dmitri Quinlan
+    - Léa Dubois
+    - Isidore Müller
+    - Fiona Petrov
+    - Tamsin Brennan
+    - Ximena Müller
+    - Léa K. Lindqvist
+    - Tamsin Vasquez
+    - Orla Tremblay
+    - Fiona Tremblay
+    - Dr. Zainab & Ximena Alvarez-Nuñez
+    - Quentin K. Holloway
+    - Priya Sandoval
+    - Emeka Dubois
+    - Tamsin Okafor
+    - Dr. Isidore & Émile Oyelaran
+    - Mei Nguyen
+    - In memory of Wesley Iyer
+    - Ximena Montoya
+    - Farah Ashworth
+    - Wesley Tremblay
+    - Rosalind Park
+    - Callum T. Montoya
+    - Li Wei
+    - Kenji Kapoor
+    - Dr. Valentina & Delphine Dubois
+    - Rania Vasquez
+    - Rosalind Müller
+    - Nadia Zielinski
+    - Isidore J. Okafor
+    - Wesley Nguyen
+    - Leopold Oyelaran
+    - Émile Petrov
+    - Dr. Renée & Aiden Lindqvist
+    - Fiona Kowalski
+    - In memory of Aiden Wójcik
+    - The Abernathy Family
+    - Beatrice Alvarez-Nuñez
+    - Ibrahim T. Tanaka
+    - Orla A. Kapoor
+    - Kenji L. Fitzgerald
+    - Emeka Ivanova
+    - Tamsin Jankowski
+    - In memory of Priya Quinlan
+    - Ximena Fitzgerald
+    - Harriet Nakamura
+    - Harriet Kapoor
+    - Quentin Okafor
+    - Percival Rosenthal
+    - Anders Quinlan
+    - Marcus Sandoval
+    - Nadia Kowalski
+    - Hannah D. Moreau
+    - François T. Alvarez-Nuñez
+    - María Kapoor
+    - Kenji Park
+    - Uma Abernathy
+    - Fiona S. Kapoor
+    - Dr. Björn & Émile Haddad
+    - Zainab Bianchi
+    - Mei Tanaka
+    - María Yamamoto
+    - Orla G. Vance
+    - Viktor Tanaka
+    - The Alvarez-Nuñez Family
+    - Rosalind Grayson
+    - Ulrich Yamamoto
+    - Gideon Vasquez
+    - Marcus Moreau
+    - Farah Tanaka
+    - Søren Park
+    - Bridget Nguyen
+    - Wesley S. Dubois
+    - Wesley Grayson
+    - Marcus R. Dubois
+    - In memory of Tamsin Okafor
+    - Siobhán Alvarez-Nuñez
+    - Jun Nguyen
+    - Emeka Oyelaran
+    - Björn Grayson
+    - Noor Castellanos
+    - Percival J. Alvarez-Nuñez
+    - Theodora P. Lindqvist
+    - Percival S. Bianchi
+    - The Ostrander Family
+    - Priya G. Ó Briain
+    - Noor J. Grayson
+    - Josephine Sandoval
+    - Josephine Oyelaran
+    - Ulrich Lemaire
+    - María Park
+    - Gabriel Thorne
+    - Fiona Ashworth
+    - Hannah Nakamura
+    - Harriet Sutherland
+    - Dr. Zainab & Valentina Lindqvist
+    - Orla F. Brennan
+    - In memory of Uma Ó Briain
+    - Siobhán Brennan
+    - Théo Mukherjee
+    - Valentina F. Tremblay
+    - Viktor Underwood
+    - Émile Bianchi
+    - Emeka Zhang
+    - Ximena R. Ivanova
+    - Ximena Novak
+    - Kenji Ivanova
+    - Percival Kowalski
+    - Emeka Kapoor
+    - Yara T. Delacroix
+    - Valentina Moreau
+    - Viktor Montoya
+    - Josephine Wójcik
+    - Katarina L. Haddad
+    - Gabriel A. Yamamoto
+    - Zainab Sutherland
+    - Valentina Sutherland
+    - Søren E. Fitzgerald
+    - Lucia Rahman
+    - Oliver Alvarez-Nuñez
+    - Élodie Bouvier-Lefèvre
+    - Rania Brennan
+    - Gabriel Müller
+    - In memory of Yara Alvarez-Nuñez
+    - Lucia M. Sandoval
+    - Oliver Grayson
+    - Yusuf Iyer
+    - Emeka Bianchi
+    - Jun Ostrander
+    - Dr. Viktor & Ulrich Whitfield
+    - Gideon E. Nguyen
+    - Viktor Mukherjee
+    - Josephine Thorne
+    - Ibrahim Wójcik
+    - Zoë Lemaire
+    - Yara Montoya
+    - In memory of Bridget Jankowski
+    - Nadia Grayson
+    - Anders Kapoor
+    - Dr. Delphine & Ibrahim Alvarez-Nuñez
+    - The Zhang Family
+    - Dr. Yusuf & Percival Hartley
+    - Noor Abernathy
+    - Isidore Sandoval
+    - Rania Vance
+    - Uma T. Petrov
+    - Tamsin Rahman
+    - María Okafor
+    - Priya Tremblay
+    - Nadia Oyelaran
+    - Lucia Bianchi
+    - The Mukherjee Family
+    - Callum Tremblay
+    - Soren Montoya
+    - François Nakamura
+    - Rania Abernathy
+    - Renée Yamamoto
+    - Dr. Dmitri & Emeka Bianchi
+    - Siobhán Abernathy
+    - Uma Rosenthal
+    - Isidore Lindqvist
+    - Oliver Sandoval
+    - Siobhán Grayson
+    - Aiden J. Haddad
+    - Yusuf Zielinski
+    - Theodora Brennan
+    - Zainab Holloway
+    - Winifred Rosenthal
+    - Camille Mukherjee
+    - Rania T. Holloway
+    - Soren Nakamura
+    - In memory of Rania Ó Briain
+    - Aiden Oyelaran
+    - Gabriel Moreau
+    - Priya Nakamura
+    - Samuel K. Novak
+    - Oliver Underwood
+    - Farah Petrov
+    - María E. Wójcik
+    - In memory of Priya Nguyen
+    - In memory of Viktor Petrov
+    - Anders P. Ivanova
+    - Ibrahim Fitzgerald
+    - Farah Brennan
+    - Kenji Whitfield
+    - François Dubois
+    - Dmitri Brennan
+    - Björn Abernathy
+    - Noor Vasquez
+    - Leopold Müller
+    - Ximena Haddad
+    - Zachary Castellanos
+    - Ximena Dubois
+    - François Montoya
+    - Isidore Brennan
+    - François Ivanova
+    - Callum Fitzgerald
+    - Katarina Dubois
+    - Quentin E. Montoya
+    - The Nguyen Family
+    - Noor K. Wójcik
+    - Siobhán Petrov
+    - Bridget Sandoval
+    - Beatrice Tanaka
+    - Dr. José & Marcus Castellanos
+    - Léa Zielinski
+    - Eleanor Bianchi
+    - Dr. Viktor & Siobhán Tanaka
+    - Renée Haddad
+    - Josephine Fitzgerald
+    - Callum Mukherjee
+    - Dr. Aiden & Yara Wójcik
+    - Winifred A. Montoya
+    - Priya Underwood
+    - Dmitri Delacroix
+    - Mei Oyelaran
+    - In memory of Noor Okafor
+    - Łukasz Wiśniewski
+    - Viktor Yamamoto
+    - Dr. François & Tamsin Jankowski
+    - Noor K. Petrov
+    - François Grayson
+    - In memory of Théo Rahman
+    - Kenji Grayson
+    - Leopold Vasquez
+    - Théo Abernathy
+    - Kenji Lindqvist
+    - Beatrice Oyelaran
+    - Théo Tremblay
+    - María L. Grayson
+    - Siobhán Ashworth
+    - In memory of Björn Rahman
+    - Ibrahim Iyer
+    - Jun Abernathy
+    - Valentina D. Oyelaran
+    - Anders Tremblay
+    - Samuel Ashworth
+    - Priya Vance
+    - Beatrice Quinlan
+    - Rosalind Kapoor
+    - Yara Thorne
+    - Noor Oyelaran
+    - Aiden C. Vance
+    - Zainab Ostrander
+    - Émile Rosenthal
+    - Ulrich D. Brennan
+    - Mei Holloway
+    - José Brennan
+    - Fiona Moreau
+    - Mei Petrov
+    - Ibrahim Okafor
+    - Harriet Kowalski
+    - Percival Montoya
+    - Oliver Hartley
+    - Rosalind Moreau
+    - Soren Grayson
+    - Zainab L. Thorne
+    - Wesley Bianchi
+    - Zachary Park
+    - Fiona Kapoor
+    - Percival Holloway
+    - Theodora Whitfield
+    - In memory of Tamsin Grayson
+    - Soren Whitfield
+    - Samuel Petrov
+    - Rosalind Whitfield
+    - Uma Delacroix
+    - Nadia Moreau
+    - Percival Oyelaran
+    - Zoë Zhang
+    - Zachary K. Moreau
+    - José Fitzgerald
+    - Farah Rosenthal
+    - Winifred C. Iyer
+    - Hannah Kapoor
+    - Gabriel Quinlan
+    - Dmitri Okafor
+    - In memory of Zoë Tremblay
+    - Bridget Lindqvist
+    - Ximena Underwood
+    - Katarina Jankowski
+    - Søren Quinlan
+    - Mei Müller
+    - François Zielinski
+    - Ibrahim Nguyen
+    - Theodora E. Lemaire
+    - Noor Petrov
+    - Ibrahim Thorne
+    - Katarina Yamamoto
+    - Dmitri Rosenthal
+    - Rosalind Kowalski
+    - Hannah Ó Briain
+    - Priya Vasquez
+    - Dmitri Ostrander
+    - Ximena E. Quinlan
+    - Leopold Thorne
+    - Dr. Nadia & Ximena Whitfield
+    - Noor Brennan
+    - In memory of Siobhán Fitzgerald
+    - Nadia Brennan
+    - Orla A. Mukherjee
+    - Siobhán Rahman
+    - Delphine Nakamura
+    - Callum Iyer
+    - Quentin F. Holloway
+    - In memory of Camille Lemaire
+    - Dmitri Sandoval
+    - Ibrahim R. Ostrander
+    - Leopold Hartley
+    - Gabriel Brennan
+    - Angèle Vasquez
+    - Gideon T. Castellanos
+    - Rosalind Nakamura
+    - Ximena Grayson
+    - Sigrún Jónsdóttir
+    - Beatrice S. Mukherjee
+    - Jun Sandoval
+    - François Okafor
+    - Rosalind Holloway
+    - Dr. François & Emeka Wójcik
+    - Dmitri Mukherjee
+    - Bridget K. Oyelaran
+    - Dr. Renée & Samuel Hartley
+    - Leopold Yamamoto
+    - Viktor Abernathy
+    - Callum Hartley
+    - Søren J. Yamamoto
+    - Zainab Wójcik
+    - Kenji Underwood
+    - Valentina Grayson
+    - Emeka J. Ó Briain
+    - Émile Kapoor
+    - Ulrich Okafor
+    - Mei Sutherland
+    - Björn Fitzgerald
+    - Anders K. Kowalski
+    - Isidore Rahman
+    - Viktor Holloway
+    - Soren Kowalski
+    - Ibrahim Dubois
+    - Percival Lemaire
+    - Anders Whitfield
+    - Dmitri Ó Briain
+    - Kenji Petrov
+    - Valentina Müller
+    - María Quinlan
+    - Camille Yamamoto
+    - Farah Abernathy
+    - Katarina K. Wójcik
+    - Ibrahim Müller
+    - Quentin Alvarez-Nuñez
+    - Katarina S. Okafor
+    - Ulrich Zhang
+    - Oliver Sutherland
+    - Gabriel Fitzgerald
+    - Dr. Ximena & Nadia Rahman
+    - In memory of Hannah Castellanos
+    - Angèle Kowalski
+    - Dr. Gabriel & Anders Nakamura
+    - Isidore Bianchi
+    - Callum Grayson
+    - Beatrice Holloway
+    - Viktor Ivanova
+    - Wesley H. Zielinski
+    - Delphine T. Thorne
+    - Fiona Abernathy
+    - Mei M. Brennan
+    - Kenji Zielinski
+    - Callum G. Holloway
+    - Quentin Thorne
+    - Dr. Aiden & Hannah Zielinski
+    - Aiden R. Alvarez-Nuñez
+    - The Ashworth Family
+    - Marcus Thorne
+    - In memory of Ibrahim Brennan
+    - Émile Haddad
+    - Beatrice Vasquez
+    - Rosalind Lemaire
+    - Beatrice Hartley
+    - Jun Fitzgerald
+    - Émile Moreau
+    - Samuel B. Ostrander
+    - Leopold Delacroix
+    - Noor J. Zielinski
+    - Dr. Valentina & Zainab Moreau
+    - Zoë Holloway
+    - Delphine Bianchi
+    - Hannah Quinlan
+    - Farah Holloway
+    - The Novak Family
+    - Bridget Ó Briain
+    - Ximena D. Ostrander
+    - Dr. Ximena & Björn Montoya
+    - Samuel Nakamura
+    - Yusuf Kapoor
+    - María Brennan
+    - Quentin Abernathy
+    - Ibrahim Jankowski
+    - Valentina Okafor
+    - Fiona S. Castellanos
+    - Ximena Abernathy
+    - Theodora E. Oyelaran
+    - Viktor Vasquez
+    - Gabriel Grayson
+    - Dr. Kenji & Nadia Petrov
+    - Noor Novak
+    - Théo Sandoval
+    - Viktor Müller
+    - Siobhán P. Thorne
+    - Viktor Ferreira
+    - Gideon Müller
+    - Mr. & Mrs. Alexander Hamilton-Reyes
+    - José F. Okafor
+    - Bridget Haddad
+    - Émile Zhang
+    - Delphine Abernathy
+    - In memory of Anders Müller
+    - Mei Novak
+    - Angèle Zhang
+    - Aiden Petrov
+    - Leopold Underwood
+    - Dr. Jun & Yara Ivanova
+    - Delphine Holloway
+    - Ximena Vasquez
+    - Nadia Lemaire
+    - Siobhán Ferreira
+    - Dr. Marcus & Théo Nguyen
+    - Winifred Nakamura
+    - Callum Brennan
+    - Dr. Théo & Bridget Nguyen
+    - Léa Tremblay
+    - Valentina Ostrander
+    - Farah Yamamoto
+    - Farah Ferreira
+    - Wesley Abernathy
+    - Bridget Thorne
+    - Jun Haddad
+    - Søren Jankowski
+    - Émile D. Brennan
+    - Josephine E. Ó Briain
+    - Émile Okafor
+    - Rosalind Bianchi
+    - Angèle Mukherjee
+    - In memory of Marcus Ó Briain
+    - Beatrice Okafor
+    - Callum Moreau
+    - Ibrahim F. Alvarez-Nuñez
+    - The Tanaka Family
+    - The Petrov Family
+    - Delphine Delacroix
+    - Winifred Müller
+    - Uma Dubois
+    - Samuel Ó Briain
+    - Katarina G. Müller
+    - Fiona Ó Briain
+    - Rania Rosenthal
+    - François Ashworth
+    - Zachary Novak
+    - The Underwood Family
+    - Tamsin H. Haddad
+    - Farah Novak
+    - Valentina C. Nguyen
+    - Winifred L. Ashworth
+    - Zainab Kapoor
+    - Ximena G. Yamamoto
+    - Jun Mukherjee
+    - Uma Ashworth
+    - Théo A. Holloway
+    - Siobhán Hartley
+    - Søren Abernathy
+    - Léa T. Thorne
+    - Viktor Sandoval
+    - Camille Hartley
+    - Mei Grayson
+    - Katarina Park
+    - Jun Montoya
+    - Nadia D. Rahman
+    - Zoë Tremblay
+    - María Zhang
+    - The Lemaire Family
+    - Priya A. Underwood
+    - Quentin Sutherland
+    - Quentin F. Ashworth
+    - Camille Nakamura
+    - Priya Bianchi
+    - Farah Park
+    - Rania Fitzgerald
+    - Dr. María & Jun Park
+    - Léa Bianchi
+    - Soren H. Underwood
+    - Yara Sutherland
+    - Soren Yamamoto
+    - Katarina Zhang
+    - Dr. Zainab & Aiden Sutherland
+    - Isidore Petrov
+    - Noor Montoya
+    - Delphine Oyelaran
+    - Valentina Abernathy
+    - Ibrahim Zhang
+    - Mei C. Yamamoto
+    - Léa Lemaire
+    - Marcus Quinlan
+    - Percival A. Quinlan
+    - Orla L. Abernathy
+    - Katarina Rahman
+    - Winifred Underwood
+    - Emeka L. Rosenthal
+    - Gideon P. Kowalski
+    - The Okonkwo-Adeyemi Foundation for the Arts
+    - Leopold Rahman
+    - Jun Ashworth
+    - Samuel Castellanos
+    - Dr. Wesley & Orla Iyer
+    - Émile Lemaire
+    - Angèle Sutherland
+    - In memory of Søren Mukherjee
+    - Valentina Ferreira
+    - Yusuf Vance
+    - In memory of Isidore Tremblay
+    - Siobhán Wójcik
+    - Ximena Ostrander
+    - Zachary Holloway
+    - Samuel Lemaire
+    - Percival Sutherland
+    - Ibrahim Castellanos
+    - Priya Iyer
+    - Orla Brennan
+    - Zachary Ostrander
+    - Ulrich Fitzgerald
+    - Angèle Rosenthal
+    - Farah Vance
+    - Théo Alvarez-Nuñez
+    - Soren Nguyen
+    - Camille Whitfield
+    - Harriet Ashworth
+    - Zachary H. Müller
+    - Emeka A. Kapoor
+    - Bridget S. Thorne
+    - Camille Bianchi
+    - Dmitri Sutherland
+    - Uma H. Rahman
+    - Beatrice Fitzgerald
+    - Katarina Delacroix
+    - Ibrahim Abernathy
+    - Yara Alvarez-Nuñez
+    - The Ivanova Family
+    - Hannah Underwood
+    - Rosalind Zielinski
+    - Valentina Iyer
+    - Léa Underwood
+    - In memory of Rania Yamamoto
+    - Mei H. Ashworth
+    - Yara Tanaka
+    - Siobhán L. Ó Briain
+    - In memory of Rosalind Okafor
+    - Rania Delacroix
+    - Theodora Ashworth
+    - Gabriel Tanaka
+    - Soren Lindqvist
+    - Quentin Quinlan
+    - Fiona Whitfield
+    - Aiden Holloway
+    - Kenji L. Okafor
+    - Zoë Ivanova
+    - Gideon S. Park
+    - Dr. Camille & Theodora Bianchi
+    - Mei Vasquez
+    - Katarina R. Alvarez-Nuñez
+    - Yara H. Fitzgerald
+    - Oliver Kapoor
+    - Viktor Nakamura
+    - Théo B. Zhang
+    - Bridget Nakamura
+    - Émile Alvarez-Nuñez
+    - Winifred Ostrander
+    - Léa M. Ó Briain
+    - Winifred Iyer
+    - François Tremblay
+    - Priya Kapoor
+    - Theodora Vance
+    - Farah Kowalski
+    - Mei Rosenthal
+    - Gabriel Holloway
+    - Rosalind Rosenthal
+    - Zainab Brennan
+    - José Rahman
+    - Theodora Ostrander
+    - Gabriel P. Park
+    - Eleanor Ivanova
+    - Ulrich D. Oyelaran
+    - François Holloway
+    - Leopold Nakamura
+    - The Bianchi Family
+    - Percival Thorne
+    - Gabriel M. Fitzgerald
+    - Camille Sandoval
+    - Noor Jankowski
+    - Leopold Dubois
+    - Percival Iyer
+    - Theodora Wójcik
+    - Bridget F. Zhang
+    - Gabriel Iyer
+    - Björn S. Nguyen
+    - Anders Abernathy
+    - Jun Delacroix
+    - Zoë
+    - Farah Vasquez
+    - Ulrich Hartley
+    - Priya Ashworth
+    - Josephine Brennan
+    - Soren Quinlan
+    - Lucia Wójcik
+    - Soren Fitzgerald
+    - Dr. Ibrahim & Émile Jankowski
+    - Renée Sutherland
+    - Samuel Moreau
+    - Harriet Castellanos
+    - Mei Kapoor
+    - José Ferreira
+    - In memory of Winifred Ashworth
+    - Valentina Zielinski
+    - Oliver T. Sutherland
+    - Isidore Quinlan
+    - Zachary J. Wójcik
+    - Rania Montoya
+    - Quentin Kapoor
+    - Théo Moreau
+    - Uma Quinlan
+    - Isidore Mukherjee
+    - Quentin Ostrander
+    - Delphine Lemaire
+    - Zainab Dubois
+    - Delphine Sutherland
+    - Leopold Alvarez-Nuñez
+    - Viktor Hartley
+    - Yara Rahman
+    - In memory of Kenji Grayson
+    - Oliver Nguyen
+    - François Hartley
+    - Camille Brennan
+    - Emeka H. Delacroix
+    - Renée Ferreira
+    - Yusuf G. Holloway
+    - Beatrice Whitfield
+    - Zainab Petrov
+    - Ximena G. Müller
+    - Renée Kowalski
+    - Dr. Valentina & Ibrahim Zielinski
+    - Siobhán Nakamura
+    - Ulrich B. Nguyen
+    - Beatrice Nguyen
+    - Lucia L. Bianchi
+    - Zoë Grayson
+    - María Nakamura
+    - Oliver Vance
+    - Viktor Bianchi
+    - Winifred F. Kapoor
+    - Siobhán R. Zhang
+    - Ulrich Quinlan
+    - Émile Müller
+    - Harriet Ferreira
+    - Isidore P. Nguyen
+    - Søren Lindqvist
+    - Zoë Mukherjee
+    - Dmitri Kapoor
+    - In memory of Bridget Delacroix
+    - The Whitfield Family
+    - Bridget Ferreira
+    - Ulrich Castellanos
+    - Dr. Katarina & Tamsin Underwood
+    - In memory of Farah Grayson
+    - Zainab Rosenthal
+    - Theodora G. Zhang
+    - Rosalind Dubois
+    - Valentina T. Quinlan
+    - Viktor Alvarez-Nuñez
+    - Fiona Vance
+    - In memory of Siobhán Sutherland
+    - Dr. Björn & Rosalind Kapoor
+    - Dr. Søren & Rosalind Delacroix
+    - Wesley Oyelaran
+    - Wesley Sutherland
+    - Orla Mukherjee
+    - Harriet Quinlan
+    - Émile Grayson
+    - Callum Haddad
+    - Kenji Kowalski
+    - Nadia J. Haddad
+    - Zachary Petrov
+    - Yara D. Vance
+    - Farah H. Moreau
+    - Soren Sandoval
+    - Gideon Montoya
+    - Zoë Zielinski
+    - Orla Ashworth
+    - In memory of Yusuf Rahman
+    - Theodora Lemaire
+    - Kenji Vasquez
+    - Katarina Fitzgerald
+    - The Fitzgerald Family
+    - Camille Iyer
+    - Oliver F. Hartley
+    - In memory of Eleanor Rigby
+    - Zachary Tanaka
+    - Renée Hartley
+    - Ibrahim Petrov
+    - Samuel G. Ferreira
+    - In memory of Søren Nguyen
+    - Ximena Tremblay
+    - Wesley Park
+    - Kenji Thorne
+    - Théo Fitzgerald
+    - Dr. Farah & Jun Montoya
+    - In memory of Renée Müller
+    - Katarina Oyelaran
+    - Marcus Delacroix
+    - Dr. Björn & Emeka Castellanos
+    - Dmitri Fitzgerald
+    - Valentina Rahman
+    - Isidore C. Brennan
+    - Farah H. Petrov
+    - Angèle Bianchi
+    - Bridget Yamamoto
+    - Dmitri H. Nakamura
+    - Anders Underwood
+    - Ibrahim Haddad
+    - Leopold Ashworth
+    - Anders Jankowski
+    - Dr. Delphine & Farah Haddad
+    - Camille Rahman
+    - In memory of María Ashworth
+    - Angèle Park
+    - Zachary Tremblay
+    - Bridget Whitfield
+    - Noor Ostrander
+    - Theodora Rahman
+    - Gabriel Nguyen
+    - Isidore Kowalski
+    - Léa Sandoval
+    - Eleanor Ashworth
+    - Farah A. Kowalski
+    - Nadia Montoya
+    - Noor Park
+    - Søren Whitfield
+    - Uma G. Fitzgerald
+    - Kenji Yamamoto
+    - Gideon L. Müller
+    - Noor Delacroix
+    - Soren B. Nguyen
+    - In memory of Théo Haddad
+    - Angèle D. Delacroix
+    - Théo Delacroix
+    - Katarina Montoya
+    - Nadia H. Underwood
+    - Lucia Hartley
+    - Eleanor Nakamura
+    - Priya Novak
+    - Delphine Alvarez-Nuñez
+    - Eleanor Rahman
+    - Emeka Ashworth
+    - Hannah K. Thorne
+    - Valentina Novak
+    - Callum Ostrander
+    - Theodora E. Alvarez-Nuñez
+    - Farah Underwood
+    - Zoë Fitzgerald
+    - Renée Tremblay
+    - Siobhán Holloway
+    - Nadia J. Sandoval
+    - Yusuf Lemaire
+    - Samuel Whitfield
+    - María Whitfield
+    - Anders Moreau
+    - Lucia Zielinski
+    - Aiden R. Mukherjee
+    - Siobhán Tanaka
+    - Rania S. Vance
+    - Hannah Whitfield
+    - Hannah Vasquez
+    - Dr. Valentina & Soren Novak
+    - Lucia Ferreira
+    - Anders Park
+    - Hannah Müller
+    - Zainab Hartley
+    - Gideon Moreau
+    - Mei G. Park
+    - Beatrice Park
+    - Zainab Mukherjee
+    - The Hartley Family
+    - Uma Tremblay
+    - Renée Whitfield
+    - Björn R. Rahman
+    - Katarina Vasquez
+    - Wesley Ashworth
+    - María Lindqvist
+    - Fiona Lemaire
+    - Marcus C. Tanaka
+    - Hannah G. Ostrander
+    - Valentina Vasquez
+    - Chloé O’Sullivan
+    - Katarina Grayson
+    - Katarina Nguyen
+    - Eleanor S. Yamamoto
+    - Marcus Haddad
+    - Katarina Nakamura
+    - Priya Tanaka
+    - Percival Novak
+    - Rosalind Tremblay
+    - Aiden Zielinski
+    - Léa Hartley
+    - Hannah Yamamoto
+    - Zachary Sutherland
+    - Priya Dubois
+    - Emeka Alvarez-Nuñez
+    - Noor Nakamura
+    - Björn Petrov
+    - Percival Rahman
+    - Leopold Sutherland
+    - Fiona Bianchi
+    - Josephine Rahman
+    - Eleanor Iyer
+    - Björn Alvarez-Nuñez
+    - In memory of Aiden Castellanos
+    - Angèle G. Bianchi
+    - Zachary Ferreira
+    - Dr. Zachary & Leopold Tanaka
+    - Winifred Castellanos
+    - Valentina Quinlan
+    - Rania Nguyen
+    - Samuel Ostrander
+    - Percival F. Underwood
+    - The Vance Family
+    - Zainab Ferreira
+    - Søren Nakamura
+    - Yusuf Holloway
+    - Nadia M. Hartley
+    - Ibrahim Nakamura
+    - Hannah Dubois
+    - Priya Yamamoto
+    - Uma Hartley
+    - María Tremblay
+    - Ulrich Brennan
+    - Anders L. Iyer
+    - Dr. Gideon & Lucia Montoya
+    - Zoë J. Sutherland
+    - Ulrich Oyelaran
+    - Émile Thorne
+    - Marcus Tanaka
+    - Eleanor R. Park
+    - Dr. Viktor & Camille Alvarez-Nuñez
+    - Delphine Zielinski
+    - Yara Tremblay
+    - Zachary L. Vasquez
+    - Zainab Whitfield
+    - Gabriel Dubois
+    - Percival Mukherjee
+    - Beatrice Castellanos
+    - Leopold L. Zhang
+    - Josephine Rosenthal
+    - Théo Okafor
+    - Oliver Haddad
+    - Angèle Vance
+    - Beatrice Nakamura
+    - Ibrahim Grayson
+    - The Okafor Family
+    - Renée A. Castellanos
+    - Priya G. Tanaka
+    - Katarina Petrov
+    - Noor T. Nakamura
+    - Björn Rahman
+    - Callum Thorne
+    - Ximena Brennan
+    - Fiona H. Vasquez
+    - Nadia Rahman
+    - Yara Petrov
+    - Kenji Quinlan
+    - Wesley Zielinski
+    - Yara Abernathy
+    - Hannah Ivanova
+    - Rania B. Mukherjee
+    - Gideon Rosenthal
+    - Dr. Anders & Josephine Grayson
+    - Gideon Mukherjee
+    - José Petrov
+    - In memory of Callum Thorne
+    - Ibrahim Tremblay
+    - Léa Ó Briain
+    - Renée P. Underwood
+    - María Zielinski
+    - Émile Sutherland
+    - Soren Hartley
+    - Theodora Mukherjee
+    - Gideon Abernathy
+    - Rosalind Sandoval
+    - Oliver Ashworth
+    - Ulrich Vance
+    - D’Arcy & Associates
+    - Søren Kowalski
+    - Priya Petrov
+    - Beatrice M. Ó Briain
+    - Angèle P. Sutherland
+    - Yusuf Dubois
+    - Uma Ivanova
+    - Yusuf Bianchi
+    - Orla H. Ivanova
+    - Marcus Oyelaran
+    - Renée Rahman
+    - Dmitri H. Holloway
+    - Quentin Hartley
+    - Aiden Bianchi
+    - Wesley Vasquez
+    - Eleanor S. Grayson
+    - Nadia Ostrander
+    - Dr. Gabriel & Camille Rosenthal
+    - Gideon Holloway
+    - Theodora Kapoor
+    - Angèle Nguyen
+    - María Alvarez-Nuñez
+    - Oliver Nakamura
+    - Ibrahim Ferreira
+    - Zachary Bianchi
+    - Harriet Holloway
+    - Renée Okafor
+    - Josephine Petrov
+    - Farah Delacroix
+    - Oliver Müller
+    - Isidore L. Ivanova
+    - Callum E. Zielinski
+    - Mei Dubois
+    - Oliver Zhang
+    - Ximena Hartley
+    - Viktor Iyer
+    - Gideon Park
+    - Bridget Quinlan
+    - Orla Delacroix
+    - Léa Vasquez
+    - Soren Ferreira
+    - Dr. François & Orla Tanaka
+    - Aiden Grayson
+    - Björn Moreau
+    - Leopold Mukherjee
+    - In memory of Søren Brennan
+    - François Wójcik
+    - Noor Whitfield
+    - Mei P. Ferreira
+    - Wesley Ó Briain
+    - Isidore Montoya
+    - Marcus Kapoor
+    - In memory of Delphine Müller
+    - Nadia Whitfield
+    - Nadia Nakamura
+    - Tamsin Bianchi
+    - Eleanor Wójcik
+    - Dr. Delphine & Delphine Sutherland
+    - Renée Tanaka
+    - Yara Delacroix
+    - María Hartley
+    - Orla Whitfield
+    - Priya Thorne
+    - Léa Abernathy
+    - Uma Müller
+    - Quentin Vance
+    - Dr. Siobhán & Björn Bianchi
+    - Noor Lemaire
+    - Valentina Nakamura
+    - Ulrich Sutherland
+    - Zoë Ferreira
+    - Samuel Vasquez
+    - Wesley Lindqvist
+    - José Dubois
+    - Callum Sutherland
+    - In memory of Zachary Bianchi
+    - Gideon Nguyen
+    - Rosalind Ó Briain
+    - In memory of Harriet Holloway
+    - Leopold S. Zielinski
+    - Winifred Vasquez
+    - Zoë Ostrander
+    - Delphine Rosenthal
+    - Dr. José & Callum Zielinski
+    - Theodora Yamamoto
+    - Yara Nakamura
+    - José Park
+    - Bridget Grayson
+    - Dr. Eleanor & Zoë Grayson
+    - Bridget Kowalski
+    - Noor E. Nakamura
+    - Farah Okafor
+    - Isidore Grayson
+    - Lucia Castellanos
+    - Samuel H. Hartley
+    - Rania Sandoval
+    - In memory of Farah Okafor
+    - Soren B. Underwood
+    - Dr. Björn & Katarina Thorne
+    - Beatrice Sandoval
+    - Winifred Ferreira
+    - José Montoya
+    - Samuel Montoya
+    - Wesley Zhang
+    - Zainab Lemaire
+    - Dmitri Holloway
+    - Yara Quinlan
+    - Callum Alvarez-Nuñez
+    - Wesley F. Okafor
+    - Hannah Vance
+    - François Iyer
+    - Yusuf B. Ferreira
+    - Harriet R. Vasquez
+    - Tamsin J. Holloway
+    - Dr. Björn & Isidore Petrov
+    - Ulrich Dubois
+    - Léa Delacroix
+    - Søren Brennan
+    - François Mukherjee
+    - Quentin Ó Briain
+    - Beatrice Petrov
+    - Tamsin Grayson
+    - Eleanor Grayson
+    - Dmitri Müller
+    - Gideon Hartley
+    - Samuel Yamamoto
+    - Beatrice Ferreira
+    - Noor Fitzgerald
+    - Rosalind Zhang
+    - Dr. Leopold & Valentina Grayson
+    recovering: false
+    hash: 4e2d8041603c3000701b1d2a5c2649692f9a10af
+    gen: 1
+  tdn_ref: project1/river_sanctuary/feed.tdn
+- name: names
+  type: baseCOMP
+  position: [2000, -3000]
+  storage:
+    cfg:
+      NL: 3
+      LP: 104
+      Ltot: 376476
+      EM: 64
+      PAGEW: 1984
+      ATLW: 15872
+      ATLH: 15312
+      pitch: 80.0009964802
+      capC: 20.5
+      WCAP: 1250
+      x_height: 35
+      cap: 47
+      font: Inter SemiBold
+    path_stats:
+      csv_z_span:
+        $type: tuple
+        $value: [0.0978, 2.2]
+      x0: 484.7584499802
+      x1: 4385.9718951642
+      zref: 14.4865451742
+      NL: 3
+      LP: 104
+      size: 1.1000000238
+  tdn_ref: project1/river_sanctuary/names.tdn
+- name: aa_post
+  type: antialiasTOP
+  position: [1800, -3400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - toon_stylize
+- name: contract
+  type: baseCOMP
+  position: [2000, -2000]
+  tdn_ref: project1/river_sanctuary/contract.tdn
+- name: geo_flora
+  type: geometryCOMP
+  parameters:
+    material: /project1/river_sanctuary/mat_flora
+    render: false
+  position: [800, 1000]
+  tdn_ref: project1/river_sanctuary/geo_flora.tdn
+- name: geo_water
+  type: geometryCOMP
+  parameters:
+    material: /project1/river_sanctuary/mat_water
+  position: [600, 1000]
+  tdn_ref: project1/river_sanctuary/geo_water.tdn
+- name: light_env
+  type: environmentlightCOMP
+  parameters:
+    dimmer: 1.4
+    envlightmap: bg_env_ramp
+  position: [0, 200]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/river_sanctuary/light_env.tdn
+- name: light_rim
+  type: lightCOMP
+  parameters:
+    rx: -25
+    ry: 150
+    dimmer: 0.6
+    lighttype: distant
+    wcolorr: 0.85
+    wcolorg: 0.95
+  position: [800, 200]
+  tdn_ref: project1/river_sanctuary/light_rim.tdn
+- name: light_sky
+  type: lightCOMP
+  parameters:
+    rx: 60
+    ry: -40
+    cr: 0.8
+    cg: 0.9
+    dimmer: 0.9
+    lighttype: distant
+    wcolorr: 0.7
+    wcolorg: 0.85
+  position: [400, 200]
+  tdn_ref: project1/river_sanctuary/light_sky.tdn
+- name: light_sun
+  type: lightCOMP
+  parameters:
+    rx: -45
+    ry: 30
+    cg: 0.98
+    cb: 0.9
+    dimmer: 1.3
+    lighttype: distant
+    wcolorg: 0.96
+    wcolorb: 0.9
+  position: [200, 200]
+  tdn_ref: project1/river_sanctuary/light_sun.tdn
+- name: mat_flora
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.84
+    basecolorg: 0.66
+    basecolorb: 0.69
+    specularlevel: 0.5
+    metallic: 0
+    roughness: 0.35
+    emitr: 1.26
+    emitg: 0.99
+    emitb: 1.035
+    alphaside: 1
+  position: [800, 600]
+- name: mat_water
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.12
+    basecolorg: 0.52
+    basecolorb: 0.46
+    specularlevel: 0.3
+    metallic: 0
+    roughness: 0.08
+    normalmap: /project1/river_sanctuary/norm_water_waves
+    bumpscale: 0.25
+    alphafront: 0.58
+    alphaside: 0.92
+    blending: true
+  sequences:
+    rimlight:
+    - enable: true
+      colorr: 0.95
+      colorg: 0.98
+      colorb: 0.9
+      width: 0.4
+      strength: 1.4
+  position: [600, 600]
+- name: out_depth
+  type: outTOP
+  position: [1400, -900]
+  inputs:
+  - depth_scene
+- name: render_3d
+  type: renderTOP
+  parameters:
+    camera: =op(parent().par.Activecamera.eval())
+    geometry: geo_water geo_ornament geo_riverbed geo_floating_blooms contract/g_* geo_floating_pads
+    lights: light_*
+    antialias: aa8
+    resolutionw: 4590
+    resolutionh: 960
+    format: rgba16float
+  position: [0, -600]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: sel_names
+  type: selectTOP
+  parameters:
+    top: names/out_names
+  position: [800, -1300]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: out_beauty
+  type: outTOP
+  position: [200, -600]
+  inputs:
+  - switch_source
+- name: out_donors
+  type: outTOP
+  position: [1000, -1100]
+  inputs:
+  - sel_names
+- name: plate_blur
+  type: blurTOP
+  parameters:
+    size: 6
+  flags:
+  - bypass
+  position: [1200, -3400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - plate_down
+- name: plate_down
+  type: resolutionTOP
+  parameters:
+    outputresolution: custom
+    resolutionw: 1148
+    resolutionh: 240
+  flags:
+  - bypass
+  position: [1000, -3400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: bg_env_ramp
+  type: rampTOP
+  parameters:
+    resolutionw: 2048
+    resolutionh: 1024
+  position: [-200, 200]
+- name: bg_sky_ramp
+  type: rampTOP
+  parameters:
+    resolutionw: 4590
+    resolutionh: 960
+  position: [1000, 200]
+- name: cam_topdown
+  type: cameraCOMP
+  parameters:
+    tz: 30
+    rx: 90
+    projection: ortho
+    orthowidth: 60
+  position: [200, -200]
+  tdn_ref: project1/river_sanctuary/cam_topdown.tdn
+- name: depth_scene
+  type: depthTOP
+  parameters:
+    op: render_3d
+    pixelformat: r32float
+    depthspace: reranged
+    rangefrom1: 0.5
+    rangefrom2: 35
+    format: rgba32float
+  position: [1200, -3800]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: text_lane_0
+  type: textTOP
+  parameters:
+    text: =op('table_donors')[1, 'names']
+    fontsizey: 16
+    positionx: =0.5 + math.sin(absTime.seconds * 0.008 + 0.0) * 0.08
+    positiony: 0.2
+  position: [200, -1000]
+- name: text_lane_1
+  type: textTOP
+  parameters:
+    text: =op('table_donors')[2, 'names']
+    fontsizey: 18
+    positionx: =0.5 + math.sin(absTime.seconds * 0.011 + 1.5) * 0.08
+    positiony: 0.38
+  position: [200, -1200]
+- name: text_lane_2
+  type: textTOP
+  parameters:
+    text: =op('table_donors')[3, 'names']
+    fontsizey: 16
+    positionx: =0.5 + math.sin(absTime.seconds * 0.014 + 3.0) * 0.08
+    positiony: 0.56
+  position: [400, -1000]
+- name: text_lane_3
+  type: textTOP
+  parameters:
+    text: =op('table_donors')[4, 'names']
+    fontsizey: 16
+    positionx: =0.5 + math.sin(absTime.seconds * 0.017 + 4.5) * 0.08
+    positiony: 0.74
+  position: [400, -1200]
+- name: dat_env_keys
+  type: tableDAT
+  parameters:
+    file: project1/river_sanctuary/dat_env_keys.tsv
+  position: [-200, 300]
+- name: dat_sky_keys
+  type: tableDAT
+  parameters:
+    file: project1/river_sanctuary/dat_sky_keys.tsv
+  position: [-400, 200]
+- name: geo_boulders
+  type: geometryCOMP
+  parameters:
+    tx: -0.000204682
+    tz: 0.02861
+    ry: -0.819643
+    material: /project1/river_sanctuary/mat_boulders
+    render: false
+  position: [200, 1000]
+  tdn_ref: project1/river_sanctuary/geo_boulders.tdn
+- name: geo_dressing
+  type: geometryCOMP
+  parameters:
+    material: /project1/river_sanctuary/mat_dressing
+    render: false
+  position: [1000, 1000]
+  tdn_ref: project1/river_sanctuary/geo_dressing.tdn
+- name: geo_ornament
+  type: geometryCOMP
+  parameters:
+    material: /project1/river_sanctuary/mat_ornament
+  position: [1400, 1000]
+  tdn_ref: project1/river_sanctuary/geo_ornament.tdn
+- name: geo_riverbed
+  type: geometryCOMP
+  parameters:
+    material: contract/mat_terrain
+  position: [0, 1000]
+  tdn_ref: project1/river_sanctuary/geo_riverbed.tdn
+- name: geo_terraces
+  type: geometryCOMP
+  parameters:
+    material: /project1/river_sanctuary/mat_terraces
+    render: false
+  position: [400, 1000]
+  tdn_ref: project1/river_sanctuary/geo_terraces.tdn
+- name: mat_boulders
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.06
+    basecolorg: 0.08
+    basecolorb: 0.1
+    specularlevel: 0.6
+    metallic: 0
+    roughness: 0.26
+    alphaside: 1
+  position: [200, 600]
+- name: mat_dressing
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.18
+    basecolorg: 0.35
+    basecolorb: 0.22
+    specularlevel: 0.35
+    roughness: 0.45
+    emitr: 0.08
+    emitg: 0.14
+    emitb: 0.1
+  position: [1000, 600]
+- name: mat_ornament
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.18
+    basecolorg: 0.42
+    basecolorb: 0.22
+    specularlevel: 0.35
+    metallic: 0
+    roughness: 0.45
+    emitr: 0.12
+    emitg: 0.2
+    emitb: 0.14
+  position: [1400, 600]
+- name: mat_riverbed
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.05
+    basecolorg: 0.07
+    basecolorb: 0.09
+    specularlevel: 0.5
+    metallic: 0
+    roughness: 0.32
+    alphaside: 1
+  position: [0, 600]
+- name: mat_terraces
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.08
+    basecolorg: 0.09
+    basecolorb: 0.12
+    specularlevel: 0.4
+    metallic: 0
+    roughness: 0.55
+    alphaside: 1
+  position: [400, 600]
+- name: out_caustics
+  type: outTOP
+  position: [1200, -700]
+  inputs:
+  - level_caustics
+- name: table_donors
+  type: tableDAT
+  parameters:
+    file: project1/river_sanctuary/table_donors.tsv
+  position: [0, -1100]
+- name: toon_stylize
+  type: glslTOP
+  parameters:
+    pixeldat: toon_stylize_px
+    computedat: toon_stylize_compute
+    outputresolution: custom
+    resolutionw: 4590
+    resolutionh: 960
+    format: rgba8fixed
+  sequences:
+    vec:
+    - name: uToon
+      valuex: 4
+      valuey: 0.12
+      valuez: 0.3
+      valuew: 0.78
+    - name: uPlate
+      valuex: 1.5
+      valuey: 0.3
+    - name: uInk
+      valuex: 0.16
+      valuey: 2
+      valuez: 0.75
+    - name: uDepth
+      valuex: 0.03
+      valuey: 0.8
+      valuez: 1
+      valuew: 1
+  position: [1600, -3400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - comp_scene_bg
+  - depth_scene
+- name: cam_moon_gate
+  type: cameraCOMP
+  parameters:
+    tx: -10.5
+    ty: -3.5
+    tz: 2.4
+    rx: 75
+    rz: -22
+    fov: 68
+  position: [-400, -200]
+  tdn_ref: project1/river_sanctuary/cam_moon_gate.tdn
+- name: cam_panoramic
+  type: cameraCOMP
+  parameters:
+    ty: -17.5
+    tz: 6.2
+    rx: 72
+    fov: 65.47
+    focal: 20
+  position: [0, -200]
+  tdn_ref: project1/river_sanctuary/cam_panoramic.tdn
+- name: comp_all_text
+  type: compositeTOP
+  parameters:
+    operand: screen
+  position: [600, -1100]
+  inputs:
+  - text_lane_0
+  - text_lane_1
+  - text_lane_2
+  - text_lane_3
+- name: comp_caustics
+  type: compositeTOP
+  position: [600, -600]
+  inputs:
+  - noise_caustic_fine
+  - noise_caustic_swell
+- name: comp_scene_bg
+  type: overTOP
+  parameters:
+    resolutionw: 4590
+    resolutionh: 960
+  position: [1200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - render_3d
+  - bg_sky_ramp
+- name: switch_source
+  type: switchTOP
+  parameters:
+    index: =0 if op('..').par.Sourcemode == 'procedural' else 1
+  position: [800, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - aa_post
+  - spout_blender_live
+- name: table_bg_keys
+  type: tableDAT
+  parameters:
+    file: project1/river_sanctuary/table_bg_keys.tsv
+  position: [1000, 300]
+- name: comp_spot_text
+  type: compositeTOP
+  position: [800, -1100]
+  inputs:
+  - comp_all_text
+  - circle_spotlight
+- name: geo_structures
+  type: geometryCOMP
+  parameters:
+    material: /project1/river_sanctuary/mat_structures
+    render: false
+  position: [1200, 1000]
+  tdn_ref: project1/river_sanctuary/geo_structures.tdn
+- name: level_caustics
+  type: levelTOP
+  parameters:
+    brightness1: =me.parent().par.Causticsintensity.eval()
+    gamma1: 1.2
+    opacity: 0.6
+  position: [1000, -600]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - comp_caustics
+- name: mat_structures
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.25
+    basecolorg: 0.28
+    basecolorb: 0.32
+    specularlevel: 0.4
+    roughness: 0.55
+  position: [1200, 600]
+- name: slope_caustics
+  type: slopeTOP
+  parameters:
+    strength: 1.8
+  position: [800, -600]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - comp_caustics
+- name: toon_stylize_px
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/toon_stylize_px.py
+    language: python
+  position: [1200, -3600]
+  tags:
+  - py
+- name: circle_spotlight
+  type: circleTOP
+  parameters:
+    radiusx: 0.35
+    fillcolorg: 0.95
+    fillcolorb: 0.85
+    fillalpha: 0.45
+    softness: 0.85
+    outputresolution: custom
+    resolutionw: 4590
+    resolutionh: 960
+  position: [800, -1000]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: light_dwell_spot
+  type: lightCOMP
+  parameters:
+    ty: 1.5
+    tz: 5
+    rx: -80
+    dimmer: 0.4
+    lighttype: cone
+    coneangle: 55
+    conedelta: 15
+    wcolorg: 0.92
+    wcolorb: 0.75
+  position: [600, 200]
+  tdn_ref: project1/river_sanctuary/light_dwell_spot.tdn
+- name: norm_water_waves
+  type: normalmapTOP
+  parameters:
+    zscale: 3.5
+  position: [2000, 600]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - noise_water_waves
+- name: cam_orbit_inspect
+  type: cameraCOMP
+  parameters:
+    ty: -9
+    tz: 3.5
+    rx: 62
+    focal: 35
+  position: [400, -200]
+  tdn_ref: project1/river_sanctuary/cam_orbit_inspect.tdn
+- name: geo_floating_pads
+  type: geometryCOMP
+  parameters:
+    instancing: true
+    instanceop: ./chop_drift_pads
+    instancetx: tx
+    instancety: ty
+    instancetz: tz
+    instancerx: rx
+    instancery: ry
+    instancerz: rz
+    instancesx: sx
+    instancesy: sy
+    instancesz: sz
+    material: mat_floating_pads
+  position: [1800, 1000]
+  tdn_ref: project1/river_sanctuary/geo_floating_pads.tdn
+- name: mat_floating_pads
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.14
+    basecolorg: 0.48
+    basecolorb: 0.14
+    metallic: 0
+    roughness: 0.3
+    emitr: 0.03
+    emitg: 0.1
+    emitb: 0.05
+  position: [2200, 600]
+- name: noise_water_waves
+  type: noiseTOP
+  parameters:
+    period: 0.2
+    harmon: 3
+    rough: 0.55
+    tx: =-absTime.seconds * me.parent().par.Wavespeed.eval() * 1.8
+    ty: =math.sin(absTime.seconds * 0.6) * 0.04
+    tz: =absTime.seconds * 0.08
+    resolutionw: 1024
+    resolutionh: 512
+  position: [1800, 600]
+- name: out_water_normals
+  type: outTOP
+  position: [1200, -500]
+  inputs:
+  - slope_caustics
+- name: spout_ue_caustics
+  type: syphonspoutoutTOP
+  parameters:
+    sendername: Faraway_Caustics_Flow
+  position: [1400, -700]
+  inputs:
+  - out_caustics
+- name: toon_stylize_info
+  type: infoDAT
+  parameters:
+    op: toon_stylize
+  flags:
+  - viewer
+  position: [1750, -3520]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  dock: toon_stylize
+- name: cam_pagoda_reverse
+  type: cameraCOMP
+  parameters:
+    ty: 17.5
+    tz: 6.2
+    rx: 105
+    rz: 180
+    lookat: geo_structures
+    fov: 68
+  position: [-600, -200]
+  tdn_ref: project1/river_sanctuary/cam_pagoda_reverse.tdn
+- name: noise_caustic_fine
+  type: noiseTOP
+  parameters:
+    type: perlin4d
+    period: 1.2
+    harmon: 4
+    rough: 0.85
+    tx: =-absTime.seconds * me.parent().par.Wavespeed.eval() * 2.0
+    tz: =absTime.seconds * 0.25
+    resolutionw: 4590
+    resolutionh: 960
+  position: [400, -700]
+- name: spout_blender_live
+  type: syphonspoutinTOP
+  parameters:
+    sendername: Blender_Live
+  position: [625, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: toon_stylize_pixel
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/toon_stylize_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [1600, -3520]
+  tags:
+  - glsl
+  dock: toon_stylize
+- name: cam_waterline_macro
+  type: cameraCOMP
+  parameters:
+    tx: 1.2
+    ty: -6
+    tz: 0.45
+    rx: 82
+    ry: -8
+    fov: 72
+  position: [-200, -200]
+  tdn_ref: project1/river_sanctuary/cam_waterline_macro.tdn
+- name: geo_floating_blooms
+  type: geometryCOMP
+  parameters:
+    tz: =0.24 + math.sin(absTime.seconds * 1.8) * 0.03
+    rx: =math.sin(absTime.seconds * 1.2) * 1.2
+    instancing: true
+    instanceop: ./chop_drift_blooms
+    instancetx: tx
+    instancety: ty
+    instancetz: tz
+    instancerx: rx
+    instancery: ry
+    instancerz: rz
+    instancesx: sx
+    instancesy: sy
+    instancesz: sz
+    material: /project1/river_sanctuary/mat_floating_blooms
+  position: [1600, 1000]
+  tdn_ref: project1/river_sanctuary/geo_floating_blooms.tdn
+- name: mat_floating_blooms
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.98
+    basecolorg: 0.98
+    basecolorb: 0.95
+    specularlevel: 0.6
+    metallic: 0
+    roughness: 0.26
+    emitr: 0.35
+    emitg: 0.28
+    emitb: 0.04
+  position: [1600, 600]
+- name: noise_caustic_swell
+  type: noiseTOP
+  parameters:
+    period: 4.5
+    harmon: 3
+    gain: 2
+    rough: 0.65
+    tx: =-absTime.seconds * me.parent().par.Wavespeed.eval() * 1.4
+    tz: =absTime.seconds * 0.12
+    resolutionw: 4590
+    resolutionh: 960
+  position: [400, -500]
+- name: toon_stylize_compute
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/toon_stylize_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [1450, -3520]
+  tags:
+  - glsl
+  dock: toon_stylize
+- name: spout_ue_water_normals
+  type: syphonspoutoutTOP
+  parameters:
+    sendername: Faraway_Water_Flow_Normals
+  position: [1400, -500]
+  inputs:
+  - out_water_normals
+annotations:
+- name: annotate1
+  mode: annotate
+  title: 'LANE 1: GEOMETRY & MESH INGESTION'
+  text: Blender Procedural OBJ imports (Z-up unified). Contains the 1,168-vert canyon bed, 15 boulders, 3 stepped terraces, animated water surface, hero flora, 22k GN dressing instances, and leading line structures.
+  position: [-100, 920]
+  size: [1850, 319]
+  color: [0.08, 0.22, 0.32]
+  backAlpha: 0.45
+  titleHeight: 32
+  bodyFontSize: 12
+- name: annotate10
+  mode: annotate
+  title: LIVE DONOR FEED + WATCHDOG
+  text: 'feed/: Web Client DAT polls cfg.url (blank = off), validates, rewrites the names table then re-runs tools/td/names_build.py (names pipeline v2) behind a bright->0 fade (the rebuild freezes the frame ~4-5 s), caches to data/donors_cache.json, falls back to cache then seed. Writes data/heartbeat.json each second for tools/td_watchdog.ps1.'
+  position: [-70, -4670]
+  size: [300, 370]
+  color: [0.25, 0.32, 0.3]
+- name: annotate11
+  mode: annotate
+  title: TOON STYLE + DEPTH INK (plate off)
+  text: 'comp_scene_bg -> toon_stylize -> aa_post -> switch_source -> out_beauty. toon_stylize (tools/td/toon_stylize.glsl): 4 soft cel bands on luminance, warm/cool split, luminance ink + DEPTH INK (input 1 = depth_scene, Depth TOP of render_3d in camera space, r32float; uDepth = relative threshold, strength, tap px). The names legibility plate (plate_down/plate_blur, bypassed, input 1 no longer wired) is compiled out with USE_PLATE 0: v2 names carry their own ink outline. Names are composited after this, never toon-processed.'
+  position: [930, -3870]
+  size: [1070, 791]
+  color: [0.3, 0.28, 0.36]
+- name: annotate2
+  mode: annotate
+  title: 'LANE 2: PBR MATERIALS & DYNAMIC SURFACE FX'
+  text: Disney Principled PBR shaders translated from Blender EEVEE BSDF. Wet basalt rock sheen (roughness 0.32), transmissive Fresnel water (roughness 0.04, IOR 1.333), bioluminescent bloom emission (strength 3.0), and normal wave ripples.
+  position: [-100, 520]
+  size: [2050, 320]
+  color: [0.24, 0.12, 0.32]
+  backAlpha: 0.45
+  titleHeight: 32
+  bodyFontSize: 12
+- name: annotate3
+  mode: annotate
+  title: 'LANE 3: STUDIO LIGHTING RIG & HDR ENVIRONMENT'
+  text: 'Cinematic 5-point studio lighting: 32-bit HDR Equirectangular Sky Dome (IBL), Warm Sun Key (3500K), Cool Sky Ambient Fill (6500K), Golden Dwell Basin Spotlight (3200K), and Crisp Rim Kicker (7200K).'
+  position: [-395, 120]
+  size: [1745, 372]
+  color: [0.35, 0.25, 0.08]
+  backAlpha: 0.45
+  titleHeight: 32
+  bodyFontSize: 12
+- name: annotate4
+  mode: annotate
+  title: 'LANE 4: CAMERA RIG & LIVE SPOUT INPUT'
+  text: Multi-camera suite (Panoramic 4590x960 28mm, Top-Down Orthographic Layout, and Basin Orbit Inspection). Switch allows instant toggling between TD native PBR engine and live Blender EEVEE Next Spout stream.
+  position: [-100, -280]
+  size: [1050, 320]
+  color: [0.08, 0.28, 0.22]
+  backAlpha: 0.45
+  titleHeight: 32
+  bodyFontSize: 12
+- name: annotate5
+  mode: annotate
+  title: 'LANE 5: 3D RENDER & PASS OUTPUTS TO LOOKDEV'
+  text: Full 4590x960 rendering stage with multi-pass routing into /project1/lookdev_comp (Pass 01 Beauty, Pass 08 Water Tangent Normals, Pass 09 Dynamic Caustic Trails). Running 60.0 FPS real-time.
+  position: [-100, -780]
+  size: [1450, 420]
+  color: [0.12, 0.32, 0.14]
+  backAlpha: 0.45
+  titleHeight: 32
+  bodyFontSize: 12
+- name: annotate6
+  mode: annotate
+  title: 'LANE 6: DONOR TYPOGRAPHY HUD & INDEPENDENT AOV'
+  text: 4-lane floating architectural typography synchronized to the donor registry. Dispatched as an independent AOV pass (out_donors) to LookDev for isolated grading, glow, and interactive presence gating.
+  position: [-100, -1280]
+  size: [1250, 420]
+  color: [0.28, 0.28, 0.32]
+  backAlpha: 0.45
+  titleHeight: 32
+  bodyFontSize: 12
+- name: annotate7
+  mode: annotate
+  title: BLENDER INSTANCE CONTRACT
+  text: 'contract/: instanced heroes, dressing, banks and meadow from artistic_view_instances.csv. Render list: render_3d.geometry.'
+  position: [1930, -2070]
+  size: [300, 370]
+  color: [0.28, 0.3, 0.36]
+- name: annotate8
+  mode: annotate
+  title: DONOR NAMES ON THE REAL RIVER
+  text: 'names/: 1,495-name atlas renderer following the projected Blender centreline. Feeds out_donors.'
+  position: [1930, -3070]
+  size: [300, 370]
+  color: [0.35, 0.28, 0.25]

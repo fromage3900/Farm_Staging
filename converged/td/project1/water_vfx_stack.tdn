@@ -1,0 +1,591 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:26Z'
+network_path: /project1/water_vfx_stack
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  inTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  outTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.48, 0.4, 0.14]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+  glslmultiTOP:
+    parameters:
+      format: rgba16float
+    size: [130, 90]
+    color: [0.24, 0.56, 0.72]
+  reorderTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  infoDAT:
+    flags:
+    - viewer
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+custom_pars:
+  WaterVFX:
+  - name: Waterenable
+    style: Toggle
+    label: Enable Water VFX & Cymatics
+    startSection: true
+    help: Master enable for the Water VFX & Chladni Cymatics stack. OFF gives a clean pass-through.
+  - name: Watermix
+    style: Float
+    label: Water Stack Mix
+    default: 0.75
+    clampMin: true
+    clampMax: true
+    help: Overall wet/dry blend of Water VFX + Cymatics onto the scene.
+  - name: Watermode
+    style: Menu
+    label: Water Application Mode
+    default: mask_overlay
+    menuNames:
+    - mask_overlay
+    - full_frame_vfx
+    - standalone_sanctuary
+    menuLabels:
+    - Mask-Guided (ID Matte / Water Surface)
+    - Full-Frame Optical Water & Caustics
+    - Standalone Lagoon Sanctuary Backdrop
+    help: Choose whether water effects hug the water/canal mask, wash the full frame, or synthesize a standalone lagoon.
+  - name: Waterplacement
+    style: Menu
+    label: Pipeline Order (Pre vs Post Stylize)
+    default: pre_stylize
+    menuNames:
+    - pre_stylize
+    - post_stylize
+    menuLabels:
+    - Pre-Stylize (Toon/Nikki paint over water)
+    - Post-Stylize (Crisp water & caustics over Toon/Nikki)
+    help: Selects whether water refraction/caustics happen before Toon/Nikki or cleanly after them (acyclic).
+  - name: Waterwavescale
+    style: Float
+    label: Wave Frequency Scale
+    startSection: true
+    default: 3.5
+    min: 0.5
+    max: 12.0
+    clampMin: true
+    clampMax: true
+    normMin: 0.5
+    normMax: 12.0
+    help: Spatial scale of multi-octave Z-animated water ripples.
+  - name: Waterwavespeed
+    style: Float
+    label: Wave Flow Speed
+    default: 1
+    max: 3.0
+    clampMin: true
+    clampMax: true
+    normMax: 3.0
+    help: Time evolution speed for waves, caustics, and Chladni harmonics.
+  - name: Waterrefract
+    style: Float
+    label: Refractive Distortion
+    default: 0.32
+    clampMin: true
+    clampMax: true
+    help: Optical UV refraction displacement strength driven by wave surface normals.
+  - name: Watercaustics
+    style: Float
+    label: Dual Caustics Intensity
+    default: 0.85
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMax: 2.0
+    help: Brightness of dual chromatic water caustic filaments.
+  - name: Waterfoam
+    style: Float
+    label: Wave Crest Foam
+    default: 0.35
+    max: 1.5
+    clampMin: true
+    clampMax: true
+    normMax: 1.5
+    help: Highlights crisp white/cyan foam along high wave curvature crests.
+  - name: Waterdroplets
+    style: Float
+    label: Specular Droplet Sparkles
+    default: 0.3
+    max: 1.5
+    clampMin: true
+    clampMax: true
+    normMax: 1.5
+    help: Glinting micro-droplet highlights across the water surface.
+  - name: Watermasksens
+    style: Float
+    label: Auto-Water Mask Sensitivity
+    default: 0.55
+    clampMin: true
+    clampMax: true
+    help: Sensitivity of geometric normal/lower-horizon water detection when no ID Matte is supplied.
+  - name: Watertint
+    style: RGBA
+    label: Water & Caustic Tint
+    size: 3
+    default: 0.55
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    help: Color tint applied to water depth absorption, caustics, and Chladni glow.
+  - name: Cymaticsmix
+    style: Float
+    label: Chladni Cymatics Intensity
+    startSection: true
+    max: 1.5
+    clampMin: true
+    clampMax: true
+    normMax: 1.5
+    help: Overlay intensity of standing-wave Chladni nodal patterns onto the water field.
+  - name: Pitchtrack
+    style: Toggle
+    label: Auto Symmetry From Audio Chords
+    default: true
+    help: Automatically drives Chladni (m, n) symmetry from live music pitch/chord analysis.
+  - name: Chladnim
+    style: Int
+    label: Manual Chladni Mode M
+    default: 3
+    min: 1.0
+    max: 9.0
+    clampMin: true
+    clampMax: true
+    normMin: 1.0
+    normMax: 9.0
+    help: Horizontal Chladni eigenmode when Auto Symmetry is OFF.
+  - name: Chladnin
+    style: Int
+    label: Manual Chladni Mode N
+    default: 5
+    min: 1.0
+    max: 9.0
+    clampMin: true
+    clampMax: true
+    normMin: 1.0
+    normMax: 9.0
+    help: Vertical Chladni eigenmode when Auto Symmetry is OFF.
+  - name: Wateraudioreact
+    style: Float
+    label: Water Audio Reactivity
+    default: 0.75
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMax: 2.0
+    help: How strongly audio onset/bass energy modulates caustics and Chladni wave amplitude.
+color: [0.16, 0.56, 0.8]
+tags:
+- tdn
+comment: 'Stage 2: Mask-Guided & Standalone Water VFX + Chladni Cymatics'
+operators:
+- name: in_depth
+  type: inTOP
+  position: [-600, 200]
+- name: in_beauty
+  type: inTOP
+  position: [-600, 400]
+- name: in_normal
+  type: inTOP
+  position: [-600, 0]
+- name: out_master
+  type: outTOP
+  flags:
+  - display
+  - viewer
+  position: [800, 400]
+  inputs:
+  - sw_water_pre_bypass
+- name: in_id_matte
+  type: inTOP
+  position: [-600, -200]
+- name: out_caustics
+  type: outTOP
+  parameters:
+    connectorder: 3
+  position: [800, -400]
+  inputs:
+  - reorder_caustics
+- name: default_audio
+  type: constantCHOP
+  parameters:
+    rate: =me.time.rate
+    autoexportroot: =parent()
+  sequences:
+    const:
+    - name: sub
+    - name: mid
+    - name: high
+    - name: beat
+    - name: m1
+      value: 3
+    - name: n1
+      value: 5
+  position: [-600, -400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: out_water_maps
+  type: outTOP
+  parameters:
+    connectorder: 1
+  position: [800, 0]
+  inputs:
+  - pass_water_field
+- name: out_water_mask
+  type: outTOP
+  parameters:
+    connectorder: 2
+  position: [800, -200]
+  inputs:
+  - pass_water_mask
+- name: shd_water_mask
+  type: textDAT
+  parameters:
+    file: project1/water_vfx_stack/shd_water_mask.py
+    language: python
+  position: [-200, -200]
+  tags:
+  - py
+- name: pass_water_mask
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/water_vfx_stack/shd_water_mask
+    computedat: pass_water_mask_compute
+  sequences:
+    vec:
+    - name: uMask
+      valuex: =parent().par.Watermode.menuIndex
+      valuey: =float(parent().par.Watermasksens.eval())
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [-200, -400]
+  inputs:
+  - in_id_matte
+  - in_normal
+  - in_depth
+- name: reorder_chladni
+  type: reorderTOP
+  position: [400, -600]
+  inputs:
+  - pass_water_field
+- name: shd_water_field
+  type: textDAT
+  parameters:
+    file: project1/water_vfx_stack/shd_water_field.py
+    language: python
+  position: [-200, 200]
+  tags:
+  - py
+- name: pass_water_field
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/water_vfx_stack/shd_water_field
+    computedat: pass_water_field_compute
+  sequences:
+    vec:
+    - name: uWave
+      valuex: =absTime.seconds
+      valuey: =float(parent().par.Waterwavescale.eval())
+      valuez: =float(parent().par.Waterwavespeed.eval())
+      valuew: =(float(parent().par.Wateraudioreact.eval())) * (1.0 if int(op('/project1').par.Audioenable.eval()) else 0.0)
+    - name: uAudio
+      valuex: =(float(op('/project1/hero_studio/null_loop_clock')['sub_e']) if op('/project1/hero_studio/null_loop_clock') else float(op('default_audio')['sub'])) * (1.0 if int(op('/project1').par.Audioenable.eval()) else 0.0)
+      valuey: =(float(op('/project1/hero_studio/null_loop_clock')['mid_e']) if op('/project1/hero_studio/null_loop_clock') else float(op('default_audio')['mid'])) * (1.0 if int(op('/project1').par.Audioenable.eval()) else 0.0)
+      valuez: =(float(op('/project1/hero_studio/null_loop_clock')['high_e']) if op('/project1/hero_studio/null_loop_clock') else float(op('default_audio')['high'])) * (1.0 if int(op('/project1').par.Audioenable.eval()) else 0.0)
+      valuew: =(float(op('/project1/hero_studio/null_loop_clock')['beat_p']) if op('/project1/hero_studio/null_loop_clock') else float(op('default_audio')['beat'])) * (1.0 if int(op('/project1').par.Audioenable.eval()) else 0.0)
+    - name: uChladni
+      valuex: =(float(op('/project1/hero_studio/null_loop_clock')['eigen_m1']) if (int(parent().par.Pitchtrack.eval()) and op('/project1/hero_studio/null_loop_clock')) else float(parent().par.Chladnim.eval()))
+      valuey: =(float(op('/project1/hero_studio/null_loop_clock')['eigen_n1']) if (int(parent().par.Pitchtrack.eval()) and op('/project1/hero_studio/null_loop_clock')) else float(parent().par.Chladnin.eval()))
+      valuez: =float(parent().par.Cymaticsmix.eval())
+      valuew: =float(me.inputs[0].width) / max(1.0, float(me.inputs[0].height)) if me.inputs else 1.7778
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [-200, 0]
+  inputs:
+  - in_beauty
+- name: reorder_caustics
+  type: reorderTOP
+  position: [400, -400]
+  inputs:
+  - pass_water_field
+- name: out_chladni_field
+  type: outTOP
+  parameters:
+    connectorder: 4
+  position: [800, -600]
+  inputs:
+  - reorder_chladni
+- name: shd_water_composite
+  type: textDAT
+  parameters:
+    file: project1/water_vfx_stack/shd_water_composite.py
+    language: python
+  position: [200, 600]
+  tags:
+  - py
+- name: sw_water_pre_bypass
+  type: switchTOP
+  parameters:
+    index: =1 if (int(parent().par.Waterenable.eval()) and float(parent().par.Watermix.eval()) > 0.0005 and str(parent().par.Waterplacement.eval()) == 'pre_stylize') else 0
+  position: [400, 400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - in_beauty
+  - pass_water_composite
+- name: pass_water_composite
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/water_vfx_stack/shd_water_composite
+    computedat: pass_water_composite_compute
+  sequences:
+    vec:
+    - name: uWater0
+      valuex: =1.0 if (int(parent().par.Waterenable.eval()) and str(parent().par.Waterplacement.eval()) == 'pre_stylize') else 0.0
+      valuey: =float(parent().par.Watermix.eval())
+      valuez: =parent().par.Watermode.menuIndex
+      valuew: =float(parent().par.Waterrefract.eval())
+    - name: uWater1
+      valuex: =float(parent().par.Watercaustics.eval())
+      valuey: =float(parent().par.Waterfoam.eval())
+      valuez: =float(parent().par.Waterdroplets.eval())
+      valuew: =float(parent().par.Cymaticsmix.eval())
+    - name: uTint
+      valuex: =float(parent().par.Watertintr.eval())
+      valuey: =float(parent().par.Watertintg.eval())
+      valuez: =float(parent().par.Watertintb.eval())
+      valuew: =absTime.seconds
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [200, 400]
+  inputs:
+  - in_beauty
+  - pass_water_field
+  - pass_water_mask
+- name: pass_water_mask_info
+  type: infoDAT
+  parameters:
+    op: pass_water_mask
+  position: [-200, -520]
+  dock: pass_water_mask
+- name: pass_water_field_info
+  type: infoDAT
+  parameters:
+    op: pass_water_field
+  position: [-200, -120]
+  dock: pass_water_field
+- name: pass_water_mask_pixel
+  type: textDAT
+  parameters:
+    file: project1/water_vfx_stack/pass_water_mask_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [-200, -520]
+  tags:
+  - glsl
+  dock: pass_water_mask
+- name: pass_water_field_pixel
+  type: textDAT
+  parameters:
+    file: project1/water_vfx_stack/pass_water_field_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [-200, -120]
+  tags:
+  - glsl
+  dock: pass_water_field
+- name: pass_water_mask_compute
+  type: textDAT
+  parameters:
+    file: project1/water_vfx_stack/pass_water_mask_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [-200, -520]
+  tags:
+  - glsl
+  dock: pass_water_mask
+- name: pass_water_field_compute
+  type: textDAT
+  parameters:
+    file: project1/water_vfx_stack/pass_water_field_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [-200, -120]
+  tags:
+  - glsl
+  dock: pass_water_field
+- name: pass_water_composite_info
+  type: infoDAT
+  parameters:
+    op: pass_water_composite
+  position: [200, 280]
+  dock: pass_water_composite
+- name: pass_water_composite_pixel
+  type: textDAT
+  parameters:
+    file: project1/water_vfx_stack/pass_water_composite_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [200, 280]
+  tags:
+  - glsl
+  dock: pass_water_composite
+- name: pass_water_composite_compute
+  type: textDAT
+  parameters:
+    file: project1/water_vfx_stack/pass_water_composite_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [200, 280]
+  tags:
+  - glsl
+  dock: pass_water_composite
+annotations:
+- name: annotate1
+  mode: annotate
+  title: 'STAGE 2: WATER VFX & CHLADNI CYMATICS (PORTABLE)'
+  text: Generates reusable wave/caustics/Chladni maps & water mask; applies pre-stylize composite or feeds acyclic post-stylize Stage 4B.
+  position: [-680, -680]
+  size: [1680, 1340]
+  color: [0.12, 0.34, 0.42]
+  backAlpha: 0.22
+  titleHeight: 26
+  bodyFontSize: 11

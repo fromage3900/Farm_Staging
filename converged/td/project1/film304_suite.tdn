@@ -1,0 +1,47 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.2.toe
+exported_at: '2026-12-10T22:35:19Z'
+network_path: /project1/film304_suite
+options:
+  include_dat_content: false
+  include_storage: true
+type: baseCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: film304_control
+  type: textDAT
+  parameters:
+    file: project1/film304_suite/film304_control.py
+    syncfile: true
+    language: python
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+- name: parexec_film304
+  type: parameterexecuteDAT
+  parameters:
+    fromop: =parent()
+    op: /project1
+    pars: Film304load Film304loadcustom Film304clearaovs Film304savevariant Film304renderallvariants Film304plate Film304frame Film304play Film304useaovs Exportstill Exportab Exportbreakdown Exportloop Exportpack Platefile Depthfile Normalfile Idmattefile Film304exportseq Film304manifest Film304shot Film304refreshmanifest Film304loadshot Film304recalcev Film304ev Film304exportvideo
+    file: project1/film304_suite/parexec_film304.py
+    syncfile: true
+  position: [200, 0]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+- name: exec_shot_playback
+  type: executeDAT
+  parameters:
+    fromop: =parent()
+    framestart: true
+  position: [0, -1600]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]

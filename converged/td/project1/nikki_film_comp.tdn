@@ -1,0 +1,1434 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.2.toe
+exported_at: '2026-12-10T22:35:18Z'
+network_path: /project1/nikki_film_comp
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  inTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  outTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.48, 0.4, 0.14]
+  constantCHOP:
+    parameters:
+      rate: =me.time.rate
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+  compositeTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  glslmultiTOP:
+    parameters:
+      format: rgba16float
+    size: [130, 90]
+    color: [0.24, 0.56, 0.72]
+  infoDAT:
+    flags:
+    - viewer
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+custom_pars:
+  NikkiCouture:
+  - name: Nikkimode
+    style: Toggle
+    label: Enable Nikki Couture Stack
+    startSection: true
+    help: Master enable for Infinity Nikki haute-couture shaders & heart magic. OFF gives an exact pass-through.
+  - name: Nikkimix
+    style: Float
+    label: Nikki Stack Mix
+    default: 0.8
+    clampMin: true
+    clampMax: true
+    help: Wet/dry blend of the full Nikki Couture + Heart Magic stack.
+  - name: Velvetsheen
+    style: Float
+    label: Velvet Peach-Fuzz Sheen
+    startSection: true
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMax: 2.0
+    help: Grazing Fresnel micro-fabric velvet sheen along silhouettes and folds.
+  - name: Iridescence
+    style: Float
+    label: Thin-Film Pearl Iridescence
+    max: 3.0
+    clampMin: true
+    clampMax: true
+    normMax: 3.0
+    help: Spectral sakura-lavender-mint-gold pearl thin-film interference.
+  - name: Organzaglow
+    style: Float
+    label: Organza / Chiffon SSS Glow
+    max: 2.5
+    clampMin: true
+    clampMax: true
+    normMax: 2.5
+    help: Translucent subsurface scattering glow on fabric folds and edges.
+  - name: Dithermode
+    style: Menu
+    label: Anime Screentone / Dither
+    default: 'off'
+    menuNames:
+    - 'off'
+    - bayer8x8
+    - manga_hatch
+    - bluenoise
+    - atkinson
+    - cmyk_rosette
+    menuLabels:
+    - Off (Clean)
+    - Bayer 8x8 Anime Screentone
+    - Shojo Diagonal Crosshatch
+    - Blue-Noise Risograph Stipple
+    - Atkinson 1-Bit Print
+    - Prismatic CMYK Rosette
+    help: Penumbra-masked graphic screentone / print dither pattern.
+  - name: Ditherdensity
+    style: Float
+    label: Screentone Density
+    default: 32
+    min: 4.0
+    max: 96.0
+    clampMin: true
+    clampMax: true
+    normMin: 4.0
+    normMax: 96.0
+    help: Frequency / amplitude of screentone dithering.
+  - name: Ditherpenumbra
+    style: Float
+    label: Penumbra Masking
+    default: 0.8
+    clampMin: true
+    clampMax: true
+    help: Restricts dither to mid-tone shadow penumbras so highlights and blacks stay clean.
+  - name: Ditherreact
+    style: Float
+    label: Audio Screentone Boiling
+    clampMin: true
+    clampMax: true
+    help: Audio beat modulation of screentone phase boiling.
+  - name: Starglints
+    style: Float
+    label: Anamorphic Star Glints
+    startSection: true
+    max: 3.0
+    clampMin: true
+    clampMax: true
+    normMax: 3.0
+    help: 6-point chromatic star glints on bright specular highlights.
+  - name: Astralstars
+    style: Float
+    label: Astral Constellation Filaments
+    max: 3.0
+    clampMin: true
+    clampMax: true
+    normMax: 3.0
+    help: Delicate celestial constellation twinkle across highlights.
+  - name: Fairydust
+    style: Float
+    label: Fairy Dust Floating Motes
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMax: 2.0
+    help: Soft drifting luminous dust motes.
+  - name: Pastellift
+    style: Float
+    label: Sakura Shadow Lift
+    clampMin: true
+    clampMax: true
+    help: Gentle lavender-sakura lift in deep shadows (0 = exact pass-through).
+  - name: Pastelaura
+    style: Float
+    label: Dreamy Pastel Aura
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMax: 2.0
+    help: Soft rose-pearl atmosphere tint & filmic knee (0 = exact pass-through).
+  - name: Resonance
+    style: Float
+    label: Miracle Resonance Ring (Opt-In)
+    clampMin: true
+    clampMax: true
+    help: Expanding golden/sakura radial halo ring (strictly OFF at 0.0).
+  - name: Heartbokeh
+    style: Toggle
+    label: Heart Bokeh Aperture
+    startSection: true
+    help: Replaces circular specular highlights with parametric heart bokeh.
+  - name: Heartsize
+    style: Float
+    label: Heart Bokeh Size
+    default: 1.15
+    max: 3.0
+    clampMin: true
+    clampMax: true
+    normMax: 3.0
+    help: Radius scale of heart bokeh kernels.
+  - name: Heartchroma
+    style: Float
+    label: Heart Chroma Dispersion
+    default: 0.7
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMax: 2.0
+    help: Holographic RGB dispersion fringes on heart bokeh.
+  - name: Heartbloom
+    style: Float
+    label: Heart Specular Boost
+    default: 1
+    max: 3.0
+    clampMin: true
+    clampMax: true
+    normMax: 3.0
+    help: Highlight blooming weight inside heart bokeh.
+  - name: Heartrot
+    style: Float
+    label: Heart Tilt / Rotation
+    min: -1.0
+    clampMin: true
+    clampMax: true
+    normMin: -1.0
+    help: Rotation angle of the heart bokeh aperture.
+  - name: Kiraglits
+    style: Float
+    label: Kira-Kira Diamond Sparkles
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMax: 2.0
+    help: Rotating 4- and 8-point Kira diamond star streaks.
+  - name: Fairydusthearts
+    style: Float
+    label: Floating Fairy-Dust Hearts
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMax: 2.0
+    help: Drifting translucent sakura/lavender heart particles.
+color: [0.94, 0.62, 0.78]
+tags:
+- tdn
+comment: 'Stage 4: Melodia Nikki Film Compositor v2 (Couture & Heart Magic)'
+operators:
+- name: in_depth
+  type: inTOP
+  position: [-800, 0]
+- name: in_beauty
+  type: inTOP
+  position: [-800, 400]
+- name: out_dither
+  type: outTOP
+  position: [2000, 0]
+  inputs:
+  - PASS_15_BLUE_NOISE_ANIME_DITHER
+- name: out_glints
+  type: outTOP
+  position: [2000, -200]
+  inputs:
+  - PASS_16_STARLIGHT_ANAMORPHIC_GLINT
+- name: out_master
+  type: outTOP
+  flags:
+  - display
+  - viewer
+  position: [2000, 400]
+  inputs:
+  - sw_nikki_couture
+- name: out_velvet
+  type: outTOP
+  position: [2000, 200]
+  inputs:
+  - PASS_14_IRIDESCENT_VELVET
+- name: out_sparkles
+  type: outTOP
+  position: [2000, -400]
+  inputs:
+  - comp_sparkles_hearts
+- name: default_audio
+  type: constantCHOP
+  sequences:
+    const:
+    - name: beat
+  position: [-800, -400]
+- name: shd_fairy_dust
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/shd_fairy_dust.py
+    language: python
+  position: [600, 800]
+  tags:
+  - py
+- name: comp_nikki_dust
+  type: compositeTOP
+  parameters:
+    operand: screen
+  position: [600, 400]
+  inputs:
+  - comp_nikki_glints
+  - PASS_17_FAIRY_DUST_BOKEH
+- name: cross_nikki_mix
+  type: crossTOP
+  parameters:
+    cross: =float(parent().par.Nikkimix.eval())
+  position: [1600, 400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - in_beauty
+  - MERGE_10_NIKKI_MAGIC
+- name: shd_heart_bokeh
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/shd_heart_bokeh.py
+    language: python
+  position: [1000, 600]
+  tags:
+  - py
+- name: default_tracking
+  type: constantCHOP
+  sequences:
+    const:
+    - name: hand_vel
+  position: [-800, -600]
+- name: shd_fairy_hearts
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/shd_fairy_hearts.py
+    language: python
+  position: [1200, 0]
+  tags:
+  - py
+- name: sw_nikki_couture
+  type: switchTOP
+  parameters:
+    index: =1 if (int(parent().par.Nikkimode.eval()) and float(parent().par.Nikkimix.eval()) > 0.0005) else 0
+  position: [1800, 400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - in_beauty
+  - cross_nikki_mix
+- name: comp_nikki_astral
+  type: compositeTOP
+  parameters:
+    operand: chromadifference
+  position: [150, 100]
+  inputs:
+  - comp_nikki_velvet
+  - PASS_19_ASTRAL_CONSTELLATION
+- name: comp_nikki_glints
+  type: compositeTOP
+  parameters:
+    operand: screen
+  position: [400, 400]
+  inputs:
+  - comp_nikki_astral
+  - PASS_16_STARLIGHT_ANAMORPHIC_GLINT
+- name: comp_nikki_velvet
+  type: compositeTOP
+  parameters:
+    operand: screen
+  position: [0, 200]
+  inputs:
+  - comp_nikki_organza
+  - PASS_14_IRIDESCENT_VELVET
+- name: shd_kira_sparkles
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/shd_kira_sparkles.py
+    language: python
+  position: [1000, 0]
+  tags:
+  - py
+- name: GRADE_NIKKI_PASTEL
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/nikki_film_comp/shd_nikki_pastel_grade
+    computedat: GRADE_NIKKI_PASTEL_compute
+  sequences:
+    vec:
+    - name: uParams
+      valuex: =float(parent().par.Pastellift.eval())
+      valuey: =float(parent().par.Pastelaura.eval())
+      valuez: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [1200, 400]
+  inputs:
+  - PASS_21_HEART_BOKEH
+- name: comp_nikki_organza
+  type: compositeTOP
+  parameters:
+    operand: screen
+  position: [-225, 175]
+  inputs:
+  - PASS_15_BLUE_NOISE_ANIME_DITHER
+  - PASS_18_ORGANZA_CHIFFON
+- name: PASS_21_HEART_BOKEH
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/nikki_film_comp/shd_heart_bokeh
+    computedat: PASS_21_HEART_BOKEH_compute
+  sequences:
+    vec:
+    - name: uParams
+      valuex: =float(parent().par.Heartsize.eval())
+      valuey: =float(parent().par.Heartchroma.eval())
+      valuez: =float(parent().par.Heartbloom.eval())
+      valuew: =float(parent().par.Heartrot.eval())
+    - name: uFocus
+      valuex: 0.38
+      valuey: 0.22
+      valuez: =1.0 if int(parent().par.Heartbokeh.eval()) else 0.0
+      valuew: 0.72
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [1000, 400]
+  inputs:
+  - comp_nikki_resonance
+  - in_depth
+- name: shd_organza_chiffon
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/shd_organza_chiffon.py
+    language: python
+  position: [-200, 800]
+  tags:
+  - py
+- name: shd_starlight_glint
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/shd_starlight_glint.py
+    language: python
+  position: [400, 800]
+  tags:
+  - py
+- name: MERGE_10_NIKKI_MAGIC
+  type: compositeTOP
+  parameters:
+    operand: screen
+  position: [1400, 400]
+  inputs:
+  - GRADE_NIKKI_PASTEL
+  - comp_sparkles_hearts
+- name: comp_nikki_resonance
+  type: compositeTOP
+  parameters:
+    operand: screen
+  position: [800, 400]
+  inputs:
+  - comp_nikki_dust
+  - PASS_20_MIRACLE_RESONANCE
+- name: comp_sparkles_hearts
+  type: compositeTOP
+  parameters:
+    operand: screen
+  position: [1400, -200]
+  inputs:
+  - PASS_22_KIRA_SPARKLES
+  - PASS_24_FLOATING_HEARTS
+- name: PASS_22_KIRA_SPARKLES
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/nikki_film_comp/shd_kira_sparkles
+    computedat: PASS_22_KIRA_SPARKLES_compute
+  sequences:
+    vec:
+    - name: uKira
+      valuex: =float(parent().par.Kiraglits.eval())
+      valuey: 1
+      valuez: 0.72
+      valuew: =absTime.seconds
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [1000, -200]
+  inputs:
+  - PASS_15_BLUE_NOISE_ANIME_DITHER
+- name: shd_blue_noise_dither
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/shd_blue_noise_dither.py
+    language: python
+  position: [-400, 600]
+  tags:
+  - py
+- name: shd_iridescent_velvet
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/shd_iridescent_velvet.py
+    language: python
+  position: [0, 800]
+  tags:
+  - py
+- name: shd_miracle_resonance
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/shd_miracle_resonance.py
+    language: python
+  position: [800, 800]
+  tags:
+  - py
+- name: shd_nikki_pastel_grade
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/shd_nikki_pastel_grade.py
+    language: python
+  position: [1200, 600]
+  tags:
+  - py
+- name: GRADE_NIKKI_PASTEL_info
+  type: infoDAT
+  parameters:
+    op: GRADE_NIKKI_PASTEL
+  position: [1200, 280]
+  dock: GRADE_NIKKI_PASTEL
+- name: PASS_18_ORGANZA_CHIFFON
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/nikki_film_comp/shd_organza_chiffon
+    computedat: PASS_18_ORGANZA_CHIFFON_compute
+  sequences:
+    vec:
+    - name: uParams
+      valuex: =absTime.seconds
+      valuey: =float(parent().par.Organzaglow.eval())
+      valuez: 0.5
+      valuew: =(float(op('default_audio')['beat'])) * (1.0 if int(op('/project1').par.Audioenable.eval()) else 0.0)
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [-200, 600]
+  inputs:
+  - PASS_15_BLUE_NOISE_ANIME_DITHER
+- name: PASS_24_FLOATING_HEARTS
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/nikki_film_comp/shd_fairy_hearts
+    computedat: PASS_24_FLOATING_HEARTS_compute
+  sequences:
+    vec:
+    - name: uFairy
+      valuex: =float(parent().par.Fairydusthearts.eval())
+      valuey: 1
+      valuez: =absTime.seconds
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [1200, -200]
+  inputs:
+  - PASS_15_BLUE_NOISE_ANIME_DITHER
+- name: GRADE_NIKKI_PASTEL_pixel
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/GRADE_NIKKI_PASTEL_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [1200, 280]
+  tags:
+  - glsl
+  dock: GRADE_NIKKI_PASTEL
+- name: PASS_17_FAIRY_DUST_BOKEH
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/nikki_film_comp/shd_fairy_dust
+    computedat: PASS_17_FAIRY_DUST_BOKEH_compute
+  sequences:
+    vec:
+    - name: uParams
+      valuex: =absTime.seconds
+      valuey: =float(parent().par.Fairydust.eval())
+      valuez: =float(op('default_tracking')['hand_vel'])
+      valuew: =(float(op('default_audio')['beat'])) * (1.0 if int(op('/project1').par.Audioenable.eval()) else 0.0)
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [600, 600]
+  inputs:
+  - PASS_15_BLUE_NOISE_ANIME_DITHER
+- name: PASS_21_HEART_BOKEH_info
+  type: infoDAT
+  parameters:
+    op: PASS_21_HEART_BOKEH
+  position: [1000, 280]
+  dock: PASS_21_HEART_BOKEH
+- name: shd_astral_constellation
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/shd_astral_constellation.py
+    language: python
+  position: [200, 800]
+  tags:
+  - py
+- name: PASS_14_IRIDESCENT_VELVET
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/nikki_film_comp/shd_iridescent_velvet
+    computedat: PASS_14_IRIDESCENT_VELVET_compute
+  sequences:
+    vec:
+    - name: uParams
+      valuex: =absTime.seconds
+      valuey: =float(parent().par.Velvetsheen.eval())
+      valuez: =float(parent().par.Iridescence.eval())
+      valuew: =(float(op('default_audio')['beat'])) * (1.0 if int(op('/project1').par.Audioenable.eval()) else 0.0)
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [0, 600]
+  inputs:
+  - PASS_15_BLUE_NOISE_ANIME_DITHER
+- name: PASS_20_MIRACLE_RESONANCE
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/nikki_film_comp/shd_miracle_resonance
+    computedat: PASS_20_MIRACLE_RESONANCE_compute
+  sequences:
+    vec:
+    - name: uParams
+      valuex: 0
+      valuey: =float(parent().par.Resonance.eval())
+      valuez: =absTime.seconds
+      valuew: =(float(op('default_audio')['beat'])) * (1.0 if int(op('/project1').par.Audioenable.eval()) else 0.0)
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [800, 600]
+  inputs:
+  - PASS_15_BLUE_NOISE_ANIME_DITHER
+- name: PASS_21_HEART_BOKEH_pixel
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_21_HEART_BOKEH_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [1000, 280]
+  tags:
+  - glsl
+  dock: PASS_21_HEART_BOKEH
+- name: GRADE_NIKKI_PASTEL_compute
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/GRADE_NIKKI_PASTEL_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [1200, 280]
+  tags:
+  - glsl
+  dock: GRADE_NIKKI_PASTEL
+- name: PASS_22_KIRA_SPARKLES_info
+  type: infoDAT
+  parameters:
+    op: PASS_22_KIRA_SPARKLES
+  position: [1000, -320]
+  dock: PASS_22_KIRA_SPARKLES
+- name: PASS_21_HEART_BOKEH_compute
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_21_HEART_BOKEH_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [1000, 280]
+  tags:
+  - glsl
+  dock: PASS_21_HEART_BOKEH
+- name: PASS_22_KIRA_SPARKLES_pixel
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_22_KIRA_SPARKLES_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [1000, -320]
+  tags:
+  - glsl
+  dock: PASS_22_KIRA_SPARKLES
+- name: PASS_18_ORGANZA_CHIFFON_info
+  type: infoDAT
+  parameters:
+    op: PASS_18_ORGANZA_CHIFFON
+  position: [-200, 480]
+  dock: PASS_18_ORGANZA_CHIFFON
+- name: PASS_19_ASTRAL_CONSTELLATION
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/nikki_film_comp/shd_astral_constellation
+    computedat: PASS_19_ASTRAL_CONSTELLATION_compute
+  sequences:
+    vec:
+    - name: uParams
+      valuex: =absTime.seconds
+      valuey: =float(parent().par.Astralstars.eval())
+      valuez: 0.72
+      valuew: =(float(op('default_audio')['beat'])) * (1.0 if int(op('/project1').par.Audioenable.eval()) else 0.0)
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [200, 600]
+  inputs:
+  - PASS_15_BLUE_NOISE_ANIME_DITHER
+- name: PASS_24_FLOATING_HEARTS_info
+  type: infoDAT
+  parameters:
+    op: PASS_24_FLOATING_HEARTS
+  position: [1200, -320]
+  dock: PASS_24_FLOATING_HEARTS
+- name: PASS_17_FAIRY_DUST_BOKEH_info
+  type: infoDAT
+  parameters:
+    op: PASS_17_FAIRY_DUST_BOKEH
+  position: [600, 480]
+  dock: PASS_17_FAIRY_DUST_BOKEH
+- name: PASS_18_ORGANZA_CHIFFON_pixel
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_18_ORGANZA_CHIFFON_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [-200, 480]
+  tags:
+  - glsl
+  dock: PASS_18_ORGANZA_CHIFFON
+- name: PASS_22_KIRA_SPARKLES_compute
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_22_KIRA_SPARKLES_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [1000, -320]
+  tags:
+  - glsl
+  dock: PASS_22_KIRA_SPARKLES
+- name: PASS_24_FLOATING_HEARTS_pixel
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_24_FLOATING_HEARTS_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [1200, -320]
+  tags:
+  - glsl
+  dock: PASS_24_FLOATING_HEARTS
+- name: PASS_14_IRIDESCENT_VELVET_info
+  type: infoDAT
+  parameters:
+    op: PASS_14_IRIDESCENT_VELVET
+  position: [0, 480]
+  dock: PASS_14_IRIDESCENT_VELVET
+- name: PASS_17_FAIRY_DUST_BOKEH_pixel
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_17_FAIRY_DUST_BOKEH_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [600, 480]
+  tags:
+  - glsl
+  dock: PASS_17_FAIRY_DUST_BOKEH
+- name: PASS_20_MIRACLE_RESONANCE_info
+  type: infoDAT
+  parameters:
+    op: PASS_20_MIRACLE_RESONANCE
+  position: [800, 480]
+  dock: PASS_20_MIRACLE_RESONANCE
+- name: PASS_14_IRIDESCENT_VELVET_pixel
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_14_IRIDESCENT_VELVET_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [0, 480]
+  tags:
+  - glsl
+  dock: PASS_14_IRIDESCENT_VELVET
+- name: PASS_15_BLUE_NOISE_ANIME_DITHER
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/nikki_film_comp/shd_blue_noise_dither
+    computedat: PASS_15_BLUE_NOISE_ANIME_DITHER_compute
+  sequences:
+    vec:
+    - name: uParams
+      valuex: =absTime.seconds
+      valuey: =parent().par.Dithermode.menuIndex
+      valuez: =float(parent().par.Ditherdensity.eval())
+      valuew: 12
+    - name: uDitherCtl
+      valuex: =float(parent().par.Ditherpenumbra.eval())
+      valuey: =float(parent().par.Ditherreact.eval())
+      valuez: =(float(op('/project1/audio/final_out')['beat']) if op('/project1/audio/final_out') and op('/project1/audio/final_out')['beat'] is not None else (float(op('default_audio')['beat']) if op('default_audio') and op('default_audio')['beat'] is not None else 0.0)) * (1.0 if int(op('/project1').par.Audioenable.eval()) else 0.0)
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [-400, 400]
+  inputs:
+  - in_beauty
+- name: PASS_18_ORGANZA_CHIFFON_compute
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_18_ORGANZA_CHIFFON_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [-200, 480]
+  tags:
+  - glsl
+  dock: PASS_18_ORGANZA_CHIFFON
+- name: PASS_20_MIRACLE_RESONANCE_pixel
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_20_MIRACLE_RESONANCE_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [800, 480]
+  tags:
+  - glsl
+  dock: PASS_20_MIRACLE_RESONANCE
+- name: PASS_24_FLOATING_HEARTS_compute
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_24_FLOATING_HEARTS_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [1200, -320]
+  tags:
+  - glsl
+  dock: PASS_24_FLOATING_HEARTS
+- name: PASS_17_FAIRY_DUST_BOKEH_compute
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_17_FAIRY_DUST_BOKEH_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [600, 480]
+  tags:
+  - glsl
+  dock: PASS_17_FAIRY_DUST_BOKEH
+- name: PASS_14_IRIDESCENT_VELVET_compute
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_14_IRIDESCENT_VELVET_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [0, 480]
+  tags:
+  - glsl
+  dock: PASS_14_IRIDESCENT_VELVET
+- name: PASS_19_ASTRAL_CONSTELLATION_info
+  type: infoDAT
+  parameters:
+    op: PASS_19_ASTRAL_CONSTELLATION
+  position: [200, 480]
+  dock: PASS_19_ASTRAL_CONSTELLATION
+- name: PASS_20_MIRACLE_RESONANCE_compute
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_20_MIRACLE_RESONANCE_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [800, 480]
+  tags:
+  - glsl
+  dock: PASS_20_MIRACLE_RESONANCE
+- name: PASS_16_STARLIGHT_ANAMORPHIC_GLINT
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/nikki_film_comp/shd_starlight_glint
+    computedat: PASS_16_STARLIGHT_ANAMORPHIC_GLINT_compute
+  sequences:
+    vec:
+    - name: uParams
+      valuex: =absTime.seconds
+      valuey: =float(parent().par.Starglints.eval())
+      valuez: 0.78
+      valuew: =(float(op('default_audio')['beat'])) * (1.0 if int(op('/project1').par.Audioenable.eval()) else 0.0)
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [400, 600]
+  inputs:
+  - PASS_15_BLUE_NOISE_ANIME_DITHER
+- name: PASS_19_ASTRAL_CONSTELLATION_pixel
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_19_ASTRAL_CONSTELLATION_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [200, 480]
+  tags:
+  - glsl
+  dock: PASS_19_ASTRAL_CONSTELLATION
+- name: PASS_15_BLUE_NOISE_ANIME_DITHER_info
+  type: infoDAT
+  parameters:
+    op: PASS_15_BLUE_NOISE_ANIME_DITHER
+  position: [-400, 280]
+  dock: PASS_15_BLUE_NOISE_ANIME_DITHER
+- name: PASS_19_ASTRAL_CONSTELLATION_compute
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_19_ASTRAL_CONSTELLATION_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [200, 480]
+  tags:
+  - glsl
+  dock: PASS_19_ASTRAL_CONSTELLATION
+- name: PASS_15_BLUE_NOISE_ANIME_DITHER_pixel
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_15_BLUE_NOISE_ANIME_DITHER_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [-400, 280]
+  tags:
+  - glsl
+  dock: PASS_15_BLUE_NOISE_ANIME_DITHER
+- name: PASS_15_BLUE_NOISE_ANIME_DITHER_compute
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_15_BLUE_NOISE_ANIME_DITHER_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [-400, 280]
+  tags:
+  - glsl
+  dock: PASS_15_BLUE_NOISE_ANIME_DITHER
+- name: PASS_16_STARLIGHT_ANAMORPHIC_GLINT_info
+  type: infoDAT
+  parameters:
+    op: PASS_16_STARLIGHT_ANAMORPHIC_GLINT
+  position: [400, 480]
+  dock: PASS_16_STARLIGHT_ANAMORPHIC_GLINT
+- name: PASS_16_STARLIGHT_ANAMORPHIC_GLINT_pixel
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_16_STARLIGHT_ANAMORPHIC_GLINT_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [400, 480]
+  tags:
+  - glsl
+  dock: PASS_16_STARLIGHT_ANAMORPHIC_GLINT
+- name: PASS_16_STARLIGHT_ANAMORPHIC_GLINT_compute
+  type: textDAT
+  parameters:
+    file: project1/nikki_film_comp/PASS_16_STARLIGHT_ANAMORPHIC_GLINT_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [400, 480]
+  tags:
+  - glsl
+  dock: PASS_16_STARLIGHT_ANAMORPHIC_GLINT
+annotations:
+- name: annotate1
+  mode: annotate
+  title: 'STAGE 4: NIKKI FILM COMPOSITOR v2 (PORTABLE, QUIET AT 0)'
+  text: Dither -> Organza -> Iridescent Velvet -> Astral -> Star Glints -> Fairy Dust -> Miracle Resonance -> Heart Bokeh -> Pastel -> Sparkles.
+  position: [-880, -680]
+  size: [3040, 1480]
+  color: [0.45, 0.24, 0.36]
+  backAlpha: 0.22
+  titleHeight: 26
+  bodyFontSize: 11

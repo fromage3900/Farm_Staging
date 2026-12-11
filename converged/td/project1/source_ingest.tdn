@@ -1,0 +1,860 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.2.toe
+exported_at: '2026-12-10T22:35:17Z'
+network_path: /project1/source_ingest
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  fitTOP:
+    size: [130, 90]
+  outTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.48, 0.4, 0.14]
+  switchTOP:
+    size: [130, 90]
+  moviefileinTOP:
+    parameters:
+      playmode: =0 if int(parent().par.Plateplay.eval()) else 1
+      play: =1 if int(parent().par.Plateplay.eval()) else 0
+      index: =int(parent().par.Plateframe.eval())
+      timecodeop: =tdu.Timecode()
+    size: [130, 90]
+  selectTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  syphonspoutinTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+  glslmultiTOP:
+    parameters:
+      format: rgba16float
+    size: [130, 90]
+  infoDAT:
+    flags:
+    - viewer
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+custom_pars:
+  SourceScene:
+  - name: Sourcemode
+    style: Menu
+    label: Active Source Pipeline
+    startSection: true
+    default: plate_still_seq
+    menuNames:
+    - plate_still_seq
+    - td_hero_scene
+    - hero_cymatics
+    - spout_blender
+    - spout_ue
+    - scene_rack
+    menuLabels:
+    - Plate / EXR / Video Sequence
+    - TD 3D Hero Scene (Director)
+    - Hero Cymatics v4 Studio
+    - 'Live Blender (Spout: Blender_Live)'
+    - 'Live Unreal Engine (Spout: UE_Beauty)'
+    - Modular Scene Rack (/project1/scenes)
+    help: Choose whether the ecosystem processes a rendered image/EXR/video plate, a built-in TD 3D scene, or live Blender/UE Spout.
+  - name: Respreset
+    style: Menu
+    label: Pipeline Resolution
+    default: 1920x1080
+    menuNames:
+    - match_source
+    - 1280x720
+    - 1920x1080
+    - 2560x1080
+    - 3840x2160
+    menuLabels:
+    - Match Input Source
+    - HD 1280x720 (Non-Commercial Safe)
+    - Full HD 1920x1080 (Portfolio Standard)
+    - Ultrawide 2560x1080 (21:9)
+    - 4K UHD 3840x2160
+    help: Target working resolution for the 6-stage pipeline and /project1/out1.
+  - name: Platefile
+    style: File
+    label: Beauty Plate / EXR / Movie
+    startSection: true
+    default: renders/v3_hero_passes/beauty_clean_f0001.png
+    help: Main image, EXR, image sequence folder, or MP4/MOV video to curate and grade.
+    value: X:/Farm_Staging/converged/images_backup/emergency540/scene65_crypto_motion/scene65_crypto_motion.0059.exr
+  - name: Depthfile
+    style: File
+    label: Optional Depth AOV
+    default: renders/v3_hero_passes/depth.exr
+    help: Optional camera depth EXR/PNG for AOV-guided DOF, fog, and Sobel ink.
+    value: ''
+  - name: Normalfile
+    style: File
+    label: Optional Normal AOV
+    default: renders/v3_hero_passes/normal.exr
+    help: Optional world/camera normal EXR/PNG for 3D-aware water masking, cel shading, and rim highlights.
+    value: ''
+  - name: Idmattefile
+    style: File
+    label: Optional ID Matte (R=Water G=Hero B=Crystal)
+    default: renders/v3_hero_passes/id_matte.exr
+    help: Optional semantic RGB ID matte EXR/PNG (R=Water, G=Hero/Char, B=Crystal/Arch).
+    value: X:/Farm_Staging/converged/td/cache/aov_unpacked/scene65_crypto_motion_0059/scene65_crypto_motion.0059_ID.exr
+  - name: Autodiscoveraovs
+    style: Pulse
+    label: Auto-Discover Sibling AOVs
+    help: Scans the folder of Beauty Plate for depth/normal/id_matte sibling files and loads them automatically.
+  - name: Plateautoexr
+    style: Toggle
+    label: Linear EXR -> sRGB Tone Map
+    help: Enable when loading raw linear-light EXR beauty plates so highlights compress cleanly into sRGB.
+    value: true
+  - name: Contouralpha
+    style: Float
+    label: Arnold Contour Alpha Ink
+    clampMin: true
+    clampMax: true
+    help: Multiplies linear EXR RGB by (1 - Contouralpha * A) before tone mapping. Set 0.90 for Arnold contour-filter EXRs; 0.0 for opaque-alpha EXRs.
+    value: 0.9
+  - name: Plateev
+    style: Float
+    label: Input Plate Exposure (EV)
+    min: -4.0
+    max: 4.0
+    clampMin: true
+    clampMax: true
+    normMin: -4.0
+    normMax: 4.0
+    help: Pre-stack input plate exposure trim in stops before Water VFX, Toon, Nikki, and Grade.
+    value: 3.2899999619
+  - name: Plateplay
+    style: Toggle
+    label: Play Sequence / Movie
+    default: true
+    help: Toggle playback for video or image sequence plates.
+  - name: Plateframe
+    style: Int
+    label: Manual Frame (When Paused)
+    max: 10000.0
+    clampMin: true
+    clampMax: true
+    normMax: 10000.0
+    help: Frame index scrubbed when Play Sequence / Movie is OFF.
+    value: 37
+  - name: Platereload
+    style: Pulse
+    label: Reload Plate & AOVs
+    help: Force reload Beauty, Depth, Normal, and ID Matte files from disk.
+  - name: Scenemode
+    style: Menu
+    label: TD 3D Hero Scene
+    startSection: true
+    default: flip_fluids
+    menuNames:
+    - sheep_field
+    - bow_tracked
+    - flip_fluids
+    - escher_sanctuary
+    - blender_live
+    - ue_live
+    - lookdev_hub
+    - cymatics_aaa
+    - sailormoon_henshin
+    - custom_scene_rack
+    menuLabels:
+    - '0: Choral Sheep Sanctuary'
+    - '1: Siren Harp-Bow Tracked'
+    - '2: Melusina & River Sanctuary (FLIP)'
+    - '3: Astral Escher Sanctuary'
+    - '4: Live Blender Spout Bridge'
+    - '5: Live Unreal Engine 5.8 Bridge'
+    - '6: Lookdev Multi-Asset Showcase'
+    - '7: Cymatics Triple-AAA Showcase'
+    - '8: Melusina V3 Sailor Moon Henshin'
+    - '9: Modular Scene Rack (/scenes)'
+    help: Selects the built-in TD 3D world when Active Source Pipeline is TD 3D Hero Scene.
+    value: escher_sanctuary
+  - name: Showcasesubject
+    style: Menu
+    label: Lookdev Hub Subject
+    default: choralsheep
+    menuNames:
+    - flipfluid
+    - harpbow
+    - choralsheep
+    - eschercathedral
+    - worldfield
+    - webcam
+    menuLabels:
+    - Houdini FLIP Fluid
+    - Siren Harp-Bow
+    - Choral Sheep Pasture
+    - Escher Cathedral
+    - Universe Foundry Field
+    - Live Performer Webcam
+    help: Subject shown when Scenemode is set to Lookdev Multi-Asset Showcase.
+  - name: Activescene
+    style: Menu
+    label: Active Modular Rack Scene
+    default: scene01
+    menuNames:
+    - scene01
+    menuLabels:
+    - '[0] Scene 01 (Starter Stage)'
+    help: Selects a custom scene inside /project1/scenes when Active Source Pipeline is Modular Scene Rack.
+  - name: Newscenename
+    style: Str
+    label: New Scene Template Name
+    default: poitou_dawn
+    help: Identifier for scaffolding a new 200-grid modular scene inside /project1/scenes.
+  - name: Createscene
+    style: Pulse
+    label: Create New Modular Scene
+    help: Scaffolds a ready-to-render 200-unit-grid scene COMP inside /project1/scenes and switches to it.
+  - name: Audioenable
+    style: Toggle
+    label: Enable Audio Reactivity
+    startSection: true
+    default: true
+    help: Enable audio FFT, beat, and pitch/chord modulation across Water Cymatics and Nikki sparkles.
+  - name: Audiogain
+    style: Float
+    label: Master Audio Reactivity Gain
+    default: 1
+    max: 3.0
+    clampMin: true
+    clampMax: true
+    normMax: 3.0
+    help: Global multiplier for audio-reactive pulse, ripples, and Chladni nodal excitation.
+  - name: Chromaenable
+    style: Toggle
+    label: Enable Greenscreen / FG Key
+    startSection: true
+    help: Toggle the foreground greenscreen or RGBA layer composite.
+  - name: Chromasource
+    style: Menu
+    label: Foreground Key Mode
+    default: file_green
+    menuNames:
+    - file_green
+    - rgba_layer_over
+    - webcam_green
+    menuLabels:
+    - Greenscreen File / Seq
+    - Pre-Keyed RGBA Layer (e.g. Character_Rlayer)
+    - Live Webcam Greenscreen
+    help: Select greenscreen file/sequence, pre-keyed RGBA layer, or live webcam key mode.
+    value: rgba_layer_over
+  - name: Chromafile
+    style: File
+    label: Greenscreen / FG Layer File or Seq
+    help: Pick a greenscreen image/sequence or pre-keyed RGBA foreground layer.
+    value: X:/Farm_Staging/smoke_test/motion_proof/images/S_Scene1_JCF/CHR_Beauty/S_Scene1_JCF_CHR_Beauty.0045.exr
+  - name: Chromaautoexr
+    style: Toggle
+    label: FG Linear EXR -> sRGB
+    help: Tone-map linear-light foreground EXRs before keying/compositing.
+  - name: Chromaev
+    style: Float
+    label: FG Exposure (EV)
+    min: -4.0
+    max: 8.0
+    clampMin: true
+    clampMax: true
+    normMin: -4.0
+    normMax: 8.0
+    help: Foreground photographic exposure trim.
+    value: 3.2899999619
+  - name: Chromahuemin
+    style: Float
+    label: Green Key Hue Min
+    default: 0.24
+    clampMin: true
+    clampMax: true
+    help: Lower hue boundary for green screen removal.
+  - name: Chromahuemax
+    style: Float
+    label: Green Key Hue Max
+    default: 0.46
+    clampMin: true
+    clampMax: true
+    help: Upper hue boundary for green screen removal.
+  - name: Chromasatmin
+    style: Float
+    label: Green Key Sat Min
+    default: 0.22
+    clampMin: true
+    clampMax: true
+    help: Minimum saturation required for green removal.
+  - name: Chromavalmin
+    style: Float
+    label: Green Key Val Min
+    default: 0.15
+    clampMin: true
+    clampMax: true
+    help: Minimum brightness required for green removal.
+  - name: Chromasoft
+    style: Float
+    label: Key Edge Softness
+    default: 0.08
+    min: 0.001
+    max: 0.4
+    clampMin: true
+    clampMax: true
+    normMin: 0.001
+    normMax: 0.4
+    help: Softness width for key edge transitions.
+  - name: Chromadespill
+    style: Float
+    label: Green Spill Suppression
+    default: 0.7
+    clampMin: true
+    clampMax: true
+    help: Amount of excess green channel removed from foreground edges.
+  - name: Chromacontour
+    style: Toggle
+    label: Arnold Contour-Alpha CHR Mode
+    default: true
+color: [0.14, 0.42, 0.36]
+tags:
+- tdn
+comment: 'Stage 1: Universal Plate/EXR, TD Scenes, Hero Cymatics, Spout & Scene Rack'
+operators:
+- name: fit_id
+  type: fitTOP
+  parameters:
+    resolutionw: =op('sw_res_beauty').width
+    resolutionh: =op('sw_res_beauty').height
+  position: [600, -400]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sw_aov_id
+- name: aov_empty
+  type: constantTOP
+  parameters:
+    colorr: 0
+    colorg: 0
+    colorb: 0
+    alpha: 0
+    outputresolution: custom
+    resolutionw: 64
+    resolutionh: 64
+  position: [-600, -400]
+  size: [130, 90]
+  color: [0.18, 0.22, 0.28]
+- name: fit_depth
+  type: fitTOP
+  parameters:
+    resolutionw: =op('sw_res_beauty').width
+    resolutionh: =op('sw_res_beauty').height
+  position: [600, 0]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sw_aov_depth
+- name: out_depth
+  type: outTOP
+  parameters:
+    connectorder: 1
+  position: [1200, 0]
+  inputs:
+  - fit_depth
+- name: sw_aov_id
+  type: switchTOP
+  parameters:
+    index: =1 if (op('in_plate_id').width > 64 and not op('in_plate_id').errors()) else 0
+  position: [-200, -600]
+  color: [0.18, 0.34, 0.3]
+  inputs:
+  - aov_empty
+  - in_plate_id
+- name: fit_beauty
+  type: fitTOP
+  parameters:
+    bgcolora: 1
+    resolutionw: =1280 if parent().par.Respreset.eval() == '1280x720' else (2560 if parent().par.Respreset.eval() == '2560x1080' else (3840 if parent().par.Respreset.eval() == '3840x2160' else 1920))
+    resolutionh: =720 if parent().par.Respreset.eval() == '1280x720' else (2160 if parent().par.Respreset.eval() == '3840x2160' else 1080)
+  position: [600, 200]
+  color: [0.22, 0.5, 0.44]
+  inputs:
+  - sw_source_mode
+- name: fit_normal
+  type: fitTOP
+  parameters:
+    resolutionw: =op('sw_res_beauty').width
+    resolutionh: =op('sw_res_beauty').height
+  position: [600, -200]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sw_aov_normal
+- name: out_beauty
+  type: outTOP
+  flags:
+  - display
+  - viewer
+  position: [1200, 200]
+  inputs:
+  - sw_res_beauty
+- name: out_normal
+  type: outTOP
+  parameters:
+    connectorder: 2
+  position: [1200, -200]
+  inputs:
+  - fit_normal
+- name: sw_ue_live
+  type: switchTOP
+  parameters:
+    index: =1 if op('spout_ue_in').width > 64 else 0
+  position: [-200, 1000]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - offline_fallback
+  - spout_ue_in
+- name: in_plate_id
+  type: moviefileinTOP
+  parameters:
+    file: =parent().par.Idmattefile.eval()
+  position: [-600, -600]
+  color: [0.14, 0.42, 0.36]
+- name: sel_td_hero
+  type: selectTOP
+  parameters:
+    top: /project1/lookdev_comp/switch_scene_mode
+  position: [-400, 600]
+- name: spout_ue_in
+  type: syphonspoutinTOP
+  parameters:
+    sendername: UE_Beauty
+  position: [-600, 1000]
+- name: in_chroma_fg
+  type: moviefileinTOP
+  parameters:
+    file: =parent().par.Chromafile.eval()
+  color: [0.67, 0.67, 0.67]
+- name: out_id_matte
+  type: outTOP
+  parameters:
+    connectorder: 3
+  position: [1200, -400]
+  inputs:
+  - fit_id
+- name: sw_aov_depth
+  type: switchTOP
+  parameters:
+    index: =1 if (op('in_plate_depth').width > 64 and not op('in_plate_depth').errors()) else 0
+  position: [200, 0]
+  color: [0.18, 0.34, 0.3]
+  inputs:
+  - aov_empty
+  - pass_depth_normalize
+- name: in_plate_mist
+  type: moviefileinTOP
+  parameters:
+    file: =parent().par.Depthfile.eval().replace('/depth/', '/mist/').replace('\\depth\\', '\\mist\\')
+  position: [-600, -800]
+  color: [0.67, 0.67, 0.67]
+- name: source_helper
+  type: textDAT
+  parameters:
+    file: project1/source_ingest/source_helper.py
+    language: python
+  position: [200, -400]
+  tags:
+  - py
+- name: sw_aov_normal
+  type: switchTOP
+  parameters:
+    index: =1 if (op('in_plate_normal').width > 64 and not op('in_plate_normal').errors()) else 0
+  position: [-200, -200]
+  color: [0.18, 0.34, 0.3]
+  inputs:
+  - aov_empty
+  - in_plate_normal
+- name: sw_chroma_src
+  type: switchTOP
+  parameters:
+    index: =1 if parent().par.Chromasource.eval() == 'webcam_green' else 0
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - in_chroma_fg
+  - sel_webcam_chroma
+- name: sw_res_beauty
+  type: switchTOP
+  parameters:
+    index: =0 if parent().par.Respreset.eval() == 'match_source' else 1
+  position: [800, 200]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sw_source_mode
+  - fit_beauty
+- name: in_plate_depth
+  type: moviefileinTOP
+  parameters:
+    file: =parent().par.Depthfile.eval()
+  position: [-600, 0]
+  color: [0.14, 0.42, 0.36]
+- name: sel_scene_rack
+  type: selectTOP
+  parameters:
+    top: /project1/scenes/out1
+  position: [-400, 1000]
+- name: shd_plate_norm
+  type: textDAT
+  parameters:
+    file: project1/source_ingest/shd_plate_norm.py
+    language: python
+  position: [-200, 600]
+  tags:
+  - py
+- name: sw_source_mode
+  type: switchTOP
+  parameters:
+    index: =parent().par.Sourcemode.menuIndex
+  position: [200, 400]
+  color: [0.22, 0.5, 0.44]
+  inputs:
+  - pass_chroma_comp
+  - sel_hero_cymatics
+  - sw_blender_live
+  - sw_ue_live
+  - sel_scene_rack
+- name: in_plate_beauty
+  type: moviefileinTOP
+  parameters:
+    file: =parent().par.Platefile.eval()
+  position: [-600, 400]
+  color: [0.14, 0.42, 0.36]
+- name: in_plate_normal
+  type: moviefileinTOP
+  parameters:
+    file: =parent().par.Normalfile.eval()
+  position: [-600, -200]
+  color: [0.14, 0.42, 0.36]
+- name: pass_plate_norm
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/source_ingest/shd_plate_norm
+    computedat: pass_plate_norm_compute
+  sequences:
+    vec:
+    - name: uPlate
+      valuex: =1.0 if int(parent().par.Plateautoexr.eval()) else 0.0
+      valuey: =float(parent().par.Plateev.eval())
+      valuez: =float(parent().par.Contouralpha.eval())
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [-200, 400]
+  color: [0.24, 0.56, 0.72]
+  inputs:
+  - in_plate_beauty
+- name: shd_chroma_comp
+  type: textDAT
+  parameters:
+    file: project1/source_ingest/shd_chroma_comp.glsl
+    language: glsl
+  tags:
+  - glsl
+- name: sw_blender_live
+  type: switchTOP
+  parameters:
+    index: =1 if op('spout_blender_in').width > 64 else 0
+  position: [-200, 800]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - offline_fallback
+  - spout_blender_in
+- name: sw_depth_source
+  type: switchTOP
+  parameters:
+    index: =1 if (op('in_plate_mist').width > 64 and not op('in_plate_mist').errors()) else 0
+  position: [-400, 0]
+  color: [0.14, 0.34, 0.3]
+  inputs:
+  - in_plate_depth
+  - in_plate_mist
+- name: offline_fallback
+  type: rampTOP
+  parameters:
+    dat: offline_fallback_keys
+    type: radial
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [-600, 600]
+  size: [130, 90]
+  color: [0.2, 0.2, 0.28]
+- name: pass_chroma_comp
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/source_ingest/shd_chroma_comp
+    computedat: pass_chroma_comp_compute
+  sequences:
+    vec:
+    - name: uChroma0
+      valuex: =1.0 if int(parent().par.Chromaenable.eval()) else 0.0
+      valuey: =1.0 if parent().par.Chromasource.eval() == 'rgba_layer_over' else 0.0
+      valuez: =float(parent().par.Chromahuemin.eval())
+      valuew: =float(parent().par.Chromahuemax.eval())
+    - name: uChroma1
+      valuex: =float(parent().par.Chromasatmin.eval())
+      valuey: =float(parent().par.Chromavalmin.eval())
+      valuez: =float(parent().par.Chromasoft.eval())
+      valuew: =float(parent().par.Chromadespill.eval())
+    - name: uChroma2
+      valuex: =1.0 if int(parent().par.Chromaautoexr.eval()) else 0.0
+      valuey: =float(parent().par.Chromaev.eval())
+      valuez: =1.0 if (op('sw_chroma_src').width > 64 and not op('sw_chroma_src').errors()) else 0.0
+      valuew: =1.0 if int(parent().par.Chromacontour.eval()) else 0.0
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - pass_plate_norm
+  - sw_chroma_src
+- name: spout_blender_in
+  type: syphonspoutinTOP
+  parameters:
+    sendername: Blender_Live
+  position: [-600, 800]
+- name: sel_hero_cymatics
+  type: selectTOP
+  parameters:
+    top: /project1/hero_studio/out1
+  position: [-400, 800]
+- name: sel_webcam_chroma
+  type: selectTOP
+  parameters:
+    top: /project1/webcam_room_chroma/cam_in
+- name: shd_depth_normalize
+  type: textDAT
+  parameters:
+    file: project1/source_ingest/shd_depth_normalize.glsl
+    language: glsl
+  position: [0, 200]
+  tags:
+  - glsl
+- name: pass_depth_normalize
+  type: glslmultiTOP
+  parameters:
+    pixeldat: shd_depth_normalize
+    computedat: pass_depth_normalize_compute
+  sequences:
+    vec:
+    - name: uDepthNorm
+      valuex: 4
+      valuey: 70
+      valuez: =1.0 if int(op('sw_depth_source').par.index.eval()) else 0.0
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  color: [0.14, 0.34, 0.3]
+  inputs:
+  - sw_depth_source
+- name: pass_plate_norm_info
+  type: infoDAT
+  parameters:
+    op: pass_plate_norm
+  position: [-200, 280]
+  dock: pass_plate_norm
+- name: offline_fallback_keys
+  type: tableDAT
+  parameters:
+    file: project1/source_ingest/offline_fallback_keys.tsv
+    syncfile: true
+  flags:
+  - viewer
+  position: [-600, 480]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - tsv
+  dock: offline_fallback
+- name: pass_chroma_comp_info
+  type: infoDAT
+  parameters:
+    op: pass_chroma_comp
+  position: [160, -120]
+  dock: pass_chroma_comp
+- name: pass_plate_norm_pixel
+  type: textDAT
+  parameters:
+    file: project1/source_ingest/pass_plate_norm_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [-200, 280]
+  tags:
+  - glsl
+  dock: pass_plate_norm
+- name: pass_chroma_comp_pixel
+  type: textDAT
+  parameters:
+    file: project1/source_ingest/pass_chroma_comp_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [0, -120]
+  tags:
+  - glsl
+  dock: pass_chroma_comp
+- name: pass_plate_norm_compute
+  type: textDAT
+  parameters:
+    file: project1/source_ingest/pass_plate_norm_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [-200, 280]
+  tags:
+  - glsl
+  dock: pass_plate_norm
+- name: pass_chroma_comp_compute
+  type: textDAT
+  parameters:
+    file: project1/source_ingest/pass_chroma_comp_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [320, -120]
+  tags:
+  - glsl
+  dock: pass_chroma_comp
+- name: pass_depth_normalize_info
+  type: infoDAT
+  parameters:
+    op: pass_depth_normalize
+  position: [160, -120]
+  dock: pass_depth_normalize
+- name: pass_depth_normalize_pixel
+  type: textDAT
+  parameters:
+    file: project1/source_ingest/pass_depth_normalize_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [0, -120]
+  tags:
+  - glsl
+  dock: pass_depth_normalize
+- name: pass_depth_normalize_compute
+  type: textDAT
+  parameters:
+    file: project1/source_ingest/pass_depth_normalize_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [320, -120]
+  tags:
+  - glsl
+  dock: pass_depth_normalize
+annotations:
+- name: annotate1
+  mode: annotate
+  title: 'STAGE 1: SOURCE INGEST & AOV AUTO-DISCOVERY'
+  text: Routes Plate/EXR/Video + optional Depth/Normal/ID AOVs, TD 3D Scenes, Hero Cymatics, Blender/UE Spout, or Modular Rack.
+  position: [-680, -680]
+  size: [2040, 1840]
+  color: [0.12, 0.34, 0.3]
+  backAlpha: 0.22
+  titleHeight: 26
+  bodyFontSize: 11

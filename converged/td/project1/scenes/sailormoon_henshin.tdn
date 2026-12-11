@@ -1,0 +1,79 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:36Z'
+network_path: /project1/scenes/sailormoon_henshin
+options:
+  include_dat_content: false
+  include_storage: true
+type: baseCOMP
+custom_pars:
+  HenshinScene:
+  - name: Ribbonsglow
+    style: Float
+    label: Helical Ribbon Boost
+    startSection: true
+    default: 0.35
+    max: 2.0
+    clampMin: true
+    normMax: 1.5
+    help: Additive screen intensity for procedural Sailor Moon double-helix ribbons and golden astrolabe rings.
+  - name: Playloop
+    style: Toggle
+    label: Loop 216f Sequence
+    default: true
+    help: Play the 216-frame (9.0s @ 24fps) full-textured Melusina V3 Sailor Moon Henshin master in a continuous loop.
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+comment: Melusina V3 Hand-Keyed Sailor Moon x Madoka 6-Beat Henshin Scene (24fps)
+operators:
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+  flags:
+  - display
+  - viewer
+  position: [600, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - OUT_HENSHIN
+- name: OUT_HENSHIN
+  type: nullTOP
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - grade_henshin_polish
+- name: in_henshin_master
+  type: moviefileinTOP
+  parameters:
+    file: X:/EnvironmentPortfolio/BS_GodFile/Saved/Staging/SailorMoon_HandKeyed_20261122/Renders/Melusina_V3_SailorMoon_Henshin_TD_Master_216f.mp4
+    play: =1 if parent().par.Playloop.eval() else 0
+    index: 181
+    timecodeop: =tdu.Timecode()
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: grade_henshin_polish
+  type: levelTOP
+  parameters:
+    gamma1: 1.02
+    contrast: 1.04
+  position: [200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - in_henshin_master
+annotations:
+- name: annotate1
+  mode: annotate
+  title: MELUSINA V3 — SAILOR MOON x MADOKA HENSHIN MASTER
+  text: 24-pose hand-keyed Sakuga + SQUAD/Angular-Momentum inbetweening + Clean-UV Geodesic Couture.
+  position: [-100, -180]
+  size: [880, 360]
+  color: [0.34, 0.18, 0.34]

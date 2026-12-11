@@ -1,0 +1,127 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:46Z'
+network_path: /project1/river_sanctuary/contract/ts_proof
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  geometryCOMP:
+    parameters:
+      material: ../mat_zentrim_proof
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+type: baseCOMP
+flags:
+- -allowCooking
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: bg1
+  type: rampTOP
+  parameters:
+    dat: bg1_keys
+  position: [1800, -400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: cam1
+  type: cameraCOMP
+  parameters:
+    tx: 2
+    ty: 0.5
+    tz: 26
+    fov: 40
+  position: [1400, 0]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/river_sanctuary/contract/ts_proof/cam1.tdn
+- name: env1
+  type: environmentlightCOMP
+  parameters:
+    dimmer: 2
+  position: [1400, -400]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/river_sanctuary/contract/ts_proof/env1.tdn
+- name: key1
+  type: lightCOMP
+  parameters:
+    tx: 6
+    ty: 14
+    tz: 14
+    rx: -35
+    ry: 20
+    dimmer: 3
+  position: [1400, -200]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/river_sanctuary/contract/ts_proof/key1.tdn
+- name: render1
+  type: renderTOP
+  parameters:
+    geometry: geo_*
+    lights: key1 env1
+    resolutionw: 2048
+    resolutionh: 1024
+  position: [1800, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: bg1_keys
+  type: tableDAT
+  parameters:
+    file: project1/river_sanctuary/contract/ts_proof/bg1_keys.tsv
+    syncfile: true
+  flags:
+  - viewer
+  position: [1800, -520]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - tsv
+  dock: bg1
+- name: geo_torii
+  type: geometryCOMP
+  parameters:
+    tx: -6
+  position: [-600, 0]
+  tdn_ref: project1/river_sanctuary/contract/ts_proof/geo_torii.tdn
+- name: geo_streetlamp
+  type: geometryCOMP
+  position: [-200, 0]
+  tdn_ref: project1/river_sanctuary/contract/ts_proof/geo_streetlamp.tdn
+- name: geo_shojiscreen
+  type: geometryCOMP
+  parameters:
+    tx: -2.5
+  position: [-400, 0]
+  tdn_ref: project1/river_sanctuary/contract/ts_proof/geo_shojiscreen.tdn
+- name: geo_teabridge002
+  type: geometryCOMP
+  parameters:
+    tx: 3.5
+  tdn_ref: project1/river_sanctuary/contract/ts_proof/geo_teabridge002.tdn
+- name: geo_buildingblock01
+  type: geometryCOMP
+  parameters:
+    tx: 7
+  position: [200, 0]
+  tdn_ref: project1/river_sanctuary/contract/ts_proof/geo_buildingblock01.tdn
+- name: geo_buildingblock03
+  type: geometryCOMP
+  parameters:
+    tx: 9.5
+  position: [400, 0]
+  tdn_ref: project1/river_sanctuary/contract/ts_proof/geo_buildingblock03.tdn

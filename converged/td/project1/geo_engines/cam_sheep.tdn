@@ -1,0 +1,41 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:36Z'
+network_path: /project1/geo_engines/cam_sheep
+options:
+  include_dat_content: false
+  include_storage: true
+type: cameraCOMP
+parameters:
+  tx: 3.65
+  ty: 1.38
+  tz: 4.85
+  rx: -6.5
+  ry: 30
+  lookat: /project1/geo_engines/null_cam_target
+  fov: 34
+  fog: linear
+  fognear: 20
+  fogfar: 90
+  fogcolorr: 0.45
+  fogcolorg: 0.62
+  fogcolorb: 0.85
+flags:
+- render
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: file1
+  type: fileinPOP
+  parameters:
+    file: =app.samplesFolder + '/Geo/defcam.tog'
+  flags:
+  - display
+  - viewer
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]

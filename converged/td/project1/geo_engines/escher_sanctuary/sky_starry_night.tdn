@@ -1,0 +1,131 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:46Z'
+network_path: /project1/geo_engines/escher_sanctuary/sky_starry_night
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  compositeTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  circleTOP:
+    parameters:
+      centerx: 0.25
+      centery: 0.18
+      fillalpha: 0
+      borderwidth: 1.5
+      borderwidthunit: pixels
+      resolutionw: 1920
+      resolutionh: 1080
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+comment: ✨ ADVANCED STARRY NIGHT SKY — Multi-scale nebula, micro-stars, and twinkling hero stars
+operators:
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+  flags:
+  - display
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - comp_final_sky
+- name: filein_stars
+  type: moviefileinTOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/references/textures/starryalpha1.png
+    index: =me.time.frame
+    timecodeop: =tdu.Timecode()
+  position: [-400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: comp_bg_stars
+  type: compositeTOP
+  parameters:
+    operand: add
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  inputs:
+  - sel_master_starfield
+  - level_anime_stars
+- name: comp_final_sky
+  type: compositeTOP
+  parameters:
+    operand: over
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [200, 0]
+  inputs:
+  - comp_orrery_rings
+  - comp_bg_stars
+- name: circ_inner_ring
+  type: circleTOP
+  parameters:
+    radiusx: 0.22
+    radiusy: 0.22
+    fillcolorr: 0
+    fillcolorg: 0.9
+    fillcolorb: 0.82
+    borderg: 0.9
+    borderb: 0.82
+    borderalpha: 0.45
+  position: [-400, -200]
+- name: circ_outer_ring
+  type: circleTOP
+  parameters:
+    radiusx: 0.38
+    radiusy: 0.38
+    fillcolorr: 0.95
+    fillcolorg: 0.82
+    fillcolorb: 0.4
+    borderr: 0.95
+    borderg: 0.82
+    borderb: 0.4
+    borderalpha: 0.35
+  position: [-600, -200]
+- name: comp_orrery_rings
+  type: compositeTOP
+  parameters:
+    operand: over
+  position: [-200, -200]
+  inputs:
+  - circ_inner_ring
+  - circ_outer_ring
+- name: level_anime_stars
+  type: levelTOP
+  parameters:
+    invert: 1
+    opacity: 0.85
+  position: [-200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - filein_stars
+- name: sel_master_starfield
+  type: selectTOP
+  parameters:
+    top: /project1/starfield/out1
+  position: [-600, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+annotations:
+- name: annotate1
+  mode: annotate
+  title: ASTRAL SKY & ORRERY RINGS OVER MASTER MELTING NEBULA
+  text: 'Portfolio palette: #080b13 void, #141a30 astral, #241b2e plum + fine starlight + gold orrery'
+  position: [-700, -300]
+  size: [1200, 600]
+  color: [0.45, 0.45, 0.45]

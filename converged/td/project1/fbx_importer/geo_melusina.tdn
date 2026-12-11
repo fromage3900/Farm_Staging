@@ -1,0 +1,99 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:39Z'
+network_path: /project1/fbx_importer/geo_melusina
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  fileinSOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: geometryCOMP
+parameters:
+  material: ./phong_melusina
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: ac_melusina
+  type: attributecreateSOP
+  parameters:
+    comptang: true
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - merge_melusina
+- name: filein_body
+  type: fileinSOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/characters/melusina/meshes/SK_Melusina_V2_Body.obj
+  position: [0, 400]
+- name: filein_boots
+  type: fileinSOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/characters/melusina/meshes/SK_Melusina_V2_Boots.obj
+  position: [0, -200]
+- name: filein_shirt
+  type: fileinSOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/characters/melusina/meshes/SK_Melusina_V2_Shirt.obj
+  position: [0, 200]
+- name: filein_skirt
+  type: fileinSOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/characters/melusina/meshes/SK_Melusina_V2_Skirt.obj
+- name: null_melusina
+  type: nullSOP
+  flags:
+  - display
+  - render
+  position: [800, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - xform_melusina
+- name: merge_melusina
+  type: mergeSOP
+  position: [200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - filein_accessories
+- name: phong_melusina
+  type: phongMAT
+  parameters:
+    diffr: 0.95
+    diffg: 0.88
+    diffb: 0.92
+    specr: 0.7
+    specg: 0.6
+    specb: 0.8
+    shininess: 35
+    skelrootpath: =parent()
+  sequences:
+    rimlight:
+    - colorr: 0
+      colorg: 0.96
+      colorb: 0.83
+      strength: 1.2
+  position: [400, -300]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: xform_melusina
+  type: transformSOP
+  position: [600, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - ac_melusina
+- name: filein_accessories
+  type: fileinSOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/characters/melusina/meshes/SK_Melusina_V2_Accessories.obj
+  position: [0, -400]

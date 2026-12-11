@@ -16,7 +16,7 @@ def setup_film304_manifest(target_comp_path="/project1"):
         comp = ui.panes.current.owner
 
     dat = comp.op("shot_manifest") or comp.create(tableDAT, "shot_manifest")
-    dat.par.file = "pipeline/exr_manifest.csv"
+    dat.par.file = "images/exr_manifest.csv"
     dat.par.loadonstart = True
     dat.par.reload.pulse()
 

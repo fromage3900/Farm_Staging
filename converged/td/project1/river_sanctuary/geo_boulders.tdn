@@ -1,0 +1,38 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:41Z'
+network_path: /project1/river_sanctuary/geo_boulders
+options:
+  include_dat_content: false
+  include_storage: true
+type: geometryCOMP
+parameters:
+  tx: -0.000204682
+  tz: 0.02861
+  ry: -0.819643
+  material: /project1/river_sanctuary/mat_boulders
+  render: false
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: null1
+  type: nullSOP
+  flags:
+  - display
+  - render
+  position: [200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - filein1
+- name: filein1
+  type: fileinSOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/assets/blender_export/boulders.obj
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]

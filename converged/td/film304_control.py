@@ -23,11 +23,6 @@ def _plate(beauty, depth='', normal='', ident='', seq=False, ev=0.0, desc='', co
 
 
 PLATES = {
-    'sc035_cpu1080_f168': _plate(SPIDER_SAFE + '/images/bench_scene35_cpu1080/sc035_cpu1080.0168.exr', '', '', '', ev=None, desc='SC035 1080p CPU frame 168, spider floor'),
-    'sc012_final_f060': _plate(SPIDER_SAFE + '/images/proof_scene12_final/sc012_final.0060.exr', '', '', '', ev=None, desc='SC012 Breakroom frame 60, spider foreground'),
-    'sc035_motion_4f_seq': _plate(SPIDER_SAFE + '/images/proof_scene35_motion_ll0/masterLayer', '', '', '', seq=True, ev=None, desc='SC035 motion proof sequence, source frames 1/42/105/168'),
-    'sc035_seq_proof': _plate(SPIDER_SAFE + '/images/proof_scene35_seq/masterLayer', '', '', '', seq=True, ev=None, desc='SC035 sequence proof masterLayer'),
-    'converged_smoke_f0001': _plate(CONVERGENCE + '/render_output/smoke/Film304_Beauty/converged_smoke.0001.exr', '', '', '', ev=4.0, desc='Breakroom converged smoke frame 0001'),
     'office_wide_morning': _plate(BANK + '/presets/01_MorningCool/Wide_Beauty.exr', AOV + '/Wide_Depth.exr', AOV + '/Wide_Normal.exr', AOV + '/Wide_ID.exr', ev=2.4, desc='Office wide, morning cool light'),
     'office_herodesk_morning': _plate(BANK + '/presets/01_MorningCool/HeroDesk_Beauty.exr', AOV + '/HeroDesk_Depth.exr', AOV + '/HeroDesk_Normal.exr', AOV + '/HeroDesk_ID.exr', ev=2.4, desc='Office hero desk, morning cool light'),
     'office_wide_golden': _plate(BANK + '/presets/02_GoldenNoonShafts/Wide_Beauty.exr', AOV + '/Wide_Depth.exr', AOV + '/Wide_Normal.exr', AOV + '/Wide_ID.exr', ev=2.4, desc='Office wide, golden noon shafts'),
@@ -46,9 +41,6 @@ PLATES = {
     'sam_lscene4_seq': _plate(SEQ + '/anim_l_scene4_jcf/seq_B', SEQ + '/anim_l_scene4_jcf/seq_Z', SEQ + '/anim_l_scene4_jcf/seq_N', '', seq=True, ev=2.2, desc='Sam LScene4 animated sequence, 24 frames'),
     'breakroom_wide_bank0': _plate(BANK + '/deliverables/br_wide_0.exr', '', '', '', ev=1.6, desc='Breakroom wide deliverable bank 0'),
     'breakroom_aitoon_bank0': _plate(BANK + '/deliverables/br_aitoon_0.exr', '', '', '', ev=1.35, desc='Breakroom aiToon deliverable bank 0'),
-    'sc035_aitoon_f080_raw': _plate('F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/data/render_proof_scene35_aitoon_final/scene35_aitoon_f0080_raw.exr', '', '', '', ev=1.2, contour_alpha=0.90, desc='SC035 converged aiToon 1080p f80 (with Arnold contour alpha)'),
-    'breakroom_converged_f001': _plate('F:/Film304_CONVERGED_RENDER_SAFE/render_output/production/Film304_Beauty/breakroom_converged.0001.exr', '', '', '', ev=3.5, contour_alpha=0.0, desc='Breakroom converged beauty f0001 (espresso machine hero)'),
-    'breakroom_converged_seq': _plate('F:/Film304_CONVERGED_RENDER_SAFE/render_output/production/Film304_Beauty', '', '', '', seq=True, ev=3.5, contour_alpha=0.0, desc='Breakroom converged 8-frame sequence'),
 }
 
 
@@ -646,6 +638,15 @@ def _seq_export_step():
                     cr = op('/project1/source_ingest/in_chroma_fg')
                     if cr and hasattr(cr.par, 'reloadpulse'):
                         cr.par.reloadpulse.pulse()
+            # film304_batch effects hook -- deterministic per-frame modulation.
+            # No-op when the batch module DAT is absent; never fatal.
+            try:
+                batch_op = op('/project1/film304_suite/film304_batch')
+                if batch_op:
+                    st['pending_fx'] = batch_op.module.apply_frame_effects(
+                        _SHOT_STATE.get('shot_id') or '', st['frame_files'][i][0])
+            except Exception:
+                pass
             for opath in ('/project1/source_ingest/in_plate_beauty', '/project1/portfolio_delivery/in_final', '/project1/out1'):
                 oo = op(opath)
                 if oo:
@@ -677,6 +678,7 @@ def _seq_export_step():
                 'sha256': hashlib.sha256(data).hexdigest() if data else '',
                 'mean': stats.get('mean'), 'width': stats.get('width'), 'height': stats.get('height'),
                 'retries': st['retries'],
+                'fx': st.pop('pending_fx', None),
             }
             if stale:
                 rec['unchanged_after_retries'] = True
@@ -921,42 +923,16 @@ def _load_shot_state():
 
 
 UNPACKER = 'X:/Farm_Staging/converged/td/exr_aov_unpacker.py'
-MANIFEST_CSV_DEFAULT = 'X:/Farm_Staging/smoke_test/motion_proof/exr_manifest.csv'
-MANIFEST_CSV_FALLBACK = 'X:/Farm_Staging/converged/pipeline/exr_manifest.csv'
+MANIFEST_CSV_DEFAULT = 'X:/Farm_Staging/converged/images_backup/emergency540/exr_manifest.csv'
+MANIFEST_CSV_LANES = (
+    MANIFEST_CSV_DEFAULT,
+    'X:/Farm_Staging/converged/images_backup/backup720/exr_manifest.csv',
+    'X:/Farm_Staging/converged/images_backup/team1080/exr_manifest.csv',
+    'X:/Farm_Staging/converged/images/exr_manifest.csv',
+)
 AOV_CACHE = ROOT + '/cache/aov_unpacked'
 
 LOCAL_SHOTS = {
-    'smoke_S_Scene1_JCF': {
-        'kind': 'locked',
-        'bg': 'X:/Farm_Staging/smoke_test/post_disp_fix/cpu/tmp/BG_Set/S_Scene1_JCF_BG_Set.0001.exr',
-        'chr_dir': 'X:/Farm_Staging/smoke_test/post_disp_fix/cpu/tmp/CHR_Beauty',
-        'step': 2,
-        'label': '[LOCAL] smoke_S_Scene1_JCF (Locked BG+CHR)',
-    },
-    'sc035_motion_4f_seq': {
-        'kind': 'moving',
-        'plate_dir': SPIDER_SAFE + '/images/proof_scene35_motion_ll0/masterLayer',
-        'step': 1,
-        'label': '[LOCAL] sc035_motion_4f_seq (4f Moving)',
-    },
-    'sc035_aitoon_f080_raw': {
-        'kind': 'multichannel',
-        'exr': 'F:/Render_Farm_Proyect_TakeHome_20261209/Render_Farm_Proyect/data/render_proof_scene35_aitoon_final/scene35_aitoon_f0080_raw.exr',
-        'step': 1,
-        'label': '[LOCAL] sc035_aitoon_f080_raw (Multichannel Z+Crypto)',
-    },
-    'sc012_final_f060': {
-        'kind': 'still',
-        'exr': SPIDER_SAFE + '/images/proof_scene12_final/sc012_final.0060.exr',
-        'step': 1,
-        'label': '[LOCAL] sc012_final_f060',
-    },
-    'breakroom_converged_seq': {
-        'kind': 'moving',
-        'plate_dir': 'F:/Film304_CONVERGED_RENDER_SAFE/render_output/production/Film304_Beauty',
-        'step': 1,
-        'label': '[LOCAL] breakroom_converged_seq',
-    },
 }
 
 
@@ -980,16 +956,12 @@ def load_manifest_rows(csv_path=None):
     """Parse exr_manifest.csv -> list of row dicts. Tolerant of missing file."""
     rows = []
     path = csv_path or MANIFEST_CSV_DEFAULT
-    try:
+    if csv_path is None:
         p1 = op('/project1')
-        if hasattr(p1.par, 'Film304manifest'):
-            v = str(p1.par.Film304manifest.eval()).replace(chr(92), '/')
-            if v:
-                path = v
-    except Exception:
-        pass
-    if not os.path.isfile(path) and os.path.isfile(MANIFEST_CSV_FALLBACK):
-        path = MANIFEST_CSV_FALLBACK
+        if p1 and hasattr(p1.par, 'Film304manifest'):
+            path = str(p1.par.Film304manifest.eval()).strip() or path
+    key = os.path.normcase(os.path.realpath(path))
+    path = next((p for p in MANIFEST_CSV_LANES if os.path.normcase(os.path.realpath(p)) == key), '')
     if not os.path.isfile(path):
         return rows
     try:
@@ -998,11 +970,12 @@ def load_manifest_rows(csv_path=None):
         with open(path, newline='') as fh:
             for row in csv.DictReader(fh):
                 r = {k.strip(): (v.strip() if v else '') for k, v in row.items() if k}
+                shot = r.get('shot_id', '')
+                if not re.fullmatch(r'[A-Za-z0-9_.-]+', shot) or shot in ('.', '..'):
+                    continue
+                if r.get('render_mode') != 'single_pass' or r.get('exr_path') != f'{shot}/{shot}.####.exr':
+                    continue
                 r['_base'] = base
-                # backwards compat: 7-col is_static_bg -> render_mode
-                if 'render_mode' not in r or not r.get('render_mode'):
-                    static_bg = str(r.get('is_static_bg', '')).lower() in ('1', 'true', 'yes')
-                    r['render_mode'] = 'hybrid_split' if static_bg else 'single_pass'
                 rows.append(r)
     except Exception:
         pass
@@ -1176,17 +1149,28 @@ def recalc_ev():
 
 def _unpack_multichannel(exr_path, shot_id):
     """Run exr_aov_unpacker.py with system python -> dict of output paths."""
+    import json
     import subprocess
     cache_dir = AOV_CACHE + '/' + shot_id
-    os.makedirs(cache_dir, exist_ok=True)
-    cmd = ['python', UNPACKER, 'unpack', exr_path.replace(chr(92), '/'), '--cache', cache_dir]
+    exr_path = exr_path.replace(chr(92), '/')
+    manifest_path = os.path.join(cache_dir, os.path.splitext(os.path.basename(exr_path))[0] + '_unpack_manifest.json')
+    # Do not spawn one Python process per frame when the shot is already cached.
+    try:
+        stat = os.stat(exr_path)
+        with open(manifest_path, encoding='utf-8') as fh:
+            cached = json.load(fh)
+        if (cached.get('source') == exr_path and cached.get('source_mtime') == stat.st_mtime
+                and cached.get('source_size') == stat.st_size
+                and all(os.path.isfile(p) for p in cached.get('outputs', {}).values() if p)):
+            return {'ok': True, 'manifest': cached}
+    except (OSError, ValueError, TypeError, AttributeError):
+        pass
+    cmd = ['python', UNPACKER, 'unpack', exr_path, '--cache', cache_dir]
     try:
         proc = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
-        manifest_path = os.path.join(cache_dir, os.path.splitext(os.path.basename(exr_path))[0] + '_unpack_manifest.json')
-        if os.path.isfile(manifest_path):
-            import json as _json
-            with open(manifest_path) as fh:
-                return {'ok': True, 'manifest': _json.load(fh), 'stdout': proc.stdout[-400:]}
+        if proc.returncode == 0 and os.path.isfile(manifest_path):
+            with open(manifest_path, encoding='utf-8') as fh:
+                return {'ok': True, 'manifest': json.load(fh), 'stdout': proc.stdout[-400:]}
         return {'ok': False, 'error': 'no manifest written', 'stderr': proc.stderr[-400:], 'stdout': proc.stdout[-400:]}
     except Exception as exc:
         return {'ok': False, 'error': str(exc)[:200]}
@@ -1378,6 +1362,31 @@ def _load_farm_row_legacy(sid, row):
     return info
 
 
+def _set_frame_aovs(p1, idx):
+    """Point the three AOV readers at the same source frame as beauty."""
+    frames = _SHOT_STATE.get('frame_numbers') or []
+    aovs = _SHOT_STATE.get('aov_by_frame') or {}
+    if not aovs or idx >= len(frames):
+        return
+    frame = frames[idx]
+    si = p1.op('source_ingest')
+    for key, name, reader in (
+        ('depth', 'Depthfile', 'in_plate_depth'),
+        ('normal', 'Normalfile', 'in_plate_normal'),
+        ('id', 'Idmattefile', 'in_plate_id'),
+    ):
+        par = p1.par[name]
+        if par is None:
+            continue
+        records = aovs.get(key) or {}
+        path = (records.get(frame) or records.get(str(frame)) or '').replace(chr(92), '/')
+        if str(par.eval()) != path:
+            par.val = path
+            top = si.op(reader) if si else None
+            if top and top.par['reloadpulse'] is not None:
+                top.par.reloadpulse.pulse()
+
+
 def scrub_shot_frame(n):
     """Step the active shot to source-frame ordinal n (locked: chroma; moving: plate)."""
     p1 = op('/project1')
@@ -1399,6 +1408,7 @@ def scrub_shot_frame(n):
             _SHOT_STATE['suppress_platefile_autoev'] = True
             try:
                 p1.par.Platefile.val = plate_files[idx].replace(chr(92), '/')
+                _set_frame_aovs(p1, idx)
             finally:
                 _SHOT_STATE['suppress_platefile_autoev'] = False
         plr = op('/project1/source_ingest/in_plate_beauty')
@@ -1750,11 +1760,4 @@ def playback_tick():
             plr = op('/project1/source_ingest/in_plate_beauty')
             if plr and hasattr(plr.par, 'reloadpulse'):
                 plr.par.reloadpulse.pulse()
-            aov = _SHOT_STATE.get('aov_by_frame') or {}
-            nums = _SHOT_STATE.get('frame_numbers') or []
-            if nums and idx < len(nums):
-                fr = nums[idx]
-                for key, parname in (('depth', 'Depthfile'), ('normal', 'Normalfile'), ('id', 'Idmattefile')):
-                    fpath = (aov.get(key) or {}).get(str(fr)) or (aov.get(key) or {}).get(fr) or ''
-                    if fpath and hasattr(p1.par, parname):
-                        getattr(p1.par, parname).val = fpath.replace(chr(92), '/')
+            _set_frame_aovs(p1, idx)

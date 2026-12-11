@@ -1,0 +1,40 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:39Z'
+network_path: /project1/hero_studio/geo_chladni_pops
+options:
+  include_dat_content: false
+  include_storage: true
+type: geometryCOMP
+parameters:
+  instancing: true
+  instanceop: pop_chladni_attractor
+  instancetx: P(0)
+  instancety: P(1)
+  instancetz: P(2)
+  instancesx: PointScale
+  instancesy: PointScale
+  instancesz: PointScale
+  instancecolorop: pop_chladni_attractor
+  instancer: Color(0)
+  instanceg: Color(1)
+  instanceb: Color(2)
+  instancea: Color(3)
+  material: /project1/hero_studio/mat_pop_sprite
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: in1
+  type: inSOP
+  parameters:
+    label: =me.name
+  flags:
+  - display
+  - render
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]

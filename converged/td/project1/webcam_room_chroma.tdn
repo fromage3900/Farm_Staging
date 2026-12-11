@@ -1,0 +1,76 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:30Z'
+network_path: /project1/webcam_room_chroma
+options:
+  include_dat_content: false
+  include_storage: true
+type: baseCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+  flags:
+  - display
+  position: [0, 100]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - key_filter
+- name: cam_in
+  type: videodeviceinTOP
+  parameters:
+    active: false
+    device: V1|||\\?\usb#vid_3564&pid_fefb&mi_00#7&39ccb6ed&0&0000#{65e8773d-8f56-11d0-a3b9-00a0c9223196}\global|||0|||0|||OBSBOT Meet 2 StreamCamera
+    signalformat: f640x360p-30.00hz
+  position: [-600, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: sw_cam
+  type: switchTOP
+  parameters:
+    index: =0 if ((op('/project1').par.Webcamactive.eval() if hasattr(op('/project1').par, 'Webcamactive') else 0) == 1 and op('cam_in').width > 128 and not op('cam_in').errors()) else 1
+  position: [-400, 100]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - cam_in
+  - test_plate
+- name: key_filter
+  type: chromakeyTOP
+  parameters:
+    huemin: =op('/project1').par.Huemin.eval() if hasattr(op('/project1').par, 'Huemin') else 0.25
+    huemax: =op('/project1').par.Huemax.eval() if hasattr(op('/project1').par, 'Huemax') else 0.45
+    hsoftlow: 0.05
+    hsofthigh: 0.05
+    satmin: =op('/project1').par.Satmin.eval() if hasattr(op('/project1').par, 'Satmin') else 0.2
+    valmin: =op('/project1').par.Valmin.eval() if hasattr(op('/project1').par, 'Valmin') else 0.2
+  position: [-200, 100]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sw_cam
+- name: test_plate
+  type: moviefileinTOP
+  parameters:
+    index: =me.time.frame
+    timecodeop: =tdu.Timecode()
+  position: [-600, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+annotations:
+- name: annotate1
+  mode: annotate
+  title: WEBCAM ROOM CHROMA KEY
+  text: Live camera room keyer with automatic test-plate fallback and master parameter binding
+  position: [-650, -50]
+  size: [382, 288]
+  color: [0.45, 0.45, 0.45]

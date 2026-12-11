@@ -1,0 +1,167 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:39Z'
+network_path: /project1/geo_engines/geo_grassy_field
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  noiseTOP:
+    parameters:
+      type: perlin2d
+      resolutionw: 1024
+      resolutionh: 1024
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: geometryCOMP
+parameters:
+  material: /project1/geo_engines/geo_grassy_field/mat_grass
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: mat_grass
+  type: phongMAT
+  parameters:
+    diffr: 0.38
+    diffg: 0.75
+    diffb: 0.42
+    ambr: 0.25
+    ambg: 0.45
+    ambb: 0.28
+    specr: 0.02
+    specg: 0.03
+    specb: 0.02
+    constantr: 0.12
+    constantg: 0.25
+    constantb: 0.14
+    shininess: 6
+    colormap: /project1/geo_engines/geo_grassy_field/tex_grass_grade
+    skelrootpath: =parent()
+  sequences:
+    rimlight:
+    - enable: true
+      colorr: 0.96
+      colorg: 0.92
+      colorb: 0.65
+      center: 0.45
+      width: 0.4
+      strength: 0.7
+  position: [600, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: grid_field
+  type: gridSOP
+  parameters:
+    orient: zx
+    sizex: 350
+    sizey: 350
+    ty: -0.05
+    rows: 100
+    cols: 100
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: null_field
+  type: nullSOP
+  flags:
+  - display
+  - render
+  position: [600, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - facet_field
+- name: facet_field
+  type: facetSOP
+  parameters:
+    postnml: true
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - noise_terrain
+- name: noise_terrain
+  type: noiseSOP
+  parameters:
+    type: hermite
+    period: 28
+    rough: 0.45
+    amp: 0.85
+    tz: =absTime.seconds
+  position: [200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - grid_field
+- name: tex_grass_base
+  type: rampTOP
+  parameters:
+    dat: tex_grass_base_keys
+    type: vertical
+    resolutionw: 1024
+    resolutionh: 1024
+  position: [-600, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: tex_grass_comp
+  type: compositeTOP
+  position: [0, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - tex_grass_noise
+  - tex_grass_clover
+- name: tex_grass_norm
+  type: normalmapTOP
+  parameters:
+    zscale: 1.8
+  position: [400, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - tex_grass_grade
+- name: tex_grass_grade
+  type: levelTOP
+  parameters:
+    blacklevel: 0.02
+    gamma1: 1.05
+    lowr: 0.12
+    highr: 0.5
+    lowg: 0.3
+    highg: 0.75
+    lowb: 0.14
+    highb: 0.35
+  position: [200, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - tex_grass_comp
+- name: tex_grass_noise
+  type: noiseTOP
+  parameters:
+    period: 0.08
+    harmon: 4
+    rough: 0.65
+  position: [-400, -200]
+- name: tex_grass_clover
+  type: noiseTOP
+  parameters:
+    period: 0.25
+  position: [-200, -200]
+- name: tex_grass_base_keys
+  type: tableDAT
+  parameters:
+    file: project1/geo_engines/geo_grassy_field/tex_grass_base_keys.tsv
+    syncfile: true
+  flags:
+  - viewer
+  position: [-600, -320]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - tsv
+  dock: tex_grass_base

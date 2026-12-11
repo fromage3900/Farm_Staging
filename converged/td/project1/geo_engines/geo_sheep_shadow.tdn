@@ -1,0 +1,83 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:39Z'
+network_path: /project1/geo_engines/geo_sheep_shadow
+options:
+  include_dat_content: false
+  include_storage: true
+type: geometryCOMP
+parameters:
+  material: /project1/geo_engines/geo_sheep_shadow/mat_contact_shadow
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: null_shadow
+  type: nullSOP
+  flags:
+  - display
+  - render
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - xform_shadow
+- name: xform_shadow
+  type: transformSOP
+  parameters:
+    tx: -0.05
+    ty: 0.012
+    tz: 0.08
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - circle_shadow
+- name: circle_shadow
+  type: circleSOP
+  parameters:
+    type: prim
+    orient: zx
+    radx: 1.1
+    rady: 1.7
+    tx: -0.05
+    tz: 0.05
+    divs: 48
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: tex_shadow_radial
+  type: rampTOP
+  parameters:
+    dat: /project1/geo_engines/geo_sheep_shadow/tex_shadow_radial_keys
+    type: circular
+    resolutionw: 512
+    resolutionh: 512
+    format: rgba8fixed
+  position: [-300, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: mat_contact_shadow
+  type: constantMAT
+  parameters:
+    colormap: /project1/geo_engines/geo_sheep_shadow/tex_shadow_radial
+    skelrootpath: =parent()
+    blending: true
+    srcblend: sa
+    depthwriting: false
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: tex_shadow_radial_keys
+  type: tableDAT
+  parameters:
+    file: project1/geo_engines/geo_sheep_shadow/tex_shadow_radial_keys.tsv
+    syncfile: true
+  flags:
+  - viewer
+  position: [0, -120]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - tsv
+  dock: tex_shadow_radial

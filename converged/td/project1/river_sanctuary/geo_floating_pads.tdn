@@ -1,0 +1,85 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:42Z'
+network_path: /project1/river_sanctuary/geo_floating_pads
+options:
+  include_dat_content: false
+  include_storage: true
+type: geometryCOMP
+parameters:
+  instancing: true
+  instanceop: ./chop_drift_pads
+  instancetx: tx
+  instancety: ty
+  instancetz: tz
+  instancerx: rx
+  instancery: ry
+  instancerz: rz
+  instancesx: sx
+  instancesy: sy
+  instancesz: sz
+  material: mat_floating_pads
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: null1
+  type: nullSOP
+  flags:
+  - display
+  - render
+  position: [600, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - attr_nml
+- name: filein1
+  type: fileinSOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/assets/blender_export/hero_single_pad.obj
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: attr_nml
+  type: attributecreateSOP
+  parameters:
+    compnml: true
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - xform_drift
+- name: xform_drift
+  type: transformSOP
+  flags:
+  - bypass
+  position: [200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - filein1
+- name: chop_drift_pads
+  type: scriptCHOP
+  parameters:
+    callbacks: chop_drift_pads_callbacks
+    autoexportroot: =parent()
+  position: [0, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: chop_drift_pads_callbacks
+  type: textDAT
+  parameters:
+    file: project1/river_sanctuary/geo_floating_pads/chop_drift_pads_callbacks.py
+    syncfile: true
+    language: python
+  flags:
+  - viewer
+  position: [200, -200]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+  dock: chop_drift_pads

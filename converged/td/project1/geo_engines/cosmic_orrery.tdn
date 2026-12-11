@@ -1,0 +1,137 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:33Z'
+network_path: /project1/geo_engines/cosmic_orrery
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  geometryCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  lightCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  baseCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  renderTOP:
+    parameters:
+      resolutionw: 1920
+      resolutionh: 1080
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+comment: 'COSMIC ORRERY — integrated scene: audio-reactive planets, emissive sun, star shell. Rebuilt by build_orrery_scene.py — do not hand-edit.'
+operators:
+- name: sun
+  type: geometryCOMP
+  parameters:
+    material: /project1/geo_engines/cosmic_orrery/materials/mat_sun
+  position: [-600, 200]
+  comment: Emissive gold sun — audio-pulsing
+  tdn_ref: project1/geo_engines/cosmic_orrery/sun.tdn
+- name: cam1
+  type: cameraCOMP
+  parameters:
+    tx: =16 * math.sin(absTime.seconds * 0.08)
+    ty: =4 + 2 * math.sin(absTime.seconds * 0.05)
+    tz: =16 * math.cos(absTime.seconds * 0.08)
+    lookat: /project1/geo_engines/cosmic_orrery/sun
+  position: [0, 400]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/geo_engines/cosmic_orrery/cam1.tdn
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+  position: [800, 400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - render1
+- name: light1
+  type: lightCOMP
+  position: [-200, 400]
+  tdn_ref: project1/geo_engines/cosmic_orrery/light1.tdn
+- name: ambient
+  type: lightCOMP
+  position: [-200, 200]
+  tdn_ref: project1/geo_engines/cosmic_orrery/ambient.tdn
+- name: planets
+  type: baseCOMP
+  position: [-600, -200]
+  tdn_ref: project1/geo_engines/cosmic_orrery/planets.tdn
+- name: render1
+  type: renderTOP
+  parameters:
+    geometry: '* planets/*'
+  position: [400, 400]
+- name: materials
+  type: baseCOMP
+  position: [-1200, 400]
+  comment: Orrery materials — Nikki palette derived
+  tdn_ref: project1/geo_engines/cosmic_orrery/materials.tdn
+- name: starfield
+  type: geometryCOMP
+  position: [-600, -600]
+  comment: Star shell — tiny instanced stars on a sphere-like spread
+  tdn_ref: project1/geo_engines/cosmic_orrery/starfield.tdn
+- name: render_sun
+  type: renderTOP
+  parameters:
+    geometry: sun
+    lights: light1 ambient
+  position: [200, -400]
+- name: orbit_rings
+  type: geometryCOMP
+  position: [-1200, 0]
+  comment: Thin orbit rings at each planet radius
+  tdn_ref: project1/geo_engines/cosmic_orrery/orbit_rings.tdn
+- name: render_orbits
+  type: renderTOP
+  parameters:
+    geometry: orbit_rings
+    lights: light1 ambient
+  position: [200, -200]
+- name: render_planets
+  type: renderTOP
+  parameters:
+    geometry: planets/planet_1 planets/planet_2 planets/planet_3
+    lights: light1 ambient
+  position: [200, -600]
+annotations:
+- name: annotate1
+  mode: annotate
+  title: "\U0001FA90 CELESTIAL BODIES (Sun, Planets, Orbit Rings, Star Shell)"
+  position: [-1300, -680]
+  size: [900, 980]
+  color: [0.45, 0.45, 0.45]
+- name: annotate2
+  mode: annotate
+  title: "\U0001F4A1 CINEMATIC LIGHTING & ORBIT CAM"
+  position: [-280, 120]
+  size: [440, 400]
+  color: [0.45, 0.45, 0.45]
+- name: annotate3
+  mode: annotate
+  title: "\U0001F3A5 1080P MASTER BEAUTY RENDER"
+  position: [320, 280]
+  size: [620, 260]
+  color: [0.45, 0.45, 0.45]

@@ -1,0 +1,130 @@
+format: tdn
+version: '2.0'
+build: 8
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:26Z'
+network_path: /project1/director
+options:
+  include_dat_content: false
+  include_storage: true
+type: baseCOMP
+custom_pars:
+  DirectorControl:
+  - name: Scenemode
+    style: Menu
+    label: Master Scene Mode
+    default: sheep_field
+    menuNames:
+    - sheep_field
+    - bow_tracked
+    - flip_fluids
+    - escher_sanctuary
+    - blender_live
+    - ue_live
+    - lookdev_hub
+    - cymatics_aaa
+    - sailormoon_henshin
+    - custom_scene_rack
+    - sam_aitoon
+    menuLabels:
+    - '0: Choral Sheep Sanctuary'
+    - '1: Siren Harp-Bow Tracked'
+    - '2: Melusina & River Sanctuary'
+    - '3: Astral Escher Sanctuary'
+    - '4: Live Blender Spout Bridge'
+    - '5: Live Unreal Engine 5.8 Bridge'
+    - '6: Lookdev Multi-Asset Showcase'
+    - '7: Cymatics Triple-AAA Showcase'
+    - '8: Melusina V3 Sailor Moon Henshin'
+    - '9: Modular Scene Rack (/scenes)'
+    - '10: Film304 Arcane / aiToon Stage'
+    help: Synchronized Master Scene Director selector.
+    value: escher_sanctuary
+  - name: Prevscene
+    style: Pulse
+    label: Previous Scene
+  - name: Nextscene
+    style: Pulse
+    label: Next Scene
+color: [0.3, 0.18, 0.42]
+tags:
+- tdn
+operators:
+- name: out1
+  type: outCHOP
+  parameters:
+    label: =me.name
+    autoexportroot: =parent()
+  position: [800, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - out_status
+- name: lag_status
+  type: lagCHOP
+  parameters:
+    lag1: 0.35
+    lag2: 0.35
+    autoexportroot: =parent()
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - const_status
+- name: out_status
+  type: nullCHOP
+  parameters:
+    autoexportroot: =parent()
+  position: [600, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - lag_status
+- name: const_status
+  type: constantCHOP
+  parameters:
+    rate: =me.time.rate
+    autoexportroot: =parent()
+  sequences:
+    const:
+    - name: active_scene_idx
+      value: =parent().par.Scenemode.menuIndex if hasattr(parent().par, 'Scenemode') else 0
+    - name: is_3d_mode
+      value: =1 if parent().par.Scenemode.menuIndex in (0, 1, 2, 3) else 0
+    - name: is_spout_mode
+      value: =1 if parent().par.Scenemode.menuIndex in (4, 5) else 0
+  position: [200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: scene_manifest
+  type: tableDAT
+  parameters:
+    file: project1/director/scene_manifest.tsv
+    syncfile: true
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - tsv
+- name: parexec_director
+  type: parameterexecuteDAT
+  parameters:
+    fromop: =parent()
+    op: /project1 /project1/director
+    pars: Scenemode Prevscene Nextscene
+    file: project1/director/parexec_director.py
+    syncfile: true
+  position: [0, -200]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+annotations:
+- name: annotate1
+  mode: annotate
+  title: MASTER SCENE DIRECTOR
+  text: Orchestrates synchronous scene switching across 3D geometry renders, lookdev compositing, and Spout bridges.
+  position: [-100, -400]
+  size: [800, 600]
+  color: [0.45, 0.45, 0.45]

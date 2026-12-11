@@ -1,0 +1,46 @@
+format: tdn
+version: '2.0'
+build: 4
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:26Z'
+network_path: /project1/fbx_importer
+options:
+  include_dat_content: false
+  include_storage: true
+type: baseCOMP
+custom_pars:
+  FBX Importer:
+  - name: Fbxpath
+    style: File
+    label: FBX Path
+sequences:
+  ext:
+  - object: =op('FbxImporterExt').module.FbxImporterExt(me)
+    promote: true
+color: [0.55, 0.55, 0.6]
+tags:
+- tdn
+comment: "\U0001F4E6 FBX/USD ASSET PIPELINE — External 3D asset loader & scene setup"
+operators:
+- name: geo_melusina
+  type: geometryCOMP
+  parameters:
+    material: ./phong_melusina
+  position: [600, 0]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/fbx_importer/geo_melusina.tdn
+- name: FbxImporterExt
+  type: textDAT
+  parameters:
+    file: project1/fbx_importer/FbxImporterExt.py
+    syncfile: true
+    language: python
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py

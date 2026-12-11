@@ -1,0 +1,562 @@
+format: tdn
+version: '2.0'
+build: 4
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:26Z'
+network_path: /project1/hybrid_stage
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  nullTOP:
+    size: [130, 90]
+  selectTOP:
+    size: [130, 90]
+    color: [0.25, 0.72, 0.58]
+  blurTOP:
+    size: [130, 90]
+    color: [0.45, 0.45, 0.92]
+  compositeTOP:
+    parameters:
+      outputresolution: custom
+      resolutionw: 1920
+      resolutionh: 1080
+    size: [130, 90]
+    color: [0.62, 0.42, 0.92]
+  levelTOP:
+    size: [130, 90]
+    color: [0.45, 0.45, 0.92]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+  glslTOP:
+    size: [130, 90]
+  infoDAT:
+    flags:
+    - viewer
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+custom_pars:
+  Hybrid:
+  - name: Stardensity
+    style: Float
+    label: Star Density
+    value: 0.65
+  - name: Starspeed
+    style: Float
+    label: Star Drift Speed
+    value: 0.35
+  - name: Eschergain
+    style: Float
+    label: Escher Gain
+    value: 0.85
+  - name: Escherglow
+    style: Float
+    label: Escher Glow
+    value: 0.25
+  - name: Celbands
+    style: Float
+    label: Cel Bands
+    value: 4
+  - name: Celink
+    style: Float
+    label: Cel Ink
+    value: 0.55
+  - name: Celsoft
+    style: Float
+    label: Cel Softness
+    value: 0.3
+  - name: Perfopacity
+    style: Float
+    label: Performer Opacity
+    value: 0.85
+  - name: Showescher
+    style: Toggle
+    label: Show Escher
+    value: true
+  - name: Showperf
+    style: Toggle
+    label: Show Performer
+    value: true
+  - name: Escherkeylo
+    style: Float
+    label: Escher Key Low
+    value: 0.03
+  - name: Escherkeyhi
+    style: Float
+    label: Escher Key High
+    value: 0.35
+  - name: Perfkeylo
+    style: Float
+    label: Performer Key Low
+    value: 0.2
+  - name: Perfkeyhi
+    style: Float
+    label: Performer Key High
+    value: 0.45
+  - name: Perfgain
+    style: Float
+    label: Performer Gain
+    value: 1
+  - name: Nebulagain
+    style: Float
+    label: Nebula Gain
+    value: 1.05
+  - name: Parallax
+    style: Float
+    label: Starfield Parallax
+    value: 0.06
+  - name: Voidgain
+    style: Float
+    label: Void Hands Glow
+    value: 1
+  - name: Voidsize
+    style: Float
+    label: Void Hands Size
+    value: 1
+  - name: Roomdof
+    style: Float
+    label: Room DOF (far blur px)
+    value: 2.5
+  - name: Depthgain
+    style: Float
+    label: Depth Gain (hand span)
+    value: 0.28
+  - name: Roomfade
+    style: Float
+    label: Room Fade When Far
+    value: 0.22
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+comment: HYBRID LIVE LOOKDEV - starfield nebula + keyed/unmult escher + cel performer; window test rig for live tuning. Owner request 2026-09-19.
+operators:
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  flags:
+  - display
+  - render
+  position: [1000, 800]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - null_final
+- name: null_bg
+  type: nullTOP
+  position: [0, 600]
+  color: [0.45, 0.45, 0.92]
+  inputs:
+  - glsl_starfield
+- name: sel_perf
+  type: selectTOP
+  parameters:
+    top: /project1/hand_hud/out1
+  position: [-200, -200]
+- name: blur_glow
+  type: blurTOP
+  parameters:
+    size: 14
+  position: [200, 0]
+  inputs:
+  - glsl_eschkey
+- name: blur_room
+  type: blurTOP
+  parameters:
+    size: =me.parent().par.Roomdof.eval() * max(0.0, min(1.0, 1.0 - (max((math.sqrt((op('/project1/hand_osc')['hand/0/index1'][0]-op('/project1/hand_osc')['hand/0/wrist1'][0])**2+(op('/project1/hand_osc')['hand/0/index2'][0]-op('/project1/hand_osc')['hand/0/wrist2'][0])**2))*op('/project1/hand_osc')['hand/0/present'][0], (math.sqrt((op('/project1/hand_osc')['hand/1/index1'][0]-op('/project1/hand_osc')['hand/1/wrist1'][0])**2+(op('/project1/hand_osc')['hand/1/index2'][0]-op('/project1/hand_osc')['hand/1/wrist2'][0])**2))*op('/project1/hand_osc')['hand/1/present'][0])) / max(me.parent().par.Depthgain.eval(), 0.01)))
+  position: [-200, -400]
+  inputs:
+  - sel_perf
+- name: comp_perf
+  type: compositeTOP
+  parameters:
+    operand: over
+  position: [600, 600]
+  inputs:
+  - glsl_perfkey
+  - comp_glowadd
+- name: comp_void
+  type: compositeTOP
+  parameters:
+    operand: add
+  position: [800, 600]
+  inputs:
+  - comp_perf
+  - glsl_voidhands
+- name: comp_scene
+  type: compositeTOP
+  parameters:
+    operand: over
+  position: [200, 600]
+  inputs:
+  - glsl_eschkey
+  - null_bg
+- name: level_glow
+  type: levelTOP
+  parameters:
+    brightness1: =me.parent().par.Escherglow.eval()
+    brightness2: =me.parent().par.Escherglow.eval()
+  position: [400, 0]
+  inputs:
+  - blur_glow
+- name: level_perf
+  type: levelTOP
+  parameters:
+    opacity: =me.parent().par.Perfopacity.eval() * me.parent().par.Showperf.eval() * (me.parent().par.Roomfade.eval() + (1.0 - me.parent().par.Roomfade.eval()) * min(1.0, max(0.0, (max((math.sqrt((op('/project1/hand_osc')['hand/0/index1'][0]-op('/project1/hand_osc')['hand/0/wrist1'][0])**2+(op('/project1/hand_osc')['hand/0/index2'][0]-op('/project1/hand_osc')['hand/0/wrist2'][0])**2))*op('/project1/hand_osc')['hand/0/present'][0], (math.sqrt((op('/project1/hand_osc')['hand/1/index1'][0]-op('/project1/hand_osc')['hand/1/wrist1'][0])**2+(op('/project1/hand_osc')['hand/1/index2'][0]-op('/project1/hand_osc')['hand/1/wrist2'][0])**2))*op('/project1/hand_osc')['hand/1/present'][0])) / max(me.parent().par.Depthgain.eval(), 0.01))))
+  position: [200, -200]
+  inputs:
+  - glsl_celperf
+- name: null_final
+  type: nullTOP
+  position: [800, 600]
+  color: [0.85, 0.45, 0.3]
+  inputs:
+  - comp_void
+- name: sel_escher
+  type: selectTOP
+  parameters:
+    top: /project1/geo_engines/escher_sanctuary/out1
+  position: [-200, 200]
+- name: shd_celperf
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/shd_celperf.glsl
+    language: glsl
+  position: [-400, -200]
+  tags:
+  - glsl
+- name: shd_eschkey
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/shd_eschkey.glsl
+    language: glsl
+  position: [-400, 200]
+  tags:
+  - glsl
+- name: test_joints
+  type: scriptCHOP
+  parameters:
+    callbacks: test_joints_cb
+    autoexportroot: =parent()
+  position: [-200, -800]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: comp_glowadd
+  type: compositeTOP
+  parameters:
+    operand: add
+  position: [400, 600]
+  inputs:
+  - comp_scene
+  - level_glow
+- name: glsl_celperf
+  type: glslTOP
+  parameters:
+    pixeldat: shd_celperf
+    computedat: glsl_celperf_compute
+  sequences:
+    vec:
+    - name: uCel
+      valuex: =me.parent().par.Celbands.eval()
+      valuey: =me.parent().par.Celink.eval()
+      valuez: =me.parent().par.Celsoft.eval()
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [0, -200]
+  color: [0.45, 0.45, 0.92]
+  inputs:
+  - blur_room
+- name: glsl_eschkey
+  type: glslTOP
+  parameters:
+    pixeldat: shd_eschkey
+    computedat: glsl_eschkey_compute
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  sequences:
+    vec:
+    - name: uKey
+      valuex: =me.parent().par.Escherkeylo.eval()
+      valuey: =me.parent().par.Escherkeyhi.eval()
+      valuez: =me.parent().par.Eschergain.eval() * me.parent().par.Showescher.eval()
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [0, 200]
+  color: [0.45, 0.45, 0.92]
+  inputs:
+  - sel_escher
+- name: glsl_perfkey
+  type: glslTOP
+  parameters:
+    pixeldat: shd_eschkey
+    computedat: glsl_perfkey_compute
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  sequences:
+    vec:
+    - name: uKey
+      valuex: =me.parent().par.Perfkeylo.eval()
+      valuey: =me.parent().par.Perfkeyhi.eval()
+      valuez: =me.parent().par.Perfgain.eval()
+  position: [400, -200]
+  color: [0.45, 0.45, 0.92]
+  inputs:
+  - level_perf
+- name: shd_starfield
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/shd_starfield.glsl
+    language: glsl
+  position: [-400, 600]
+  tags:
+  - glsl
+- name: shd_voidhands
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/shd_voidhands.py
+    language: python
+  position: [-400, -600]
+  tags:
+  - py
+- name: glsl_starfield
+  type: glslTOP
+  parameters:
+    pixeldat: shd_starfield
+    computedat: glsl_starfield_compute
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  sequences:
+    vec:
+    - name: uStar
+      valuex: =absTime.seconds
+      valuey: =me.parent().par.Stardensity.eval()
+      valuez: =me.parent().par.Starspeed.eval()
+      valuew: =me.parent().par.Nebulagain.eval()
+    - name: uPar
+      valuex: =me.parent().par.Parallax.eval()
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - name: uFixStar
+      valuex: =op('/project1/hand_hud').par.Videflipx.eval()
+      valuey: =op('/project1/hand_hud').par.Videflipy.eval()
+      valuez: 1
+      valuew: 1
+    array:
+    - name: uJoints
+      chop: /project1/hand_hud/joints
+  position: [-200, 600]
+  color: [0.25, 0.72, 0.58]
+- name: glsl_voidhands
+  type: glslTOP
+  parameters:
+    pixeldat: shd_voidhands
+    computedat: glsl_voidhands_compute
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  sequences:
+    vec:
+    - name: uVoid
+      valuex: =me.parent().par.Voidgain.eval()
+      valuey: =me.parent().par.Voidsize.eval()
+      valuez: =me.parent().par.Depthgain.eval()
+      valuew: =absTime.seconds
+    - name: uVoidfix
+      valuex: =op('/project1/hand_hud').par.Videflipx.eval()
+      valuey: =op('/project1/hand_hud').par.Videflipy.eval()
+      valuez: 1
+      valuew: 1
+    array:
+    - name: uJoints
+      chop: /project1/hand_hud/joints
+  position: [-200, -600]
+  color: [0.45, 0.45, 0.92]
+- name: test_joints_cb
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/test_joints_cb.py
+    language: python
+  position: [-400, -800]
+  tags:
+  - py
+- name: glsl_celperf_info
+  type: infoDAT
+  parameters:
+    op: glsl_celperf
+  position: [160, -120]
+  dock: glsl_celperf
+- name: glsl_eschkey_info
+  type: infoDAT
+  parameters:
+    op: glsl_eschkey
+  position: [160, -120]
+  dock: glsl_eschkey
+- name: glsl_perfkey_info
+  type: infoDAT
+  parameters:
+    op: glsl_perfkey
+  position: [550, -320]
+  dock: glsl_perfkey
+- name: glsl_celperf_pixel
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/glsl_celperf_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [0, -120]
+  tags:
+  - glsl
+  dock: glsl_celperf
+- name: glsl_eschkey_pixel
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/glsl_eschkey_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [0, -120]
+  tags:
+  - glsl
+  dock: glsl_eschkey
+- name: glsl_perfkey_pixel
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/glsl_perfkey_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [400, -320]
+  tags:
+  - glsl
+  dock: glsl_perfkey
+- name: glsl_starfield_info
+  type: infoDAT
+  parameters:
+    op: glsl_starfield
+  position: [-50, 480]
+  dock: glsl_starfield
+- name: glsl_voidhands_info
+  type: infoDAT
+  parameters:
+    op: glsl_voidhands
+  position: [-50, -720]
+  dock: glsl_voidhands
+- name: glsl_celperf_compute
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/glsl_celperf_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [320, -120]
+  tags:
+  - glsl
+  dock: glsl_celperf
+- name: glsl_eschkey_compute
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/glsl_eschkey_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [320, -120]
+  tags:
+  - glsl
+  dock: glsl_eschkey
+- name: glsl_perfkey_compute
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/glsl_perfkey_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [250, -320]
+  tags:
+  - glsl
+  dock: glsl_perfkey
+- name: glsl_starfield_pixel
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/glsl_starfield_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [-200, 480]
+  tags:
+  - glsl
+  dock: glsl_starfield
+- name: glsl_voidhands_pixel
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/glsl_voidhands_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [-200, -720]
+  tags:
+  - glsl
+  dock: glsl_voidhands
+- name: test_joints_callbacks
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/test_joints_callbacks.py
+    language: python
+  flags:
+  - viewer
+  position: [-200, -920]
+  tags:
+  - py
+  dock: test_joints
+- name: glsl_starfield_compute
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/glsl_starfield_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [-350, 480]
+  tags:
+  - glsl
+  dock: glsl_starfield
+- name: glsl_voidhands_compute
+  type: textDAT
+  parameters:
+    file: project1/hybrid_stage/glsl_voidhands_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [-350, -720]
+  tags:
+  - glsl
+  dock: glsl_voidhands

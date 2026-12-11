@@ -1,0 +1,1025 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.2.toe
+exported_at: '2026-12-10T22:35:18Z'
+network_path: /project1/film_grade_stack
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  inTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  outTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.48, 0.4, 0.14]
+  textDAT:
+    size: [130, 90]
+  glslmultiTOP:
+    size: [130, 90]
+  infoDAT:
+    flags:
+    - viewer
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+custom_pars:
+  FilmGrade:
+  - name: Gradeenable
+    style: Toggle
+    label: Enable Film Grade & Optics
+    startSection: true
+    help: Master enable for the Film Grade, DOF, Bloom/Halation, and Optics stack. OFF gives a clean pass-through.
+    value: true
+  - name: Grademix
+    style: Float
+    label: Film Grade Mix
+    default: 1
+    clampMin: true
+    clampMax: true
+    help: Wet/dry blend of the entire Film Grade stack.
+    value: 0.9
+  - name: Displaytransform
+    style: Menu
+    label: Filmic Display Transform
+    default: passthrough
+    menuNames:
+    - passthrough
+    - aces_filmic
+    - agx_punchy
+    - nikki_soft_filmic
+    menuLabels:
+    - Passthrough (Neutral Linear/sRGB)
+    - ACES Filmic Highlight Rolloff
+    - AgX Punchy Cinema Curve
+    - Nikki Soft Pastel Filmic
+    help: Final tone-mapping curve at the end of the color pipeline.
+    value: aces_filmic
+  - name: Exposure
+    style: Float
+    label: Exposure (EV)
+    startSection: true
+    min: -3.0
+    max: 3.0
+    clampMin: true
+    clampMax: true
+    normMin: -3.0
+    normMax: 3.0
+    help: Photographic exposure offset in stops.
+    value: 0.9
+  - name: Contrast
+    style: Float
+    default: 1
+    min: 0.5
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMin: 0.5
+    normMax: 2.0
+    help: Mid-pivot photographic contrast.
+    value: 1.08
+  - name: Filmtemp
+    style: Float
+    label: Color Temp (Cool <-> Warm)
+    min: -1.0
+    clampMin: true
+    clampMax: true
+    normMin: -1.0
+    help: White balance temperature shift (negative=cool blue, positive=warm amber).
+  - name: Filmtint
+    style: Float
+    label: Color Tint (Green <-> Magenta)
+    min: -1.0
+    clampMin: true
+    clampMax: true
+    normMin: -1.0
+    help: Green/magenta white balance trim.
+  - name: Filmhue
+    style: Float
+    label: Global Hue Rotate
+    min: -0.5
+    max: 0.5
+    clampMin: true
+    clampMax: true
+    normMin: -0.5
+    normMax: 0.5
+    help: Global HSV hue rotation.
+  - name: Filmsat
+    style: Float
+    label: Saturation
+    default: 1
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMax: 2.0
+    help: Global chroma saturation multiplier.
+  - name: Cdllift
+    style: Float
+    label: CDL Lift (Shadows)
+    min: -0.3
+    max: 0.3
+    clampMin: true
+    clampMax: true
+    normMin: -0.3
+    normMax: 0.3
+    help: Shadow toe offset (ASC-CDL style).
+    value: 0.08
+  - name: Cdlgamma
+    style: Float
+    label: CDL Gamma (Midtones)
+    default: 1
+    min: 0.5
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMin: 0.5
+    normMax: 2.0
+    help: Midtone gamma power.
+    value: 1.15
+  - name: Cdlgain
+    style: Float
+    label: CDL Gain (Highlights)
+    default: 1
+    min: 0.2
+    max: 2.5
+    clampMin: true
+    clampMax: true
+    normMin: 0.2
+    normMax: 2.5
+    help: Highlight gain multiplier.
+  - name: Dofactive
+    style: Toggle
+    label: Depth of Field (AOV Guarded)
+    startSection: true
+    help: Enables depth-driven bokeh blur when a Depth AOV is present.
+  - name: Dofuseaov
+    style: Toggle
+    label: Use Real Depth AOV
+    default: true
+    help: Uses Depth AOV when available; otherwise skips blur cleanly instead of smearing.
+  - name: Doffocusdist
+    style: Float
+    label: Focus Plane Distance
+    default: 0.35
+    clampMin: true
+    clampMax: true
+    help: Normalized depth focal plane.
+  - name: Doffocusrange
+    style: Float
+    label: Focus Range (DoF Width)
+    default: 0.25
+    min: 0.02
+    clampMin: true
+    clampMax: true
+    normMin: 0.02
+    help: In-focus depth tolerance band.
+  - name: Dofmaxblur
+    style: Float
+    label: Max Bokeh Blur (px)
+    default: 5
+    max: 16.0
+    clampMin: true
+    clampMax: true
+    normMax: 16.0
+    help: Maximum blur radius outside the focal plane.
+  - name: Depthfog
+    style: Float
+    label: Atmospheric Depth Fog
+    clampMin: true
+    clampMax: true
+    help: Adds subtle atmospheric haze by depth (AOV-guarded).
+  - name: Bloomthresh
+    style: Float
+    label: Bloom Threshold
+    startSection: true
+    default: 0.8
+    min: 0.1
+    max: 1.5
+    clampMin: true
+    clampMax: true
+    normMin: 0.1
+    normMax: 1.5
+    help: Luminance threshold isolating highlights for bloom and halation.
+  - name: Bloomintensity
+    style: Float
+    label: Bloom Glow Intensity
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMax: 2.0
+    help: Soft specular bloom glow amount.
+  - name: Halationamt
+    style: Float
+    label: 35mm Film Halation
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMax: 2.0
+    help: Warm crimson-amber emulsion halation bleed around bright speculars.
+    value: 0.18
+  - name: Chromaaberration
+    style: Float
+    label: Lens Chromatic Aberration
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMax: 2.0
+    help: Subtle radial R/B optical dispersion toward frame edges.
+  - name: Filmvignette
+    style: Float
+    label: Circular Optical Vignette
+    clampMin: true
+    clampMax: true
+    help: Smooth concentric edge falloff.
+  - name: Filmgrain
+    style: Float
+    label: 35mm Film Grain
+    clampMin: true
+    clampMax: true
+    help: Zero-mean animated photographic film grain.
+    value: 0.08
+  - name: Focuspeaking
+    style: Toggle
+    label: Focus Peaking Overlay
+    startSection: true
+    help: Dailies monitor overlay highlighting sharp edges in cyan.
+  - name: Framemask
+    style: Menu
+    label: Cinema Aspect Mask
+    default: 'off'
+    menuNames:
+    - 'off'
+    - 2.39:1
+    - 1.85:1
+    - thirds
+    menuLabels:
+    - 'Off'
+    - 2.39:1 Anamorphic Scope
+    - 1.85:1 Theatrical Flat
+    - Rule of Thirds Guides
+    help: Optional framing guides / letterbox mask.
+  - name: Burninoverlay
+    style: Toggle
+    label: Burn-In Slate Bar
+    help: Toggles bottom slate bar on output monitor.
+color: [0.46, 0.34, 0.14]
+tags:
+- tdn
+comment: 'Stage 5: Depth DOF/Fog, CDL Grade, Bloom/Halation, Lens, Display Transform & Dailies'
+operators:
+- name: in_depth
+  type: inTOP
+  position: [-800, 0]
+- name: in_beauty
+  type: inTOP
+  position: [-800, 200]
+- name: in_normal
+  type: inTOP
+  position: [-800, -200]
+- name: out_bloom
+  type: outTOP
+  position: [1200, -200]
+  inputs:
+  - bloom_blur
+- name: bloom_blur
+  type: blurTOP
+  parameters:
+    size: 18
+  position: [0, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - bloom_thresh
+- name: out_master
+  type: outTOP
+  flags:
+  - display
+  - viewer
+  position: [1200, 200]
+  inputs:
+  - pass_dailies_hud
+- name: shd_denoise
+  type: textDAT
+  color: [0.67, 0.67, 0.67]
+- name: shd_dof_fog
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/shd_dof_fog.py
+    syncfile: true
+    language: python
+  position: [-400, 400]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+- name: bloom_thresh
+  type: thresholdTOP
+  parameters:
+    threshold: =float(parent().par.Bloomthresh.eval())
+    soften: 0.12
+  position: [-200, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - pass_primary_cdl
+- name: pass_denoise
+  type: glslmultiTOP
+  parameters:
+    pixeldat: shd_denoise
+    computedat: pass_denoise_compute
+  sequences:
+    vec:
+    - name: uDenoise
+      valuex: 1
+      valuey: 1
+      valuez: 1.2
+  position: [-600, 400]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - in_beauty
+- name: pass_dof_fog
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/film_grade_stack/shd_dof_fog
+    computedat: pass_dof_fog_compute
+    format: rgba16float
+  sequences:
+    vec:
+    - name: uDof
+      valuex: =1.0 if int(parent().par.Dofactive.eval()) else 0.0
+      valuey: =float(parent().par.Doffocusdist.eval())
+      valuez: =float(parent().par.Doffocusrange.eval())
+      valuew: =float(parent().par.Dofmaxblur.eval())
+    - name: uFog
+      valuex: =float(parent().par.Depthfog.eval())
+      valuey: =1.0 if int(parent().par.Dofuseaov.eval()) else 0.0
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [-400, 200]
+  color: [0.24, 0.56, 0.72]
+  inputs:
+  - pass_denoise
+  - in_depth
+- name: cross_grade_mix
+  type: crossTOP
+  parameters:
+    cross: =float(parent().par.Grademix.eval())
+  position: [600, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - pass_denoise
+  - pass_lens_finish
+- name: out_false_color
+  type: outTOP
+  position: [1200, -400]
+  inputs:
+  - pass_false_color
+- name: out_grade_clean
+  type: outTOP
+  position: [1200, 0]
+  inputs:
+  - sw_grade_bypass
+- name: shd_dailies_hud
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/shd_dailies_hud.py
+    syncfile: true
+    language: python
+  position: [1000, 400]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+- name: shd_lens_finish
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/shd_lens_finish.py
+    syncfile: true
+    language: python
+  position: [400, 400]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+- name: shd_primary_cdl
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/shd_primary_cdl.py
+    syncfile: true
+    language: python
+  position: [-200, 400]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+- name: sw_grade_bypass
+  type: switchTOP
+  parameters:
+    index: =1 if (int(parent().par.Gradeenable.eval()) and float(parent().par.Grademix.eval()) > 0.0005) else 0
+  position: [800, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - pass_denoise
+  - cross_grade_mix
+- name: pass_dailies_hud
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/film_grade_stack/shd_dailies_hud
+    computedat: pass_dailies_hud_compute
+    format: rgba8fixed
+  sequences:
+    vec:
+    - name: uHud
+      valuex: =1.0 if int(parent().par.Focuspeaking.eval()) else 0.0
+      valuey: =parent().par.Framemask.menuIndex
+      valuez: =1.0 if int(parent().par.Burninoverlay.eval()) else 0.0
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [1000, 200]
+  color: [0.24, 0.56, 0.72]
+  inputs:
+  - sw_grade_bypass
+- name: pass_false_color
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/film_grade_stack/shd_false_color_ire
+    computedat: pass_false_color_compute
+    format: rgba16float
+  sequences:
+    vec:
+    - {}
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [1000, -400]
+  color: [0.24, 0.56, 0.72]
+  inputs:
+  - sw_grade_bypass
+- name: pass_lens_finish
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/film_grade_stack/shd_lens_finish
+    computedat: pass_lens_finish_compute
+    format: rgba16float
+  sequences:
+    vec:
+    - name: uLens
+      valuex: =float(parent().par.Chromaaberration.eval())
+      valuey: =float(parent().par.Filmvignette.eval())
+      valuez: =float(parent().par.Filmgrain.eval())
+      valuew: =parent().par.Displaytransform.menuIndex
+    - name: uTime
+      valuex: =absTime.seconds
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [400, 200]
+  color: [0.24, 0.56, 0.72]
+  inputs:
+  - pass_bloom_halation
+- name: pass_primary_cdl
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/film_grade_stack/shd_primary_cdl
+    computedat: pass_primary_cdl_compute
+    format: rgba16float
+  sequences:
+    vec:
+    - name: uGrade0
+      valuex: =float(parent().par.Exposure.eval())
+      valuey: =float(parent().par.Contrast.eval())
+      valuez: =float(parent().par.Filmtemp.eval())
+      valuew: =float(parent().par.Filmtint.eval())
+    - name: uGrade1
+      valuex: =float(parent().par.Filmhue.eval())
+      valuey: =float(parent().par.Filmsat.eval())
+      valuez: =float(parent().par.Cdllift.eval())
+      valuew: =float(parent().par.Cdlgamma.eval())
+    - name: uGrade2
+      valuex: =float(parent().par.Cdlgain.eval())
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [-200, 200]
+  color: [0.24, 0.56, 0.72]
+  inputs:
+  - pass_dof_fog
+- name: pass_denoise_info
+  type: infoDAT
+  parameters:
+    op: pass_denoise
+  position: [-450, 280]
+  dock: pass_denoise
+- name: pass_dof_fog_info
+  type: infoDAT
+  parameters:
+    op: pass_dof_fog
+  position: [-400, 80]
+  dock: pass_dof_fog
+- name: pass_denoise_pixel
+  type: textDAT
+  parameters:
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [-600, 280]
+  color: [0.67, 0.67, 0.67]
+  dock: pass_denoise
+- name: pass_dof_fog_pixel
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/pass_dof_fog_pixel.glsl
+    syncfile: true
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [-400, 80]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: pass_dof_fog
+- name: shd_bloom_halation
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/shd_bloom_halation.py
+    syncfile: true
+    language: python
+  position: [200, 400]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+- name: pass_bloom_halation
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/film_grade_stack/shd_bloom_halation
+    computedat: pass_bloom_halation_compute
+    format: rgba16float
+  sequences:
+    vec:
+    - name: uBloom
+      valuex: =float(parent().par.Bloomintensity.eval())
+      valuey: =float(parent().par.Halationamt.eval())
+      valuez: =float(parent().par.Bloomthresh.eval())
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [200, 200]
+  color: [0.24, 0.56, 0.72]
+  inputs:
+  - pass_primary_cdl
+  - bloom_blur
+- name: shd_false_color_ire
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/shd_false_color_ire.py
+    syncfile: true
+    language: python
+  position: [1000, -200]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+- name: pass_denoise_compute
+  type: textDAT
+  parameters:
+    language: glsl
+  flags:
+  - viewer
+  position: [-750, 280]
+  color: [0.67, 0.67, 0.67]
+  dock: pass_denoise
+- name: pass_dof_fog_compute
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/pass_dof_fog_compute.glsl
+    syncfile: true
+    language: glsl
+  flags:
+  - viewer
+  position: [-400, 80]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: pass_dof_fog
+- name: pass_dailies_hud_info
+  type: infoDAT
+  parameters:
+    op: pass_dailies_hud
+  position: [1000, 80]
+  dock: pass_dailies_hud
+- name: pass_false_color_info
+  type: infoDAT
+  parameters:
+    op: pass_false_color
+  position: [1000, -520]
+  dock: pass_false_color
+- name: pass_lens_finish_info
+  type: infoDAT
+  parameters:
+    op: pass_lens_finish
+  position: [400, 80]
+  dock: pass_lens_finish
+- name: pass_primary_cdl_info
+  type: infoDAT
+  parameters:
+    op: pass_primary_cdl
+  position: [-200, 80]
+  dock: pass_primary_cdl
+- name: pass_dailies_hud_pixel
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/pass_dailies_hud_pixel.glsl
+    syncfile: true
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [1000, 80]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: pass_dailies_hud
+- name: pass_false_color_pixel
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/pass_false_color_pixel.glsl
+    syncfile: true
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [1000, -520]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: pass_false_color
+- name: pass_lens_finish_pixel
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/pass_lens_finish_pixel.glsl
+    syncfile: true
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [400, 80]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: pass_lens_finish
+- name: pass_primary_cdl_pixel
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/pass_primary_cdl_pixel.glsl
+    syncfile: true
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [-200, 80]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: pass_primary_cdl
+- name: pass_bloom_halation_info
+  type: infoDAT
+  parameters:
+    op: pass_bloom_halation
+  position: [200, 80]
+  dock: pass_bloom_halation
+- name: pass_dailies_hud_compute
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/pass_dailies_hud_compute.glsl
+    syncfile: true
+    language: glsl
+  flags:
+  - viewer
+  position: [1000, 80]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: pass_dailies_hud
+- name: pass_false_color_compute
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/pass_false_color_compute.glsl
+    syncfile: true
+    language: glsl
+  flags:
+  - viewer
+  position: [1000, -520]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: pass_false_color
+- name: pass_lens_finish_compute
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/pass_lens_finish_compute.glsl
+    syncfile: true
+    language: glsl
+  flags:
+  - viewer
+  position: [400, 80]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: pass_lens_finish
+- name: pass_primary_cdl_compute
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/pass_primary_cdl_compute.glsl
+    syncfile: true
+    language: glsl
+  flags:
+  - viewer
+  position: [-200, 80]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: pass_primary_cdl
+- name: pass_bloom_halation_pixel
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/pass_bloom_halation_pixel.glsl
+    syncfile: true
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [200, 80]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: pass_bloom_halation
+- name: pass_bloom_halation_compute
+  type: textDAT
+  parameters:
+    file: project1/film_grade_stack/pass_bloom_halation_compute.glsl
+    syncfile: true
+    language: glsl
+  flags:
+  - viewer
+  position: [200, 80]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: pass_bloom_halation
+annotations:
+- name: annotate1
+  mode: annotate
+  title: 'STAGE 5: FILM GRADE, OPTICS & DISPLAY TRANSFORM (PORTABLE)'
+  text: Depth DOF/Fog -> Primary & CDL -> Bloom/Halation -> CA/Vignette/Grain + Filmic Display Transform -> Dailies HUD.
+  position: [-880, -480]
+  size: [2240, 960]
+  color: [0.38, 0.28, 0.14]
+  backAlpha: 0.22
+  titleHeight: 26
+  bodyFontSize: 11

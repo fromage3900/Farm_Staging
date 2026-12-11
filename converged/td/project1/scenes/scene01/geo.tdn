@@ -1,0 +1,31 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:44Z'
+network_path: /project1/scenes/scene01/geo
+options:
+  include_dat_content: false
+  include_storage: true
+type: geometryCOMP
+parameters:
+  ry: =parent(1).par.Spin * (absTime.seconds * 60 * parent(1).par.Speed) % 360
+  sx: =parent(1).par.Scale
+  sy: =parent(1).par.Scale
+  sz: =parent(1).par.Scale
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+comment: scene content - copy a library piece in here
+operators:
+- name: torus1
+  type: torusPOP
+  flags:
+  - bypass
+  - display
+  - render
+  - viewer
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]

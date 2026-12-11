@@ -1,0 +1,166 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:27Z'
+network_path: /project1/water_post_apply
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  inTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+type: baseCOMP
+color: [0.14, 0.48, 0.68]
+tags:
+- tdn
+comment: 'Stage 4B: Acyclic Post-Stylize Water Composite (Zero Cook Cycles)'
+operators:
+- name: in_beauty
+  type: inTOP
+  position: [-400, 200]
+- name: out_master
+  type: outTOP
+  parameters:
+    label: =me.name
+  flags:
+  - display
+  - viewer
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.48, 0.4, 0.14]
+  inputs:
+  - sw_water_post_bypass
+- name: in_water_maps
+  type: inTOP
+  position: [-400, 0]
+- name: in_water_mask
+  type: inTOP
+  position: [-400, -200]
+- name: shd_water_post
+  type: textDAT
+  parameters:
+    file: project1/water_post_apply/shd_water_post.py
+    language: python
+  position: [0, 400]
+  tags:
+  - py
+- name: pass_water_post
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/water_post_apply/shd_water_post
+    computedat: pass_water_post_compute
+    format: rgba16float
+  sequences:
+    vec:
+    - name: uWater0
+      valuex: =1.0 if (op('/project1/water_vfx_stack') and int(op('/project1/water_vfx_stack').par.Waterenable.eval()) and str(op('/project1/water_vfx_stack').par.Waterplacement.eval()) == 'post_stylize') else 0.0
+      valuey: =float(op('/project1/water_vfx_stack').par.Watermix.eval()) if op('/project1/water_vfx_stack') else 0.0
+      valuez: =op('/project1/water_vfx_stack').par.Watermode.menuIndex if op('/project1/water_vfx_stack') else 0
+      valuew: =float(op('/project1/water_vfx_stack').par.Waterrefract.eval()) if op('/project1/water_vfx_stack') else 0.0
+    - name: uWater1
+      valuex: =float(op('/project1/water_vfx_stack').par.Watercaustics.eval()) if op('/project1/water_vfx_stack') else 0.0
+      valuey: =float(op('/project1/water_vfx_stack').par.Waterfoam.eval()) if op('/project1/water_vfx_stack') else 0.0
+      valuez: =float(op('/project1/water_vfx_stack').par.Waterdroplets.eval()) if op('/project1/water_vfx_stack') else 0.0
+      valuew: =float(op('/project1/water_vfx_stack').par.Cymaticsmix.eval()) if op('/project1/water_vfx_stack') else 0.0
+    - name: uTint
+      valuex: =float(op('/project1/water_vfx_stack').par.Watertintr.eval()) if op('/project1/water_vfx_stack') else 0.55
+      valuey: =float(op('/project1/water_vfx_stack').par.Watertintg.eval()) if op('/project1/water_vfx_stack') else 0.90
+      valuez: =float(op('/project1/water_vfx_stack').par.Watertintb.eval()) if op('/project1/water_vfx_stack') else 1.0
+      valuew: =absTime.seconds
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [0, 200]
+  size: [130, 90]
+  color: [0.24, 0.56, 0.72]
+  inputs:
+  - in_beauty
+  - in_water_maps
+  - in_water_mask
+- name: pass_water_post_info
+  type: infoDAT
+  parameters:
+    op: pass_water_post
+  flags:
+  - viewer
+  position: [0, 80]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  dock: pass_water_post
+- name: sw_water_post_bypass
+  type: switchTOP
+  parameters:
+    index: =1 if (op('/project1/water_vfx_stack') and int(op('/project1/water_vfx_stack').par.Waterenable.eval()) and float(op('/project1/water_vfx_stack').par.Watermix.eval()) > 0.0005 and str(op('/project1/water_vfx_stack').par.Waterplacement.eval()) == 'post_stylize') else 0
+  position: [200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - in_beauty
+  - pass_water_post
+- name: pass_water_post_pixel
+  type: textDAT
+  parameters:
+    file: project1/water_post_apply/pass_water_post_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [0, 80]
+  tags:
+  - glsl
+  dock: pass_water_post
+- name: pass_water_post_compute
+  type: textDAT
+  parameters:
+    file: project1/water_post_apply/pass_water_post_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [0, 80]
+  tags:
+  - glsl
+  dock: pass_water_post

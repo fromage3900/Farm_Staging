@@ -1,0 +1,170 @@
+format: tdn
+version: '2.0'
+build: 6
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:26Z'
+network_path: /project1/conductor
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  renameCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  selectCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+custom_pars:
+  ConductorControl:
+  - name: Handsmoothing
+    style: Float
+    label: Hand Smoothing Lag
+    max: 0.5
+    normMax: 0.5
+color: [0.3, 0.18, 0.42]
+tags:
+- tdn
+operators:
+- name: out1
+  type: outCHOP
+  parameters:
+    label: =me.name
+    autoexportroot: =parent()
+  position: [1200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - out_bus
+- name: out_bus
+  type: nullCHOP
+  parameters:
+    autoexportroot: =parent()
+  position: [1000, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - merge_bus
+- name: ren_osc
+  type: renameCHOP
+  parameters:
+    renamefrom: '*beat_pulse *beat_phase *tension *state'
+    renameto: osc_beat_pulse osc_beat_phase osc_harmony_tension osc_state
+  position: [200, -200]
+  inputs:
+  - sel_osc
+- name: sel_osc
+  type: selectCHOP
+  parameters:
+    chops: /project1/osc/OUT_SEMANTIC_BUS
+    channames: '*beat_pulse *beat_phase *tension *state'
+  position: [0, -200]
+- name: lag_hands
+  type: lagCHOP
+  parameters:
+    lag1: =parent().par.Handsmoothing
+    lag2: =parent().par.Handsmoothing
+    autoexportroot: =parent()
+  position: [600, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sw_live_or_synth
+- name: merge_bus
+  type: mergeCHOP
+  parameters:
+    autoexportroot: =parent()
+  position: [800, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - lag_hands
+  - ren_audio
+  - ren_osc
+  - const_scene
+- name: ren_audio
+  type: renameCHOP
+  parameters:
+    renameto: audio_beat audio_onset audio_h audio_s audio_v
+  position: [200, 0]
+  inputs:
+  - sel_audio
+- name: ren_hands
+  type: renameCHOP
+  parameters:
+    renameto: h0_x h0_y h0_vel h0_pinch h0_open h0_present h1_x h1_y h1_vel h1_pinch h1_open h1_present
+  position: [200, 200]
+  inputs:
+  - sel_hands
+- name: sel_audio
+  type: selectCHOP
+  parameters:
+    chops: /project1/audio/final_out
+    channames: beat onset h s v
+- name: sel_hands
+  type: selectCHOP
+  parameters:
+    chops: /project1/hand_osc
+    channames: hand/0/wrist1 hand/0/wrist2 hand/0/vel hand/0/pinch hand/0/open hand/0/present hand/1/wrist1 hand/1/wrist2 hand/1/vel hand/1/pinch hand/1/open hand/1/present
+  position: [0, 200]
+- name: const_scene
+  type: constantCHOP
+  parameters:
+    rate: =me.time.rate
+    autoexportroot: =parent()
+  sequences:
+    const:
+    - name: scene_idx
+      value: =op('/project1').par.Scenemode.menuIndex if hasattr(op('/project1').par, 'Scenemode') else 0
+    - name: osc_state
+      value: 1
+  position: [0, -400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: synth_hands
+  type: scriptCHOP
+  parameters:
+    callbacks: synth_hands_callbacks
+    autoexportroot: =parent()
+  position: [200, 400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: sw_live_or_synth
+  type: switchCHOP
+  parameters:
+    index: =0 if (op('ren_hands')['h0_present'] > 0.1 or op('ren_hands')['h1_present'] > 0.1) else 1
+    autoexportroot: =parent()
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - ren_hands
+  - synth_hands
+- name: synth_hands_callbacks
+  type: textDAT
+  parameters:
+    file: project1/conductor/synth_hands_callbacks.py
+    syncfile: true
+    language: python
+  flags:
+  - viewer
+  position: [200, 600]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+  dock: synth_hands
+annotations:
+- name: annotate1
+  mode: annotate
+  title: MASTER CONDUCTOR BUS
+  text: Unified high-speed bus aggregating MediaPipe hand tracking, audio analysis, OSC show control, and scene clock.
+  position: [-100, -500]
+  size: [1200, 800]
+  color: [0.45, 0.45, 0.45]

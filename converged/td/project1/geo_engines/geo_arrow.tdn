@@ -1,0 +1,213 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:37Z'
+network_path: /project1/geo_engines/geo_arrow
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  tubeSOP:
+    parameters:
+      orient: z
+      cols: 6
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+  scriptSOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: geometryCOMP
+parameters:
+  tx: =op('harp_bow').par.tx.eval()
+  ty: =op('harp_bow').par.ty.eval()
+  tz: =op('harp_bow').par.tz.eval()
+  rx: =op('harp_bow').par.rx.eval()
+  ry: =op('harp_bow').par.ry.eval()
+  rz: =op('harp_bow').par.rz.eval()
+  sx: 0.7
+  sy: 0.7
+  sz: 0.7
+  material: /project1/geo_engines/geo_arrow/mat_arrow_crystal
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: shaft
+  type: tubeSOP
+  parameters:
+    rad1: 0.008
+    rad2: 0.008
+    height: 1.05
+    rows: 6
+  position: [0, 400]
+- name: arrowhead
+  type: tubeSOP
+  parameters:
+    tz: 0.58
+    rad1: 0.03
+    rad2: 0
+    height: 0.16
+  position: [0, 200]
+- name: arrow_frag
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/geo_arrow/arrow_frag.py
+    language: python
+  position: [0, -600]
+  tags:
+  - py
+- name: arrow_vert
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/geo_arrow/arrow_vert.py
+    language: python
+  position: [-200, -600]
+  tags:
+  - py
+- name: null_arrow
+  type: nullSOP
+  flags:
+  - display
+  - render
+  position: [600, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - xform_flight
+- name: merge_arrow
+  type: mergeSOP
+  position: [200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - arrowhead
+  - shaft
+  - sop_fletching
+  - shaft
+  - arrowhead
+  - sop_fletching
+  - sop_ballistic_wake
+- name: xform_flight
+  type: transformSOP
+  parameters:
+    tx: =0.161 + op('/project1/geo_engines/chop_bow_conduction')['arrow_x'].eval()
+    ty: =0.095 + op('/project1/geo_engines/chop_bow_conduction')['arrow_y'].eval()
+    tz: =op('/project1/geo_engines/chop_bow_conduction')['arrow_z'].eval()
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - merge_arrow
+- name: sop_fletching
+  type: scriptSOP
+  parameters:
+    callbacks: sop_fletching_callbacks
+  position: [0, -200]
+- name: mat_arrow_crystal
+  type: glslMAT
+  parameters:
+    vdat: arrow_vert
+    pdat: arrow_frag
+    skelrootpath: =parent()
+  sequences:
+    mattr:
+    - comps: 2
+      cols: 2
+    vec:
+    - name: uArrowColors
+      valuex: 0
+      valuey: 0.961
+      valuez: 0.831
+      valuew: 4.5
+    - name: uCoreColors
+      valuex: 0.996
+      valuey: 0.894
+      valuez: 0.251
+      valuew: =op('/project1/geo_engines/chop_bow_conduction')['draw_tension'].eval()
+    - name: uArrowAlpha
+      valuex: =op('/project1/geo_engines/chop_bow_conduction')['arrow_alpha'].eval()
+  position: [200, -600]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: sop_ballistic_wake
+  type: scriptSOP
+  parameters:
+    callbacks: sop_ballistic_wake_callbacks
+  position: [0, -400]
+- name: mat_arrow_crystal_info
+  type: infoDAT
+  parameters:
+    op: mat_arrow_crystal
+  flags:
+  - viewer
+  position: [440, -660]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  dock: mat_arrow_crystal
+- name: mat_arrow_crystal_pixel
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/geo_arrow/mat_arrow_crystal_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [320, -660]
+  tags:
+  - glsl
+  dock: mat_arrow_crystal
+- name: sop_fletching_callbacks
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/geo_arrow/sop_fletching_callbacks.py
+    language: python
+  flags:
+  - viewer
+  position: [0, -60]
+  tags:
+  - py
+  dock: sop_fletching
+- name: mat_arrow_crystal_vertex
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/geo_arrow/mat_arrow_crystal_vertex.glsl
+    language: glsl
+    extension: vert
+  flags:
+  - viewer
+  position: [200, -660]
+  tags:
+  - glsl
+  dock: mat_arrow_crystal
+- name: sop_ballistic_wake_callbacks
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/geo_arrow/sop_ballistic_wake_callbacks.py
+    language: python
+  flags:
+  - viewer
+  position: [0, -260]
+  tags:
+  - py
+  dock: sop_ballistic_wake
+annotations:
+- name: annotate1
+  mode: annotate
+  title: Arrow Procedural Geometry & Flight Transform
+  position: [-60, -260]
+  size: [382, 288]
+  color: [0.45, 0.45, 0.45]
+- name: annotate2
+  mode: annotate
+  title: Arrow Crystal GLSL Material
+  position: [-260, -660]
+  size: [382, 288]
+  color: [0.45, 0.45, 0.45]

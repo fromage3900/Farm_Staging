@@ -1,0 +1,191 @@
+format: tdn
+version: '2.0'
+build: 7
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:35Z'
+network_path: /project1/geo_engines/houdini_flip
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  moviefileinTOP:
+    parameters:
+      index: =me.time.frame
+      timecodeop: =tdu.Timecode()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: geometryCOMP
+parameters:
+  tx: 0.85
+  ty: 0.5
+  tz: -0.25
+  sx: 2.2
+  sy: 1.4
+  sz: 2.2
+  material: ./phong_water
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+comment: Houdini FLIP Fluid Veil & Melusina Water Hair Alembic Simulation
+operators:
+- name: null_flip
+  type: nullSOP
+  flags:
+  - display
+  - render
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - tex_coords
+- name: const_test
+  type: constantMAT
+  parameters:
+    applypointcolor: false
+    skelrootpath: =parent()
+  position: [200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: facet_flip
+  type: facetSOP
+  parameters:
+    dist: 0.01
+    postnml: true
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - alembic_flip
+- name: tex_coords
+  type: textureSOP
+  parameters:
+    type: cylin
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - xform_flip
+- name: xform_flip
+  type: transformSOP
+  parameters:
+    ry: 15
+    sx: 0.065
+    sy: 0.065
+    sz: 0.065
+    posttx: origin
+    tox: '-29'
+    postty: origin
+    toy: '94'
+    posttz: origin
+    toz: '28'
+  position: [600, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - switch_flip
+- name: filein_flip
+  type: fileinSOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/fluids/houdini_flip/FLIP_Veil_final_024.obj
+  position: [0, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: phong_water
+  type: phongMAT
+  parameters:
+    diffr: 1
+    diffg: 1.15
+    diffb: 1.3
+    ambr: 0.3
+    ambg: 0.5
+    ambb: 0.7
+    specr: 0.95
+    specg: 0.98
+    specb: 1
+    emitr: 0.25
+    emitg: 0.45
+    emitb: 0.65
+    shininess: 65
+    colormap: tex_water_base
+    colormapcoordattrib: uv
+    normalmapcoordattrib: uv
+    diffusemap: tex_water_base
+    diffusemapcoordattrib: uv
+    emitmap: tex_water_base
+    emitmapcoordattrib: uv
+    applypointcolor: false
+    skelrootpath: =parent()
+  sequences:
+    rimlight:
+    - enable: true
+      colorr: 0
+      colorg: 0.96
+      colorb: 0.83
+      width: 0.55
+      strength: 3.5
+  position: [200, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: switch_flip
+  type: switchSOP
+  parameters:
+    input: 1
+  position: [400, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - facet_flip
+  - filein_flip
+- name: alembic_flip
+  type: alembicSOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/fluids/houdini_flip/GC_MelusinaHairFlip_v22.abc
+    time: 0.5
+    compnml: true
+  flags:
+  - bypass
+  position: [600, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: pbr_water_flip
+  type: pbrMAT
+  parameters:
+    metallic: 0.05
+    roughness: 0.1
+    emitr: 0.45
+    emitg: 0.75
+    emitb: 1
+    basecolormap: /project1/geo_engines/houdini_flip/tex_water_base
+    basecolormapcoordattrib: uv
+    roughnessmap: c:/MelodiaTouchDesigner/assets/fluids/houdini_flip/T_SingingWater_SheetVeil_Roughness.png
+    normalmap: /project1/geo_engines/houdini_flip/tex_water_norm
+    normalmapcoordattrib: uv
+    emitmap: /project1/geo_engines/houdini_flip/tex_water_emit
+    emitmapcoordattrib: uv
+    skelrootpath: =parent()
+  sequences:
+    rimlight:
+    - enable: true
+      colorr: 0
+      colorg: 0.95
+      colorb: 0.85
+      strength: 1.8
+  position: [0, -400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: tex_water_base
+  type: moviefileinTOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/fluids/houdini_flip/T_SingingWater_SheetVeil_BaseColor.png
+  position: [200, -400]
+- name: tex_water_emit
+  type: moviefileinTOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/fluids/houdini_flip/T_SingingWater_SheetVeil_Emissive.png
+  position: [400, -400]
+- name: tex_water_norm
+  type: moviefileinTOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/fluids/houdini_flip/T_SingingWater_SheetVeil_Normal.png
+  position: [600, -400]

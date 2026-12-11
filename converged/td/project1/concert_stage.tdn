@@ -1,0 +1,258 @@
+format: tdn
+version: '2.0'
+build: 24
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:26Z'
+network_path: /project1/concert_stage
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  levelTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  selectTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  moviefileinTOP:
+    parameters:
+      index: =me.time.frame
+      timecodeop: =tdu.Timecode()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+  syphonspoutinTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+color: [0.3, 0.18, 0.42]
+tags:
+- tdn
+comment: "\U0001F3AA CONCERT STAGE — Kawaii Rave stage plates (Floating Islands, Cosmic Orrery, Sakura Dream, Space Cathedral, Liquid Cathedral)"
+operators:
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+  position: [725, -175]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - stage_dim
+- name: stage_dim
+  type: levelTOP
+  parameters:
+    brightness1: 0.88
+    gamma1: 1.15
+    opacity: 0.85
+    brightness2: 0.88
+  inputs:
+  - stage_drift
+- name: stage_drift
+  type: transformTOP
+  parameters:
+    tx: =math.sin(absTime.seconds * 0.12) * 0.015
+    ty: =math.cos(absTime.seconds * 0.09) * 0.010
+    sx: 1.05
+    sy: 1.05
+    extend: mirror
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [600, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - stage_switch
+- name: escher_world
+  type: selectTOP
+  parameters:
+    top: /project1/geo_engines/escher_sanctuary/out1
+  position: [-200, -400]
+- name: sakura_dream
+  type: moviefileinTOP
+  parameters:
+    file: C:/Users/froma/my-site/generated/assets/unreal/hero-sakura-dream-master-1920x1080.png
+  position: [-200, 600]
+- name: shd_stage_bg
+  type: textDAT
+  parameters:
+    file: project1/concert_stage/shd_stage_bg.py
+    language: python
+  position: [0, -400]
+  tags:
+  - py
+- name: stage_switch
+  type: switchTOP
+  parameters:
+    index: 6
+  position: [225, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - flip_blender_live
+  - comp_celestial_bg
+  - liquid_cathedral
+  - floating_islands
+  - nikki_atmosphere
+  - cosmic_nebula
+  - escher_world
+  - kawaii_concert_bg
+  - spout_ue_live
+- name: beauty_master
+  type: moviefileinTOP
+  parameters:
+    file: C:/Users/froma/my-site/generated/assets/unreal/td-lookdev-beauty-master-1920x1080.png
+  position: [-200, 800]
+- name: cosmic_nebula
+  type: selectTOP
+  parameters:
+    top: /project1/postfx/OUT_BG_VISUALS
+  position: [-225, -175]
+- name: spout_ue_live
+  type: syphonspoutinTOP
+  parameters:
+    sendername: UE_Beauty
+  position: [-675, -350]
+- name: sel_starry_sky
+  type: selectTOP
+  parameters:
+    top: /project1/geo_engines/escher_sanctuary/sky_starry_night/out1
+  position: [-600, 300]
+- name: spout_watchdog
+  type: executeDAT
+  parameters:
+    fromop: =parent()
+    framestart: true
+    file: project1/concert_stage/spout_watchdog.py
+    syncfile: true
+  position: [-600, -600]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+- name: level_nebula_bg
+  type: levelTOP
+  parameters:
+    blacklevel: 0.12
+    opacity: 0.4
+  position: [-400, 100]
+  inputs:
+  - cosmic_nebula
+- name: level_starry_bg
+  type: levelTOP
+  parameters:
+    blacklevel: 0.04
+    gamma1: 1.15
+  position: [-400, 300]
+  inputs:
+  - sel_starry_sky
+- name: over_companions
+  type: overTOP
+  position: [400, 400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sel_geo_engines
+  - stage_dim
+- name: sel_geo_engines
+  type: selectTOP
+  parameters:
+    top: /project1/geo_engines/main_render
+  position: [0, -200]
+- name: floating_islands
+  type: moviefileinTOP
+  parameters:
+    file: C:/Users/froma/my-site/generated/assets/unreal/hero-floating-islands-dreamscape-1024x1024.png
+  position: [-200, 300]
+- name: liquid_cathedral
+  type: moviefileinTOP
+  parameters:
+    file: C:/Users/froma/my-site/generated/assets/unreal/hero-baroque-liquid-cathedral-1280x720.png
+  position: [-200, 400]
+- name: nikki_atmosphere
+  type: moviefileinTOP
+  parameters:
+    file: C:/Users/froma/my-site/generated/assets/unreal/hero-nikki-motif-atmosphere-1920x1080.png
+  position: [-200, 0]
+- name: comp_celestial_bg
+  type: compositeTOP
+  parameters:
+    operand: screen
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [-200, 100]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - level_starry_bg
+  - level_nebula_bg
+- name: flip_blender_live
+  type: flipTOP
+  parameters:
+    flipy: true
+  position: [-725, -225]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - spout_blender_live
+- name: kawaii_concert_bg
+  type: glslTOP
+  parameters:
+    pixeldat: shd_stage_bg
+    computedat: kawaii_concert_bg_compute
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  sequences:
+    vec:
+    - name: uAudio
+      valuex: =op('/project1/lookdev_comp/IN_CHAN_AUDIO')['band1'].eval() if op('/project1/lookdev_comp/IN_CHAN_AUDIO') and 'band1' in [c.name for c in op('/project1/lookdev_comp/IN_CHAN_AUDIO').chans()] else 0.2
+  position: [275, -300]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: spout_blender_live
+  type: syphonspoutinTOP
+  parameters:
+    sendername: Blender_Live
+  position: [-925, -225]
+- name: kawaii_concert_bg_info
+  type: infoDAT
+  parameters:
+    op: kawaii_concert_bg
+  flags:
+  - viewer
+  position: [235, -20]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  dock: kawaii_concert_bg
+- name: kawaii_concert_bg_pixel
+  type: textDAT
+  parameters:
+    file: project1/concert_stage/kawaii_concert_bg_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [550, 0]
+  tags:
+  - glsl
+  dock: kawaii_concert_bg
+- name: kawaii_concert_bg_compute
+  type: textDAT
+  parameters:
+    file: project1/concert_stage/kawaii_concert_bg_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [395, -20]
+  tags:
+  - glsl
+  dock: kawaii_concert_bg

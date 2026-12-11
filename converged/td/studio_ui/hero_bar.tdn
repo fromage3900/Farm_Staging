@@ -1,0 +1,412 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:30Z'
+network_path: /studio_ui/hero_bar
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  buttonCOMP:
+    parameters:
+      fontsize: 12
+      colorr: 0.9
+      colorg: 0.92
+      colorb: 0.98
+      h: 38
+      resizecomp: =me
+      repocomp: =me
+      clone: =op.TDTox.op('defaultCOMPs/button')
+    size: [160, 134]
+  outCHOP:
+    parameters:
+      label: =me.name
+      autoexportroot: =parent()
+    flags:
+    - viewer
+    size: [130, 90]
+  parameterCHOP:
+    parameters:
+      parameters: value0
+      custom: false
+      builtin: true
+      renameto: v1
+      autoexportroot: =parent()
+    flags:
+    - viewer
+    size: [130, 90]
+  textCOMP:
+    parameters:
+      text: =parent().par.label
+      type: multiline
+      legacyfontselection: true
+      scaletofit: =parent().par[me.curPar.name] or me.curPar.val
+      fontsize: =parent().par[me.curPar.name] or me.curPar.val
+      linespacing: =parent().par[me.curPar.name] or me.curPar.val
+      fontcolorr: =[c/.5 for c in [.1, .3]][parent().par.value0] * parent().par.colorr + .5
+      fontcolorg: =[c/.5 for c in [.1, .3]][parent().par.value0] * parent().par.colorg + .5
+      fontcolorb: =[c/.5 for c in [.1, .3]][parent().par.value0] * parent().par.colorb + .5
+      textpaddingl: =parent().par[me.curPar.name] or me.curPar.val
+      textpaddingr: =parent().par[me.curPar.name] or me.curPar.val
+      textpaddingb: =parent().par[me.curPar.name] or me.curPar.val
+      textpaddingt: =parent().par[me.curPar.name] or me.curPar.val
+      hmode: fill
+      vmode: fill
+      clickthrough: true
+      resizecomp: =me
+      repocomp: =me
+      bgcolorr: =[c/.5 for c in [.2, .4, .15, .35]][parent().par.value0 + 2*(r:=parent().panel.rollover)] * parent().par.colorr + r * 0.1
+      bgcolorg: =[c/.5 for c in [.2, .4, .15, .35]][parent().par.value0 + 2*(r:=parent().panel.rollover)] * parent().par.colorg + r * 0.1
+      bgcolorb: =[c/.5 for c in [.2, .4, .15, .35]][parent().par.value0 + 2*(r:=parent().panel.rollover)] * parent().par.colorb + r * 0.1
+      bgalpha: 1
+      borderar: =[c/.5 for c in [.23, .4, .3, .6]][parent().par.value0 + 2*parent().panel.rollover] * parent().par.colorr + .2
+      borderag: =[c/.5 for c in [.23, .4, .3, .6]][parent().par.value0 + 2*parent().panel.rollover] * parent().par.colorg + .2
+      borderab: =[c/.5 for c in [.23, .4, .3, .6]][parent().par.value0 + 2*parent().panel.rollover] * parent().par.colorb + .2
+      leftborder: bordera
+      rightborder: bordera
+      bottomborder: bordera
+      topborder: bordera
+      borderover: false
+    flags:
+    - viewer
+    size: [113, 96]
+  parameterexecuteDAT:
+    parameters:
+      fromop: =parent()
+      op: ..
+      pars: value0
+      onpulse: false
+      defaultreadencoding: cp1252
+      loadonstart: true
+    flags:
+    - viewer
+    size: [128, 66]
+  panelexecuteDAT:
+    parameters:
+      fromop: =parent()
+      panels: =parent()
+      panelvalue: state
+      offtoon: false
+      valuechange: true
+      defaultreadencoding: cp1252
+      loadonstart: true
+    flags:
+    - viewer
+    size: [126, 62]
+type: containerCOMP
+parameters:
+  x: 210
+  y: 476
+  w: 1110
+  h: 44
+  display: =op('/project1/HERO_OUTPUT_SWITCH').par.index.eval() == 1
+  enable: =op('/project1/HERO_OUTPUT_SWITCH').par.index.eval() == 1
+  resizecomp: =me
+  repocomp: =me
+  bgcolorr: 0.08
+  bgcolorg: 0.09
+  bgcolorb: 0.15
+  borderar: 0.42
+  borderag: 0.36
+  borderab: 0.14
+  borderaalpha: 0.8
+  bottomborder: bordera
+  align: horizlr
+  spacing: 4
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+comment: 'Contextual Hero Graph quick controls: visible only when /project1/out1 is routed to hero_studio.'
+operators:
+- name: hb_cym
+  type: buttonCOMP
+  parameters:
+    label: Cymatics
+    value0: ~op('/project1/hero_studio').par.Togglecymatics
+    w: 92
+    alignorder: 6
+    bgcolorr: 0.12
+    bgcolorg: 0.2
+    bgcolorb: 0.24
+  position: [0, -200]
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    position: [247, -81]
+- name: hb_ink
+  type: buttonCOMP
+  parameters:
+    label: Ink
+    value0: ~op('/project1/hero_studio').par.Toggleink
+    w: 62
+    alignorder: 7
+    bgcolorr: 0.12
+    bgcolorg: 0.2
+    bgcolorb: 0.24
+  position: [200, -200]
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    position: [247, -81]
+- name: hb_rim
+  type: buttonCOMP
+  parameters:
+    label: Rim
+    value0: ~op('/project1/hero_studio').par.Togglerim
+    w: 62
+    alignorder: 8
+    bgcolorr: 0.12
+    bgcolorg: 0.2
+    bgcolorb: 0.24
+  position: [400, -200]
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    position: [247, -81]
+- name: hb_aovs
+  type: buttonCOMP
+  parameters:
+    label: Beauty
+    buttontype: momentary
+    w: 76
+    alignorder: 2
+    bgcolorr: 0.3
+    bgcolorg: 0.25
+    bgcolorb: 0.1
+  position: [200, 0]
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    position: [247, -81]
+- name: hb_dusk
+  type: buttonCOMP
+  parameters:
+    label: Twilight
+    buttontype: momentary
+    w: 84
+    alignorder: 5
+    bgcolorr: 0.3
+    bgcolorg: 0.25
+    bgcolorb: 0.1
+  position: [800, 0]
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    position: [247, -81]
+- name: hb_quad
+  type: buttonCOMP
+  parameters:
+    label: 2x2 Quad
+    buttontype: momentary
+    w: 76
+    alignorder: 1
+    bgcolorr: 0.3
+    bgcolorg: 0.25
+    bgcolorb: 0.1
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    position: [247, -81]
+- name: hb_masks
+  type: buttonCOMP
+  parameters:
+    label: Water Mask
+    buttontype: momentary
+    w: 104
+    alignorder: 4
+    bgcolorr: 0.3
+    bgcolorg: 0.25
+    bgcolorb: 0.1
+  position: [600, 0]
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    position: [247, -81]
+- name: hb_labels
+  type: buttonCOMP
+  parameters:
+    label: Labels
+    value0: ~op('/project1/hero_studio').par.Showlabels
+    w: 78
+    alignorder: 10
+    bgcolorr: 0.12
+    bgcolorg: 0.2
+    bgcolorb: 0.24
+  position: [800, -200]
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    position: [247, -81]
+- name: hb_crystal
+  type: buttonCOMP
+  parameters:
+    label: Crystal
+    value0: ~op('/project1/hero_studio').par.Togglecrystal
+    w: 86
+    alignorder: 9
+    bgcolorr: 0.12
+    bgcolorg: 0.2
+    bgcolorb: 0.24
+  position: [600, -200]
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    position: [247, -81]
+- name: hb_normals
+  type: buttonCOMP
+  parameters:
+    label: Normals
+    buttontype: momentary
+    w: 86
+    alignorder: 3
+    bgcolorr: 0.3
+    bgcolorg: 0.25
+    bgcolorb: 0.1
+  position: [400, 0]
+  children:
+  - name: out1
+    type: outCHOP
+    position: [275, 175]
+    inputs:
+    - par1
+  - name: par1
+    type: parameterCHOP
+    position: [65, 175]
+  - name: text
+    type: textCOMP
+    position: [74, 26]
+  - name: parexec1
+    type: parameterexecuteDAT
+    position: [66, -83]
+  - name: panelexec1
+    type: panelexecuteDAT
+    position: [247, -81]

@@ -1,0 +1,212 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:43Z'
+network_path: /performance/scenes/chladni_fleece
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  outTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+type: baseCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: OUT_MAIN
+  type: outTOP
+  flags:
+  - display
+  position: [1600, 0]
+  inputs:
+  - comp_beauty
+- name: OUT_ALPHA
+  type: outTOP
+  position: [1600, -200]
+  inputs:
+  - glsl_chladni
+- name: blur_halo
+  type: blurTOP
+  parameters:
+    size: 8
+  position: [1000, 150]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - glsl_chladni
+- name: lfo_breath
+  type: lfoCHOP
+  parameters:
+    frequency: 0.25
+    rate: =me.time.rate
+    autoexportroot: =parent()
+  position: [0, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: NULL_PARAMS
+  type: nullCHOP
+  parameters:
+    autoexportroot: =parent()
+  position: [600, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - control_merge
+- name: comp_beauty
+  type: compositeTOP
+  parameters:
+    operand: add
+  position: [1400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - glsl_chladni
+  - level_bloom
+- name: level_bloom
+  type: levelTOP
+  parameters:
+    opacity: 0.22
+  position: [1200, 150]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - blur_halo
+- name: glsl_chladni
+  type: glslTOP
+  parameters:
+    pixeldat: shd_chladni_fleece
+    computedat: glsl_chladni_compute
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+    format: rgba16float
+  sequences:
+    vec:
+    - name: uTime
+      valuex: =absTime.seconds
+    - name: uState
+      valuex: =op('NULL_PARAMS')['state']
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - name: uBeatPulse
+      valuex: =op('NULL_PARAMS')['beat_pulse']
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - name: uBeatPhase
+      valuex: =absTime.seconds * 0.5 % 1.0
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - name: uAmplitude
+      valuex: =op('NULL_PARAMS')['amplitude']
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - name: uHarmonyTension
+      valuex: =op('NULL_PARAMS')['tension']
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [800, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: state_smooth
+  type: lagCHOP
+  parameters:
+    lag1: 0.25
+    lag2: 0.45
+    autoexportroot: =parent()
+  position: [200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - state_controller
+- name: control_merge
+  type: mergeCHOP
+  parameters:
+    autoexportroot: =parent()
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - state_smooth
+  - lfo_breath
+- name: state_controller
+  type: constantCHOP
+  parameters:
+    rate: =me.time.rate
+    autoexportroot: =parent()
+  sequences:
+    const:
+    - name: state
+      value: 1
+    - name: amplitude
+      value: 1
+    - name: tension
+    - name: beat_pulse
+      value: 0.25
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: glsl_chladni_info
+  type: infoDAT
+  parameters:
+    op: glsl_chladni
+  flags:
+  - viewer
+  position: [950, -120]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  dock: glsl_chladni
+- name: glsl_chladni_pixel
+  type: textDAT
+  parameters:
+    file: performance/scenes/chladni_fleece/glsl_chladni_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [800, -120]
+  tags:
+  - glsl
+  dock: glsl_chladni
+- name: in_semantic_select
+  type: selectCHOP
+  parameters:
+    chops: /project1/osc/OUT_SEMANTIC_BUS
+    autoexportroot: =parent()
+  position: [0, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: shd_chladni_fleece
+  type: textDAT
+  parameters:
+    file: performance/scenes/chladni_fleece/shd_chladni_fleece.py
+    language: python
+  position: [600, -300]
+  tags:
+  - py
+- name: glsl_chladni_compute
+  type: textDAT
+  parameters:
+    file: performance/scenes/chladni_fleece/glsl_chladni_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [650, -120]
+  tags:
+  - glsl
+  dock: glsl_chladni

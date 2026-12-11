@@ -1,0 +1,119 @@
+format: tdn
+version: '2.0'
+build: 3
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.2.toe
+exported_at: '2026-12-10T22:35:21Z'
+network_path: /project1/performance/arrow_launch_bubbles
+options:
+  include_dat_content: false
+  include_storage: true
+type: baseCOMP
+color: [0.67, 0.67, 0.67]
+tags:
+- water_bubbles
+- tdn
+- arrow_launch
+- choral_sheep_harmonize
+comment: Arrow Launch with Dual-Hand Water Bubble Globulation and Wool Master Harmonize Trigger
+operators:
+- name: OUT_GLOBULES
+  type: nullSOP
+  flags:
+  - display
+  - render
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - script_water_globules
+- name: in_hand_tracking
+  type: selectCHOP
+  parameters:
+    chops: /project1/geo_engines/chop_bow_conduction
+    channames: draw_tension release_pulse harmonize_weight arrow_speed
+    autoexportroot: =parent()
+  position: [-600, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: mat_water_bubbles
+  type: pbrMAT
+  parameters:
+    skelrootpath: =parent()
+  position: [200, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: math_draw_tension
+  type: mathCHOP
+  parameters:
+    fromrange1: 0.15
+    fromrange2: 0.55
+    scope: draw_tension
+    autoexportroot: =parent()
+  position: [-400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - in_hand_tracking
+- name: trigger_harmonize
+  type: triggerCHOP
+  parameters:
+    attack: 0.02
+    decay: 0.6
+    sustain: 0.2
+    release: 1.8
+    rate: =me.time.rate
+    autoexportroot: =parent()
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - logic_release_trigger
+- name: OUT_HARMONIZE_TRIGGER
+  type: nullCHOP
+  parameters:
+    autoexportroot: =parent()
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - trigger_harmonize
+- name: logic_release_trigger
+  type: logicCHOP
+  parameters:
+    convert: nonzero
+    autoexportroot: =parent()
+  position: [-200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - in_hand_tracking
+- name: script_water_globules
+  type: scriptSOP
+  parameters:
+    callbacks: script_water_globules_callbacks
+  custom_pars:
+    Custom:
+    - name: Valuea
+      style: Float
+      label: Value A
+    - name: Valueb
+      style: Float
+      label: Value B
+  position: [0, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: script_water_globules_callbacks
+  type: textDAT
+  parameters:
+    file: project1/performance/arrow_launch_bubbles/script_water_globules_callbacks.py
+    syncfile: true
+    language: python
+  flags:
+  - viewer
+  position: [0, -120]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+  dock: script_water_globules

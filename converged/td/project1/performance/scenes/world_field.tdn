@@ -1,0 +1,336 @@
+format: tdn
+version: '2.0'
+build: 6
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.2.toe
+exported_at: '2026-12-10T22:35:24Z'
+network_path: /project1/performance/scenes/world_field
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  outTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  nullTOP:
+    size: [130, 90]
+    color: [0.72, 0.67, 0.85]
+  glslTOP:
+    parameters:
+      outputresolution: custom
+    size: [130, 90]
+    color: [0.55, 0.4, 0.75]
+  textDAT:
+    parameters:
+      syncfile: true
+      language: glsl
+    size: [130, 90]
+  resolutionTOP:
+    parameters:
+      outputresolution: custom
+      resolutionw: 1920
+      resolutionh: 1080
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  infoDAT:
+    flags:
+    - viewer
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+color: [0.38, 0.52, 0.78]
+tags:
+- faraway_mother
+- universe_foundry
+- world_field
+- tdn
+comment: Faraway Mother P1 Resonance World Field scene. Interprets Chladni 3,5 static substrate via live Conductor telemetry.
+operators:
+- name: out1
+  type: outTOP
+  flags:
+  - display
+  - viewer
+  position: [200, 0]
+  inputs:
+  - OUT_MAIN
+- name: OUT_MAIN
+  type: nullTOP
+  inputs:
+  - beauty_comp
+- name: OUT_ALPHA
+  type: nullTOP
+  position: [200, -150]
+  inputs:
+  - res_alpha_1080p
+- name: OUT_DEBUG
+  type: nullTOP
+  position: [0, -400]
+  inputs:
+  - debug_split
+- name: OUT_FIELD
+  type: nullTOP
+  position: [0, 200]
+  inputs:
+  - field_generator
+- name: out_alpha
+  type: outTOP
+  position: [200, -200]
+  inputs:
+  - OUT_ALPHA
+- name: out_debug
+  type: outTOP
+  position: [200, -400]
+  inputs:
+  - OUT_DEBUG
+- name: out_field
+  type: outTOP
+  position: [200, 200]
+  inputs:
+  - OUT_FIELD
+- name: beauty_comp
+  type: glslTOP
+  parameters:
+    pixeldat: shd_beauty_frag
+    computedat: beauty_comp_compute
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [-200, 0]
+  inputs:
+  - OUT_FIELD
+  - static_field_in
+- name: debug_split
+  type: glslTOP
+  parameters:
+    pixeldat: shd_debug_frag
+    computedat: debug_split_compute
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [-200, -400]
+  inputs:
+  - OUT_FIELD
+- name: ren_conductor
+  type: renameCHOP
+  parameters:
+    renameto: beat_phase beat_pulse harmony_tension state_id
+    autoexportroot: =parent()
+  position: [-400, 500]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sel_conductor
+- name: sel_conductor
+  type: selectCHOP
+  parameters:
+    chops: /project1/conductor/out1
+    channames: osc_beat_phase osc_beat_pulse osc_harmony_tension osc_state audio_beat audio_onset
+    autoexportroot: =parent()
+  position: [-600, 400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: state_fixture
+  type: constantCHOP
+  parameters:
+    rate: =me.time.rate
+    autoexportroot: =parent()
+  sequences:
+    const:
+    - name: state_id
+    - name: amplitude
+      value: 0.95
+    - name: harmony_tension
+      value: 0.1
+    - name: harmony_resolved
+      value: 1
+    - name: world_response_strength
+      value: 0.85
+    - name: beat_phase
+      value: 0.991667
+    - name: beat_pulse
+      value: 0.85
+    - name: motif_phase
+      value: 0.495833
+  position: [-400, 360]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  comment: Deterministic 6-state replay fixture (QUIET, ROOT, INTERVAL, RESOLUTION, WORLD, AFTERIMAGE)
+- name: telemetry_bus
+  type: switchCHOP
+  parameters:
+    index: 1
+    autoexportroot: =parent()
+  position: [-200, 400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - ren_conductor
+  - state_fixture
+- name: shd_debug_frag
+  type: textDAT
+  parameters:
+    file: project1/performance/scenes/world_field/world_field_debug.frag
+    extension: frag
+  position: [-400, -400]
+  color: [0.85, 0.55, 0.75]
+  tags:
+  - frag
+  - glsl
+- name: field_generator
+  type: glslTOP
+  parameters:
+    pixeldat: shd_world_field_frag
+    computedat: field_generator_compute
+    resolutionw: 1024
+    resolutionh: 1024
+  sequences:
+    vec:
+    - name: uTelemetry
+      valuex: =op('telemetry_bus')['amplitude'] if op('telemetry_bus')['amplitude'] is not None else 0.65
+      valuey: =op('telemetry_bus')['harmony_tension'] if op('telemetry_bus')['harmony_tension'] is not None else 0.0
+      valuez: =op('telemetry_bus')['harmony_resolved'] if op('telemetry_bus')['harmony_resolved'] is not None else 0.0
+      valuew: =op('telemetry_bus')['world_response_strength'] if op('telemetry_bus')['world_response_strength'] is not None else 0.5
+    - name: uMotion
+      valuex: =op('telemetry_bus')['beat_phase'] if op('telemetry_bus')['beat_phase'] is not None else 0.0
+      valuey: =op('telemetry_bus')['beat_pulse'] if op('telemetry_bus')['beat_pulse'] is not None else 0.0
+      valuez: =op('telemetry_bus')['motif_phase'] if op('telemetry_bus')['motif_phase'] is not None else 0.0
+      valuew: 1
+  position: [-200, 200]
+  inputs:
+  - static_field_in
+- name: res_alpha_1080p
+  type: resolutionTOP
+  position: [0, -150]
+  inputs:
+  - OUT_FIELD
+- name: res_field_1080p
+  type: resolutionTOP
+  position: [0, 50]
+  inputs:
+  - field_generator
+- name: shd_beauty_frag
+  type: textDAT
+  parameters:
+    file: project1/performance/scenes/world_field/world_field_beauty.frag
+    extension: frag
+  position: [-400, 0]
+  color: [0.85, 0.55, 0.75]
+  tags:
+  - frag
+  - glsl
+- name: static_field_in
+  type: moviefileinTOP
+  parameters:
+    file: assets/fields/faraway_mother/T_FarawayMother_StaticField_RGBA.png
+    index: =me.time.frame
+    timecodeop: =tdu.Timecode()
+  position: [-600, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: beauty_comp_info
+  type: infoDAT
+  parameters:
+    op: beauty_comp
+  position: [-50, -120]
+  dock: beauty_comp
+- name: debug_split_info
+  type: infoDAT
+  parameters:
+    op: debug_split
+  position: [-50, -520]
+  dock: debug_split
+- name: beauty_comp_pixel
+  type: textDAT
+  parameters:
+    file: project1/performance/scenes/world_field/beauty_comp_pixel.glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [-200, -120]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: beauty_comp
+- name: debug_split_pixel
+  type: textDAT
+  parameters:
+    file: project1/performance/scenes/world_field/debug_split_pixel.glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [-200, -520]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: debug_split
+- name: beauty_comp_compute
+  type: textDAT
+  parameters:
+    file: project1/performance/scenes/world_field/beauty_comp_compute.glsl
+  flags:
+  - viewer
+  position: [-350, -120]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: beauty_comp
+- name: debug_split_compute
+  type: textDAT
+  parameters:
+    file: project1/performance/scenes/world_field/debug_split_compute.glsl
+  flags:
+  - viewer
+  position: [-350, -520]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: debug_split
+- name: field_generator_info
+  type: infoDAT
+  parameters:
+    op: field_generator
+  position: [-50, 80]
+  dock: field_generator
+- name: shd_world_field_frag
+  type: textDAT
+  parameters:
+    file: project1/performance/scenes/world_field/world_field.frag
+    extension: frag
+  position: [-400, 200]
+  color: [0.85, 0.55, 0.75]
+  tags:
+  - frag
+  - glsl
+- name: field_generator_pixel
+  type: textDAT
+  parameters:
+    file: project1/performance/scenes/world_field/field_generator_pixel.glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [-200, 80]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: field_generator
+- name: field_generator_compute
+  type: textDAT
+  parameters:
+    file: project1/performance/scenes/world_field/field_generator_compute.glsl
+  flags:
+  - viewer
+  position: [-350, 80]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - glsl
+  dock: field_generator
+annotations:
+- name: annotate_world_field
+  mode: annotate
+  title: FARAWAY MOTHER RESONANCE FIELD
+  text: Ingests 1024x1024 Chladni 3,5 static field and live Conductor telemetry to modulate OUT_FIELD and OUT_SHOW_FIELD.
+  position: [-700, -500]
+  size: [1000, 1100]
+  color: [0.3, 0.35, 0.45]

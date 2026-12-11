@@ -1,0 +1,1678 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:29Z'
+network_path: /project1/hero_studio
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  textTOP:
+    parameters:
+      fontsizex: 8.5
+      positionunit: fraction
+      alignx: left
+      aligny: top
+      fontcolorr: 0.96
+      fontcolorg: 0.97
+      fontalpha: =0.85 if int(parent().par.Showlabels.eval()) else 0.0
+      outputresolution: custom
+      resolutionw: =int(parent().par.Resw.eval())
+      resolutionh: =int(parent().par.Resh.eval())
+    size: [130, 90]
+    color: [0.42, 0.34, 0.14]
+  renameCHOP:
+    parameters:
+      renamefrom: chan1 chan2
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.14, 0.24, 0.38]
+  textDAT:
+    parameters:
+      syncfile: true
+    color: [0.9, 0.3, 0.4]
+  switchTOP:
+    size: [130, 90]
+  nullTOP:
+    size: [130, 90]
+  selectCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+    color: [0.14, 0.24, 0.38]
+  glslmultiTOP:
+    parameters:
+      format: rgba16float
+    size: [130, 90]
+  glslPOP:
+    parameters:
+      outputattrs: '*'
+    size: [130, 90]
+    color: [0.34, 0.16, 0.32]
+  moviefileinTOP:
+    parameters:
+      timecodeop: =tdu.Timecode()
+    size: [130, 90]
+    color: [0.12, 0.34, 0.28]
+  lagCHOP:
+    parameters:
+      autoexportroot: =parent()
+    size: [130, 90]
+  crossTOP:
+    parameters:
+      cross: =float(op('null_loop_clock')['kf_mix'])
+    size: [130, 90]
+    color: [0.12, 0.34, 0.28]
+  infoDAT:
+    flags:
+    - viewer
+    size: [130, 90]
+  parameterexecuteDAT:
+    parameters:
+      fromop: =parent()
+      pars: Resetpops Lookpreset Seasonscrub
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+    tags:
+    - py
+type: baseCOMP
+custom_pars:
+  HeroStudio:
+  - name: Lookpreset
+    style: Menu
+    label: Quick Look Preset
+    startSection: true
+    default: custom
+    menuNames:
+    - custom
+    - morning_water
+    - persona_cel
+    - eigenplate_lab
+    - twilight_dusk
+    - quad_compare
+    menuLabels:
+    - Custom (Manual Tweaks)
+    - 01 Daylight Water Cymatics
+    - 02 Persona / ATLUS Cel Ink
+    - 03 Particle Eigenplate Lab
+    - 04 Twilight Crystal Dusk
+    - 05 2x2 Compare Quad
+    help: One-click curated look presets (like Melodia GN presets in Blender) that configure view, toggles, and intensity.
+  - name: Stackview
+    style: Menu
+    label: Active Look Style
+    default: quad
+    menuNames:
+    - quad
+    - stack_a
+    - stack_b
+    - stack_c
+    - stack_d
+    - research
+    menuLabels:
+    - 2x2 Compare Quad (All 4 Styles)
+    - A · Daylight Surface Cymatics + Rim
+    - B · ATLUS Cel + Outline Ink
+    - C · Stateful Particle Eigenplate
+    - D · Twilight Dusk + Crystal Prism
+    - POPs Eigenplate Only
+    help: Switch which Compositor style or 2x2 comparison grid is sent to the live Viewport.
+  - name: Inspectpass
+    style: Menu
+    label: Viewport Shading Pass
+    default: final
+    menuNames:
+    - final
+    - beauty
+    - water_mask
+    - hero_mask
+    - ink_edges
+    - normals
+    - depth
+    - chladni_field
+    menuLabels:
+    - Final Render (Composited)
+    - Blender Beauty EXR (Raw)
+    - 'Isolate: Water Surface Mask'
+    - 'Isolate: Melusina + Arch Mask'
+    - 'Isolate: Outline Ink Contours'
+    - 'AOV: World Normals'
+    - 'AOV: Camera Depth'
+    - Chladni Wave Energy Field
+    help: Inspect raw Blender passes or semantic masks (mirrors Blenders Viewport Shading Render Pass dropdown).
+  - name: Togglecymatics
+    style: Toggle
+    label: Cymatics
+    startSection: true
+    default: true
+    help: Turn Chladni standing-wave caustics & refraction on the river canal ON/OFF.
+  - name: Toggleink
+    style: Toggle
+    label: Ink
+    default: true
+    help: Turn architectural Sobel outline ink contours ON/OFF.
+  - name: Togglerim
+    style: Toggle
+    label: Rim
+    default: true
+    help: Turn thin-film holographic rim shimmer on Melusina & conservatory arches ON/OFF.
+  - name: Togglecrystal
+    style: Toggle
+    label: Crystal
+    default: true
+    help: Turn twilight crystal starburst flare & bloom ON/OFF.
+  - name: Toggleaudio
+    style: Toggle
+    label: Audio Pulse
+    default: true
+    help: When ON, waves & particles pulse with music; when OFF, motion glides calmly.
+    value: false
+  - name: Showlabels
+    style: Toggle
+    label: Corner Labels
+    default: true
+    help: Show or hide the A/B/C/D corner titles on the 2x2 Comparison Quad.
+  - name: Manualframe
+    style: Toggle
+    label: Freeze Season Loop (Pause)
+    startSection: true
+    help: Pause timeline auto-playback so you can scrub a single season or export loops cleanly.
+    value: true
+  - name: Seasonscrub
+    style: Float
+    label: Season Blend (Spring -> Winter)
+    help: 0.00 = Spring, 0.25 = Summer, 0.50 = Autumn, 0.75 = Winter (auto-freezes playback while scrubbing).
+    value: 0.2
+  - name: Seqmode
+    style: Toggle
+    label: Use Blender 4-Season EXRs
+    default: true
+    help: Stream 32 Blender EXR seasonal keyframes instead of single static stills.
+  - name: Frameidx
+    style: Int
+    label: Manual Frame (0-128)
+    max: 511.0
+    help: Exact frame inside the 128-frame cycle when Freeze Season Loop is ON.
+    value: 32
+  - name: Loopframes
+    style: Int
+    label: Loop Length (Frames)
+    default: 128
+    min: 16.0
+    max: 512.0
+    help: Total frames in one seamless cycle (default 128).
+  - name: Cymaticsmix
+    style: Float
+    label: Water Wave Brightness
+    startSection: true
+    default: 0.78
+    max: 1.5
+    help: Brightness of Chladni wave caustics on the river canal.
+  - name: Iridescence
+    style: Float
+    label: Couture Shimmer Strength
+    default: 0.75
+    max: 1.5
+    help: Strength of thin-film iridescent Fresnel rim on Melusina.
+  - name: Audiogain
+    style: Float
+    label: Music Pulse Strength
+    default: 1
+    max: 3.0
+    help: Overall audio reactivity multiplier.
+  - name: Chladniamp
+    style: Float
+    label: Wave Height & Contrast
+    default: 1
+    min: 0.1
+    max: 2.5
+    help: Contrast/amplitude of the Chladni standing wave pattern.
+  - name: Pitchtrack
+    style: Toggle
+    label: Auto Symmetry From Chords
+    startSection: true
+    default: true
+    help: Map live musical chords/pitch automatically to Chladni (m, n) patterns.
+  - name: Eigenm
+    style: Int
+    label: Manual Wave Pattern X (M)
+    default: 3
+    min: 1.0
+    max: 9.0
+    help: Horizontal standing wave count when Auto Symmetry is OFF.
+  - name: Eigenn
+    style: Int
+    label: Manual Wave Pattern Y (N)
+    default: 5
+    min: 1.0
+    max: 9.0
+    help: Vertical standing wave count when Auto Symmetry is OFF.
+  - name: Chladnidamp
+    style: Float
+    label: Nodal Line Crispness
+    default: 0.24
+    min: 0.05
+    help: Sharpness of Chladni nodal wave lines.
+    value: 0.719942
+  - name: Poprelax
+    style: Float
+    label: Particle Snap Speed
+    default: 0.85
+    min: 0.1
+    max: 2.0
+    help: How strongly GPU particle sand pulls onto Chladni wave lines.
+    value: 1
+  - name: Poptrail
+    style: Float
+    label: Particle Trail Smoothness
+    default: 0.86
+    min: 0.1
+    max: 0.98
+    help: Velocity inertia / damping for particle trails.
+  - name: Popscale
+    style: Float
+    label: Grain Sprite Size
+    default: 0.032
+    min: 0.005
+    max: 0.08
+    help: Rendered quad size for each particle grain.
+  - name: Resetpops
+    style: Pulse
+    label: Reset Particle Sand
+    help: Re-scatter the 8,000 Chladni sand particles into a clean uniform grid.
+  - name: Resw
+    style: Int
+    label: Render Width
+    default: 1280
+    min: 320.0
+    max: 3840.0
+  - name: Resh
+    style: Int
+    label: Render Height
+    default: 540
+    min: 180.0
+    max: 1620.0
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+comment: 'Hero v4: Studio-Bound Audio/Pitch Chladni POPs + Blender v3_0 Multi-Pass EXRs'
+operators:
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+  flags:
+  - display
+  - viewer
+  position: [3000, -400]
+  size: [130, 90]
+  color: [0.5, 0.42, 0.14]
+  comment: Final output -> /project1/HERO_OUTPUT_SWITCH -> /project1/out1
+  inputs:
+  - sw_inspector
+- name: lbl_qa
+  type: textTOP
+  parameters:
+    text: A · Surface Cymatics + Couture Rim
+    positionx: 0.015
+    positiony: -0.02
+  position: [2200, 200]
+  inputs:
+  - comp_quad_2x2
+- name: lbl_qb
+  type: textTOP
+  parameters:
+    text: B · ATLUS Cel + Normal/Depth Ink + Rim
+    positionx: 0.515
+    positiony: -0.02
+  position: [2200, 0]
+  inputs:
+  - lbl_qa
+- name: lbl_qc
+  type: textTOP
+  parameters:
+    text: C · Stateful Musical POPs Eigenplate
+    positionx: 0.015
+    positiony: -0.52
+  position: [2200, -200]
+  inputs:
+  - lbl_qb
+- name: lbl_qd
+  type: textTOP
+  parameters:
+    text: D · Twilight Dusk + Crystal Prism
+    positionx: 0.515
+    positiony: -0.52
+  position: [2200, -400]
+  inputs:
+  - lbl_qc
+- name: pop_seed
+  type: pointgeneratorPOP
+  parameters:
+    shape: rectangle
+    numpoints: 8000
+    distribution: surface
+    orient: xy
+    sizex: =2.0 * (float(parent().par.Resw.eval()) / max(1.0, float(parent().par.Resh.eval())))
+    sizey: 2
+    sizez: 0
+  position: [1200, 1000]
+  size: [130, 90]
+  color: [0.34, 0.16, 0.32]
+- name: chop_pars
+  type: parameterCHOP
+  parameters:
+    parameters: Loopframes Manualframe Frameidx Audiogain Toggleaudio Pitchtrack Eigenm Eigenn Chladniamp Chladnidamp Poprelax Poptrail Popscale
+    autoexportroot: =parent()
+  position: [200, 1200]
+  size: [130, 90]
+  color: [0.14, 0.24, 0.38]
+- name: ren_chord
+  type: renameCHOP
+  parameters:
+    renameto: chord_root chord_qual
+  position: [0, 800]
+  inputs:
+  - sel_audio_chord
+- name: ren_pitch
+  type: renameCHOP
+  parameters:
+    renameto: pitch_hz pitch_midi
+  position: [0, 1000]
+  inputs:
+  - sel_audio_pitch
+- name: dat_stack_a
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/dat_stack_a.py
+    language: python
+  position: [1200, 0]
+  size: [130, 90]
+  comment: 'Style A shader: Daylight Surface Cymatics + Couture Rim'
+  tags:
+  - py
+- name: dat_stack_b
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/dat_stack_b.py
+    language: python
+  position: [1200, -200]
+  size: [130, 90]
+  comment: 'Style B shader: ATLUS Cel + Ink Contours'
+  tags:
+  - py
+- name: dat_stack_c
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/dat_stack_c.py
+    language: python
+  position: [1200, -400]
+  size: [130, 90]
+  tags:
+  - py
+- name: dat_stack_d
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/dat_stack_d.py
+    language: python
+  position: [1200, -600]
+  size: [130, 90]
+  comment: 'Style D shader: Twilight Dusk + Crystal Prism'
+  tags:
+  - py
+- name: render_pops
+  type: renderTOP
+  parameters:
+    camera: /project1/hero_studio/cam_pops_ortho
+    geometry: /project1/hero_studio/geo_chladni_pops
+    lights: ''
+    resolutionw: =int(parent().par.Resw.eval())
+    resolutionh: =int(parent().par.Resh.eval())
+    format: rgba16float
+  position: [2000, 600]
+  size: [130, 90]
+  color: [0.34, 0.16, 0.32]
+- name: src_v3_emit
+  type: switchTOP
+  parameters:
+    index: =1 if (int(parent().par.Seqmode.eval()) and float(op('null_loop_clock')['seq_ready']) > 0.5) else 0
+  position: [0, -600]
+  color: [0.12, 0.34, 0.28]
+  inputs:
+  - src_v3_emit_still
+  - src_v3_emit_cross
+- name: src_v3_mist
+  type: switchTOP
+  parameters:
+    index: =1 if (int(parent().par.Seqmode.eval()) and float(op('null_loop_clock')['seq_ready']) > 0.5) else 0
+  position: [0, -200]
+  color: [0.12, 0.34, 0.28]
+  inputs:
+  - src_v3_mist_still
+  - src_v3_mist_cross
+- name: OUT_QUAD_2X2
+  type: nullTOP
+  position: [2400, 0]
+  color: [0.42, 0.34, 0.14]
+  inputs:
+  - lbl_qd
+- name: dat_pop_init
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/dat_pop_init.py
+    language: python
+  position: [1400, 1200]
+  size: [130, 90]
+  tags:
+  - py
+- name: merge_driver
+  type: mergeCHOP
+  parameters:
+    autoexportroot: =parent()
+  position: [400, 1200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - chop_timeline
+  - lag_audio_smooth
+  - sel_audio_b1
+  - ren_pitch
+  - lag_musical_smooth
+  - chop_pars
+- name: pop_feedback
+  type: feedbackPOP
+  parameters:
+    targetpop: /project1/hero_studio/pop_chladni_attractor
+  position: [1600, 1000]
+  size: [130, 90]
+  color: [0.34, 0.16, 0.32]
+  inputs:
+  - pop_init_state
+- name: sel_audio_b1
+  type: selectCHOP
+  parameters:
+    chops: /project1/audio/band1_lag
+    channames: band1
+  position: [-200, 1200]
+- name: sop_pop_quad
+  type: gridSOP
+  parameters:
+    rows: 2
+    cols: 2
+  position: [2000, 1000]
+  size: [130, 90]
+  color: [0.34, 0.16, 0.32]
+- name: src_v3_depth
+  type: switchTOP
+  parameters:
+    index: =1 if (int(parent().par.Seqmode.eval()) and float(op('null_loop_clock')['seq_ready']) > 0.5) else 0
+  color: [0.12, 0.34, 0.28]
+  inputs:
+  - src_v3_depth_still
+  - src_v3_depth_cross
+- name: sw_inspector
+  type: switchTOP
+  parameters:
+    index: =0 if parent().par.Inspectpass.eval() == 'final' else 1
+  position: [2800, -400]
+  color: [0.42, 0.34, 0.14]
+  comment: Routes Final Look or Isolated Viewport Pass
+  inputs:
+  - sw_master_view
+  - PASS_INSPECTOR
+- name: chop_timeline
+  type: timelineCHOP
+  parameters:
+    timecodeop: =me.time.timecode
+    absframe: true
+    abssecond: true
+    autoexportroot: =parent()
+  position: [0, 1600]
+  size: [130, 90]
+  color: [0.14, 0.24, 0.38]
+- name: comp_quad_2x2
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/hero_studio/dat_quad_grid
+    computedat: comp_quad_2x2_compute
+    outputresolution: custom
+    resolutionw: =int(parent().par.Resw.eval())
+    resolutionh: =int(parent().par.Resh.eval())
+  position: [2000, -200]
+  color: [0.42, 0.34, 0.14]
+  comment: 2x2 Comparison Grid
+  inputs:
+  - PASS_STACK_A_COUTURE
+  - PASS_STACK_B_CEL_INK
+  - PASS_STACK_C_RESEARCH
+  - PASS_STACK_D_DREAMPRINT
+- name: dat_exr_masks
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/dat_exr_masks.py
+    language: python
+  position: [200, 0]
+  size: [130, 90]
+  tags:
+  - py
+- name: dat_quad_grid
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/dat_quad_grid.py
+    language: python
+  position: [2000, 0]
+  size: [130, 90]
+  comment: Combines Stacks A/B/C/D into 2x2 Quad
+  tags:
+  - py
+- name: src_v3_beauty
+  type: switchTOP
+  parameters:
+    index: =1 if (int(parent().par.Seqmode.eval()) and float(op('null_loop_clock')['seq_ready']) > 0.5) else 0
+  position: [0, 200]
+  color: [0.12, 0.34, 0.28]
+  inputs:
+  - src_v3_beauty_still
+  - src_v3_beauty_cross
+- name: src_v3_normal
+  type: switchTOP
+  parameters:
+    index: =1 if (int(parent().par.Seqmode.eval()) and float(op('null_loop_clock')['seq_ready']) > 0.5) else 0
+  position: [0, -400]
+  color: [0.12, 0.34, 0.28]
+  inputs:
+  - src_v3_normal_still
+  - src_v3_normal_cross
+- name: PASS_INSPECTOR
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/hero_studio/dat_pass_inspector
+    computedat: PASS_INSPECTOR_compute
+    outputresolution: custom
+    resolutionw: =int(parent().par.Resw.eval())
+    resolutionh: =int(parent().par.Resh.eval())
+  sequences:
+    vec:
+    - name: uInspPar
+      valuex: =['final', 'beauty', 'water_mask', 'hero_mask', 'ink_edges', 'normals', 'depth', 'chladni_field'].index(parent().par.Inspectpass.eval())
+  position: [2600, -400]
+  color: [0.42, 0.34, 0.14]
+  comment: Blender-style Pass & Mask Visualizer
+  inputs:
+  - sw_master_view
+  - src_v3_beauty
+  - glsl_exr_masks
+  - src_v3_normal
+  - src_v3_depth
+  - OUT_CHLADNI_FIELD
+- name: cam_pops_ortho
+  type: cameraCOMP
+  parameters:
+    tz: 3
+    projection: ortho
+    orthowidth: =2.0 * (float(parent().par.Resw.eval()) / max(1.0, float(parent().par.Resh.eval())))
+  position: [1800, 400]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/hero_studio/cam_pops_ortho.tdn
+- name: exec_hero_pars
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/exec_hero_pars.py
+    language: python
+  position: [600, 1600]
+  size: [130, 90]
+  comment: HeroStudio toggle & preset callbacks
+  tags:
+  - py
+- name: glsl_exr_masks
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/hero_studio/dat_exr_masks
+    computedat: glsl_exr_masks_compute
+    outputresolution: custom
+    resolutionw: =int(parent().par.Resw.eval())
+    resolutionh: =int(parent().par.Resh.eval())
+  position: [400, -200]
+  color: [0.12, 0.34, 0.28]
+  inputs:
+  - src_v3_beauty
+  - src_v3_depth
+  - src_v3_mist
+  - src_v3_normal
+  - src_v3_emit
+  - src_v3_id_matte
+- name: mat_pop_sprite
+  type: constantMAT
+  parameters:
+    colormap: /project1/hero_studio/tex_pop_sprite
+    skelrootpath: =parent()
+    blending: true
+    destblend: one
+    depthwriting: false
+  position: [2000, 800]
+  size: [130, 90]
+  color: [0.34, 0.16, 0.32]
+- name: pop_init_state
+  type: glslPOP
+  parameters:
+    computedat: /project1/hero_studio/dat_pop_init
+  sequences:
+    attr:
+    - customname: Vel
+      numcomps: '3'
+    - name: color
+      type: color
+      numcomps: '4'
+    - name: pointscale
+    matattr:
+    - numrows: 2
+      numcols: 2
+  position: [1400, 1000]
+  inputs:
+  - pop_seed
+- name: sel_audio_main
+  type: selectCHOP
+  parameters:
+    chops: /project1/audio/final_out
+    channames: beat onset h s v
+  position: [0, 1400]
+- name: sw_master_view
+  type: switchTOP
+  parameters:
+    index: =['quad', 'stack_a', 'stack_b', 'stack_c', 'stack_d', 'research'].index(parent().par.Stackview.eval())
+  position: [2400, -400]
+  color: [0.42, 0.34, 0.14]
+  comment: Selects Look Style or 2x2 Quad
+  inputs:
+  - OUT_QUAD_2X2
+  - PASS_STACK_A_COUTURE
+  - PASS_STACK_B_CEL_INK
+  - PASS_STACK_C_RESEARCH
+  - PASS_STACK_D_DREAMPRINT
+  - OUT_RESEARCH_PLATE
+- name: tex_pop_sprite
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/hero_studio/dat_sprite_glow
+    computedat: tex_pop_sprite_compute
+    outputresolution: custom
+    resolutionw: 64
+    resolutionh: 64
+  position: [1800, 1000]
+  color: [0.34, 0.16, 0.32]
+- name: chop_loop_clock
+  type: scriptCHOP
+  parameters:
+    callbacks: /project1/hero_studio/dat_clock_callbacks
+    autoexportroot: =parent()
+  position: [600, 1200]
+  size: [130, 90]
+  color: [0.14, 0.24, 0.38]
+  inputs:
+  - merge_driver
+- name: dat_chladni_pop
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/dat_chladni_pop.py
+    language: python
+  position: [1600, 600]
+  size: [130, 90]
+  tags:
+  - py
+- name: dat_sprite_glow
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/dat_sprite_glow.py
+    language: python
+  position: [1800, 1200]
+  size: [130, 90]
+  tags:
+  - py
+- name: null_loop_clock
+  type: nullCHOP
+  parameters:
+    autoexportroot: =parent()
+  position: [800, 1200]
+  size: [130, 90]
+  color: [0.14, 0.24, 0.38]
+  inputs:
+  - chop_loop_clock
+- name: sel_audio_chord
+  type: selectCHOP
+  parameters:
+    chops: /project1/audio/chord_detector
+    channames: chan1 chan2
+  position: [-200, 800]
+- name: sel_audio_pitch
+  type: selectCHOP
+  parameters:
+    chops: /project1/audio/pitch_analyzer
+    channames: chan1 chan2
+  position: [-200, 1000]
+- name: src_v3_emit_seq
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_seq/emit
+    playmode: specify
+    index: =int(op('null_loop_clock')['k_idx_a'])
+    prereadframes: 8
+    alwaysloadinitial: true
+  position: [-600, -600]
+- name: src_v3_id_matte
+  type: switchTOP
+  parameters:
+    index: =1 if (int(parent().par.Seqmode.eval()) and float(op('null_loop_clock')['seq_ready']) > 0.5) else 0
+  position: [0, -800]
+  color: [0.12, 0.34, 0.28]
+  inputs:
+  - src_v3_id_matte_still
+  - src_v3_id_matte_seq
+- name: src_v3_mist_seq
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_seq/mist
+    playmode: specify
+    index: =int(op('null_loop_clock')['k_idx_a'])
+    prereadframes: 8
+    alwaysloadinitial: true
+  position: [-600, -200]
+- name: OUT_CHLADNI_FLOW
+  type: nullTOP
+  position: [1400, 400]
+  color: [0.34, 0.16, 0.32]
+  inputs:
+  - glsl_chladni_flow
+- name: OUT_CHLADNI_POPS
+  type: nullTOP
+  position: [2200, 600]
+  color: [0.34, 0.16, 0.32]
+  inputs:
+  - render_pops
+- name: dat_chladni_flow
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/dat_chladni_flow.py
+    language: python
+  position: [1000, 400]
+  size: [130, 90]
+  tags:
+  - py
+- name: geo_chladni_pops
+  type: geometryCOMP
+  parameters:
+    instancing: true
+    instanceop: pop_chladni_attractor
+    instancetx: P(0)
+    instancety: P(1)
+    instancetz: P(2)
+    instancesx: PointScale
+    instancesy: PointScale
+    instancesz: PointScale
+    instancecolorop: pop_chladni_attractor
+    instancer: Color(0)
+    instanceg: Color(1)
+    instanceb: Color(2)
+    instancea: Color(3)
+    material: /project1/hero_studio/mat_pop_sprite
+  position: [1800, 600]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  inputs:
+  - sop_pop_quad
+  tdn_ref: project1/hero_studio/geo_chladni_pops.tdn
+- name: lag_audio_smooth
+  type: lagCHOP
+  parameters:
+    lag1: 0.025
+    lag2: 0.18
+  position: [200, 1400]
+  color: [0.14, 0.24, 0.38]
+  inputs:
+  - sel_audio_main
+- name: src_v3_depth_seq
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_seq/depth
+    playmode: specify
+    index: =int(op('null_loop_clock')['k_idx_a'])
+    prereadframes: 8
+    alwaysloadinitial: true
+  position: [-600, 0]
+- name: OUT_CHLADNI_FIELD
+  type: nullTOP
+  position: [1200, 600]
+  color: [0.34, 0.16, 0.32]
+  inputs:
+  - glsl_chladni_field
+- name: dat_chladni_field
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/dat_chladni_field.py
+    language: python
+  position: [1000, 800]
+  size: [130, 90]
+  tags:
+  - py
+- name: glsl_chladni_flow
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/hero_studio/dat_chladni_flow
+    computedat: glsl_chladni_flow_compute
+  position: [1200, 400]
+  color: [0.34, 0.16, 0.32]
+  inputs:
+  - OUT_CHLADNI_FIELD
+- name: src_v3_beauty_seq
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_seq/beauty
+    playmode: specify
+    index: =int(op('null_loop_clock')['k_idx_a'])
+    prereadframes: 8
+    alwaysloadinitial: true
+  position: [-600, 200]
+- name: src_v3_emit_cross
+  type: crossTOP
+  position: [-200, -600]
+  inputs:
+  - src_v3_emit_seq
+  - src_v3_emit_seq_b
+- name: src_v3_emit_seq_b
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_seq/emit
+    playmode: specify
+    index: =int(op('null_loop_clock')['k_idx_b'])
+    prereadframes: 8
+    alwaysloadinitial: true
+  position: [-400, -600]
+- name: src_v3_emit_still
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_passes/emit.exr
+    index: =me.time.frame
+  position: [-800, -600]
+- name: src_v3_mist_cross
+  type: crossTOP
+  position: [-200, -200]
+  inputs:
+  - src_v3_mist_seq
+  - src_v3_mist_seq_b
+- name: src_v3_mist_seq_b
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_seq/mist
+    playmode: specify
+    index: =int(op('null_loop_clock')['k_idx_b'])
+    prereadframes: 8
+    alwaysloadinitial: true
+  position: [-400, -200]
+- name: src_v3_mist_still
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_passes/mist.exr
+    index: =me.time.frame
+  position: [-800, -200]
+- name: src_v3_normal_seq
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_seq/normal
+    playmode: specify
+    index: =int(op('null_loop_clock')['k_idx_a'])
+    prereadframes: 8
+    alwaysloadinitial: true
+  position: [-600, -400]
+- name: OUT_RESEARCH_PLATE
+  type: nullTOP
+  position: [1600, -400]
+  color: [0.36, 0.24, 0.12]
+  inputs:
+  - PASS_STACK_C_RESEARCH
+- name: comp_quad_2x2_info
+  type: infoDAT
+  parameters:
+    op: comp_quad_2x2
+  position: [2000, -320]
+  color: [0.42, 0.34, 0.14]
+  dock: comp_quad_2x2
+- name: dat_pass_inspector
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/dat_pass_inspector.py
+    language: python
+  position: [2600, -200]
+  size: [130, 90]
+  comment: Visualizes Blender masks & passes like Viewport Shading
+  tags:
+  - py
+- name: glsl_chladni_field
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/hero_studio/dat_chladni_field
+    computedat: glsl_chladni_field_compute
+    outputresolution: custom
+    resolutionw: 640
+    resolutionh: 270
+  sequences:
+    vec:
+    - name: uModes
+      valuex: =op('null_loop_clock')['eigen_m1']
+      valuey: =op('null_loop_clock')['eigen_n1']
+      valuez: =op('null_loop_clock')['eigen_m2']
+      valuew: =op('null_loop_clock')['eigen_n2']
+    - name: uAudioEnv
+      valuex: =op('null_loop_clock')['sub_e']
+      valuey: =op('null_loop_clock')['mid_e']
+      valuez: =op('null_loop_clock')['high_e']
+      valuew: =op('null_loop_clock')['beat_p']
+    - name: uMotion
+      valuex: =op('null_loop_clock')['wave_phase']
+      valuey: =op('null_loop_clock')['cos1']
+      valuez: =op('null_loop_clock')['sin1']
+      valuew: =float(parent().par.Resw.eval()) / max(1.0, float(parent().par.Resh.eval()))
+    - name: uCymPar
+      valuex: =parent().par.Chladniamp.eval()
+      valuey: =parent().par.Chladnidamp.eval()
+      valuez: =op('null_loop_clock')['onset_e']
+      valuew: =op('null_loop_clock')['cos2']
+  position: [1000, 600]
+  color: [0.34, 0.16, 0.32]
+- name: lag_musical_smooth
+  type: lagCHOP
+  parameters:
+    lag1: 0.12
+    lag2: 0.35
+  position: [200, 800]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - ren_chord
+- name: src_v3_depth_cross
+  type: crossTOP
+  position: [-200, 0]
+  inputs:
+  - src_v3_depth_seq
+  - src_v3_depth_seq_b
+- name: src_v3_depth_seq_b
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_seq/depth
+    playmode: specify
+    index: =int(op('null_loop_clock')['k_idx_b'])
+    prereadframes: 8
+    alwaysloadinitial: true
+  position: [-400, 0]
+- name: src_v3_depth_still
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_passes/depth.exr
+    index: =me.time.frame
+  position: [-800, 0]
+- name: PASS_INSPECTOR_info
+  type: infoDAT
+  parameters:
+    op: PASS_INSPECTOR
+  position: [2600, -520]
+  color: [0.42, 0.34, 0.14]
+  dock: PASS_INSPECTOR
+- name: comp_quad_2x2_pixel
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/comp_quad_2x2_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [2000, -320]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: comp_quad_2x2
+- name: dat_clock_callbacks
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/dat_clock_callbacks.py
+    language: python
+  position: [600, 1400]
+  size: [130, 90]
+  tags:
+  - py
+- name: glsl_exr_masks_info
+  type: infoDAT
+  parameters:
+    op: glsl_exr_masks
+  position: [400, -320]
+  color: [0.12, 0.34, 0.28]
+  dock: glsl_exr_masks
+- name: parexec_hero_studio
+  type: parameterexecuteDAT
+  parameters:
+    op: ..
+    file: project1/hero_studio/parexec_hero_studio.py
+  position: [800, 1400]
+  comment: Runs artist Lookpreset & Seasonscrub callbacks (local)
+- name: pop_init_state_info
+  type: infoDAT
+  parameters:
+    op: pop_init_state
+  position: [1400, 880]
+  color: [0.34, 0.16, 0.32]
+  dock: pop_init_state
+- name: src_v3_beauty_cross
+  type: crossTOP
+  position: [-200, 200]
+  inputs:
+  - src_v3_beauty_seq
+  - src_v3_beauty_seq_b
+- name: src_v3_beauty_seq_b
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_seq/beauty
+    playmode: specify
+    index: =int(op('null_loop_clock')['k_idx_b'])
+    prereadframes: 8
+    alwaysloadinitial: true
+  position: [-400, 200]
+- name: src_v3_beauty_still
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_passes/beauty_clean_f0001.png
+    index: =me.time.frame
+  position: [-800, 200]
+- name: src_v3_id_matte_seq
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_seq/id_matte/f_0000.exr
+    index: =me.time.frame
+  position: [-600, -800]
+- name: src_v3_normal_cross
+  type: crossTOP
+  position: [-200, -400]
+  inputs:
+  - src_v3_normal_seq
+  - src_v3_normal_seq_b
+- name: src_v3_normal_seq_b
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_seq/normal
+    playmode: specify
+    index: =int(op('null_loop_clock')['k_idx_b'])
+    prereadframes: 8
+    alwaysloadinitial: true
+  position: [-400, -400]
+- name: src_v3_normal_still
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_passes/normal.exr
+    index: =me.time.frame
+  position: [-800, -400]
+- name: tex_pop_sprite_info
+  type: infoDAT
+  parameters:
+    op: tex_pop_sprite
+  position: [1800, 880]
+  color: [0.34, 0.16, 0.32]
+  dock: tex_pop_sprite
+- name: PASS_INSPECTOR_pixel
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/PASS_INSPECTOR_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [2600, -520]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: PASS_INSPECTOR
+- name: PASS_STACK_A_COUTURE
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/hero_studio/dat_stack_a
+    computedat: PASS_STACK_A_COUTURE_compute
+    outputresolution: custom
+    resolutionw: =int(parent().par.Resw.eval())
+    resolutionh: =int(parent().par.Resh.eval())
+  sequences:
+    vec:
+    - name: uStackPar
+      valuex: =parent().par.Cymaticsmix.eval()
+      valuey: =parent().par.Iridescence.eval()
+      valuez: =op('null_loop_clock')['sub_e']
+      valuew: =op('null_loop_clock')['beat_p']
+    - name: uMotion
+      valuex: =op('null_loop_clock')['wave_phase']
+      valuey: =op('null_loop_clock')['high_e']
+      valuez: =op('null_loop_clock')['mid_e']
+      valuew: =op('null_loop_clock')['cos1']
+    - name: uToggles
+      valuex: =float(parent().par.Togglecymatics.eval())
+      valuey: =float(parent().par.Togglerim.eval())
+      valuez: =float(parent().par.Togglecrystal.eval())
+      valuew: =float(parent().par.Toggleink.eval())
+  position: [1400, 0]
+  color: [0.36, 0.24, 0.12]
+  comment: 'Style A: Daylight Water Cymatics + Rim'
+  inputs:
+  - src_v3_beauty
+  - glsl_exr_masks
+  - OUT_CHLADNI_FIELD
+  - OUT_CHLADNI_FLOW
+  - src_v3_normal
+- name: PASS_STACK_B_CEL_INK
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/hero_studio/dat_stack_b
+    computedat: PASS_STACK_B_CEL_INK_compute
+    outputresolution: custom
+    resolutionw: =int(parent().par.Resw.eval())
+    resolutionh: =int(parent().par.Resh.eval())
+  sequences:
+    vec:
+    - name: uCelPar
+      valuex: =op('null_loop_clock')['sub_e']
+      valuey: =op('null_loop_clock')['beat_p']
+      valuez: =op('null_loop_clock')['onset_e']
+      valuew: =parent().par.Iridescence.eval()
+    - name: uToggles
+      valuex: =float(parent().par.Togglecymatics.eval())
+      valuey: =float(parent().par.Togglerim.eval())
+      valuez: =float(parent().par.Togglecrystal.eval())
+      valuew: =float(parent().par.Toggleink.eval())
+  position: [1400, -200]
+  color: [0.36, 0.24, 0.12]
+  comment: 'Style B: ATLUS Cel + Ink Contours'
+  inputs:
+  - src_v3_beauty
+  - src_v3_normal
+  - src_v3_mist
+  - glsl_exr_masks
+  - OUT_CHLADNI_FIELD
+- name: STUDIO_BLENDER_GUIDE
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/STUDIO_BLENDER_GUIDE.py
+    language: python
+  position: [-800, 1400]
+  size: [360, 220]
+  comment: Blender -> TouchDesigner Signal Guide
+  tags:
+  - py
+- name: glsl_exr_masks_pixel
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/glsl_exr_masks_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [400, -320]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: glsl_exr_masks
+- name: tex_pop_sprite_pixel
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/tex_pop_sprite_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [1800, 880]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: tex_pop_sprite
+- name: PASS_STACK_C_RESEARCH
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/hero_studio/dat_stack_c
+    computedat: PASS_STACK_C_RESEARCH_compute
+    outputresolution: custom
+    resolutionw: =int(parent().par.Resw.eval())
+    resolutionh: =int(parent().par.Resh.eval())
+  sequences:
+    vec:
+    - name: uAudC
+      valuex: =op('null_loop_clock')['sub_e']
+      valuey: =op('null_loop_clock')['mid_e']
+      valuez: =op('null_loop_clock')['high_e']
+      valuew: =op('null_loop_clock')['beat_p']
+    - name: uMotC
+      valuex: =op('null_loop_clock')['wave_phase']
+      valuey: =float(parent().par.Resw.eval()) / max(1.0, float(parent().par.Resh.eval()))
+      valuez: =op('null_loop_clock')['u']
+      valuew: =op('null_loop_clock')['onset_e']
+  position: [1400, -400]
+  color: [0.36, 0.24, 0.12]
+  inputs:
+  - OUT_CHLADNI_FIELD
+  - OUT_CHLADNI_FLOW
+  - OUT_CHLADNI_POPS
+- name: comp_quad_2x2_compute
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/comp_quad_2x2_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [2000, -320]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: comp_quad_2x2
+- name: pop_chladni_attractor
+  type: glslPOP
+  parameters:
+    computedat: /project1/hero_studio/dat_chladni_pop
+  sequences:
+    matattr:
+    - numrows: 2
+      numcols: 2
+    vec:
+    - name: uAudioPar
+      type: vec4
+      valuex: =op('null_loop_clock')['wave_phase']
+      valuey: =op('null_loop_clock')['sub_e']
+      valuez: =op('null_loop_clock')['high_e']
+      valuew: =op('null_loop_clock')['onset_e']
+    - name: uSimPar
+      type: vec4
+      valuex: =float(parent().par.Resw.eval()) / max(1.0, float(parent().par.Resh.eval()))
+      valuey: =parent().par.Poprelax.eval()
+      valuez: =parent().par.Popscale.eval()
+      valuew: =parent().par.Poptrail.eval()
+    sampler:
+    - name: sChladniField
+      top: /project1/hero_studio/OUT_CHLADNI_FIELD
+    - name: sChladniFlow
+      top: /project1/hero_studio/OUT_CHLADNI_FLOW
+  position: [1600, 800]
+  inputs:
+  - pop_feedback
+- name: src_v3_id_matte_seq_b
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_seq/id_matte/f_0000.exr
+    index: =me.time.frame
+  position: [-400, -800]
+- name: src_v3_id_matte_still
+  type: moviefileinTOP
+  parameters:
+    file: C:/MelodiaTouchDesigner/renders/v3_hero_passes/id_matte.exr
+    index: =me.time.frame
+  position: [-800, -800]
+- name: PASS_INSPECTOR_compute
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/PASS_INSPECTOR_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [2600, -520]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: PASS_INSPECTOR
+- name: glsl_chladni_flow_info
+  type: infoDAT
+  parameters:
+    op: glsl_chladni_flow
+  position: [1200, 280]
+  color: [0.34, 0.16, 0.32]
+  dock: glsl_chladni_flow
+- name: glsl_exr_masks_compute
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/glsl_exr_masks_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [400, -320]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: glsl_exr_masks
+- name: parexec_hero_studio_p1
+  type: parameterexecuteDAT
+  parameters:
+    op: /project1/hero_studio
+    file: project1/hero_studio/parexec_hero_studio_p1.py
+  position: [800, 1600]
+  comment: Runs artist Lookpreset & Seasonscrub callbacks (Studio UI bind)
+- name: pop_init_state_compute
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/pop_init_state_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [1400, 880]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: pop_init_state
+- name: tex_pop_sprite_compute
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/tex_pop_sprite_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [1800, 880]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: tex_pop_sprite
+- name: PASS_STACK_D_DREAMPRINT
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/hero_studio/dat_stack_d
+    computedat: PASS_STACK_D_DREAMPRINT_compute
+    outputresolution: custom
+    resolutionw: =int(parent().par.Resw.eval())
+    resolutionh: =int(parent().par.Resh.eval())
+  sequences:
+    vec:
+    - name: uAudD
+      valuex: =op('null_loop_clock')['sub_e']
+      valuey: =op('null_loop_clock')['mid_e']
+      valuez: =op('null_loop_clock')['high_e']
+      valuew: =op('null_loop_clock')['beat_p']
+    - name: uMotD
+      valuex: =op('null_loop_clock')['wave_phase']
+      valuey: =parent().par.Cymaticsmix.eval()
+      valuez: =parent().par.Iridescence.eval()
+      valuew: =op('null_loop_clock')['onset_e']
+    - name: uToggles
+      valuex: =float(parent().par.Togglecymatics.eval())
+      valuey: =float(parent().par.Togglerim.eval())
+      valuez: =float(parent().par.Togglecrystal.eval())
+      valuew: =float(parent().par.Toggleink.eval())
+  position: [1400, -600]
+  color: [0.36, 0.24, 0.12]
+  comment: 'Style D: Twilight Dusk + Crystal Prism'
+  inputs:
+  - src_v3_beauty
+  - glsl_exr_masks
+  - src_v3_mist
+  - src_v3_emit
+  - OUT_CHLADNI_FIELD
+  - src_v3_normal
+- name: glsl_chladni_field_info
+  type: infoDAT
+  parameters:
+    op: glsl_chladni_field
+  position: [1000, 480]
+  color: [0.34, 0.16, 0.32]
+  dock: glsl_chladni_field
+- name: glsl_chladni_flow_pixel
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/glsl_chladni_flow_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [1200, 280]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: glsl_chladni_flow
+- name: glsl_chladni_field_pixel
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/glsl_chladni_field_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [1000, 480]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: glsl_chladni_field
+- name: PASS_STACK_A_COUTURE_info
+  type: infoDAT
+  parameters:
+    op: PASS_STACK_A_COUTURE
+  position: [1400, -120]
+  color: [0.36, 0.24, 0.12]
+  dock: PASS_STACK_A_COUTURE
+- name: PASS_STACK_B_CEL_INK_info
+  type: infoDAT
+  parameters:
+    op: PASS_STACK_B_CEL_INK
+  position: [1400, -320]
+  color: [0.36, 0.24, 0.12]
+  dock: PASS_STACK_B_CEL_INK
+- name: chop_loop_clock_callbacks
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/chop_loop_clock_callbacks.py
+    language: python
+  flags:
+  - viewer
+  position: [600, 1080]
+  size: [130, 90]
+  tags:
+  - py
+  dock: chop_loop_clock
+- name: glsl_chladni_flow_compute
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/glsl_chladni_flow_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [1200, 280]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: glsl_chladni_flow
+- name: PASS_STACK_A_COUTURE_pixel
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/PASS_STACK_A_COUTURE_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [1400, -120]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: PASS_STACK_A_COUTURE
+- name: PASS_STACK_B_CEL_INK_pixel
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/PASS_STACK_B_CEL_INK_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [1400, -320]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: PASS_STACK_B_CEL_INK
+- name: PASS_STACK_C_RESEARCH_info
+  type: infoDAT
+  parameters:
+    op: PASS_STACK_C_RESEARCH
+  position: [1400, -520]
+  color: [0.36, 0.24, 0.12]
+  dock: PASS_STACK_C_RESEARCH
+- name: glsl_chladni_field_compute
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/glsl_chladni_field_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [1000, 480]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: glsl_chladni_field
+- name: pop_chladni_attractor_info
+  type: infoDAT
+  parameters:
+    op: pop_chladni_attractor
+  position: [1600, 680]
+  color: [0.34, 0.16, 0.32]
+  dock: pop_chladni_attractor
+- name: PASS_STACK_C_RESEARCH_pixel
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/PASS_STACK_C_RESEARCH_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [1400, -520]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: PASS_STACK_C_RESEARCH
+- name: PASS_STACK_A_COUTURE_compute
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/PASS_STACK_A_COUTURE_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [1400, -120]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: PASS_STACK_A_COUTURE
+- name: PASS_STACK_B_CEL_INK_compute
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/PASS_STACK_B_CEL_INK_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [1400, -320]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: PASS_STACK_B_CEL_INK
+- name: PASS_STACK_D_DREAMPRINT_info
+  type: infoDAT
+  parameters:
+    op: PASS_STACK_D_DREAMPRINT
+  position: [1400, -720]
+  color: [0.36, 0.24, 0.12]
+  dock: PASS_STACK_D_DREAMPRINT
+- name: PASS_STACK_C_RESEARCH_compute
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/PASS_STACK_C_RESEARCH_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [1400, -520]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: PASS_STACK_C_RESEARCH
+- name: PASS_STACK_D_DREAMPRINT_pixel
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/PASS_STACK_D_DREAMPRINT_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [1400, -720]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: PASS_STACK_D_DREAMPRINT
+- name: pop_chladni_attractor_compute
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/pop_chladni_attractor_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [1600, 680]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: pop_chladni_attractor
+- name: PASS_STACK_D_DREAMPRINT_compute
+  type: textDAT
+  parameters:
+    file: project1/hero_studio/PASS_STACK_D_DREAMPRINT_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [1400, -720]
+  size: [130, 90]
+  tags:
+  - glsl
+  dock: PASS_STACK_D_DREAMPRINT
+annotations:
+- name: annotate1
+  mode: annotate
+  title: 01 TIMELINE & AUDIO DRIVER (Like Blender Dope Sheet & Drivers)
+  text: Converts 128-frame loop time + live music FFT/pitch/chords into Chladni wave (m,n) modes, beat pulses, and Season Scrub frames.
+  position: [-250, 700]
+  size: [1200, 1050]
+  color: [0.14, 0.24, 0.38]
+  backAlpha: 0.22
+  titleHeight: 28
+  bodyFontSize: 11
+- name: annotate2
+  mode: annotate
+  title: 02 BLENDER VIEW LAYERS & MATTE MASKS (Like Compositor Passes)
+  text: Streams 4-season Blender EXR passes (Beauty, Depth, Mist, Normal, Emission, ID Matte) + isolates Water, Melusina, and Ink Contours.
+  position: [-850, -900]
+  size: [1400, 1250]
+  color: [0.12, 0.34, 0.28]
+  backAlpha: 0.22
+  titleHeight: 28
+  bodyFontSize: 11
+- name: annotate3
+  mode: annotate
+  title: 03 CHLADNI WAVES & GPU PARTICLES (Like Geometry Nodes Sim)
+  text: Computes musical Chladni standing-wave forces + 8,000 stateful feedbackPOP sand grains at <1 ms per frame.
+  position: [950, 350]
+  size: [1400, 950]
+  color: [0.34, 0.16, 0.32]
+  backAlpha: 0.22
+  titleHeight: 28
+  bodyFontSize: 11
+- name: annotate4
+  mode: annotate
+  title: 04 FOUR LOOK STYLES (Like Blender Compositor Alternates)
+  text: 'A: Daylight Water Cymatics | B: ATLUS Cel + Ink | C: 8k Particle Eigenplate | D: Twilight Crystal Dusk.'
+  position: [1150, -700]
+  size: [600, 900]
+  color: [0.36, 0.24, 0.12]
+  backAlpha: 0.22
+  titleHeight: 28
+  bodyFontSize: 11
+- name: annotate5
+  mode: annotate
+  title: 05 PASS INSPECTOR, 2x2 QUAD & MASTER OUTPUT
+  text: Viewport Pass isolates Beauty, Water Mask, Hero Mask, Ink, Normals, or Depth like Blender Shading Passes before sending to /project1/out1.
+  position: [1950, -650]
+  size: [1250, 950]
+  color: [0.42, 0.34, 0.14]
+  backAlpha: 0.22
+  titleHeight: 28
+  bodyFontSize: 11

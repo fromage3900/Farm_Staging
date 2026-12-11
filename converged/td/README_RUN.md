@@ -14,7 +14,7 @@ Working proof of motion + scene swap for the Film 304 VFX pipeline in TouchDesig
 
 ## Opening the project
 
-Open `F:/MelodiaTouchDesigner_Film304_Readiness_20261209/grandmaster_melodia7.16.toe`
+Open `X:/Farm_Staging/converged/td/Film304_Compositor.1.toe`
 in TouchDesigner 2025.32460+. The project is locked to **24 fps** (`project.cookRate = 24`,
 `/local/time` rate 24, Interpolate Frames Off on all plate readers) and opens
 `/win_studio_ui` on the **Film304** tab with the TD toon overlay OFF
@@ -22,12 +22,12 @@ in TouchDesigner 2025.32460+. The project is locked to **24 fps** (`project.cook
 
 ## Shot Swap (Film304 page, top of `/project1`)
 
-1. `Film304manifest` — path to Neon's `exr_manifest.csv`
-   (default `X:/Farm_Staging/smoke_test/motion_proof/exr_manifest.csv`,
-   falls back to `X:/Farm_Staging/converged/pipeline/exr_manifest.csv`).
+1. `Film304manifest` — for production shots, select
+   `X:/Farm_Staging/converged/images_backup/team1080/exr_manifest.csv`.
+   Wait for the renderer to publish the shot's row. Do not select a preview or
+   diagnostic folder as a substitute. See `RENDER_HANDOFF.md` for the approved lanes.
 2. `Film304refreshmanifest` — re-read the CSV and repopulate the menu.
-3. `Film304shot` — shot menu. `[LOCAL]` entries are built-in ready shots;
-   farm entries appear automatically as the CSV updates.
+3. `Film304shot` — choose a shot listed in the selected manifest.
 4. `Film304loadshot` — loads the selected shot: unpacks AOVs, wires
    `Platefile`/`Chromafile`/`Depthfile`/`Normalfile`/`Idmattefile`,
    calibrates EV **once** (p95 target 0.38) and locks it for the shot.
@@ -38,26 +38,17 @@ in TouchDesigner 2025.32460+. The project is locked to **24 fps** (`project.cook
    review H.264 `.mp4` at 24 fps with ffprobe + framemd5 validation, written
    next to `export_sequence_report.json` in the shot's portfolio folder.
 
-## Manifest schema (10-column hybrid)
+## Current Render Manifest (10 Columns)
 
 ```csv
 shot_id,render_mode,bg_path,chr_path,exr_path,start_frame,end_frame,step,is_locked_cam,is_glass_split
-SC012_Breakroom_AiToon_ShotReady,single_pass,,,images/SC012.../SC012....####.exr,36,46,2,false,false
-S_Scene1_JCF,hybrid_split,images/.../BG_Set/....0045.exr,images/.../CHR_Beauty/....####.exr,,45,55,2,true,false
+C_Scene35_PMB_002,single_pass,,,C_Scene35_PMB_002/C_Scene35_PMB_002.####.exr,1,79,2,false,false
 ```
 
-- `hybrid_split` (locked cam): `bg_path` is ONE held 23-channel multichannel EXR
-  (unpacked once); `chr_path` is the animated 4-channel RGBA `CHR_Beauty`
-  sequence on 2s, composited over `BG_Set`. Because Arnold's `contour_filter`
-  writes contour ink opacity into `CHR_Beauty.A` (leaving the character interior
-  `A = 0` with solid `RGB > 0` on black), `Chromacontour = 1` builds the solid
-  character mask via `max(A, bodyMask(RGB))` and multiplies contour ink cleanly;
-  set `Chromacontour = 0` for standard solid-alpha premultiplied RGBA layers.
-- `single_pass` (moving cam): `exr_path` is the animated 23-channel multichannel
-  sequence; every frame is unpacked (Z/N/crypto) into the AOV cache.
-- Paths may be relative to the CSV's folder. `####` expands over
-  `start_frame..end_frame` stepping `step`. Legacy 7-column CSVs
-  (`is_static_bg`) are still accepted.
+- `single_pass` means one 23-channel EXR per frame (beauty and AOVs merged from
+  two GPU passes). `exr_path` is relative to the CSV's folder.
+- `####` expands in order over `start_frame..end_frame` with the specified
+  `step`. TouchDesigner unpacks depth, normals, and Cryptomatte for each frame.
 
 ## Unpacker CLI
 

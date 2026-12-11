@@ -1,0 +1,31 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:42Z'
+network_path: /project1/river_sanctuary/cam_panoramic
+options:
+  include_dat_content: false
+  include_storage: true
+type: cameraCOMP
+parameters:
+  ty: -17.5
+  tz: 6.2
+  rx: 72
+  fov: 65.47
+  focal: 20
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: file1
+  type: fileinPOP
+  parameters:
+    file: =app.samplesFolder + '/Geo/defcam.tog'
+  flags:
+  - display
+  - viewer
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]

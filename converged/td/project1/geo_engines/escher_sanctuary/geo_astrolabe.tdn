@@ -1,0 +1,91 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:46Z'
+network_path: /project1/geo_engines/escher_sanctuary/geo_astrolabe
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  transformSOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  torusSOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: geometryCOMP
+parameters:
+  material: ../mat_nikki_filigree
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: null1
+  type: nullSOP
+  flags:
+  - display
+  - render
+  position: [600, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - merge_rings
+- name: tx_mid
+  type: transformSOP
+  parameters:
+    ry: =-absTime.seconds * 11.0
+    rz: =absTime.seconds * 6.0
+  position: [200, 0]
+  inputs:
+  - ring_mid
+- name: ring_mid
+  type: torusSOP
+  parameters:
+    radx: 4.8
+    rady: 0.05
+    rows: 48
+    cols: 48
+- name: tx_inner
+  type: transformSOP
+  parameters:
+    rx: =absTime.seconds * 14.0
+    ry: =absTime.seconds * 8.0
+  position: [200, 200]
+  inputs:
+  - ring_inner
+- name: tx_outer
+  type: transformSOP
+  parameters:
+    rx: =-absTime.seconds * 7.0
+    rz: =-absTime.seconds * 9.0
+  position: [200, -200]
+  inputs:
+  - ring_outer
+- name: ring_inner
+  type: torusSOP
+  parameters:
+    radx: 3.2
+    rady: 0.04
+    rows: 48
+    cols: 48
+  position: [0, 200]
+- name: ring_outer
+  type: torusSOP
+  parameters:
+    radx: 6.4
+    rady: 0.06
+    rows: 64
+    cols: 64
+  position: [0, -200]
+- name: merge_rings
+  type: mergeSOP
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - tx_inner
+  - tx_mid
+  - tx_outer

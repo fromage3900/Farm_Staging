@@ -1,0 +1,17 @@
+key	value
+stale	no
+last_msg	2026-12-11 04:49:45 [WARN] boot seed unusable: FileNotFoundError(2, 'No such file or directory')
+source	seed
+names	1495
+stride	0
+hash	4e2d8041603c
+generation	1
+applied_utc	2026-10-13 21:30:41
+last_try	
+fails	0
+last_ok	
+last_error	
+rejected_entries	0
+next_try_in_s	
+max_rebuild_step_ms	4408
+names_pipeline	typo

@@ -1,0 +1,184 @@
+format: tdn
+version: '2.0'
+build: 11
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:35Z'
+network_path: /project1/geo_engines/harp_bow
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  moviefileinTOP:
+    parameters:
+      index: =me.time.frame
+      timecodeop: =tdu.Timecode()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: geometryCOMP
+parameters:
+  tx: =(math.sin(absTime.seconds * 0.8) * 0.15) * (1.0 - op('lag_hand_bow')['hand/0/present'].eval()) + ((((op('lag_hand_bow')['hand/0/wrist1'].eval() - 0.5) * 2.5)) * op('lag_hand_bow')['hand/0/present'].eval())
+  ty: =(math.cos(absTime.seconds * 1.1) * 0.12) * (1.0 - op('lag_hand_bow')['hand/0/present'].eval()) + ((((op('lag_hand_bow')['hand/0/wrist2'].eval() - 0.5) * 2.0)) * op('lag_hand_bow')['hand/0/present'].eval())
+  tz: =(0.6 + math.sin(absTime.seconds * 0.5) * 0.08) * (1.0 - op('lag_hand_bow')['hand/0/present'].eval()) + (1.2 * op('lag_hand_bow')['hand/0/present'].eval())
+  ry: =(-15.0 + math.sin(absTime.seconds * 0.6) * 6.0) * (1.0 - op('lag_hand_bow')['hand/0/present'].eval()) + ((op('lag_hand_bow')['hand/0/wrist1'].eval() - 0.5) * 40.0 * op('lag_hand_bow')['hand/0/present'].eval())
+  rz: =(op('chop_bow_conduction')['aim_angle'].eval()) if (op('chop_bow_conduction').par.Simulate.eval() or (op('lag_hand_bow')['hand/0/present'].eval() > 0.5 and op('lag_hand_bow')['hand/1/present'].eval() > 0.5)) else (math.sin(absTime.seconds * 0.7) * 4.0)
+  sx: 0.7
+  sy: 0.7
+  sz: 0.7
+  material: ./pbr_bow
+color: [0.67, 0.67, 0.67]
+tags:
+- tdn
+comment: Siren Harp-Bow 3D Prop with 7 Aqua Strings & PBR Shading
+operators:
+- name: ac_bow
+  type: attributecreateSOP
+  parameters:
+    compnml: true
+    comptang: true
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - del_static_arrow_string
+- name: pbr_bow
+  type: pbrMAT
+  parameters:
+    basecolorr: 0.94
+    basecolorg: 0.76
+    basecolorb: 0.7
+    metallic: 0.95
+    roughness: 0.22
+    emitr: 1.2
+    emitg: 1.5
+    emitb: 2
+    basecolormap: filein_bow_albedo
+    basecolormapcoordattrib: uv
+    specularlevelmapcoordattrib: uv
+    metallicmap: filein_bow_metal
+    metalnessmapcoordattrib: uv
+    roughnessmap: filein_bow_rough
+    roughnessmapcoordattrib: uv
+    ambientocclusionmapcoordattrib: uv
+    normalmap: filein_bow_norm
+    normalmapcoordattrib: uv
+    bumpscale: 0.5
+    heightmapcoordattrib: uv
+    emitmap: filein_bow_emit
+    emitmapcoordattrib: uv
+    alphamap: /project1/geo_engines/harp_bow/filein_bow_alpha
+    alphamapcoordattrib: uv
+    darknessemitmapcoordattrib: uv
+    skelrootpath: =parent()
+  sequences:
+    rimlight:
+    - enable: true
+      mapcoordattr: uv
+      colorr: 0.6
+      colorg: 0.85
+      colorb: 1
+  position: [400, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: null_bow
+  type: nullSOP
+  flags:
+  - display
+  - render
+  position: [800, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - xform_bow
+- name: phong_bow
+  type: phongMAT
+  parameters:
+    diffr: 0.88
+    diffg: 0.75
+    diffb: 0.9
+    ambr: 0.45
+    ambg: 0.4
+    ambb: 0.45
+    specr: 0.95
+    specg: 0.85
+    specb: 1
+    emitr: 0.6
+    emitg: 0.85
+    emitb: 1
+    shininess: 35
+    colormap: ./filein_bow_albedo
+    normalmap: ./filein_bow_norm
+    diffusemap: filein_bow_albedo
+    diffusemapcoordattrib: uv
+    emitmap: filein_bow_emit
+    emitmapcoordattrib: uv
+    skelrootpath: =parent()
+  sequences:
+    rimlight:
+    - enable: true
+      colorr: 0.45
+      colorg: 0.85
+      colorb: 1
+      width: 0.45
+      strength: 1.6
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: xform_bow
+  type: transformSOP
+  parameters:
+    tx: -0.44
+    ty: -0.565
+  position: [600, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - ac_bow
+- name: filein_bow
+  type: fileinSOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/props/harp_bow/SM_Siren_Harp_Bow.obj
+  position: [0, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: filein_bow_emit
+  type: moviefileinTOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/props/harp_bow/Bow_Emission.png
+  position: [400, -400]
+- name: filein_bow_norm
+  type: moviefileinTOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/props/harp_bow/Bow_Normal.png
+  position: [200, -200]
+- name: filein_bow_alpha
+  type: moviefileinTOP
+  parameters:
+    file: assets/props/harp_bow/Bow_Alpha.png
+  position: [-200, -400]
+- name: filein_bow_metal
+  type: moviefileinTOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/props/harp_bow/Bow_Metallic.png
+  position: [200, -400]
+- name: filein_bow_rough
+  type: moviefileinTOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/props/harp_bow/Bow_Roughness.png
+  position: [0, -400]
+- name: filein_bow_albedo
+  type: moviefileinTOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/props/harp_bow/Bow_BaseColor.png
+  position: [0, -200]
+- name: del_static_arrow_string
+  type: deleteSOP
+  parameters:
+    usenumber: true
+    pattern: 0-210 523-534
+    rangeend: =me.inputs[0].numPrims if me.par.entity == 'primitive' else me.inputs[0].numPoints
+  position: [200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - filein_bow

@@ -1,0 +1,208 @@
+format: tdn
+version: '2.0'
+build: 5
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.2.toe
+exported_at: '2026-12-10T22:35:22Z'
+network_path: /project1/geo_engines/choral_sheep
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  moviefileinTOP:
+    parameters:
+      index: =me.time.frame
+      timecodeop: =tdu.Timecode()
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  levelTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: geometryCOMP
+parameters:
+  sx: 1.3
+  sy: 1.3
+  sz: 1.3
+  material: ./mat_wool_master
+color: [0.67, 0.67, 0.67]
+tags:
+- choral_sheep
+- wool_master
+- tdn
+comment: Choral Sheep Hero Companion with Authoritative M_Chorus_Wool_Master PBR Shader
+operators:
+- name: ac_sheep
+  type: attributecreateSOP
+  parameters:
+    comptang: true
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - facet_sheep
+- name: null_sheep
+  type: nullSOP
+  flags:
+  - display
+  - render
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - xform_sheep
+- name: facet_sheep
+  type: facetSOP
+  parameters:
+    cusp: true
+    angle: 60
+    postnml: true
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - filein_sheep
+- name: xform_sheep
+  type: transformSOP
+  position: [200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - ac_sheep
+- name: filein_rough
+  type: moviefileinTOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/characters/choral_sheep/textures/base/choralsheepbase_Roughness.png
+  position: [-200, -200]
+- name: filein_sheep
+  type: fileinSOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/characters/choral_sheep/meshes/choralsheep_rigged_uv.obj
+  position: [0, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: comp_final_wool
+  type: compositeTOP
+  parameters:
+    operand: over
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - level_wool_albedo
+  - comp_cymatic_emissive
+- name: mat_wool_master
+  type: pbrMAT
+  parameters:
+    basecolorg: 0.98
+    specularlevel: 0.55
+    metallic: 0
+    roughness: 0.3
+    emitr: 0.08
+    emitg: 0.14
+    emitb: 0.22
+    constantr: 0.2
+    constantg: 0.18
+    constantb: 0.24
+    basecolormap: /project1/geo_engines/choral_sheep/comp_final_wool
+    basecolormapcoordattrib: uv
+    roughnessmapcoordattrib: uv
+    normalmap: /project1/geo_engines/choral_sheep/filein_sculpt_norm
+    normalmapcoordattrib: uv
+    bumpscale: 0.75
+    emitmap: /project1/geo_engines/choral_sheep/comp_cymatic_emissive
+    emitmapcoordattrib: uv
+    skelrootpath: =parent()
+  sequences:
+    rimlight:
+    - enable: true
+      colorr: 1
+      colorg: 0.78
+      colorb: 0.58
+      width: 0.38
+      strength: 1.4
+  position: [200, 0]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: const_wool_master
+  type: constantMAT
+  parameters:
+    colorg: 0
+    colorb: 0
+    colormap: /project1/geo_engines/choral_sheep/filein_coat_albedo
+    skelrootpath: =parent()
+  position: [600, -400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: level_wool_albedo
+  type: levelTOP
+  parameters:
+    brightness1: 1.38
+    gamma1: 1.05
+    contrast: 1.15
+  position: [-200, -100]
+  inputs:
+  - filein_coat_albedo
+- name: phong_wool_master
+  type: phongMAT
+  parameters:
+    diffr: 1
+    diffg: 0.98
+    diffb: 1
+    ambr: 0.45
+    ambg: 0.42
+    ambb: 0.48
+    specr: 0.25
+    specg: 0.22
+    specb: 0.28
+    emitr: 0.12
+    emitg: 0.09
+    emitb: 0.14
+    constantr: 0.2
+    constantg: 0.18
+    constantb: 0.24
+    shininess: 18
+    normalmap: /project1/geo_engines/choral_sheep/filein_sculpt_norm
+    bumpscale: 0.75
+    diffusemap: /project1/geo_engines/choral_sheep/comp_final_wool
+    emitmap: /project1/geo_engines/choral_sheep/filein_chladni_cymatic
+    darknessemit: true
+    darknessemitcolorr: 0.15
+    darknessemitcolorg: 0.22
+    darknessemitcolorb: 0.18
+    skelrootpath: =parent()
+  sequences:
+    rimlight:
+    - enable: true
+      colorr: 1
+      colorg: 0.78
+      colorb: 0.58
+      center: 0.48
+      width: 0.38
+      strength: 1.4
+  position: [600, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: filein_coat_albedo
+  type: moviefileinTOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/characters/choral_sheep/textures/base/choralsheepbase_BaseColor.png
+  position: [-200, 0]
+- name: filein_sculpt_norm
+  type: moviefileinTOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/characters/choral_sheep/textures/base/choralsheepbase_Normal.png
+  position: [-200, -200]
+- name: comp_cymatic_emissive
+  type: levelTOP
+  parameters:
+    brightness1: 1.5
+    gamma1: 1.3
+    opacity: 0.3
+  position: [0, -400]
+  inputs:
+  - filein_chladni_cymatic
+- name: filein_chladni_cymatic
+  type: moviefileinTOP
+  parameters:
+    file: c:/MelodiaTouchDesigner/assets/characters/choral_sheep/textures/glow/T_ChoralSheep_Glow_PC_C.png
+  position: [-200, -400]

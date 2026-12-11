@@ -1,0 +1,109 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:37Z'
+network_path: /project1/geo_engines/geo_bowstring
+options:
+  include_dat_content: false
+  include_storage: true
+type: geometryCOMP
+parameters:
+  tx: =op('harp_bow').par.tx.eval()
+  ty: =op('harp_bow').par.ty.eval()
+  tz: =op('harp_bow').par.tz.eval()
+  rx: =op('harp_bow').par.rx.eval()
+  ry: =op('harp_bow').par.ry.eval()
+  rz: =op('harp_bow').par.rz.eval()
+  sx: 0.7
+  sy: 0.7
+  sz: 0.7
+  material: ./mat_laser_string
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: null_string
+  type: nullSOP
+  flags:
+  - display
+  - render
+  position: [600, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - xform_offset
+- name: circ_profile
+  type: circleSOP
+  parameters:
+    radx: 0.0075
+    rady: 0.0075
+    divs: 8
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: sweep_string
+  type: sweepSOP
+  parameters:
+    skin: 'on'
+  position: [200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - circ_profile
+  - sop_string_curve
+- name: xform_offset
+  type: transformSOP
+  parameters:
+    tx: -0.44
+    ty: -0.565
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - sweep_string
+- name: mat_laser_string
+  type: phongMAT
+  parameters:
+    diffr: 0
+    diffg: 0.96
+    diffb: 0.83
+    specr: 0.9
+    specg: 1
+    specb: 0.95
+    emitg: =op('/project1/geo_engines/chop_bow_conduction')['string_glow'].eval() * 0.96
+    emitb: =op('/project1/geo_engines/chop_bow_conduction')['string_glow'].eval() * 0.83
+    shininess: 50
+    skelrootpath: =parent()
+  position: [200, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: sop_string_curve
+  type: scriptSOP
+  parameters:
+    callbacks: sop_string_curve_callbacks
+  position: [0, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: sop_string_curve_callbacks
+  type: textDAT
+  parameters:
+    file: project1/geo_engines/geo_bowstring/sop_string_curve_callbacks.py
+    syncfile: true
+    language: python
+  flags:
+  - viewer
+  position: [0, 140]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+  dock: sop_string_curve
+annotations:
+- name: annotate1
+  mode: annotate
+  title: Dynamic 3D Laser Bowstring & Procedural Sweep
+  position: [-60, -60]
+  size: [382, 288]
+  color: [0.45, 0.45, 0.45]

@@ -1,0 +1,547 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.2.toe
+exported_at: '2026-12-10T22:35:18Z'
+network_path: /project1/arcane_toon_stack
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  outTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.48, 0.4, 0.14]
+  inTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  textDAT:
+    parameters:
+      syncfile: true
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+  glslmultiTOP:
+    parameters:
+      format: rgba16float
+    size: [130, 90]
+    color: [0.24, 0.56, 0.72]
+  infoDAT:
+    flags:
+    - viewer
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+custom_pars:
+  StylizeToon:
+  - name: Toonenable
+    style: Toggle
+    label: Enable Painterly / Cel Toon Stack
+    startSection: true
+    help: Master enable for the Arcane Kuwahara + Cel + Ink stylizer. OFF gives an exact pass-through.
+    value: true
+  - name: Toonmix
+    style: Float
+    label: Stylize Stack Mix
+    default: 0.8
+    clampMin: true
+    clampMax: true
+    help: Wet/dry blend of the painterly/cel stylization stack.
+    value: 0.88
+  - name: Kuwaharastyle
+    style: Menu
+    label: Brush / Paint Style
+    startSection: true
+    default: kyprianidis_aniso
+    menuNames:
+    - kyprianidis_aniso
+    - papari_impasto
+    - bousseau_watercolor
+    - gouache_drybrush
+    menuLabels:
+    - Kyprianidis Anisotropic (Arcane)
+    - Papari Tactile Impasto (Oil)
+    - Bousseau Watercolor Wash
+    - Dry-Brush Gouache Tooth
+    help: Selects the painterly Kuwahara filtering kernel.
+  - name: Brushradius
+    style: Float
+    label: Brush Stroke Radius
+    default: 2.4
+    max: 8.0
+    clampMin: true
+    clampMax: true
+    normMax: 8.0
+    help: Kuwahara brush footprint radius in pixels (0 disables brushwork).
+  - name: Brushanisotropy
+    style: Float
+    label: Stroke Flow Anisotropy
+    default: 1
+    min: 0.2
+    max: 2.0
+    clampMin: true
+    clampMax: true
+    normMin: 0.2
+    normMax: 2.0
+    help: Directional elongation of strokes along local edge gradients.
+  - name: Bilateralamt
+    style: Float
+    label: Bilateral Pre-Smooth
+    default: 0.65
+    clampMin: true
+    clampMax: true
+    help: Edge-preserving bilateral smoothing before brushwork.
+    value: 0.75
+  - name: Celsteps
+    style: Int
+    label: Cel Shading Bands
+    startSection: true
+    default: 5
+    min: 2.0
+    max: 12.0
+    clampMin: true
+    clampMax: true
+    normMin: 2.0
+    normMax: 12.0
+    help: Number of quantized luminance bands (lower = bolder graphic anime cel).
+    value: 4
+  - name: Normalcel
+    style: Float
+    label: Cel Quantization Strength
+    default: 0.35
+    clampMin: true
+    clampMax: true
+    help: Blend amount of discrete cel shadow stepping.
+    value: 0.45
+  - name: Warmlitshadowsplit
+    style: Float
+    label: Warm Lit / Cool Shadow Split
+    default: 0.45
+    clampMin: true
+    clampMax: true
+    help: Pushes lit surfaces warm amber and shadow regions cool indigo-violet.
+  - name: Inkstrength
+    style: Float
+    label: Outline Ink Strength
+    default: 0.65
+    max: 1.5
+    clampMin: true
+    clampMax: true
+    normMax: 1.5
+    help: Dark contour ink intensity from Depth/Normal/Luma edges.
+    value: 0.78
+  - name: Sobelthickness
+    style: Float
+    label: Ink Line Thickness
+    default: 1.4
+    min: 0.5
+    max: 4.0
+    clampMin: true
+    clampMax: true
+    normMin: 0.5
+    normMax: 4.0
+    help: Pixel tap offset controlling contour line weight.
+    value: 1.5
+  - name: Halftonedensity
+    style: Float
+    label: Penumbra Halftone Density
+    max: 160.0
+    clampMin: true
+    clampMax: true
+    normMax: 160.0
+    help: Screen-space halftone dot frequency in shadow penumbras (0 disables).
+  - name: Papergrain
+    style: Float
+    label: Illustration Paper Tooth
+    default: 0.25
+    clampMin: true
+    clampMax: true
+    help: Subtle cold-press watercolor / illustration paper texture.
+    value: 0.32
+  - name: Ssaostrength
+    style: Float
+    label: Cavity / Crease Darkening
+    default: 0.25
+    max: 1.5
+    clampMin: true
+    clampMax: true
+    normMax: 1.5
+    help: Screen-space depth & normal crease occlusion.
+    value: 0.35
+color: [0.38, 0.24, 0.56]
+tags:
+- tdn
+comment: 'Stage 3: Painterly Kuwahara + AOV-Guarded Cel Toon & Ink'
+operators:
+- name: out_cel
+  type: outTOP
+  position: [800, -400]
+  inputs:
+  - pass_cel_ink
+- name: out_ink
+  type: outTOP
+  position: [800, -200]
+  inputs:
+  - comp_ink_diff
+- name: in_depth
+  type: inTOP
+  position: [-600, 200]
+- name: in_beauty
+  type: inTOP
+  position: [-675, 675]
+- name: in_normal
+  type: inTOP
+  position: [-600, 0]
+- name: out_master
+  type: outTOP
+  flags:
+  - display
+  - viewer
+  position: [1175, 350]
+  inputs:
+  - sw_toon_bypass
+- name: in_id_matte
+  type: inTOP
+  position: [-600, -200]
+- name: shd_cel_ink
+  type: textDAT
+  parameters:
+    file: project1/arcane_toon_stack/shd_cel_ink.py
+    language: python
+  position: [200, 600]
+  tags:
+  - py
+- name: out_kuwahara
+  type: outTOP
+  position: [800, 0]
+  inputs:
+  - pass_kuwahara
+- name: pass_cel_ink
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/arcane_toon_stack/shd_cel_ink
+    computedat: pass_cel_ink_compute
+  sequences:
+    vec:
+    - name: uCel
+      valuex: =float(parent().par.Celsteps.eval())
+      valuey: =float(parent().par.Normalcel.eval())
+      valuez: =float(parent().par.Warmlitshadowsplit.eval())
+      valuew: =float(parent().par.Inkstrength.eval())
+    - name: uInk
+      valuex: =float(parent().par.Sobelthickness.eval())
+      valuey: =float(parent().par.Halftonedensity.eval())
+      valuez: =float(parent().par.Papergrain.eval())
+      valuew: =float(parent().par.Ssaostrength.eval())
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [200, 400]
+  inputs:
+  - pass_kuwahara
+  - in_depth
+  - in_normal
+- name: shd_kuwahara
+  type: textDAT
+  parameters:
+    file: project1/arcane_toon_stack/shd_kuwahara.py
+    language: python
+  position: [0, 600]
+  tags:
+  - py
+- name: comp_ink_diff
+  type: compositeTOP
+  parameters:
+    operand: difference
+  position: [400, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - pass_kuwahara
+  - pass_cel_ink
+- name: pass_kuwahara
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/arcane_toon_stack/shd_kuwahara
+    computedat: pass_kuwahara_compute
+  sequences:
+    vec:
+    - name: uKuw
+      valuex: =1.0 if float(parent().par.Brushradius.eval()) > 0.05 else 0.0
+      valuey: =max(1.0, float(parent().par.Brushradius.eval()))
+      valuew: =parent().par.Kuwaharastyle.menuIndex
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [0, 400]
+  inputs:
+  - pass_bilateral
+  - in_depth
+  - in_id_matte
+- name: shd_bilateral
+  type: textDAT
+  parameters:
+    file: project1/arcane_toon_stack/shd_bilateral.py
+    language: python
+  position: [-175, 750]
+  tags:
+  - py
+- name: cross_toon_mix
+  type: crossTOP
+  parameters:
+    cross: =float(parent().par.Toonmix.eval())
+  position: [400, 400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - in_beauty
+  - pass_cel_ink
+- name: pass_bilateral
+  type: glslmultiTOP
+  parameters:
+    pixeldat: /project1/arcane_toon_stack/shd_bilateral
+    computedat: pass_bilateral_compute
+  sequences:
+    vec:
+    - name: uBi
+      valuex: =float(parent().par.Bilateralamt.eval())
+      valuey: 45
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+    - valuex: 1
+      valuey: 1
+      valuez: 1
+      valuew: 1
+  position: [-200, 400]
+  inputs:
+  - in_beauty
+  - in_normal
+  - in_depth
+- name: sw_toon_bypass
+  type: switchTOP
+  parameters:
+    index: =1 if (int(parent().par.Toonenable.eval()) and float(parent().par.Toonmix.eval()) > 0.0005) else 0
+  position: [600, 400]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - in_beauty
+  - cross_toon_mix
+- name: pass_cel_ink_info
+  type: infoDAT
+  parameters:
+    op: pass_cel_ink
+  position: [200, 280]
+  dock: pass_cel_ink
+- name: pass_cel_ink_pixel
+  type: textDAT
+  parameters:
+    file: project1/arcane_toon_stack/pass_cel_ink_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [200, 280]
+  tags:
+  - glsl
+  dock: pass_cel_ink
+- name: pass_kuwahara_info
+  type: infoDAT
+  parameters:
+    op: pass_kuwahara
+  position: [0, 280]
+  dock: pass_kuwahara
+- name: pass_bilateral_info
+  type: infoDAT
+  parameters:
+    op: pass_bilateral
+  position: [-200, 280]
+  dock: pass_bilateral
+- name: pass_kuwahara_pixel
+  type: textDAT
+  parameters:
+    file: project1/arcane_toon_stack/pass_kuwahara_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [0, 280]
+  tags:
+  - glsl
+  dock: pass_kuwahara
+- name: pass_bilateral_pixel
+  type: textDAT
+  parameters:
+    file: project1/arcane_toon_stack/pass_bilateral_pixel.glsl
+    language: glsl
+    extension: frag
+  flags:
+  - viewer
+  position: [-200, 280]
+  tags:
+  - glsl
+  dock: pass_bilateral
+- name: pass_cel_ink_compute
+  type: textDAT
+  parameters:
+    file: project1/arcane_toon_stack/pass_cel_ink_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [200, 280]
+  tags:
+  - glsl
+  dock: pass_cel_ink
+- name: pass_kuwahara_compute
+  type: textDAT
+  parameters:
+    file: project1/arcane_toon_stack/pass_kuwahara_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [0, 280]
+  tags:
+  - glsl
+  dock: pass_kuwahara
+- name: pass_bilateral_compute
+  type: textDAT
+  parameters:
+    file: project1/arcane_toon_stack/pass_bilateral_compute.glsl
+    language: glsl
+  flags:
+  - viewer
+  position: [-200, 280]
+  tags:
+  - glsl
+  dock: pass_bilateral
+annotations:
+- name: annotate1
+  mode: annotate
+  title: 'STAGE 3: ARCANE PAINTERLY KUWAHARA + CEL + INK (PORTABLE)'
+  text: Bilateral pre-smooth -> 4-mode Anisotropic Kuwahara -> Cel Bands, Warm/Cool Split, Sobel Ink & Paper Tooth.
+  position: [-680, -480]
+  size: [1680, 1140]
+  color: [0.28, 0.18, 0.42]
+  backAlpha: 0.22
+  titleHeight: 26
+  bodyFontSize: 11

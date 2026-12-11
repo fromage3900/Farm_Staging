@@ -1,0 +1,704 @@
+path	type	strategy	rel_file_path	timestamp	dirty	build	touch_build	node_x	node_y	node_color
+/project1/externalizations	table	tsv	project1/externalizations.tsv	2026-07-15 18:29:44 UTC				0	25	0.9000,0.3000,0.4000
+/perform	window	tdn	perform.tdn	2026-12-02 21:00:10 UTC		1	099.2025.32460	-200	40	0.3000,0.5000,0.9000
+/project1	container	tdn	project1.tdn	2026-12-10 19:39:22 UTC		2	099.2025.32460	200	0	0.2000,0.2400,0.4200
+/project1/osc	base	tdn	project1/osc.tdn	2026-12-10 21:12:24 UTC		10	099.2025.32460	-1600	0	0.1400,0.3600,0.2800
+/project1/audio	base	tdn	project1/audio.tdn	2026-12-10 21:12:24 UTC		8	099.2025.32460	-1400	400	0.1400,0.3600,0.2800
+/project1/Embody	container	tdn	project1/Embody.tdn	2026-12-10 17:29:20 UTC		813	099.2025.32460	-1000	1000	0.2200,0.2000,0.3600
+/project1/Embody/help	opviewer	tdn	project1/Embody/help.tdn	2026-12-02 21:00:24 UTC		16	099.2025.32460	196	675	0.3000,0.5000,0.9000
+/project1/Embody/list	container	tdn	project1/Embody/list.tdn	2026-12-02 21:00:27 UTC		42	099.2025.32460	300	75	0.3000,0.5000,0.9000
+/project1/Embody/list/list1	list	tdn	project1/Embody/list/list1.tdn	2026-12-02 21:00:28 UTC		57	099.2025.32460	445	0	0.3000,0.5000,0.9000
+/project1/Embody/tagger	container	tdn	project1/Embody/tagger.tdn	2026-12-02 21:00:30 UTC		29	099.2025.32460	900	225	0.3000,0.5000,0.9000
+/project1/Embody/tagger/header	container	tdn	project1/Embody/tagger/header.tdn	2026-12-02 21:00:32 UTC		11	099.2025.32460	0	275	0.3000,0.5000,0.9000
+/project1/Embody/tagger/header/text1	text	tdn	project1/Embody/tagger/header/text1.tdn	2026-12-02 21:00:35 UTC		6	099.2025.32460	-200	0	0.3000,0.5000,0.9000
+/project1/Embody/tagger/replicator1	replicator	tdn	project1/Embody/tagger/replicator1.tdn	2026-12-02 21:00:37 UTC		1	099.2025.32460	-225	0	0.3000,0.5000,0.9000
+/project1/Embody/wizard	container	tdn	project1/Embody/wizard.tdn	2026-12-02 21:00:39 UTC		3	099.2025.32460	1200	225	0.3000,0.5000,0.9000
+/project1/Embody/wizard/hint	text	tdn	project1/Embody/wizard/hint.tdn	2026-12-02 21:00:41 UTC		2	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/Embody/wizard/title	text	tdn	project1/Embody/wizard/title.tdn	2026-12-02 21:00:43 UTC		2	099.2025.32460	480	0	0.3000,0.5000,0.9000
+/project1/Embody/wizard/track	container	tdn	project1/Embody/wizard/track.tdn	2026-12-02 21:00:46 UTC		2	099.2025.32460	0	-150	0.3000,0.5000,0.9000
+/project1/Embody/wizard/track/fill	container	tdn	project1/Embody/wizard/track/fill.tdn	2026-12-02 21:00:47 UTC		2	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/Embody/wizard/footer	container	tdn	project1/Embody/wizard/footer.tdn	2026-12-02 21:00:49 UTC		2	099.2025.32460	250	-700	0.3000,0.5000,0.9000
+/project1/Embody/wizard/spacer	container	tdn	project1/Embody/wizard/spacer.tdn	2026-12-02 21:00:50 UTC		1	099.2025.32460	0	-300	0.3000,0.5000,0.9000
+/project1/Embody/wizard/divider	container	tdn	project1/Embody/wizard/divider.tdn	2026-12-02 21:00:52 UTC		1	099.2025.32460	240	-300	0.3000,0.5000,0.9000
+/project1/Embody/wizard/grp_mode	container	tdn	project1/Embody/wizard/grp_mode.tdn	2026-12-02 21:00:54 UTC		2	099.2025.32460	450	-800	0.3000,0.5000,0.9000
+/project1/Embody/wizard/botspacer	container	tdn	project1/Embody/wizard/botspacer.tdn	2026-12-02 21:00:56 UTC		1	099.2025.32460	0	-450	0.3000,0.5000,0.9000
+/project1/Embody/wizard/steplabel	text	tdn	project1/Embody/wizard/steplabel.tdn	2026-12-02 21:00:58 UTC		2	099.2025.32460	225	200	0.3000,0.5000,0.9000
+/project1/Embody/wizard/topspacer	container	tdn	project1/Embody/wizard/topspacer.tdn	2026-12-02 21:01:00 UTC		1	099.2025.32460	480	-450	0.3000,0.5000,0.9000
+/project1/Embody/wizard/grp_client	container	tdn	project1/Embody/wizard/grp_client.tdn	2026-12-02 21:01:03 UTC		2	099.2025.32460	935	-800	0.3000,0.5000,0.9000
+/project1/Embody/wizard/grp_assistant	container	tdn	project1/Embody/wizard/grp_assistant.tdn	2026-12-02 21:01:05 UTC		2	099.2025.32460	675	-800	0.3000,0.5000,0.9000
+/project1/Embody/wizard/grp_footprint	container	tdn	project1/Embody/wizard/grp_footprint.tdn	2026-12-02 21:01:07 UTC		1	099.2025.32460	1195	-800	0.3000,0.5000,0.9000
+/project1/Embody/wizard/grp_permissions	container	tdn	project1/Embody/wizard/grp_permissions.tdn	2026-12-02 21:01:09 UTC		1	099.2025.32460	1455	-800	0.3000,0.5000,0.9000
+/project1/Embody/manager	container	tdn	project1/Embody/manager.tdn	2026-12-02 21:01:11 UTC		14	099.2025.32460	500	475	0.3000,0.5000,0.9000
+/project1/Embody/toolbar	container	tdn	project1/Embody/toolbar.tdn	2026-12-02 21:01:14 UTC		32	099.2025.32460	300	200	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/tooltip	container	tdn	project1/Embody/toolbar/tooltip.tdn	2026-12-02 21:01:16 UTC		39	099.2025.32460	800	-200	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/tooltip/text	text	tdn	project1/Embody/toolbar/tooltip/text.tdn	2026-12-02 21:01:19 UTC		27	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_left	container	tdn	project1/Embody/toolbar/container_left.tdn	2026-12-02 21:01:21 UTC		17	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_left/status	text	tdn	project1/Embody/toolbar/container_left/status.tdn	2026-12-02 21:01:23 UTC		21	099.2025.32460	800	-200	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_left/disable	text	tdn	project1/Embody/toolbar/container_left/disable.tdn	2026-12-02 21:01:25 UTC		11	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_left/perform	text	tdn	project1/Embody/toolbar/container_left/perform.tdn	2026-12-02 21:01:27 UTC		1	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_left/refresh	text	tdn	project1/Embody/toolbar/container_left/refresh.tdn	2026-12-02 21:01:30 UTC		11	099.2025.32460	200	0	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_left/save_comp	text	tdn	project1/Embody/toolbar/container_left/save_comp.tdn	2026-12-02 21:01:32 UTC		1	099.2025.32460	1400	0	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_left/export_tdn	text	tdn	project1/Embody/toolbar/container_left/export_tdn.tdn	2026-12-02 21:01:34 UTC		1	099.2025.32460	0	-200	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_left/import_tdn	text	tdn	project1/Embody/toolbar/container_left/import_tdn.tdn	2026-12-02 21:01:36 UTC		1	099.2025.32460	400	-200	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_left/initialize	text	tdn	project1/Embody/toolbar/container_left/initialize.tdn	2026-12-02 21:01:38 UTC		1	099.2025.32460	600	0	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_left/spacer_tdn	container	tdn	project1/Embody/toolbar/container_left/spacer_tdn.tdn	2026-12-02 21:01:40 UTC		1	099.2025.32460	600	-200	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_left/save_folder	text	tdn	project1/Embody/toolbar/container_left/save_folder.tdn	2026-12-02 21:01:42 UTC		11	099.2025.32460	400	0	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_left/envoy_toggle	text	tdn	project1/Embody/toolbar/container_left/envoy_toggle.tdn	2026-12-02 21:01:44 UTC		5	099.2025.32460	800	0	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_left/spacer_envoy	container	tdn	project1/Embody/toolbar/container_left/spacer_envoy.tdn	2026-12-02 21:01:46 UTC		1	099.2025.32460	1200	0	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_left/export_comp_tdn	text	tdn	project1/Embody/toolbar/container_left/export_comp_tdn.tdn	2026-12-02 21:01:48 UTC		1	099.2025.32460	200	-200	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_right	container	tdn	project1/Embody/toolbar/container_right.tdn	2026-12-02 21:01:50 UTC		23	099.2025.32460	175	0	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_right/pars	text	tdn	project1/Embody/toolbar/container_right/pars.tdn	2026-12-02 21:01:52 UTC		1	099.2025.32460	600	0	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_right/close	text	tdn	project1/Embody/toolbar/container_right/close.tdn	2026-12-02 21:01:54 UTC		1	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_right/filter	text	tdn	project1/Embody/toolbar/container_right/filter.tdn	2026-12-02 21:01:56 UTC		1	099.2025.32460	200	0	0.3000,0.5000,0.9000
+/project1/Embody/toolbar/container_right/spacer_pars	container	tdn	project1/Embody/toolbar/container_right/spacer_pars.tdn	2026-12-02 21:01:58 UTC		1	099.2025.32460	400	0	0.3000,0.5000,0.9000
+/project1/Embody/templates	base	tdn	project1/Embody/templates.tdn	2026-12-02 21:02:01 UTC		22	099.2025.32460	-400	-1200	0.3000,0.5000,0.9000
+/project1/Embody/Collection	base	tdn	project1/Embody/Collection.tdn	2026-12-02 21:02:03 UTC		3	099.2025.32460	200	-550	0.3000,0.5000,0.9000
+/project1/Embody/windowHeader	container	tdn	project1/Embody/windowHeader.tdn	2026-12-02 21:02:05 UTC		14	099.2025.32460	300	300	0.3000,0.5000,0.9000
+/project1/Embody/windowHeader/title	text	tdn	project1/Embody/windowHeader/title.tdn	2026-12-02 21:02:07 UTC		49	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/Embody/windowHeader/button_max	text	tdn	project1/Embody/windowHeader/button_max.tdn	2026-12-02 21:02:09 UTC		1	099.2025.32460	600	0	0.3000,0.5000,0.9000
+/project1/Embody/windowHeader/button_min	text	tdn	project1/Embody/windowHeader/button_min.tdn	2026-12-02 21:02:11 UTC		1	099.2025.32460	300	0	0.3000,0.5000,0.9000
+/project1/Embody/windowHeader/button_close	text	tdn	project1/Embody/windowHeader/button_close.tdn	2026-12-02 21:02:13 UTC		1	099.2025.32460	900	0	0.3000,0.5000,0.9000
+/project1/Embody/window_wizard	window	tdn	project1/Embody/window_wizard.tdn	2026-12-02 21:02:15 UTC		1	099.2025.32460	1200	675	0.3000,0.5000,0.9000
+/project1/Embody/embot_template	base	tdn	project1/Embody/embot_template.tdn	2026-12-10 17:28:45 UTC		1	099.2025.32460	-1400	-1400	0.3000,0.5000,0.9000
+/project1/Embody/window_manager	window	tdn	project1/Embody/window_manager.tdn	2026-12-02 21:02:20 UTC		13	099.2025.32460	500	675	0.3000,0.5000,0.9000
+/project1/Embody/window_tagging_menu	window	tdn	project1/Embody/window_tagging_menu.tdn	2026-12-02 21:02:22 UTC		24	099.2025.32460	900	675	0.3000,0.5000,0.9000
+/project1/output	base	tdn	project1/output.tdn	2026-12-10 21:12:24 UTC		4	099.2025.32460	1200	400	0.4200,0.3200,0.1400
+/project1/postfx	base	tdn	project1/postfx.tdn	2026-12-10 21:12:24 UTC		4	099.2025.32460	300	0	0.9500,0.5500,0.2000
+/project1/shaders	base	tdn	project1/shaders.tdn	2026-12-10 21:12:25 UTC		6	099.2025.32460	600	400	0.1200,0.3600,0.4200
+/project1/worldgen	base	tdn	project1/worldgen.tdn	2026-12-10 21:12:25 UTC		3	099.2025.32460	1000	-600	0.9000,0.4000,0.3500
+/project1/particles	base	tdn	project1/particles.tdn	2026-12-10 21:12:25 UTC		3	099.2025.32460	-1000	400	0.2000,0.7000,0.9500
+/project1/particles/cam1	cam	tdn	project1/particles/cam1.tdn	2026-12-10 21:12:31 UTC		1	099.2025.32460	200	0	0.3000,0.5000,0.9000
+/project1/particles/light1	light	tdn	project1/particles/light1.tdn	2026-12-10 21:12:31 UTC		1	099.2025.32460	200	-100	0.3000,0.5000,0.9000
+/project1/particles/geo_burst	geo	tdn	project1/particles/geo_burst.tdn	2026-12-10 21:12:31 UTC		1	099.2025.32460	200	150	0.3000,0.5000,0.9000
+/project1/particles/geo_motes	geo	tdn	project1/particles/geo_motes.tdn	2026-12-10 21:12:31 UTC		1	099.2025.32460	200	250	0.3000,0.5000,0.9000
+/project1/starfield	base	tdn	project1/starfield.tdn	2026-12-10 21:12:25 UTC		8	099.2025.32460	-800	200	0.3000,0.1800,0.4200
+/project1/geo_engines	base	tdn	project1/geo_engines.tdn	2026-12-10 22:35:17 UTC		23	099.2025.32460	-800	400	0.3000,0.1800,0.4200
+/project1/geo_engines/cam_look	null	tdn	project1/geo_engines/cam_look.tdn	2026-12-10 21:12:31 UTC		1	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/geo_engines/water_sim	geo	tdn	project1/geo_engines/water_sim.tdn	2026-12-10 21:12:32 UTC		1	099.2025.32460	367	-108	0.3000,0.5000,0.9000
+/project1/geo_engines/nuke_light	light	tdn	project1/geo_engines/nuke_light.tdn	2026-12-10 21:12:32 UTC		1	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/geo_engines/render_cam	cam	tdn	project1/geo_engines/render_cam.tdn	2026-12-10 21:12:32 UTC		2	099.2025.32460	600	400	0.3000,0.5000,0.9000
+/project1/geo_engines/nikki_shrine	geo	tdn	project1/geo_engines/nikki_shrine.tdn	2026-12-10 21:12:33 UTC		2	099.2025.32460	400	-400	0.3000,0.5000,0.9000
+/project1/geo_engines/nikki_shrine/shrine_mesh	fbx	tdn	project1/geo_engines/nikki_shrine/shrine_mesh.tdn	2026-12-10 21:12:43 UTC		2	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/geo_engines/nikki_shrine/shrine_mesh/file1	null	tdn	project1/geo_engines/nikki_shrine/shrine_mesh/file1.tdn	2026-12-10 21:12:49 UTC		1	099.2025.32460	629	0	0.3000,0.5000,0.9000
+/project1/geo_engines/nikki_shrine/shrine_mesh/group1	geo	tdn	project1/geo_engines/nikki_shrine/shrine_mesh/group1.tdn	2026-12-10 21:12:50 UTC		2	099.2025.32460	909	0	0.3000,0.5000,0.9000
+/project1/geo_engines/nikki_shrine/shrine_mesh/mergedGeos	null	tdn	project1/geo_engines/nikki_shrine/shrine_mesh/mergedGeos.tdn	2026-12-10 21:12:50 UTC		1	099.2025.32460	100	-225	0.3000,0.5000,0.9000
+/project1/geo_engines/render_light	light	tdn	project1/geo_engines/render_light.tdn	2026-12-10 21:12:33 UTC		1	099.2025.32460	367	119	0.3000,0.5000,0.9000
+/project1/geo_engines/cosmic_orrery	base	tdn	project1/geo_engines/cosmic_orrery.tdn	2026-12-10 21:12:34 UTC		2	099.2025.32460	800	-200	0.3000,0.5000,0.9000
+/project1/geo_engines/cosmic_orrery/sun	geo	tdn	project1/geo_engines/cosmic_orrery/sun.tdn	2026-12-10 21:12:43 UTC		1	099.2025.32460	-600	0	0.3000,0.5000,0.9000
+/project1/geo_engines/cosmic_orrery/cam1	cam	tdn	project1/geo_engines/cosmic_orrery/cam1.tdn	2026-12-10 21:12:43 UTC		1	099.2025.32460	0	600	0.3000,0.5000,0.9000
+/project1/geo_engines/cosmic_orrery/light1	light	tdn	project1/geo_engines/cosmic_orrery/light1.tdn	2026-12-10 21:12:43 UTC		1	099.2025.32460	0	300	0.3000,0.5000,0.9000
+/project1/geo_engines/cosmic_orrery/ambient	light	tdn	project1/geo_engines/cosmic_orrery/ambient.tdn	2026-12-10 21:12:43 UTC		1	099.2025.32460	200	300	0.3000,0.5000,0.9000
+/project1/geo_engines/cosmic_orrery/planets	base	tdn	project1/geo_engines/cosmic_orrery/planets.tdn	2026-12-10 21:12:44 UTC		2	099.2025.32460	-600	300	0.3000,0.5000,0.9000
+/project1/geo_engines/cosmic_orrery/planets/planet_1	geo	tdn	project1/geo_engines/cosmic_orrery/planets/planet_1.tdn	2026-12-10 21:12:50 UTC		1	099.2025.32460	-320	-300	0.3000,0.5000,0.9000
+/project1/geo_engines/cosmic_orrery/planets/planet_2	geo	tdn	project1/geo_engines/cosmic_orrery/planets/planet_2.tdn	2026-12-10 21:12:50 UTC		1	099.2025.32460	-160	-600	0.3000,0.5000,0.9000
+/project1/geo_engines/cosmic_orrery/planets/planet_3	geo	tdn	project1/geo_engines/cosmic_orrery/planets/planet_3.tdn	2026-12-10 21:12:50 UTC		1	099.2025.32460	0	-900	0.3000,0.5000,0.9000
+/project1/geo_engines/cosmic_orrery/materials	base	tdn	project1/geo_engines/cosmic_orrery/materials.tdn	2026-12-10 21:12:44 UTC		1	099.2025.32460	-1200	400	0.3000,0.5000,0.9000
+/project1/geo_engines/cosmic_orrery/starfield	geo	tdn	project1/geo_engines/cosmic_orrery/starfield.tdn	2026-12-10 21:12:44 UTC		1	099.2025.32460	-600	-600	0.3000,0.5000,0.9000
+/project1/geo_engines/cosmic_orrery/orbit_rings	geo	tdn	project1/geo_engines/cosmic_orrery/orbit_rings.tdn	2026-12-10 21:12:44 UTC		1	099.2025.32460	-1200	0	0.3000,0.5000,0.9000
+/project1/geo_engines/instanced_stars	geo	tdn	project1/geo_engines/instanced_stars.tdn	2026-12-10 21:12:34 UTC		1	099.2025.32460	-192	276	0.3000,0.5000,0.9000
+/project1/geo_engines/starfield_bubbles	geo	tdn	project1/geo_engines/starfield_bubbles.tdn	2026-12-10 21:12:34 UTC		1	099.2025.32460	600	-400	0.3000,0.5000,0.9000
+/project1/geo_engines/bubbles_and_stars_geo	geo	tdn	project1/geo_engines/bubbles_and_stars_geo.tdn	2026-12-10 21:12:34 UTC		1	099.2025.32460	-367	49	0.3000,0.5000,0.9000
+/project1/penrose_geo	geo	tdn	project1/penrose_geo.tdn	2026-12-10 21:12:26 UTC		1	099.2025.32460	-405	-342	0.3000,0.5000,0.9000
+/project1/fbx_importer	base	tdn	project1/fbx_importer.tdn	2026-12-10 21:12:26 UTC		4	099.2025.32460	0	-1000	0.5500,0.5500,0.6000
+/	base	tdn	grandmaster_melodia7.tdn	2026-12-10 17:29:47 UTC			099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/shaders/toon_satin_vertex	text	py	project1/shaders/toon_satin_vertex.py	2026-08-27 04:30:37 UTC				0	450	0.9000,0.3000,0.4000
+/project1/shaders/toon_satin_pixel	text	py	project1/shaders/toon_satin_pixel.py	2026-08-27 04:30:37 UTC				150	450	0.9000,0.3000,0.4000
+/project1/shaders/toon_satin_mat_vertex	text	glsl	project1/shaders/toon_satin_mat_vertex.glsl	2026-08-27 04:30:37 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/shaders/toon_satin_mat_pixel	text	glsl	project1/shaders/toon_satin_mat_pixel.glsl	2026-08-27 04:30:37 UTC				160	-120	0.9000,0.3000,0.4000
+/project1/shaders/iridescent_crystal_vertex	text	py	project1/shaders/iridescent_crystal_vertex.py	2026-08-27 04:30:37 UTC				400	450	0.9000,0.3000,0.4000
+/project1/shaders/iridescent_crystal_pixel	text	py	project1/shaders/iridescent_crystal_pixel.py	2026-08-27 04:30:37 UTC				550	450	0.9000,0.3000,0.4000
+/project1/shaders/iridescent_crystal_mat_vertex	text	glsl	project1/shaders/iridescent_crystal_mat_vertex.glsl	2026-08-27 04:30:37 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/shaders/iridescent_crystal_mat_pixel	text	glsl	project1/shaders/iridescent_crystal_mat_pixel.glsl	2026-08-27 04:30:37 UTC				160	-120	0.9000,0.3000,0.4000
+/project1/postfx/vignette_keys	table	tsv	project1/postfx/vignette_keys.tsv	2026-08-27 04:30:37 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/postfx/nikki_lut_keys	table	tsv	project1/postfx/nikki_lut_keys.tsv	2026-08-27 04:30:37 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/osc/preset_matrix	table	tsv	project1/osc/preset_matrix.tsv	2026-08-27 04:30:37 UTC				-200	100	0.9000,0.3000,0.4000
+/project1/geo_engines/nikki_shrine/shrine_mesh_callbacks	text	py	project1/geo_engines/nikki_shrine/shrine_mesh_callbacks.py	2026-08-27 04:30:37 UTC				0	-160	0.9000,0.3000,0.4000
+/project1/geo_engines/nikki_shrine/shrine_mesh/group1/touchMergedNodes	table	tsv	project1/geo_engines/nikki_shrine/shrine_mesh/group1/touchMergedNodes.tsv	2026-08-27 04:30:37 UTC				554	0	0.9000,0.3000,0.4000
+/project1/fbx_importer/FbxImporterExt	text	py	project1/fbx_importer/FbxImporterExt.py	2026-08-27 04:30:37 UTC				0	0	0.9000,0.3000,0.4000
+/project1/audio/pitch_analyzer_callbacks	text	py	project1/audio/pitch_analyzer_callbacks.py	2026-08-27 04:30:37 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/audio/chord_detector_callbacks	text	py	project1/audio/chord_detector_callbacks.py	2026-08-27 04:30:37 UTC				550	-240	0.9000,0.3000,0.4000
+/project1/PROJECT_LEGEND	text	py	project1/PROJECT_LEGEND.py	2026-08-27 04:30:37 UTC				75	475	0.9000,0.3000,0.4000
+/project1/MelodiaStudioCore	text	py	project1/MelodiaStudioCore.py	2026-08-27 04:30:37 UTC				1655	191	0.9000,0.3000,0.4000
+/project1/GraphManagerExt	text	py	project1/GraphManagerExt.py	2026-08-27 04:30:37 UTC				1655	348	0.9000,0.3000,0.4000
+/project1/Embody/wizard/title_callbacks	text	py	project1/Embody/wizard/title_callbacks.py	2026-08-27 04:30:37 UTC				240	-600	0.9000,0.3000,0.4000
+/project1/Embody/wizard/steplabel_callbacks	text	py	project1/Embody/wizard/steplabel_callbacks.py	2026-08-27 04:30:37 UTC				465	50	0.9000,0.3000,0.4000
+/project1/Embody/wizard/logic	text	py	project1/Embody/wizard/logic.py	2026-08-27 04:30:37 UTC				240	0	0.9000,0.3000,0.4000
+/project1/Embody/wizard/hint_callbacks	text	py	project1/Embody/wizard/hint_callbacks.py	2026-08-27 04:30:37 UTC				0	-600	0.9000,0.3000,0.4000
+/project1/Embody/wizard/clicks	panelexec	py	project1/Embody/wizard/clicks.py	2026-08-27 04:30:37 UTC				240	-150	0.9000,0.3000,0.4000
+/project1/Embody/windowHeader/panelexec1	panelexec	py	project1/Embody/windowHeader/panelexec1.py	2026-08-27 04:30:37 UTC				300	-200	0.9000,0.3000,0.4000
+/project1/Embody/windowHeader/WindowHeaderExt	text	py	project1/Embody/windowHeader/WindowHeaderExt.py	2026-08-27 04:30:37 UTC				0	-200	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/tooltip/text_callbacks	text	py	project1/Embody/toolbar/tooltip/text_callbacks.py	2026-08-27 04:30:37 UTC				0	-160	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/toolbar_config	table	tsv	project1/Embody/toolbar/toolbar_config.tsv	2026-08-27 04:30:37 UTC				0	-200	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/parexec_responsive	parexec	py	project1/Embody/toolbar/parexec_responsive.py	2026-08-27 04:30:37 UTC				400	-200	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/parexec_filter	parexec	py	project1/Embody/toolbar/parexec_filter.py	2026-08-27 04:30:37 UTC				600	-200	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/panelexec_right	panelexec	py	project1/Embody/toolbar/panelexec_right.py	2026-08-27 04:30:37 UTC				1200	-200	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/panelexec_left	panelexec	py	project1/Embody/toolbar/panelexec_left.py	2026-08-27 04:30:37 UTC				1000	-200	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/container_left/status_callbacks	text	py	project1/Embody/toolbar/container_left/status_callbacks.py	2026-08-27 04:30:37 UTC				0	-160	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/container_left/save_folder_callbacks	text	py	project1/Embody/toolbar/container_left/save_folder_callbacks.py	2026-08-27 04:30:37 UTC				0	-160	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/container_left/save_comp_callbacks	text	py	project1/Embody/toolbar/container_left/save_comp_callbacks.py	2026-08-27 04:30:38 UTC				0	-160	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/container_left/refresh_callbacks	text	py	project1/Embody/toolbar/container_left/refresh_callbacks.py	2026-08-27 04:30:38 UTC				0	-160	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/container_left/perform_callbacks	text	py	project1/Embody/toolbar/container_left/perform_callbacks.py	2026-08-27 04:30:38 UTC				0	-160	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/container_left/initialize_callbacks	text	py	project1/Embody/toolbar/container_left/initialize_callbacks.py	2026-08-27 04:30:38 UTC				0	-160	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/container_left/import_tdn_callbacks	text	py	project1/Embody/toolbar/container_left/import_tdn_callbacks.py	2026-08-27 04:30:38 UTC				0	-160	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/container_left/export_tdn_callbacks	text	py	project1/Embody/toolbar/container_left/export_tdn_callbacks.py	2026-08-27 04:30:38 UTC				0	-160	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/container_left/export_comp_tdn_callbacks	text	py	project1/Embody/toolbar/container_left/export_comp_tdn_callbacks.py	2026-08-27 04:30:38 UTC				0	-160	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/container_left/envoy_toggle_callbacks	text	py	project1/Embody/toolbar/container_left/envoy_toggle_callbacks.py	2026-08-27 04:30:38 UTC				0	-160	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/container_left/disable_callbacks	text	py	project1/Embody/toolbar/container_left/disable_callbacks.py	2026-08-27 04:30:38 UTC				0	-160	0.9000,0.3000,0.4000
+/project1/Embody/toolbar/ToolbarExt	text	py	project1/Embody/toolbar/ToolbarExt.py	2026-08-27 04:30:38 UTC				200	-200	0.9000,0.3000,0.4000
+/project1/Embody/timer_callbacks	text	py	project1/Embody/timer_callbacks.py	2026-08-27 04:30:38 UTC				-700	-375	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_tdn_textconv	text	py	project1/Embody/templates/text_tdn_textconv.py	2026-08-27 04:30:38 UTC				0	-1000	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_skill_visual_aesthetics	text	md	project1/Embody/templates/text_skill_visual_aesthetics.md	2026-08-27 04:30:38 UTC				2100	-400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_skill_td_recovery	text	md	project1/Embody/templates/text_skill_td_recovery.md	2026-08-27 04:30:38 UTC				3300	-400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_skill_td_api_reference	text	md	project1/Embody/templates/text_skill_td_api_reference.md	2026-08-27 04:30:38 UTC				1500	-400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_skill_pop_networks	text	md	project1/Embody/templates/text_skill_pop_networks.md	2026-08-27 04:30:38 UTC				2400	-400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_skill_parameter_design	text	md	project1/Embody/templates/text_skill_parameter_design.md	2026-08-27 04:30:38 UTC				3000	-400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_skill_multi_session_etiquette	text	md	project1/Embody/templates/text_skill_multi_session_etiquette.md	2026-08-27 04:30:38 UTC				3600	-400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_skill_movie_export	text	md	project1/Embody/templates/text_skill_movie_export.md	2026-08-27 04:30:38 UTC				2700	-400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_skill_mcp_tools_reference	text	md	project1/Embody/templates/text_skill_mcp_tools_reference.md	2026-08-27 04:30:38 UTC				1800	-400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_skill_manage_annotations	text	md	project1/Embody/templates/text_skill_manage_annotations.md	2026-08-27 04:30:38 UTC				1200	-400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_skill_externalize	text	md	project1/Embody/templates/text_skill_externalize.md	2026-08-27 04:30:38 UTC				600	-400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_skill_debug_operator	text	md	project1/Embody/templates/text_skill_debug_operator.md	2026-08-27 04:30:38 UTC				300	-400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_skill_create_operator	text	md	project1/Embody/templates/text_skill_create_operator.md	2026-08-27 04:30:38 UTC				0	-400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_skill_create_extension	text	md	project1/Embody/templates/text_skill_create_extension.md	2026-08-27 04:30:38 UTC				900	-400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_settings_local	text	json	project1/Embody/templates/text_settings_local.json	2026-08-27 04:30:38 UTC				600	1200	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_rule_td_python	text	md	project1/Embody/templates/text_rule_td_python.md	2026-08-27 04:30:38 UTC				300	400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_rule_td_connectivity	text	md	project1/Embody/templates/text_rule_td_connectivity.md	2026-08-27 04:30:38 UTC				2400	400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_rule_refresh_after_commit	text	md	project1/Embody/templates/text_rule_refresh_after_commit.md	2026-08-27 04:30:38 UTC				1800	400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_rule_performance	text	md	project1/Embody/templates/text_rule_performance.md	2026-08-27 04:30:38 UTC				2100	400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_rule_parameters	text	md	project1/Embody/templates/text_rule_parameters.md	2026-08-27 04:30:38 UTC				900	400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_rule_network_layout	text	md	project1/Embody/templates/text_rule_network_layout.md	2026-08-27 04:30:38 UTC				0	400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_rule_multi_session	text	md	project1/Embody/templates/text_rule_multi_session.md	2026-08-27 04:30:38 UTC				2700	400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_rule_mcp_safety	text	md	project1/Embody/templates/text_rule_mcp_safety.md	2026-08-27 04:30:38 UTC				600	400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_rule_github_release	text	md	project1/Embody/templates/text_rule_github_release.md	2026-08-27 04:30:38 UTC				1500	400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_rule_commit_push_checklist	text	md	project1/Embody/templates/text_rule_commit_push_checklist.md	2026-08-27 04:30:38 UTC				1200	400	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_envoy_bridge	text	py	project1/Embody/templates/text_envoy_bridge.py	2026-08-27 04:30:38 UTC				900	1200	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_claude	text	md	project1/Embody/templates/text_claude.md	2026-08-27 04:30:38 UTC				0	1200	0.9000,0.3000,0.4000
+/project1/Embody/templates/text_agents_md	text	md	project1/Embody/templates/text_agents_md.md	2026-08-27 04:30:38 UTC				300	1200	0.9000,0.3000,0.4000
+/project1/Embody/tagger/replicator1_callbacks	text	py	project1/Embody/tagger/replicator1_callbacks.py	2026-08-27 04:30:38 UTC				-225	-160	0.9000,0.3000,0.4000
+/project1/Embody/tagger/header/text1_callbacks	text	py	project1/Embody/tagger/header/text1_callbacks.py	2026-08-27 04:30:38 UTC				-200	-160	0.9000,0.3000,0.4000
+/project1/Embody/shortcuts	text	py	project1/Embody/shortcuts.py	2026-08-27 04:30:38 UTC				-500	-375	0.9000,0.3000,0.4000
+/project1/Embody/parexec	parexec	py	project1/Embody/parexec.py	2026-08-27 04:30:38 UTC				-700	100	0.9000,0.3000,0.4000
+/project1/Embody/palette_catalog	table	tsv	project1/Embody/palette_catalog.tsv	2026-08-27 04:30:39 UTC				-500	200	0.9000,0.3000,0.4000
+/project1/Embody/list/list_callbacks	text	py	project1/Embody/list/list_callbacks.py	2026-08-27 04:30:39 UTC				625	0	0.9000,0.3000,0.4000
+/project1/Embody/list/inject_parents_callbacks	text	py	project1/Embody/list/inject_parents_callbacks.py	2026-08-27 04:30:39 UTC				-100	-120	0.9000,0.3000,0.4000
+/project1/Embody/keyboardin_callbacks	text	py	project1/Embody/keyboardin_callbacks.py	2026-08-27 04:30:39 UTC				-300	-375	0.9000,0.3000,0.4000
+/project1/Embody/help/text_help_display	text	py	project1/Embody/help/text_help_display.py	2026-08-27 04:30:39 UTC				0	-200	0.9000,0.3000,0.4000
+/project1/Embody/help/text_help	text	py	project1/Embody/help/text_help.py	2026-08-27 04:30:39 UTC				0	0	0.9000,0.3000,0.4000
+/project1/Embody/fifo1_callbacks	text	py	project1/Embody/fifo1_callbacks.py	2026-08-27 04:30:39 UTC				-275	100	0.9000,0.3000,0.4000
+/project1/Embody/execute	execute	py	project1/Embody/execute.py	2026-08-27 04:30:39 UTC				-700	200	0.9000,0.3000,0.4000
+/project1/Embody/envoy_viz	text	py	project1/Embody/envoy_viz.py	2026-08-27 04:30:39 UTC				-500	600	0.9000,0.3000,0.4000
+/project1/Embody/envoy_setup	text	py	project1/Embody/envoy_setup.py	2026-08-27 04:30:39 UTC				-500	700	0.9000,0.3000,0.4000
+/project1/Embody/envoy_read	text	py	project1/Embody/envoy_read.py	2026-08-27 04:30:39 UTC				-500	800	0.9000,0.3000,0.4000
+/project1/Embody/envoy_ops	text	py	project1/Embody/envoy_ops.py	2026-08-27 04:30:39 UTC				-500	400	0.9000,0.3000,0.4000
+/project1/Embody/envoy_layout	text	py	project1/Embody/envoy_layout.py	2026-08-27 04:30:39 UTC				-500	500	0.9000,0.3000,0.4000
+/project1/Embody/embody_launch	text	py	project1/Embody/embody_launch.py	2026-08-27 04:30:39 UTC				-275	800	0.9000,0.3000,0.4000
+/project1/Embody/embody_git	text	py	project1/Embody/embody_git.py	2026-08-27 04:30:39 UTC				-275	700	0.9000,0.3000,0.4000
+/project1/Embody/embody_admin	text	py	project1/Embody/embody_admin.py	2026-08-27 04:30:39 UTC				-700	400	0.9000,0.3000,0.4000
+/project1/Embody/divergent_defaults	table	tsv	project1/Embody/divergent_defaults.tsv	2026-08-27 04:30:39 UTC				-500	300	0.9000,0.3000,0.4000
+/project1/Embody/chopexec_exit_tagger	chopexec	py	project1/Embody/chopexec_exit_tagger.py	2026-08-27 04:30:39 UTC				-300	-650	0.9000,0.3000,0.4000
+/project1/Embody/TDNExt	text	py	project1/Embody/TDNExt.py	2026-08-27 04:30:39 UTC				-700	600	0.9000,0.3000,0.4000
+/project1/Embody/EnvoyExt	text	py	project1/Embody/EnvoyExt.py	2026-08-27 04:30:39 UTC				-700	700	0.9000,0.3000,0.4000
+/project1/Embody/EmbodyExt	text	py	project1/Embody/EmbodyExt.py	2026-08-27 04:30:39 UTC				-700	800	0.9000,0.3000,0.4000
+/project1/Embody/Collection/scanner	text	py	project1/Embody/Collection/scanner.py	2026-08-27 04:30:39 UTC				0	-200	0.9000,0.3000,0.4000
+/project1/Embody/Collection/safe_import	text	py	project1/Embody/Collection/safe_import.py	2026-08-27 04:30:39 UTC				400	-200	0.9000,0.3000,0.4000
+/project1/Embody/Collection/CollectionExt	text	py	project1/Embody/Collection/CollectionExt.py	2026-08-27 04:30:39 UTC				200	0	0.9000,0.3000,0.4000
+/project1/Embody/CatalogManagerExt	text	py	project1/Embody/CatalogManagerExt.py	2026-08-27 04:30:39 UTC				-700	500	0.9000,0.3000,0.4000
+/project1/water_vfx/light_surface	light	tdn	project1/water_vfx/light_surface.tdn	2026-12-10 21:12:34 UTC		1	099.2025.32460	600	600	0.3000,0.5000,0.9000
+/project1/water_vfx/geo_surface	geo	tdn	project1/water_vfx/geo_surface.tdn	2026-12-10 21:12:34 UTC		1	099.2025.32460	400	200	0.3000,0.5000,0.9000
+/project1/water_vfx/geo_burst	geo	tdn	project1/water_vfx/geo_burst.tdn	2026-12-10 21:12:34 UTC		1	099.2025.32460	400	0	0.3000,0.5000,0.9000
+/project1/water_vfx/cam_surface	cam	tdn	project1/water_vfx/cam_surface.tdn	2026-12-10 21:12:35 UTC		1	099.2025.32460	400	600	0.3000,0.5000,0.9000
+/project1/concert_stage	base	tdn	project1/concert_stage.tdn	2026-12-10 21:12:26 UTC		24	099.2025.32460	0	400	0.3000,0.1800,0.4200
+/project1/performance/scenes/chladni_fleece/chladni_frag	text	frag	project1/performance/scenes/chladni_fleece/chladni_field.frag	2026-09-08 20:55:22 UTC				-400	-200	0.8500,0.5500,0.7500
+/project1/performance/scenes/chladni_fleece	base	tdn	project1/performance/scenes/chladni_fleece.tdn	2026-12-10 22:35:23 UTC		2	099.2025.32460	0	0	0.5800,0.4200,0.7200
+/project1/performance/arrow_launch_bubbles	base	tdn	project1/performance/arrow_launch_bubbles.tdn	2026-12-10 22:35:22 UTC		3	099.2025.32460	180	0	0.6700,0.6700,0.6700
+/project1/geo_engines/houdini_flip	geo	tdn	project1/geo_engines/houdini_flip.tdn	2026-12-10 21:12:35 UTC		7	099.2025.32460	600	0	0.3000,0.5000,0.9000
+/project1/geo_engines/harp_bow	geo	tdn	project1/geo_engines/harp_bow.tdn	2026-12-10 21:12:35 UTC		11	099.2025.32460	400	0	0.6700,0.6700,0.6700
+/project1/geo_engines/choral_sheep	geo	tdn	project1/geo_engines/choral_sheep.tdn	2026-12-10 22:35:22 UTC		5	099.2025.32460	200	0	0.6700,0.6700,0.6700
+/project1/worldgen/renders	base	tdn	project1/worldgen/renders.tdn	2026-12-02 21:04:07 UTC		1	099.2025.32460	0	-300	0.3000,0.5000,0.9000
+/project1/worldgen/pieces	base	tdn	project1/worldgen/pieces.tdn	2026-12-02 21:04:09 UTC		1	099.2025.32460	0	200	0.3000,0.5000,0.9000
+/project1/worldgen/materials	base	tdn	project1/worldgen/materials.tdn	2026-12-02 21:04:11 UTC		1	099.2025.32460	-400	400	0.3000,0.5000,0.9000
+/project1/worldgen/light_rig	base	tdn	project1/worldgen/light_rig.tdn	2026-12-02 21:04:13 UTC		1	099.2025.32460	-400	0	0.3000,0.5000,0.9000
+/project1/shaders/light2	light	tdn	project1/shaders/light2.tdn	2026-12-10 21:12:35 UTC		1	099.2025.32460	800	100	0.3000,0.5000,0.9000
+/project1/shaders/light1	light	tdn	project1/shaders/light1.tdn	2026-12-10 21:12:36 UTC		1	099.2025.32460	600	100	0.3000,0.5000,0.9000
+/project1/shaders/geo_toon	geo	tdn	project1/shaders/geo_toon.tdn	2026-12-10 21:12:36 UTC		1	099.2025.32460	0	100	0.3000,0.5000,0.9000
+/project1/shaders/geo_crystal	geo	tdn	project1/shaders/geo_crystal.tdn	2026-12-10 21:12:36 UTC		1	099.2025.32460	200	100	0.3000,0.5000,0.9000
+/project1/shaders/cam1	cam	tdn	project1/shaders/cam1.tdn	2026-12-10 21:12:36 UTC		1	099.2025.32460	400	100	0.3000,0.5000,0.9000
+/project1/director	base	tdn	project1/director.tdn	2026-12-10 21:12:26 UTC		8	099.2025.32460	-600	200	0.3000,0.1800,0.4200
+/project1/conductor	base	tdn	project1/conductor.tdn	2026-12-10 21:12:26 UTC		6	099.2025.32460	-1400	200	0.3000,0.1800,0.4200
+/project1/hybrid_stage	base	tdn	project1/hybrid_stage.tdn	2026-12-10 21:12:26 UTC		4	099.2025.32460	-400	-1000	0.3000,0.5000,0.9000
+/project1/performance/scenes/world_field/shd_world_field_frag	text	frag	project1/performance/scenes/world_field/world_field.frag	2026-09-23 18:50:42 UTC				-400	200	0.8500,0.5500,0.7500
+/project1/performance/scenes/world_field/shd_debug_frag	text	frag	project1/performance/scenes/world_field/world_field_debug.frag	2026-09-23 18:50:42 UTC				-400	-400	0.8500,0.5500,0.7500
+/project1/performance/scenes/world_field/shd_beauty_frag	text	frag	project1/performance/scenes/world_field/world_field_beauty.frag	2026-09-23 18:50:42 UTC				-400	0	0.8500,0.5500,0.7500
+/project1/performance/scenes/world_field	base	tdn	project1/performance/scenes/world_field.tdn	2026-12-10 22:35:24 UTC		6	099.2025.32460	200	0	0.3800,0.5200,0.7800
+/studio_ui	container	tdn	studio_ui.tdn	2026-12-10 21:12:23 UTC		1	099.2025.32460	200	-400	0.3400,0.1800,0.3400
+/project1/water_vfx_stack	base	tdn	project1/water_vfx_stack.tdn	2026-12-10 21:12:27 UTC		1	099.2025.32460	-400	-400	0.1600,0.5600,0.8000
+/project1/water_post_apply	base	tdn	project1/water_post_apply.tdn	2026-12-10 21:12:27 UTC		1	099.2025.32460	0	-600	0.1400,0.4800,0.6800
+/project1/source_ingest	base	tdn	project1/source_ingest.tdn	2026-12-10 22:35:17 UTC	True	1	099.2025.32460	-600	-400	0.1400,0.4200,0.3600
+/project1/portfolio_delivery	base	tdn	project1/portfolio_delivery.tdn	2026-12-10 22:35:18 UTC		1	099.2025.32460	475	-375	0.5000,0.4000,0.1400
+/project1/nikki_film_comp	base	tdn	project1/nikki_film_comp.tdn	2026-12-10 22:35:18 UTC		1	099.2025.32460	0	-400	0.9400,0.6200,0.7800
+/project1/film_grade_stack	base	tdn	project1/film_grade_stack.tdn	2026-12-10 22:35:18 UTC		1	099.2025.32460	200	-400	0.4600,0.3400,0.1400
+/project1/arcane_toon_stack	base	tdn	project1/arcane_toon_stack.tdn	2026-12-10 22:35:18 UTC		1	099.2025.32460	-200	-400	0.3800,0.2400,0.5600
+/project1/scenes	base	tdn	project1/scenes.tdn	2026-12-10 21:12:28 UTC		2	099.2025.32460	-1800	-1200	0.3000,0.5000,0.9000
+/project1/scenes/scene01	base	tdn	project1/scenes/scene01.tdn	2026-12-10 21:12:36 UTC		2	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/scenes/scene01/cam	cam	tdn	project1/scenes/scene01/cam.tdn	2026-12-10 21:12:44 UTC		1	099.2025.32460	-800	400	0.3000,0.5000,0.9000
+/project1/scenes/scene01/geo	geo	tdn	project1/scenes/scene01/geo.tdn	2026-12-10 21:12:45 UTC		1	099.2025.32460	-600	200	0.3000,0.5000,0.9000
+/project1/scenes/scene01/fill	light	tdn	project1/scenes/scene01/fill.tdn	2026-12-10 21:12:45 UTC		1	099.2025.32460	-800	0	0.3000,0.5000,0.9000
+/project1/scenes/scene01/light	light	tdn	project1/scenes/scene01/light.tdn	2026-12-10 21:12:45 UTC		1	099.2025.32460	-800	200	0.3000,0.5000,0.9000
+/project1/scenes/sailormoon_henshin	base	tdn	project1/scenes/sailormoon_henshin.tdn	2026-12-10 21:12:36 UTC		1	099.2025.32460	0	-400	0.3000,0.5000,0.9000
+/project1/scenes/poitou_dawn_template	base	tdn	project1/scenes/poitou_dawn_template.tdn	2026-12-10 21:12:36 UTC		2	099.2025.32460	0	-600	0.3000,0.5000,0.9000
+/project1/scenes/poitou_dawn_template/cam1	cam	tdn	project1/scenes/poitou_dawn_template/cam1.tdn	2026-12-10 21:12:45 UTC		1	099.2025.32460	0	200	0.3000,0.5000,0.9000
+/project1/scenes/poitou_dawn_template/geo_stage	geo	tdn	project1/scenes/poitou_dawn_template/geo_stage.tdn	2026-12-10 21:12:45 UTC		1	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/scenes/poitou_dawn_template/light_key	light	tdn	project1/scenes/poitou_dawn_template/light_key.tdn	2026-12-10 21:12:45 UTC		1	099.2025.32460	0	400	0.3000,0.5000,0.9000
+/project1/library	base	tdn	project1/library.tdn	2026-12-10 17:28:47 UTC		1	099.2025.32460	-1600	-1200	0.3000,0.5000,0.9000
+/project1/hand_hud	base	tdn	project1/hand_hud.tdn	2026-12-10 21:12:28 UTC		2	099.2025.32460	-1600	400	0.3000,0.5000,0.9000
+/project1/hand_hud/win	window	tdn	project1/hand_hud/win.tdn	2026-12-10 17:28:48 UTC		1	099.2025.32460	200	200	0.3000,0.5000,0.9000
+/project1/_loop_cap	base	tdn	project1/_loop_cap.tdn	2026-12-10 21:12:28 UTC		1	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/water_vfx	base	tdn	project1/water_vfx.tdn	2026-12-10 21:12:28 UTC		21	099.2025.32460	-600	400	0.3000,0.5000,0.9000
+/project1/geo_engines/cam_sheep	cam	tdn	project1/geo_engines/cam_sheep.tdn	2026-12-10 21:12:37 UTC		1	099.2025.32460	0	400	0.3000,0.5000,0.9000
+/project1/geo_engines/env_light	environment	tdn	project1/geo_engines/env_light.tdn	2026-12-10 21:12:37 UTC		1	099.2025.32460	200	-200	0.3000,0.5000,0.9000
+/project1/geo_engines/geo_arrow	geo	tdn	project1/geo_engines/geo_arrow.tdn	2026-12-10 21:12:37 UTC		2	099.2025.32460	-200	-1200	0.3000,0.5000,0.9000
+/project1/geo_engines/fill_light	light	tdn	project1/geo_engines/fill_light.tdn	2026-12-10 21:12:37 UTC		1	099.2025.32460	800	200	0.3000,0.5000,0.9000
+/project1/geo_engines/geo_bowstring	geo	tdn	project1/geo_engines/geo_bowstring.tdn	2026-12-10 21:12:37 UTC		2	099.2025.32460	100	-1200	0.3000,0.5000,0.9000
+/project1/geo_engines/light_bow_key	light	tdn	project1/geo_engines/light_bow_key.tdn	2026-12-10 21:12:37 UTC		1	099.2025.32460	-200	800	0.3000,0.5000,0.9000
+/project1/geo_engines/light_bow_rim	light	tdn	project1/geo_engines/light_bow_rim.tdn	2026-12-10 21:12:37 UTC		1	099.2025.32460	-200	400	0.3000,0.5000,0.9000
+/project1/geo_engines/light_bow_fill	light	tdn	project1/geo_engines/light_bow_fill.tdn	2026-12-10 21:12:38 UTC		1	099.2025.32460	-400	600	0.3000,0.5000,0.9000
+/project1/geo_engines/geo_grass_tufts	geo	tdn	project1/geo_engines/geo_grass_tufts.tdn	2026-12-10 21:12:38 UTC		2	099.2025.32460	-600	-1200	0.3000,0.5000,0.9000
+/project1/geo_engines/light_sheep_rim	light	tdn	project1/geo_engines/light_sheep_rim.tdn	2026-12-10 21:12:38 UTC		1	099.2025.32460	400	200	0.3000,0.5000,0.9000
+/project1/geo_engines/light_sheep_sky	light	tdn	project1/geo_engines/light_sheep_sky.tdn	2026-12-10 21:12:38 UTC		1	099.2025.32460	200	-1000	0.3000,0.5000,0.9000
+/project1/geo_engines/light_sheep_sun	light	tdn	project1/geo_engines/light_sheep_sun.tdn	2026-12-10 21:12:38 UTC		1	099.2025.32460	0	-800	0.3000,0.5000,0.9000
+/project1/geo_engines/null_cam_target	null	tdn	project1/geo_engines/null_cam_target.tdn	2026-12-10 21:12:38 UTC		1	099.2025.32460	-200	-400	0.3000,0.5000,0.9000
+/project1/geo_engines/cam_bow_tracking	cam	tdn	project1/geo_engines/cam_bow_tracking.tdn	2026-12-10 21:12:38 UTC		1	099.2025.32460	200	400	0.3000,0.5000,0.9000
+/project1/geo_engines/escher_sanctuary	base	tdn	project1/geo_engines/escher_sanctuary.tdn	2026-12-10 21:12:39 UTC		2	099.2025.32460	1000	-400	0.3000,0.5000,0.9000
+/project1/geo_engines/escher_sanctuary/geo_core	geo	tdn	project1/geo_engines/escher_sanctuary/geo_core.tdn	2026-12-10 21:12:45 UTC		1	099.2025.32460	400	0	0.3000,0.5000,0.9000
+/project1/geo_engines/escher_sanctuary/light_key	light	tdn	project1/geo_engines/escher_sanctuary/light_key.tdn	2026-12-10 21:12:45 UTC		1	099.2025.32460	600	400	0.3000,0.5000,0.9000
+/project1/geo_engines/escher_sanctuary/light_rim	light	tdn	project1/geo_engines/escher_sanctuary/light_rim.tdn	2026-12-10 21:12:46 UTC		1	099.2025.32460	600	0	0.3000,0.5000,0.9000
+/project1/geo_engines/escher_sanctuary/cam_escher	cam	tdn	project1/geo_engines/escher_sanctuary/cam_escher.tdn	2026-12-10 21:12:46 UTC		1	099.2025.32460	600	-200	0.3000,0.5000,0.9000
+/project1/geo_engines/escher_sanctuary/geo_oculus	geo	tdn	project1/geo_engines/escher_sanctuary/geo_oculus.tdn	2026-12-10 21:12:46 UTC		1	099.2025.32460	400	-600	0.3000,0.5000,0.9000
+/project1/geo_engines/escher_sanctuary/geo_stairs	geo	tdn	project1/geo_engines/escher_sanctuary/geo_stairs.tdn	2026-12-10 21:12:46 UTC		1	099.2025.32460	400	200	0.3000,0.5000,0.9000
+/project1/geo_engines/escher_sanctuary/light_fill	light	tdn	project1/geo_engines/escher_sanctuary/light_fill.tdn	2026-12-10 21:12:46 UTC		1	099.2025.32460	600	200	0.3000,0.5000,0.9000
+/project1/geo_engines/escher_sanctuary/geo_astrolabe	geo	tdn	project1/geo_engines/escher_sanctuary/geo_astrolabe.tdn	2026-12-10 21:12:46 UTC		1	099.2025.32460	400	-200	0.3000,0.5000,0.9000
+/project1/geo_engines/escher_sanctuary/sky_starry_night	base	tdn	project1/geo_engines/escher_sanctuary/sky_starry_night.tdn	2026-12-10 21:12:46 UTC		1	099.2025.32460	600	-400	0.3000,0.5000,0.9000
+/project1/geo_engines/escher_sanctuary/geo_wish_crystals	geo	tdn	project1/geo_engines/escher_sanctuary/geo_wish_crystals.tdn	2026-12-10 21:12:46 UTC		2	099.2025.32460	400	-400	0.3000,0.5000,0.9000
+/project1/geo_engines/geo_grassy_field	geo	tdn	project1/geo_engines/geo_grassy_field.tdn	2026-12-10 21:12:39 UTC		2	099.2025.32460	0	-600	0.3000,0.5000,0.9000
+/project1/geo_engines/geo_sheep_shadow	geo	tdn	project1/geo_engines/geo_sheep_shadow.tdn	2026-12-10 21:12:39 UTC		2	099.2025.32460	0	-600	0.3000,0.5000,0.9000
+/project1/hero_studio	base	tdn	project1/hero_studio.tdn	2026-12-10 21:12:29 UTC		2	099.2025.32460	-800	-800	0.3000,0.5000,0.9000
+/project1/hero_studio/cam_pops_ortho	cam	tdn	project1/hero_studio/cam_pops_ortho.tdn	2026-12-10 21:12:39 UTC		1	099.2025.32460	1800	400	0.3000,0.5000,0.9000
+/project1/hero_studio/geo_chladni_pops	geo	tdn	project1/hero_studio/geo_chladni_pops.tdn	2026-12-10 21:12:39 UTC		1	099.2025.32460	1800	600	0.3000,0.5000,0.9000
+/project1/performance	base	tdn	project1/performance.tdn	2026-12-10 22:35:19 UTC		2	099.2025.32460	-200	400	0.3000,0.5000,0.9000
+/project1/performance/scenes	base	tdn	project1/performance/scenes.tdn	2026-12-10 22:35:22 UTC		1	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/fbx_importer/geo_melusina	geo	tdn	project1/fbx_importer/geo_melusina.tdn	2026-12-10 21:12:39 UTC		1	099.2025.32460	600	0	0.3000,0.5000,0.9000
+/project1/lookdev_comp	base	tdn	project1/lookdev_comp.tdn	2026-12-10 21:12:29 UTC		3	099.2025.32460	400	400	0.3000,0.5000,0.9000
+/project1/lookdev_comp/slider_studio	parameter	tdn	project1/lookdev_comp/slider_studio.tdn	2026-12-10 17:28:53 UTC		1	099.2025.32460	-200	-200	0.3000,0.5000,0.9000
+/project1/lookdev_comp/viewer_window	window	tdn	project1/lookdev_comp/viewer_window.tdn	2026-12-10 17:28:53 UTC		1	099.2025.32460	3400	775	0.3000,0.5000,0.9000
+/project1/lookdev_comp/melusina_rings	container	tdn	project1/lookdev_comp/melusina_rings.tdn	2026-12-10 21:12:40 UTC		1	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/film304_suite	base	tdn	project1/film304_suite.tdn	2026-12-10 22:35:19 UTC		2	099.2025.32460	-200	-600	0.3000,0.5000,0.9000
+/project1/river_sanctuary	base	tdn	project1/river_sanctuary.tdn	2026-12-10 22:35:20 UTC		2	099.2025.32460	600	200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/feed	base	tdn	project1/river_sanctuary/feed.tdn	2026-12-10 22:35:23 UTC		3	099.2025.32460	0	-4600	0.3000,0.5000,0.9000
+/project1/river_sanctuary/names	base	tdn	project1/river_sanctuary/names.tdn	2026-12-10 21:12:40 UTC		2	099.2025.32460	2000	-3000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract	base	tdn	project1/river_sanctuary/contract.tdn	2026-12-10 21:12:40 UTC		2	099.2025.32460	2000	-2000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/ts_proof	base	tdn	project1/river_sanctuary/contract/ts_proof.tdn	2026-12-10 21:12:47 UTC		2	099.2025.32460	400	-2800	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/ts_proof/cam1	cam	tdn	project1/river_sanctuary/contract/ts_proof/cam1.tdn	2026-12-10 21:12:50 UTC		1	099.2025.32460	1400	0	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/ts_proof/env1	environment	tdn	project1/river_sanctuary/contract/ts_proof/env1.tdn	2026-12-10 21:12:50 UTC		1	099.2025.32460	1400	-400	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/ts_proof/key1	light	tdn	project1/river_sanctuary/contract/ts_proof/key1.tdn	2026-12-10 21:12:50 UTC		1	099.2025.32460	1400	-200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/ts_proof/geo_torii	geo	tdn	project1/river_sanctuary/contract/ts_proof/geo_torii.tdn	2026-12-10 21:12:51 UTC		1	099.2025.32460	-600	0	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/ts_proof/geo_streetlamp	geo	tdn	project1/river_sanctuary/contract/ts_proof/geo_streetlamp.tdn	2026-12-10 21:12:51 UTC		1	099.2025.32460	-200	0	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/ts_proof/geo_shojiscreen	geo	tdn	project1/river_sanctuary/contract/ts_proof/geo_shojiscreen.tdn	2026-12-10 21:12:51 UTC		1	099.2025.32460	-400	0	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/ts_proof/geo_teabridge002	geo	tdn	project1/river_sanctuary/contract/ts_proof/geo_teabridge002.tdn	2026-12-10 21:12:51 UTC		1	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/ts_proof/geo_buildingblock01	geo	tdn	project1/river_sanctuary/contract/ts_proof/geo_buildingblock01.tdn	2026-12-10 21:12:51 UTC		1	099.2025.32460	200	0	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/ts_proof/geo_buildingblock03	geo	tdn	project1/river_sanctuary/contract/ts_proof/geo_buildingblock03.tdn	2026-12-10 21:12:51 UTC		1	099.2025.32460	400	0	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_heroes__Mesh_008	geo	tdn	project1/river_sanctuary/contract/g_heroes__Mesh_008.tdn	2026-12-10 21:12:47 UTC		1	099.2025.32460	4000	-1400	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_dressing__Mesh_006	geo	tdn	project1/river_sanctuary/contract/g_dressing__Mesh_006.tdn	2026-12-10 21:12:47 UTC		1	099.2025.32460	1600	-800	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_heroes__HERO_obelisk_0	geo	tdn	project1/river_sanctuary/contract/g_heroes__HERO_obelisk_0.tdn	2026-12-10 21:12:47 UTC		1	099.2025.32460	1200	-1400	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_heroes__HERO_moon_gate_0	geo	tdn	project1/river_sanctuary/contract/g_heroes__HERO_moon_gate_0.tdn	2026-12-10 21:12:47 UTC		1	099.2025.32460	800	-1400	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_heroes__HERO_zen_torii_0	geo	tdn	project1/river_sanctuary/contract/g_heroes__HERO_zen_torii_0.tdn	2026-12-10 21:12:47 UTC		1	099.2025.32460	3600	-1400	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_banks__HEROMESH_bank_crag	geo	tdn	project1/river_sanctuary/contract/g_banks__HEROMESH_bank_crag.tdn	2026-12-10 21:12:47 UTC		1	099.2025.32460	0	-200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_heroes__HERO_zen_pagoda_0	geo	tdn	project1/river_sanctuary/contract/g_heroes__HERO_zen_pagoda_0.tdn	2026-12-10 21:12:47 UTC		1	099.2025.32460	2800	-1400	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_heroes__HERO_zen_lantern_0	geo	tdn	project1/river_sanctuary/contract/g_heroes__HERO_zen_lantern_0.tdn	2026-12-10 21:12:47 UTC		1	099.2025.32460	2400	-1400	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_heroes__HERO_boulder_pile_0	geo	tdn	project1/river_sanctuary/contract/g_heroes__HERO_boulder_pile_0.tdn	2026-12-10 21:12:48 UTC		1	099.2025.32460	0	-1400	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_heroes__HERO_chime_pillar_0	geo	tdn	project1/river_sanctuary/contract/g_heroes__HERO_chime_pillar_0.tdn	2026-12-10 21:12:48 UTC		1	099.2025.32460	400	-1400	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_heroes__HERO_oracle_stone_0	geo	tdn	project1/river_sanctuary/contract/g_heroes__HERO_oracle_stone_0.tdn	2026-12-10 21:12:48 UTC		1	099.2025.32460	1600	-1400	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_dressing__HEROMESH_bank_spire	geo	tdn	project1/river_sanctuary/contract/g_dressing__HEROMESH_bank_spire.tdn	2026-12-10 21:12:48 UTC		1	099.2025.32460	0	-800	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_dressing__HERO_chime_pillar_0	geo	tdn	project1/river_sanctuary/contract/g_dressing__HERO_chime_pillar_0.tdn	2026-12-10 21:12:48 UTC		1	099.2025.32460	400	-800	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_dressing__HERO_oracle_stone_0	geo	tdn	project1/river_sanctuary/contract/g_dressing__HERO_oracle_stone_0.tdn	2026-12-10 21:12:48 UTC		1	099.2025.32460	800	-800	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_banks__HEROMESH_bank_spire__v2	geo	tdn	project1/river_sanctuary/contract/g_banks__HEROMESH_bank_spire__v2.tdn	2026-12-10 21:12:48 UTC		1	099.2025.32460	400	-200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_heroes__HERO_zen_stone_garden_0	geo	tdn	project1/river_sanctuary/contract/g_heroes__HERO_zen_stone_garden_0.tdn	2026-12-10 21:12:48 UTC		1	099.2025.32460	3200	-1400	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_heroes__HERO_resonance_crystal_0	geo	tdn	project1/river_sanctuary/contract/g_heroes__HERO_resonance_crystal_0.tdn	2026-12-10 21:12:48 UTC		1	099.2025.32460	2000	-1400	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_dressing__HERO_processional_mark_0	geo	tdn	project1/river_sanctuary/contract/g_dressing__HERO_processional_mark_0.tdn	2026-12-10 21:12:49 UTC		1	099.2025.32460	1200	-800	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Dry_01_Mesh	geo	tdn	project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Dry_01_Mesh.tdn	2026-12-10 21:12:49 UTC		1	099.2025.32460	800	-2000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Note_01_Mesh	geo	tdn	project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Note_01_Mesh.tdn	2026-12-10 21:12:49 UTC		1	099.2025.32460	1200	-2000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Reed_01_Mesh	geo	tdn	project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Reed_01_Mesh.tdn	2026-12-10 21:12:49 UTC		1	099.2025.32460	1600	-2000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Tuft_01_Mesh	geo	tdn	project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Tuft_01_Mesh.tdn	2026-12-10 21:12:49 UTC		1	099.2025.32460	2000	-2000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Bloom_01_Mesh	geo	tdn	project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Bloom_01_Mesh.tdn	2026-12-10 21:12:49 UTC		1	099.2025.32460	0	-2000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Clover_01_Mesh	geo	tdn	project1/river_sanctuary/contract/g_meadow__SM_Melodia_Grass_Clover_01_Mesh.tdn	2026-12-10 21:12:49 UTC		1	099.2025.32460	400	-2000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/geo_flora	geo	tdn	project1/river_sanctuary/geo_flora.tdn	2026-12-10 21:12:40 UTC		1	099.2025.32460	800	1000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/geo_water	geo	tdn	project1/river_sanctuary/geo_water.tdn	2026-12-10 21:12:40 UTC		1	099.2025.32460	600	1000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/light_env	environment	tdn	project1/river_sanctuary/light_env.tdn	2026-12-10 21:12:40 UTC		1	099.2025.32460	0	200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/light_rim	light	tdn	project1/river_sanctuary/light_rim.tdn	2026-12-10 21:12:40 UTC		1	099.2025.32460	800	200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/light_sky	light	tdn	project1/river_sanctuary/light_sky.tdn	2026-12-10 21:12:41 UTC		1	099.2025.32460	400	200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/light_sun	light	tdn	project1/river_sanctuary/light_sun.tdn	2026-12-10 21:12:41 UTC		1	099.2025.32460	200	200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/cam_topdown	cam	tdn	project1/river_sanctuary/cam_topdown.tdn	2026-12-10 21:12:41 UTC		1	099.2025.32460	200	-200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/geo_boulders	geo	tdn	project1/river_sanctuary/geo_boulders.tdn	2026-12-10 21:12:41 UTC		1	099.2025.32460	200	1000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/geo_dressing	geo	tdn	project1/river_sanctuary/geo_dressing.tdn	2026-12-10 21:12:41 UTC		1	099.2025.32460	1000	1000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/geo_ornament	geo	tdn	project1/river_sanctuary/geo_ornament.tdn	2026-12-10 21:12:41 UTC		1	099.2025.32460	1400	1000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/geo_riverbed	geo	tdn	project1/river_sanctuary/geo_riverbed.tdn	2026-12-10 21:12:41 UTC		1	099.2025.32460	0	1000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/geo_terraces	geo	tdn	project1/river_sanctuary/geo_terraces.tdn	2026-12-10 21:12:41 UTC		1	099.2025.32460	400	1000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/cam_moon_gate	cam	tdn	project1/river_sanctuary/cam_moon_gate.tdn	2026-12-10 21:12:42 UTC		1	099.2025.32460	-400	-200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/cam_panoramic	cam	tdn	project1/river_sanctuary/cam_panoramic.tdn	2026-12-10 21:12:42 UTC		1	099.2025.32460	0	-200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/geo_structures	geo	tdn	project1/river_sanctuary/geo_structures.tdn	2026-12-10 21:12:42 UTC		1	099.2025.32460	1200	1000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/light_dwell_spot	light	tdn	project1/river_sanctuary/light_dwell_spot.tdn	2026-12-10 21:12:42 UTC		1	099.2025.32460	600	200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/cam_orbit_inspect	cam	tdn	project1/river_sanctuary/cam_orbit_inspect.tdn	2026-12-10 21:12:42 UTC		1	099.2025.32460	400	-200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/geo_floating_pads	geo	tdn	project1/river_sanctuary/geo_floating_pads.tdn	2026-12-10 21:12:42 UTC		2	099.2025.32460	1800	1000	0.3000,0.5000,0.9000
+/project1/river_sanctuary/cam_pagoda_reverse	cam	tdn	project1/river_sanctuary/cam_pagoda_reverse.tdn	2026-12-10 21:12:42 UTC		1	099.2025.32460	-600	-200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/cam_waterline_macro	cam	tdn	project1/river_sanctuary/cam_waterline_macro.tdn	2026-12-10 21:12:43 UTC		1	099.2025.32460	-200	-200	0.3000,0.5000,0.9000
+/project1/river_sanctuary/geo_floating_blooms	geo	tdn	project1/river_sanctuary/geo_floating_blooms.tdn	2026-12-10 21:12:43 UTC		2	099.2025.32460	1600	1000	0.3000,0.5000,0.9000
+/project1/win_live_tracking	window	tdn	project1/win_live_tracking.tdn	2026-12-10 17:29:02 UTC		1	099.2025.32460	800	1000	0.3000,0.5000,0.9000
+/project1/webcam_room_chroma	base	tdn	project1/webcam_room_chroma.tdn	2026-12-10 21:12:30 UTC		1	099.2025.32460	-1600	200	0.3000,0.5000,0.9000
+/project1/cymatics_aaa_showcase	base	tdn	project1/cymatics_aaa_showcase.tdn	2026-12-10 21:12:30 UTC		3	099.2025.32460	-1000	-800	0.3000,0.5000,0.9000
+/studio_ui/rail	container	tdn	studio_ui/rail.tdn	2026-12-10 21:12:30 UTC		2	099.2025.32460	0	200	0.3000,0.5000,0.9000
+/studio_ui/rail/title	text	tdn	studio_ui/rail/title.tdn	2026-12-10 17:29:02 UTC		1	099.2025.32460	0	400	0.3000,0.5000,0.9000
+/studio_ui/rail/subtitle	text	tdn	studio_ui/rail/subtitle.tdn	2026-12-10 17:29:03 UTC		1	099.2025.32460	200	400	0.3000,0.5000,0.9000
+/studio_ui/params	parameter	tdn	studio_ui/params.tdn	2026-12-10 17:29:03 UTC		1	099.2025.32460	800	200	0.3000,0.5000,0.9000
+/studio_ui/preview	container	tdn	studio_ui/preview.tdn	2026-12-10 17:29:03 UTC		1	099.2025.32460	200	200	0.3000,0.5000,0.9000
+/studio_ui/hero_bar	container	tdn	studio_ui/hero_bar.tdn	2026-12-10 21:12:30 UTC		1	099.2025.32460	600	200	0.3000,0.5000,0.9000
+/studio_ui/quick_bar	container	tdn	studio_ui/quick_bar.tdn	2026-12-10 21:12:30 UTC		2	099.2025.32460	400	200	0.3000,0.5000,0.9000
+/studio_ui/quick_bar/q_view	parameter	tdn	studio_ui/quick_bar/q_view.tdn	2026-12-10 17:29:03 UTC		1	099.2025.32460	800	200	0.3000,0.5000,0.9000
+/studio_ui/quick_bar/q_wipe	parameter	tdn	studio_ui/quick_bar/q_wipe.tdn	2026-12-10 17:29:03 UTC		1	099.2025.32460	1000	200	0.3000,0.5000,0.9000
+/studio_ui/quick_bar/q_export	parameter	tdn	studio_ui/quick_bar/q_export.tdn	2026-12-10 17:29:04 UTC		1	099.2025.32460	1400	200	0.3000,0.5000,0.9000
+/studio_ui/quick_bar/q_preset	parameter	tdn	studio_ui/quick_bar/q_preset.tdn	2026-12-10 17:29:04 UTC		1	099.2025.32460	1200	200	0.3000,0.5000,0.9000
+/studio_ui/status_bar	text	tdn	studio_ui/status_bar.tdn	2026-12-10 17:29:04 UTC		1	099.2025.32460	1000	200	0.3000,0.5000,0.9000
+/studio_ui/hero_tune_panel	container	tdn	studio_ui/hero_tune_panel.tdn	2026-12-10 21:12:31 UTC		2	099.2025.32460	600	0	0.3000,0.5000,0.9000
+/studio_ui/hero_tune_panel/tune_header	text	tdn	studio_ui/hero_tune_panel/tune_header.tdn	2026-12-10 17:29:04 UTC		1	099.2025.32460	0	200	0.3000,0.5000,0.9000
+/cam_window	window	tdn	cam_window.tdn	2026-12-10 17:29:04 UTC		1	099.2025.32460	800	0	0.3000,0.5000,0.9000
+/performance	base	tdn	performance.tdn	2026-12-10 21:12:23 UTC		2	099.2025.32460	-600	0	0.3000,0.5000,0.9000
+/performance/scenes	base	tdn	performance/scenes.tdn	2026-12-10 21:12:31 UTC		2	099.2025.32460	200	0	0.3000,0.5000,0.9000
+/performance/scenes/chladni_fleece	base	tdn	performance/scenes/chladni_fleece.tdn	2026-12-10 21:12:43 UTC		2	099.2025.32460	200	0	0.3000,0.5000,0.9000
+/render_window	window	tdn	render_window.tdn	2026-12-10 17:29:05 UTC		1	099.2025.32460	625	0	0.3000,0.5000,0.9000
+/win_studio_ui	window	tdn	win_studio_ui.tdn	2026-12-10 17:29:05 UTC		1	099.2025.32460	400	-400	0.3000,0.5000,0.9000
+/mel_cel_window	window	tdn	mel_cel_window.tdn	2026-12-10 17:29:05 UTC		1	099.2025.32460	0	0	0.3000,0.5000,0.9000
+/studio_ui/tab_exec	panelexec	py	studio_ui/tab_exec.py	2026-12-10 17:29:06 UTC				0	0	0.9000,0.3000,0.4000
+/studio_ui/status_bar_callbacks	text	py	studio_ui/status_bar_callbacks.py	2026-12-10 17:29:06 UTC				200	0	0.9000,0.3000,0.4000
+/studio_ui/rail/title_callbacks	text	py	studio_ui/rail/title_callbacks.py	2026-12-10 17:29:06 UTC				0	280	0.9000,0.3000,0.4000
+/studio_ui/rail/subtitle_callbacks	text	py	studio_ui/rail/subtitle_callbacks.py	2026-12-10 17:29:06 UTC				200	280	0.9000,0.3000,0.4000
+/studio_ui/quick_bar/quick_export_exec	panelexec	py	studio_ui/quick_bar/quick_export_exec.py	2026-12-10 17:29:06 UTC				1600	200	0.9000,0.3000,0.4000
+/studio_ui/hero_tune_panel/tune_header_callbacks	text	py	studio_ui/hero_tune_panel/tune_header_callbacks.py	2026-12-10 17:29:06 UTC				0	40	0.9000,0.3000,0.4000
+/studio_ui/hero_tune_panel/reset_pe	panelexec	py	studio_ui/hero_tune_panel/reset_pe.py	2026-12-10 17:29:06 UTC				1200	0	0.9000,0.3000,0.4000
+/startup_manager	execute	py	startup_manager.py	2026-12-10 17:29:06 UTC				1000	0	0.9000,0.3000,0.4000
+/project1/water_vfx_stack/shd_water_mask	text	py	project1/water_vfx_stack/shd_water_mask.py	2026-12-10 17:29:06 UTC				-200	-200	0.9000,0.3000,0.4000
+/project1/water_vfx_stack/shd_water_field	text	py	project1/water_vfx_stack/shd_water_field.py	2026-12-10 17:29:06 UTC				-200	200	0.9000,0.3000,0.4000
+/project1/water_vfx_stack/shd_water_composite	text	py	project1/water_vfx_stack/shd_water_composite.py	2026-12-10 17:29:06 UTC				200	600	0.9000,0.3000,0.4000
+/project1/water_vfx_stack/pass_water_mask_pixel	text	glsl	project1/water_vfx_stack/pass_water_mask_pixel.glsl	2026-12-10 17:29:06 UTC				-200	-520	0.9000,0.3000,0.4000
+/project1/water_vfx_stack/pass_water_mask_compute	text	glsl	project1/water_vfx_stack/pass_water_mask_compute.glsl	2026-12-10 17:29:06 UTC				-200	-520	0.9000,0.3000,0.4000
+/project1/water_vfx_stack/pass_water_field_pixel	text	glsl	project1/water_vfx_stack/pass_water_field_pixel.glsl	2026-12-10 17:29:06 UTC				-200	-120	0.9000,0.3000,0.4000
+/project1/water_vfx_stack/pass_water_field_compute	text	glsl	project1/water_vfx_stack/pass_water_field_compute.glsl	2026-12-10 17:29:06 UTC				-200	-120	0.9000,0.3000,0.4000
+/project1/water_vfx_stack/pass_water_composite_pixel	text	glsl	project1/water_vfx_stack/pass_water_composite_pixel.glsl	2026-12-10 17:29:06 UTC				200	280	0.9000,0.3000,0.4000
+/project1/water_vfx_stack/pass_water_composite_compute	text	glsl	project1/water_vfx_stack/pass_water_composite_compute.glsl	2026-12-10 17:29:06 UTC				200	280	0.9000,0.3000,0.4000
+/project1/water_vfx/glsl_toon_lights_pixel	text	py	project1/water_vfx/glsl_toon_lights_pixel.py	2026-12-10 17:29:06 UTC				-600	-800	0.9000,0.3000,0.4000
+/project1/water_vfx/glsl_toon_lights_compute	text	glsl	project1/water_vfx/glsl_toon_lights_compute.glsl	2026-12-10 17:29:06 UTC				-875	-920	0.9000,0.3000,0.4000
+/project1/water_vfx/fog_radial_keys	table	tsv	project1/water_vfx/fog_radial_keys.tsv	2026-12-10 17:29:06 UTC				1200	280	0.9000,0.3000,0.4000
+/project1/water_vfx/depth_absorb_ramp_keys	table	tsv	project1/water_vfx/depth_absorb_ramp_keys.tsv	2026-12-10 17:29:07 UTC				1000	-120	0.9000,0.3000,0.4000
+/project1/water_post_apply/shd_water_post	text	py	project1/water_post_apply/shd_water_post.py	2026-12-10 17:29:07 UTC				0	400	0.9000,0.3000,0.4000
+/project1/water_post_apply/pass_water_post_pixel	text	glsl	project1/water_post_apply/pass_water_post_pixel.glsl	2026-12-10 17:29:07 UTC				0	80	0.9000,0.3000,0.4000
+/project1/water_post_apply/pass_water_post_compute	text	glsl	project1/water_post_apply/pass_water_post_compute.glsl	2026-12-10 17:29:07 UTC				0	80	0.9000,0.3000,0.4000
+/project1/starfield/neb_ramp_keys	table	tsv	project1/starfield/neb_ramp_keys.tsv	2026-12-10 17:29:07 UTC				-800	-120	0.9000,0.3000,0.4000
+/project1/spout_heartbeat	execute	py	project1/spout_heartbeat.py	2026-12-10 17:29:07 UTC				1375	100	0.9000,0.3000,0.4000
+/project1/source_ingest/source_helper	text	py	project1/source_ingest/source_helper.py	2026-12-10 17:29:07 UTC				200	-400	0.9000,0.3000,0.4000
+/project1/source_ingest/shd_plate_norm	text	py	project1/source_ingest/shd_plate_norm.py	2026-12-10 17:29:07 UTC				-200	600	0.9000,0.3000,0.4000
+/project1/source_ingest/shd_depth_normalize	text	glsl	project1/source_ingest/shd_depth_normalize.glsl	2026-12-10 17:29:07 UTC				0	200	0.9000,0.3000,0.4000
+/project1/source_ingest/shd_chroma_comp	text	glsl	project1/source_ingest/shd_chroma_comp.glsl	2026-12-10 17:29:07 UTC				0	0	0.9000,0.3000,0.4000
+/project1/source_ingest/pass_plate_norm_pixel	text	glsl	project1/source_ingest/pass_plate_norm_pixel.glsl	2026-12-10 17:29:07 UTC				-200	280	0.9000,0.3000,0.4000
+/project1/source_ingest/pass_plate_norm_compute	text	glsl	project1/source_ingest/pass_plate_norm_compute.glsl	2026-12-10 17:29:07 UTC				-200	280	0.9000,0.3000,0.4000
+/project1/source_ingest/pass_depth_normalize_pixel	text	glsl	project1/source_ingest/pass_depth_normalize_pixel.glsl	2026-12-10 17:29:07 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/source_ingest/pass_depth_normalize_compute	text	glsl	project1/source_ingest/pass_depth_normalize_compute.glsl	2026-12-10 17:29:07 UTC				320	-120	0.9000,0.3000,0.4000
+/project1/source_ingest/pass_chroma_comp_pixel	text	glsl	project1/source_ingest/pass_chroma_comp_pixel.glsl	2026-12-10 17:29:07 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/source_ingest/pass_chroma_comp_compute	text	glsl	project1/source_ingest/pass_chroma_comp_compute.glsl	2026-12-10 17:29:07 UTC				320	-120	0.9000,0.3000,0.4000
+/project1/source_ingest/offline_fallback_keys	table	tsv	project1/source_ingest/offline_fallback_keys.tsv	2026-12-10 17:29:07 UTC				-600	480	0.9000,0.3000,0.4000
+/project1/shaders/cel_shading_vertex	text	py	project1/shaders/cel_shading_vertex.py	2026-12-10 17:29:07 UTC				-400	-400	0.9000,0.3000,0.4000
+/project1/shaders/cel_shading_pixel	text	py	project1/shaders/cel_shading_pixel.py	2026-12-10 17:29:07 UTC				-200	-400	0.9000,0.3000,0.4000
+/project1/shaders/cel_shading_mat_vertex	text	glsl	project1/shaders/cel_shading_mat_vertex.glsl	2026-12-10 17:29:07 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/shaders/cel_shading_mat_pixel	text	glsl	project1/shaders/cel_shading_mat_pixel.glsl	2026-12-10 17:29:07 UTC				160	-120	0.9000,0.3000,0.4000
+/project1/scenes/scene_list	table	tsv	project1/scenes/scene_list.tsv	2026-12-10 17:29:07 UTC				200	400	0.9000,0.3000,0.4000
+/project1/scenes/scene_composer	text	py	project1/scenes/scene_composer.py	2026-12-10 17:29:07 UTC				-200	400	0.9000,0.3000,0.4000
+/project1/scenes/poitou_dawn_template/bg_atmosphere_keys	table	tsv	project1/scenes/poitou_dawn_template/bg_atmosphere_keys.tsv	2026-12-10 17:29:07 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/river_sanctuary/toon_stylize_px	text	py	project1/river_sanctuary/toon_stylize_px.py	2026-12-10 17:29:07 UTC				1200	-3600	0.9000,0.3000,0.4000
+/project1/river_sanctuary/toon_stylize_pixel	text	glsl	project1/river_sanctuary/toon_stylize_pixel.glsl	2026-12-10 17:29:07 UTC				1600	-3520	0.9000,0.3000,0.4000
+/project1/river_sanctuary/toon_stylize_compute	text	glsl	project1/river_sanctuary/toon_stylize_compute.glsl	2026-12-10 17:29:07 UTC				1450	-3520	0.9000,0.3000,0.4000
+/project1/river_sanctuary/table_donors	table	tsv	project1/river_sanctuary/table_donors.tsv	2026-12-10 17:29:07 UTC				0	-1100	0.9000,0.3000,0.4000
+/project1/river_sanctuary/table_bg_keys	table	tsv	project1/river_sanctuary/table_bg_keys.tsv	2026-12-10 17:29:07 UTC				1000	300	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/stream_tbl	table	tsv	project1/river_sanctuary/names/stream_tbl.tsv	2026-12-10 17:29:07 UTC				3000	1600	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/pg7	text	py	project1/river_sanctuary/names/pg7.py	2026-12-10 17:29:07 UTC				1400	1800	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/pg6	text	py	project1/river_sanctuary/names/pg6.py	2026-12-10 17:29:07 UTC				1200	1800	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/pg5	text	py	project1/river_sanctuary/names/pg5.py	2026-12-10 17:29:07 UTC				1000	1800	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/pg4	text	py	project1/river_sanctuary/names/pg4.py	2026-12-10 17:29:07 UTC				800	1800	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/pg3	text	py	project1/river_sanctuary/names/pg3.py	2026-12-10 17:29:07 UTC				600	1800	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/pg2	text	py	project1/river_sanctuary/names/pg2.py	2026-12-10 17:29:07 UTC				400	1800	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/pg1	text	py	project1/river_sanctuary/names/pg1.py	2026-12-10 17:29:07 UTC				200	1800	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/pg0	text	py	project1/river_sanctuary/names/pg0.py	2026-12-10 17:29:07 UTC				0	1800	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/path_cb	text	py	project1/river_sanctuary/names/path_cb.py	2026-12-10 17:29:07 UTC				-600	-2400	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/names_glsl	text	py	project1/river_sanctuary/names/names_glsl.py	2026-12-10 17:29:07 UTC				0	200	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/names_gl_pixel	text	glsl	project1/river_sanctuary/names/names_gl_pixel.glsl	2026-12-10 17:29:07 UTC				400	80	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/names_gl_compute	text	glsl	project1/river_sanctuary/names/names_gl_compute.glsl	2026-12-10 17:29:07 UTC				550	80	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/names	table	tsv	project1/river_sanctuary/names/names.tsv	2026-12-10 17:29:07 UTC				0	2200	0.9000,0.3000,0.4000
+/project1/river_sanctuary/names/meta	table	tsv	project1/river_sanctuary/names/meta.tsv	2026-12-10 17:29:07 UTC				3000	1800	0.9000,0.3000,0.4000
+/project1/river_sanctuary/geo_floating_pads/chop_drift_pads_callbacks	text	py	project1/river_sanctuary/geo_floating_pads/chop_drift_pads_callbacks.py	2026-12-10 17:29:07 UTC				200	-200	0.9000,0.3000,0.4000
+/project1/river_sanctuary/geo_floating_blooms/chop_drift_blooms_callbacks	text	py	project1/river_sanctuary/geo_floating_blooms/chop_drift_blooms_callbacks.py	2026-12-10 17:29:07 UTC				200	-200	0.9000,0.3000,0.4000
+/project1/river_sanctuary/feed/wc_cb	text	py	project1/river_sanctuary/feed/wc_cb.py	2026-12-10 17:29:07 UTC				200	-200	0.9000,0.3000,0.4000
+/project1/river_sanctuary/feed/status	table	tsv	project1/river_sanctuary/feed/status.tsv	2026-12-10 17:29:07 UTC				200	0	0.9000,0.3000,0.4000
+/project1/river_sanctuary/feed/logic	text	py	project1/river_sanctuary/feed/logic.py	2026-12-10 17:29:07 UTC				400	0	0.9000,0.3000,0.4000
+/project1/river_sanctuary/feed/exec	execute	py	project1/river_sanctuary/feed/exec.py	2026-12-10 17:29:07 UTC				400	-200	0.9000,0.3000,0.4000
+/project1/river_sanctuary/feed/cfg	table	tsv	project1/river_sanctuary/feed/cfg.tsv	2026-12-10 17:29:07 UTC				0	0	0.9000,0.3000,0.4000
+/project1/river_sanctuary/dat_sky_keys	table	tsv	project1/river_sanctuary/dat_sky_keys.tsv	2026-12-10 17:29:07 UTC				-400	200	0.9000,0.3000,0.4000
+/project1/river_sanctuary/dat_env_keys	table	tsv	project1/river_sanctuary/dat_env_keys.tsv	2026-12-10 17:29:07 UTC				-200	300	0.9000,0.3000,0.4000
+/project1/river_sanctuary/contract/ts_status	table	tsv	project1/river_sanctuary/contract/ts_status.tsv	2026-12-10 17:29:07 UTC				-600	-3000	0.9000,0.3000,0.4000
+/project1/river_sanctuary/contract/ts_proof/bg1_keys	table	tsv	project1/river_sanctuary/contract/ts_proof/bg1_keys.tsv	2026-12-10 17:29:07 UTC				1800	-520	0.9000,0.3000,0.4000
+/project1/river_sanctuary/contract/loader	text	py	project1/river_sanctuary/contract/loader.py	2026-12-10 17:29:07 UTC				-600	0	0.9000,0.3000,0.4000
+/project1/river_sanctuary/contract/ch_callbacks	text	py	project1/river_sanctuary/contract/ch_callbacks.py	2026-12-10 17:29:07 UTC				-600	-200	0.9000,0.3000,0.4000
+/project1/portfolio_delivery/shd_quad_breakdown	text	py	project1/portfolio_delivery/shd_quad_breakdown.py	2026-12-10 17:29:07 UTC				0	400	0.9000,0.3000,0.4000
+/project1/portfolio_delivery/shd_ab_wipe	text	py	project1/portfolio_delivery/shd_ab_wipe.py	2026-12-10 17:29:07 UTC				0	800	0.9000,0.3000,0.4000
+/project1/portfolio_delivery/preset_manager	text	py	project1/portfolio_delivery/preset_manager.py	2026-12-10 17:29:07 UTC				-400	800	0.9000,0.3000,0.4000
+/project1/portfolio_delivery/pass_quad_breakdown_pixel	text	glsl	project1/portfolio_delivery/pass_quad_breakdown_pixel.glsl	2026-12-10 17:29:08 UTC				0	80	0.9000,0.3000,0.4000
+/project1/portfolio_delivery/pass_quad_breakdown_compute	text	glsl	project1/portfolio_delivery/pass_quad_breakdown_compute.glsl	2026-12-10 17:29:08 UTC				0	80	0.9000,0.3000,0.4000
+/project1/portfolio_delivery/pass_ab_wipe_pixel	text	glsl	project1/portfolio_delivery/pass_ab_wipe_pixel.glsl	2026-12-10 17:29:08 UTC				0	480	0.9000,0.3000,0.4000
+/project1/portfolio_delivery/pass_ab_wipe_compute	text	glsl	project1/portfolio_delivery/pass_ab_wipe_compute.glsl	2026-12-10 17:29:08 UTC				0	480	0.9000,0.3000,0.4000
+/project1/portfolio_delivery/exec_preset_master	parexec	py	project1/portfolio_delivery/exec_preset_master.py	2026-12-10 17:29:08 UTC				1600	-400	0.9000,0.3000,0.4000
+/project1/portfolio_delivery/delivery_exporter	text	py	project1/portfolio_delivery/delivery_exporter.py	2026-12-10 17:29:08 UTC				-200	800	0.9000,0.3000,0.4000
+/project1/performance/scenes/world_field/field_generator_pixel	text	glsl	project1/performance/scenes/world_field/field_generator_pixel.glsl	2026-12-10 17:29:08 UTC				-200	80	0.9000,0.3000,0.4000
+/project1/performance/scenes/world_field/field_generator_compute	text	glsl	project1/performance/scenes/world_field/field_generator_compute.glsl	2026-12-10 17:29:08 UTC				-350	80	0.9000,0.3000,0.4000
+/project1/performance/scenes/world_field/debug_split_pixel	text	glsl	project1/performance/scenes/world_field/debug_split_pixel.glsl	2026-12-10 17:29:08 UTC				-200	-520	0.9000,0.3000,0.4000
+/project1/performance/scenes/world_field/debug_split_compute	text	glsl	project1/performance/scenes/world_field/debug_split_compute.glsl	2026-12-10 17:29:08 UTC				-350	-520	0.9000,0.3000,0.4000
+/project1/performance/scenes/world_field/beauty_comp_pixel	text	glsl	project1/performance/scenes/world_field/beauty_comp_pixel.glsl	2026-12-10 17:29:08 UTC				-200	-120	0.9000,0.3000,0.4000
+/project1/performance/scenes/world_field/beauty_comp_compute	text	glsl	project1/performance/scenes/world_field/beauty_comp_compute.glsl	2026-12-10 17:29:08 UTC				-350	-120	0.9000,0.3000,0.4000
+/project1/performance/arrow_launch_bubbles/script_water_globules_callbacks	text	py	project1/performance/arrow_launch_bubbles/script_water_globules_callbacks.py	2026-12-10 17:29:08 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/osc/script_touchosc_dispatcher	text	py	project1/osc/script_touchosc_dispatcher.py	2026-12-10 17:29:08 UTC				400	-400	0.9000,0.3000,0.4000
+/project1/osc/dat_touchosc_callbacks	text	py	project1/osc/dat_touchosc_callbacks.py	2026-12-10 17:29:08 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/shd_starlight_glint	text	py	project1/nikki_film_comp/shd_starlight_glint.py	2026-12-10 17:29:08 UTC				400	800	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/shd_organza_chiffon	text	py	project1/nikki_film_comp/shd_organza_chiffon.py	2026-12-10 17:29:08 UTC				-200	800	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/shd_nikki_pastel_grade	text	py	project1/nikki_film_comp/shd_nikki_pastel_grade.py	2026-12-10 17:29:08 UTC				1200	600	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/shd_miracle_resonance	text	py	project1/nikki_film_comp/shd_miracle_resonance.py	2026-12-10 17:29:08 UTC				800	800	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/shd_kira_sparkles	text	py	project1/nikki_film_comp/shd_kira_sparkles.py	2026-12-10 17:29:08 UTC				1000	0	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/shd_iridescent_velvet	text	py	project1/nikki_film_comp/shd_iridescent_velvet.py	2026-12-10 17:29:08 UTC				0	800	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/shd_heart_bokeh	text	py	project1/nikki_film_comp/shd_heart_bokeh.py	2026-12-10 17:29:08 UTC				1000	600	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/shd_fairy_hearts	text	py	project1/nikki_film_comp/shd_fairy_hearts.py	2026-12-10 17:29:08 UTC				1200	0	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/shd_fairy_dust	text	py	project1/nikki_film_comp/shd_fairy_dust.py	2026-12-10 17:29:08 UTC				600	800	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/shd_blue_noise_dither	text	py	project1/nikki_film_comp/shd_blue_noise_dither.py	2026-12-10 17:29:08 UTC				-400	600	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/shd_astral_constellation	text	py	project1/nikki_film_comp/shd_astral_constellation.py	2026-12-10 17:29:08 UTC				200	800	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_24_FLOATING_HEARTS_pixel	text	glsl	project1/nikki_film_comp/PASS_24_FLOATING_HEARTS_pixel.glsl	2026-12-10 17:29:08 UTC				1200	-320	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_24_FLOATING_HEARTS_compute	text	glsl	project1/nikki_film_comp/PASS_24_FLOATING_HEARTS_compute.glsl	2026-12-10 17:29:08 UTC				1200	-320	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_22_KIRA_SPARKLES_pixel	text	glsl	project1/nikki_film_comp/PASS_22_KIRA_SPARKLES_pixel.glsl	2026-12-10 17:29:08 UTC				1000	-320	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_22_KIRA_SPARKLES_compute	text	glsl	project1/nikki_film_comp/PASS_22_KIRA_SPARKLES_compute.glsl	2026-12-10 17:29:08 UTC				1000	-320	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_21_HEART_BOKEH_pixel	text	glsl	project1/nikki_film_comp/PASS_21_HEART_BOKEH_pixel.glsl	2026-12-10 17:29:08 UTC				1000	280	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_21_HEART_BOKEH_compute	text	glsl	project1/nikki_film_comp/PASS_21_HEART_BOKEH_compute.glsl	2026-12-10 17:29:08 UTC				1000	280	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_20_MIRACLE_RESONANCE_pixel	text	glsl	project1/nikki_film_comp/PASS_20_MIRACLE_RESONANCE_pixel.glsl	2026-12-10 17:29:08 UTC				800	480	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_20_MIRACLE_RESONANCE_compute	text	glsl	project1/nikki_film_comp/PASS_20_MIRACLE_RESONANCE_compute.glsl	2026-12-10 17:29:08 UTC				800	480	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_19_ASTRAL_CONSTELLATION_pixel	text	glsl	project1/nikki_film_comp/PASS_19_ASTRAL_CONSTELLATION_pixel.glsl	2026-12-10 17:29:08 UTC				200	480	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_19_ASTRAL_CONSTELLATION_compute	text	glsl	project1/nikki_film_comp/PASS_19_ASTRAL_CONSTELLATION_compute.glsl	2026-12-10 17:29:08 UTC				200	480	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_18_ORGANZA_CHIFFON_pixel	text	glsl	project1/nikki_film_comp/PASS_18_ORGANZA_CHIFFON_pixel.glsl	2026-12-10 17:29:08 UTC				-200	480	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_18_ORGANZA_CHIFFON_compute	text	glsl	project1/nikki_film_comp/PASS_18_ORGANZA_CHIFFON_compute.glsl	2026-12-10 17:29:08 UTC				-200	480	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_17_FAIRY_DUST_BOKEH_pixel	text	glsl	project1/nikki_film_comp/PASS_17_FAIRY_DUST_BOKEH_pixel.glsl	2026-12-10 17:29:08 UTC				600	480	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_17_FAIRY_DUST_BOKEH_compute	text	glsl	project1/nikki_film_comp/PASS_17_FAIRY_DUST_BOKEH_compute.glsl	2026-12-10 17:29:08 UTC				600	480	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_16_STARLIGHT_ANAMORPHIC_GLINT_pixel	text	glsl	project1/nikki_film_comp/PASS_16_STARLIGHT_ANAMORPHIC_GLINT_pixel.glsl	2026-12-10 17:29:08 UTC				400	480	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_16_STARLIGHT_ANAMORPHIC_GLINT_compute	text	glsl	project1/nikki_film_comp/PASS_16_STARLIGHT_ANAMORPHIC_GLINT_compute.glsl	2026-12-10 17:29:08 UTC				400	480	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_15_BLUE_NOISE_ANIME_DITHER_pixel	text	glsl	project1/nikki_film_comp/PASS_15_BLUE_NOISE_ANIME_DITHER_pixel.glsl	2026-12-10 17:29:08 UTC				-400	280	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_15_BLUE_NOISE_ANIME_DITHER_compute	text	glsl	project1/nikki_film_comp/PASS_15_BLUE_NOISE_ANIME_DITHER_compute.glsl	2026-12-10 17:29:08 UTC				-400	280	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_14_IRIDESCENT_VELVET_pixel	text	glsl	project1/nikki_film_comp/PASS_14_IRIDESCENT_VELVET_pixel.glsl	2026-12-10 17:29:08 UTC				0	480	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/PASS_14_IRIDESCENT_VELVET_compute	text	glsl	project1/nikki_film_comp/PASS_14_IRIDESCENT_VELVET_compute.glsl	2026-12-10 17:29:09 UTC				0	480	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/GRADE_NIKKI_PASTEL_pixel	text	glsl	project1/nikki_film_comp/GRADE_NIKKI_PASTEL_pixel.glsl	2026-12-10 17:29:09 UTC				1200	280	0.9000,0.3000,0.4000
+/project1/nikki_film_comp/GRADE_NIKKI_PASTEL_compute	text	glsl	project1/nikki_film_comp/GRADE_NIKKI_PASTEL_compute.glsl	2026-12-10 17:29:09 UTC				1200	280	0.9000,0.3000,0.4000
+/project1/lookdev_comp/wipe_ramp_keys	table	tsv	project1/lookdev_comp/wipe_ramp_keys.tsv	2026-12-10 17:29:09 UTC				1800	-200	0.9000,0.3000,0.4000
+/project1/lookdev_comp/wipe_keys	table	tsv	project1/lookdev_comp/wipe_keys.tsv	2026-12-10 17:29:09 UTC				1800	200	0.9000,0.3000,0.4000
+/project1/lookdev_comp/viewer_paths	text	py	project1/lookdev_comp/viewer_paths.py	2026-12-10 17:29:09 UTC				3200	200	0.9000,0.3000,0.4000
+/project1/lookdev_comp/studio_ctl	parexec	py	project1/lookdev_comp/studio_ctl.py	2026-12-10 17:29:09 UTC				3200	600	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_starlight_glint	text	py	project1/lookdev_comp/shd_starlight_glint.py	2026-12-10 17:29:09 UTC				1800	-1400	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_rim_kicker	text	py	project1/lookdev_comp/shd_rim_kicker.py	2026-12-10 17:29:09 UTC				-200	-400	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_quad_director_scope	text	py	project1/lookdev_comp/shd_quad_director_scope.py	2026-12-10 17:29:09 UTC				2600	-1000	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_performer_key	text	py	project1/lookdev_comp/shd_performer_key.py	2026-12-10 17:29:09 UTC				100	300	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_organza_chiffon	text	py	project1/lookdev_comp/shd_organza_chiffon.py	2026-12-10 17:29:09 UTC				1400	-2200	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_nikki_pastel_grade	text	py	project1/lookdev_comp/shd_nikki_pastel_grade.py	2026-12-10 17:29:09 UTC				2200	-1400	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_miracle_resonance	text	py	project1/lookdev_comp/shd_miracle_resonance.py	2026-12-10 17:29:09 UTC				2000	-2200	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_kira_sparkles	text	py	project1/lookdev_comp/shd_kira_sparkles.py	2026-12-10 17:29:09 UTC				2600	800	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_iridescent_velvet	text	py	project1/lookdev_comp/shd_iridescent_velvet.py	2026-12-10 17:29:09 UTC				1400	-1400	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_hud_telemetry	text	py	project1/lookdev_comp/shd_hud_telemetry.py	2026-12-10 17:29:09 UTC				2000	-200	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_heart_bokeh	text	py	project1/lookdev_comp/shd_heart_bokeh.py	2026-12-10 17:29:09 UTC				2200	800	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_hand_lights	text	py	project1/lookdev_comp/shd_hand_lights.py	2026-12-10 17:29:09 UTC				-200	-600	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_halftone	text	py	project1/lookdev_comp/shd_halftone.py	2026-12-10 17:29:09 UTC				-200	-200	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_false_color	text	py	project1/lookdev_comp/shd_false_color.py	2026-12-10 17:29:09 UTC				2000	400	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_fairy_hearts	text	py	project1/lookdev_comp/shd_fairy_hearts.py	2026-12-10 17:29:09 UTC				2800	800	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_fairy_dust	text	py	project1/lookdev_comp/shd_fairy_dust.py	2026-12-10 17:29:09 UTC				2000	-1400	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_cel_diffuse	text	py	project1/lookdev_comp/shd_cel_diffuse.py	2026-12-10 17:29:09 UTC				-200	0	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_caustic_dispersion	text	py	project1/lookdev_comp/shd_caustic_dispersion.py	2026-12-10 17:29:09 UTC				-200	-1200	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_blue_noise_dither	text	py	project1/lookdev_comp/shd_blue_noise_dither.py	2026-12-10 17:29:09 UTC				1600	-1400	0.9000,0.3000,0.4000
+/project1/lookdev_comp/shd_astral_constellation	text	py	project1/lookdev_comp/shd_astral_constellation.py	2026-12-10 17:29:09 UTC				1800	-2200	0.9000,0.3000,0.4000
+/project1/lookdev_comp/preset_apply	text	py	project1/lookdev_comp/preset_apply.py	2026-12-10 17:29:09 UTC				3200	400	0.9000,0.3000,0.4000
+/project1/lookdev_comp/dof_frag	text	py	project1/lookdev_comp/dof_frag.py	2026-12-10 17:29:09 UTC				1400	400	0.9000,0.3000,0.4000
+/project1/lookdev_comp/SCOPE_QUAD_DIRECTOR_pixel	text	glsl	project1/lookdev_comp/SCOPE_QUAD_DIRECTOR_pixel.glsl	2026-12-10 17:29:09 UTC				2600	-740	0.9000,0.3000,0.4000
+/project1/lookdev_comp/SCOPE_QUAD_DIRECTOR_compute	text	glsl	project1/lookdev_comp/SCOPE_QUAD_DIRECTOR_compute.glsl	2026-12-10 17:29:09 UTC				2600	-760	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PRESETS	table	tsv	project1/lookdev_comp/PRESETS.tsv	2026-12-10 17:29:09 UTC				50	-125	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_24_FLOATING_HEARTS_pixel	text	glsl	project1/lookdev_comp/PASS_24_FLOATING_HEARTS_pixel.glsl	2026-12-10 17:29:09 UTC				2800	480	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_24_FLOATING_HEARTS_compute	text	glsl	project1/lookdev_comp/PASS_24_FLOATING_HEARTS_compute.glsl	2026-12-10 17:29:09 UTC				2650	480	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_22_KIRA_SPARKLES_pixel	text	glsl	project1/lookdev_comp/PASS_22_KIRA_SPARKLES_pixel.glsl	2026-12-10 17:29:09 UTC				2575	350	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_22_KIRA_SPARKLES_compute	text	glsl	project1/lookdev_comp/PASS_22_KIRA_SPARKLES_compute.glsl	2026-12-10 17:29:10 UTC				2450	480	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_21_HEART_BOKEH_pixel	text	glsl	project1/lookdev_comp/PASS_21_HEART_BOKEH_pixel.glsl	2026-12-10 17:29:10 UTC				2200	480	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_21_HEART_BOKEH_compute	text	glsl	project1/lookdev_comp/PASS_21_HEART_BOKEH_compute.glsl	2026-12-10 17:29:10 UTC				2050	480	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_20_MIRACLE_RESONANCE_pixel	text	glsl	project1/lookdev_comp/PASS_20_MIRACLE_RESONANCE_pixel.glsl	2026-12-10 17:29:10 UTC				2000	-1940	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_20_MIRACLE_RESONANCE_compute	text	glsl	project1/lookdev_comp/PASS_20_MIRACLE_RESONANCE_compute.glsl	2026-12-10 17:29:10 UTC				2000	-1960	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_19_ASTRAL_CONSTELLATION_pixel	text	glsl	project1/lookdev_comp/PASS_19_ASTRAL_CONSTELLATION_pixel.glsl	2026-12-10 17:29:10 UTC				1800	-1940	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_19_ASTRAL_CONSTELLATION_compute	text	glsl	project1/lookdev_comp/PASS_19_ASTRAL_CONSTELLATION_compute.glsl	2026-12-10 17:29:10 UTC				1800	-1960	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_18_ORGANZA_CHIFFON_pixel	text	glsl	project1/lookdev_comp/PASS_18_ORGANZA_CHIFFON_pixel.glsl	2026-12-10 17:29:10 UTC				1400	-1940	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_18_ORGANZA_CHIFFON_compute	text	glsl	project1/lookdev_comp/PASS_18_ORGANZA_CHIFFON_compute.glsl	2026-12-10 17:29:10 UTC				1400	-1960	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_17_FAIRY_DUST_BOKEH_pixel	text	glsl	project1/lookdev_comp/PASS_17_FAIRY_DUST_BOKEH_pixel.glsl	2026-12-10 17:29:10 UTC				2000	-1140	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_17_FAIRY_DUST_BOKEH_compute	text	glsl	project1/lookdev_comp/PASS_17_FAIRY_DUST_BOKEH_compute.glsl	2026-12-10 17:29:10 UTC				2000	-1160	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_16_STARLIGHT_ANAMORPHIC_GLINT_pixel	text	glsl	project1/lookdev_comp/PASS_16_STARLIGHT_ANAMORPHIC_GLINT_pixel.glsl	2026-12-10 17:29:10 UTC				1800	-1275	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_16_STARLIGHT_ANAMORPHIC_GLINT_compute	text	glsl	project1/lookdev_comp/PASS_16_STARLIGHT_ANAMORPHIC_GLINT_compute.glsl	2026-12-10 17:29:10 UTC				1800	-1160	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_15_BLUE_NOISE_ANIME_DITHER_pixel	text	glsl	project1/lookdev_comp/PASS_15_BLUE_NOISE_ANIME_DITHER_pixel.glsl	2026-12-10 17:29:10 UTC				1600	-1140	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_15_BLUE_NOISE_ANIME_DITHER_compute	text	glsl	project1/lookdev_comp/PASS_15_BLUE_NOISE_ANIME_DITHER_compute.glsl	2026-12-10 17:29:10 UTC				1600	-1160	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_14_IRIDESCENT_VELVET_pixel	text	glsl	project1/lookdev_comp/PASS_14_IRIDESCENT_VELVET_pixel.glsl	2026-12-10 17:29:10 UTC				1400	-1140	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_14_IRIDESCENT_VELVET_compute	text	glsl	project1/lookdev_comp/PASS_14_IRIDESCENT_VELVET_compute.glsl	2026-12-10 17:29:10 UTC				1400	-1160	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_13_FALSE_COLOR_pixel	text	glsl	project1/lookdev_comp/PASS_13_FALSE_COLOR_pixel.glsl	2026-12-10 17:29:10 UTC				2200	260	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_13_FALSE_COLOR_compute	text	glsl	project1/lookdev_comp/PASS_13_FALSE_COLOR_compute.glsl	2026-12-10 17:29:10 UTC				2200	240	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_08_BOKEH_DOF_pixel	text	glsl	project1/lookdev_comp/PASS_08_BOKEH_DOF_pixel.glsl	2026-12-10 17:29:10 UTC				1400	60	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_08_BOKEH_DOF_compute	text	glsl	project1/lookdev_comp/PASS_08_BOKEH_DOF_compute.glsl	2026-12-10 17:29:10 UTC				1400	40	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_07_HAND_LIGHTS_pixel	text	glsl	project1/lookdev_comp/PASS_07_HAND_LIGHTS_pixel.glsl	2026-12-10 17:29:11 UTC				-400	-740	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_07_HAND_LIGHTS_compute	text	glsl	project1/lookdev_comp/PASS_07_HAND_LIGHTS_compute.glsl	2026-12-10 17:29:11 UTC				-400	-760	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_06_RIM_KICKER_pixel	text	glsl	project1/lookdev_comp/PASS_06_RIM_KICKER_pixel.glsl	2026-12-10 17:29:11 UTC				-400	-540	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_06_RIM_KICKER_compute	text	glsl	project1/lookdev_comp/PASS_06_RIM_KICKER_compute.glsl	2026-12-10 17:29:11 UTC				-400	-560	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_04_HALFTONE_PENUMBRA_compute	text	glsl	project1/lookdev_comp/PASS_04_HALFTONE_PENUMBRA_compute.glsl	2026-12-10 17:29:11 UTC				-400	-2360	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_03_CEL_DIFFUSE_pixel	text	glsl	project1/lookdev_comp/PASS_03_CEL_DIFFUSE_pixel.glsl	2026-12-10 17:29:11 UTC				-400	-140	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_03_CEL_DIFFUSE_compute	text	glsl	project1/lookdev_comp/PASS_03_CEL_DIFFUSE_compute.glsl	2026-12-10 17:29:11 UTC				-400	-160	0.9000,0.3000,0.4000
+/project1/lookdev_comp/PASS_02_PERFORMER_KEY_compute	text	glsl	project1/lookdev_comp/PASS_02_PERFORMER_KEY_compute.glsl	2026-12-10 17:29:11 UTC				-400	40	0.9000,0.3000,0.4000
+/project1/lookdev_comp/MERGE_11_HUD_TELEMETRY_compute	text	glsl	project1/lookdev_comp/MERGE_11_HUD_TELEMETRY_compute.glsl	2026-12-10 17:29:11 UTC				2200	-360	0.9000,0.3000,0.4000
+/project1/lookdev_comp/GRADE_NIKKI_PASTEL_pixel	text	glsl	project1/lookdev_comp/GRADE_NIKKI_PASTEL_pixel.glsl	2026-12-10 17:29:11 UTC				2200	-1140	0.9000,0.3000,0.4000
+/project1/lookdev_comp/GRADE_NIKKI_PASTEL_compute	text	glsl	project1/lookdev_comp/GRADE_NIKKI_PASTEL_compute.glsl	2026-12-10 17:29:11 UTC				2200	-1160	0.9000,0.3000,0.4000
+/project1/hybrid_stage/test_joints_cb	text	py	project1/hybrid_stage/test_joints_cb.py	2026-12-10 17:29:11 UTC				-400	-800	0.9000,0.3000,0.4000
+/project1/hybrid_stage/test_joints_callbacks	text	py	project1/hybrid_stage/test_joints_callbacks.py	2026-12-10 17:29:11 UTC				-200	-920	0.9000,0.3000,0.4000
+/project1/hybrid_stage/shd_voidhands	text	py	project1/hybrid_stage/shd_voidhands.py	2026-12-10 17:29:11 UTC				-400	-600	0.9000,0.3000,0.4000
+/project1/hybrid_stage/shd_starfield	text	glsl	project1/hybrid_stage/shd_starfield.glsl	2026-12-10 17:29:11 UTC				-400	600	0.9000,0.3000,0.4000
+/project1/hybrid_stage/shd_eschkey	text	glsl	project1/hybrid_stage/shd_eschkey.glsl	2026-12-10 17:29:11 UTC				-400	200	0.9000,0.3000,0.4000
+/project1/hybrid_stage/shd_celperf	text	glsl	project1/hybrid_stage/shd_celperf.glsl	2026-12-10 17:29:11 UTC				-400	-200	0.9000,0.3000,0.4000
+/project1/hybrid_stage/glsl_voidhands_pixel	text	glsl	project1/hybrid_stage/glsl_voidhands_pixel.glsl	2026-12-10 17:29:11 UTC				-200	-720	0.9000,0.3000,0.4000
+/project1/hybrid_stage/glsl_voidhands_compute	text	glsl	project1/hybrid_stage/glsl_voidhands_compute.glsl	2026-12-10 17:29:11 UTC				-350	-720	0.9000,0.3000,0.4000
+/project1/hybrid_stage/glsl_starfield_pixel	text	glsl	project1/hybrid_stage/glsl_starfield_pixel.glsl	2026-12-10 17:29:11 UTC				-200	480	0.9000,0.3000,0.4000
+/project1/hybrid_stage/glsl_starfield_compute	text	glsl	project1/hybrid_stage/glsl_starfield_compute.glsl	2026-12-10 17:29:11 UTC				-350	480	0.9000,0.3000,0.4000
+/project1/hybrid_stage/glsl_perfkey_pixel	text	glsl	project1/hybrid_stage/glsl_perfkey_pixel.glsl	2026-12-10 17:29:11 UTC				400	-320	0.9000,0.3000,0.4000
+/project1/hybrid_stage/glsl_perfkey_compute	text	glsl	project1/hybrid_stage/glsl_perfkey_compute.glsl	2026-12-10 17:29:11 UTC				250	-320	0.9000,0.3000,0.4000
+/project1/hybrid_stage/glsl_eschkey_pixel	text	glsl	project1/hybrid_stage/glsl_eschkey_pixel.glsl	2026-12-10 17:29:12 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/hybrid_stage/glsl_eschkey_compute	text	glsl	project1/hybrid_stage/glsl_eschkey_compute.glsl	2026-12-10 17:29:12 UTC				320	-120	0.9000,0.3000,0.4000
+/project1/hybrid_stage/glsl_celperf_pixel	text	glsl	project1/hybrid_stage/glsl_celperf_pixel.glsl	2026-12-10 17:29:12 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/hybrid_stage/glsl_celperf_compute	text	glsl	project1/hybrid_stage/glsl_celperf_compute.glsl	2026-12-10 17:29:12 UTC				320	-120	0.9000,0.3000,0.4000
+/project1/hero_studio/tex_pop_sprite_pixel	text	glsl	project1/hero_studio/tex_pop_sprite_pixel.glsl	2026-12-10 17:29:12 UTC				1800	880	0.9000,0.3000,0.4000
+/project1/hero_studio/tex_pop_sprite_compute	text	glsl	project1/hero_studio/tex_pop_sprite_compute.glsl	2026-12-10 17:29:12 UTC				1800	880	0.9000,0.3000,0.4000
+/project1/hero_studio/pop_init_state_compute	text	glsl	project1/hero_studio/pop_init_state_compute.glsl	2026-12-10 17:29:12 UTC				1400	880	0.9000,0.3000,0.4000
+/project1/hero_studio/pop_chladni_attractor_compute	text	glsl	project1/hero_studio/pop_chladni_attractor_compute.glsl	2026-12-10 17:29:12 UTC				1600	680	0.9000,0.3000,0.4000
+/project1/hero_studio/parexec_hero_studio_p1	parexec	py	project1/hero_studio/parexec_hero_studio_p1.py	2026-12-10 17:29:12 UTC				800	1600	0.9000,0.3000,0.4000
+/project1/hero_studio/parexec_hero_studio	parexec	py	project1/hero_studio/parexec_hero_studio.py	2026-12-10 17:29:12 UTC				800	1400	0.9000,0.3000,0.4000
+/project1/hero_studio/glsl_exr_masks_pixel	text	glsl	project1/hero_studio/glsl_exr_masks_pixel.glsl	2026-12-10 17:29:12 UTC				400	-320	0.9000,0.3000,0.4000
+/project1/hero_studio/glsl_exr_masks_compute	text	glsl	project1/hero_studio/glsl_exr_masks_compute.glsl	2026-12-10 17:29:12 UTC				400	-320	0.9000,0.3000,0.4000
+/project1/hero_studio/glsl_chladni_flow_pixel	text	glsl	project1/hero_studio/glsl_chladni_flow_pixel.glsl	2026-12-10 17:29:12 UTC				1200	280	0.9000,0.3000,0.4000
+/project1/hero_studio/glsl_chladni_flow_compute	text	glsl	project1/hero_studio/glsl_chladni_flow_compute.glsl	2026-12-10 17:29:12 UTC				1200	280	0.9000,0.3000,0.4000
+/project1/hero_studio/glsl_chladni_field_pixel	text	glsl	project1/hero_studio/glsl_chladni_field_pixel.glsl	2026-12-10 17:29:12 UTC				1000	480	0.9000,0.3000,0.4000
+/project1/hero_studio/glsl_chladni_field_compute	text	glsl	project1/hero_studio/glsl_chladni_field_compute.glsl	2026-12-10 17:29:12 UTC				1000	480	0.9000,0.3000,0.4000
+/project1/hero_studio/exec_hero_pars	text	py	project1/hero_studio/exec_hero_pars.py	2026-12-10 17:29:12 UTC				600	1600	0.9000,0.3000,0.4000
+/project1/hero_studio/dat_stack_d	text	py	project1/hero_studio/dat_stack_d.py	2026-12-10 17:29:12 UTC				1200	-600	0.9000,0.3000,0.4000
+/project1/hero_studio/dat_stack_c	text	py	project1/hero_studio/dat_stack_c.py	2026-12-10 17:29:12 UTC				1200	-400	0.9000,0.3000,0.4000
+/project1/hero_studio/dat_stack_b	text	py	project1/hero_studio/dat_stack_b.py	2026-12-10 17:29:12 UTC				1200	-200	0.9000,0.3000,0.4000
+/project1/hero_studio/dat_stack_a	text	py	project1/hero_studio/dat_stack_a.py	2026-12-10 17:29:12 UTC				1200	0	0.9000,0.3000,0.4000
+/project1/hero_studio/dat_sprite_glow	text	py	project1/hero_studio/dat_sprite_glow.py	2026-12-10 17:29:12 UTC				1800	1200	0.9000,0.3000,0.4000
+/project1/hero_studio/dat_quad_grid	text	py	project1/hero_studio/dat_quad_grid.py	2026-12-10 17:29:12 UTC				2000	0	0.9000,0.3000,0.4000
+/project1/hero_studio/dat_pop_init	text	py	project1/hero_studio/dat_pop_init.py	2026-12-10 17:29:12 UTC				1400	1200	0.9000,0.3000,0.4000
+/project1/hero_studio/dat_pass_inspector	text	py	project1/hero_studio/dat_pass_inspector.py	2026-12-10 17:29:12 UTC				2600	-200	0.9000,0.3000,0.4000
+/project1/hero_studio/dat_exr_masks	text	py	project1/hero_studio/dat_exr_masks.py	2026-12-10 17:29:12 UTC				200	0	0.9000,0.3000,0.4000
+/project1/hero_studio/dat_clock_callbacks	text	py	project1/hero_studio/dat_clock_callbacks.py	2026-12-10 17:29:12 UTC				600	1400	0.9000,0.3000,0.4000
+/project1/hero_studio/dat_chladni_pop	text	py	project1/hero_studio/dat_chladni_pop.py	2026-12-10 17:29:12 UTC				1600	600	0.9000,0.3000,0.4000
+/project1/hero_studio/dat_chladni_flow	text	py	project1/hero_studio/dat_chladni_flow.py	2026-12-10 17:29:12 UTC				1000	400	0.9000,0.3000,0.4000
+/project1/hero_studio/dat_chladni_field	text	py	project1/hero_studio/dat_chladni_field.py	2026-12-10 17:29:12 UTC				1000	800	0.9000,0.3000,0.4000
+/project1/hero_studio/comp_quad_2x2_pixel	text	glsl	project1/hero_studio/comp_quad_2x2_pixel.glsl	2026-12-10 17:29:12 UTC				2000	-320	0.9000,0.3000,0.4000
+/project1/hero_studio/comp_quad_2x2_compute	text	glsl	project1/hero_studio/comp_quad_2x2_compute.glsl	2026-12-10 17:29:12 UTC				2000	-320	0.9000,0.3000,0.4000
+/project1/hero_studio/chop_loop_clock_callbacks	text	py	project1/hero_studio/chop_loop_clock_callbacks.py	2026-12-10 17:29:12 UTC				600	1080	0.9000,0.3000,0.4000
+/project1/hero_studio/STUDIO_BLENDER_GUIDE	text	py	project1/hero_studio/STUDIO_BLENDER_GUIDE.py	2026-12-10 17:29:12 UTC				-800	1400	0.9000,0.3000,0.4000
+/project1/hero_studio/PASS_STACK_D_DREAMPRINT_pixel	text	glsl	project1/hero_studio/PASS_STACK_D_DREAMPRINT_pixel.glsl	2026-12-10 17:29:13 UTC				1400	-720	0.9000,0.3000,0.4000
+/project1/hero_studio/PASS_STACK_D_DREAMPRINT_compute	text	glsl	project1/hero_studio/PASS_STACK_D_DREAMPRINT_compute.glsl	2026-12-10 17:29:13 UTC				1400	-720	0.9000,0.3000,0.4000
+/project1/hero_studio/PASS_STACK_C_RESEARCH_pixel	text	glsl	project1/hero_studio/PASS_STACK_C_RESEARCH_pixel.glsl	2026-12-10 17:29:13 UTC				1400	-520	0.9000,0.3000,0.4000
+/project1/hero_studio/PASS_STACK_C_RESEARCH_compute	text	glsl	project1/hero_studio/PASS_STACK_C_RESEARCH_compute.glsl	2026-12-10 17:29:13 UTC				1400	-520	0.9000,0.3000,0.4000
+/project1/hero_studio/PASS_STACK_B_CEL_INK_pixel	text	glsl	project1/hero_studio/PASS_STACK_B_CEL_INK_pixel.glsl	2026-12-10 17:29:13 UTC				1400	-320	0.9000,0.3000,0.4000
+/project1/hero_studio/PASS_STACK_B_CEL_INK_compute	text	glsl	project1/hero_studio/PASS_STACK_B_CEL_INK_compute.glsl	2026-12-10 17:29:13 UTC				1400	-320	0.9000,0.3000,0.4000
+/project1/hero_studio/PASS_STACK_A_COUTURE_pixel	text	glsl	project1/hero_studio/PASS_STACK_A_COUTURE_pixel.glsl	2026-12-10 17:29:13 UTC				1400	-120	0.9000,0.3000,0.4000
+/project1/hero_studio/PASS_STACK_A_COUTURE_compute	text	glsl	project1/hero_studio/PASS_STACK_A_COUTURE_compute.glsl	2026-12-10 17:29:13 UTC				1400	-120	0.9000,0.3000,0.4000
+/project1/hero_studio/PASS_INSPECTOR_pixel	text	glsl	project1/hero_studio/PASS_INSPECTOR_pixel.glsl	2026-12-10 17:29:13 UTC				2600	-520	0.9000,0.3000,0.4000
+/project1/hero_studio/PASS_INSPECTOR_compute	text	glsl	project1/hero_studio/PASS_INSPECTOR_compute.glsl	2026-12-10 17:29:13 UTC				2600	-520	0.9000,0.3000,0.4000
+/project1/hand_hud/joints_callbacks	text	py	project1/hand_hud/joints_callbacks.py	2026-12-10 17:29:13 UTC				-600	-320	0.9000,0.3000,0.4000
+/project1/hand_hud/glsl1_pixel	text	glsl	project1/hand_hud/glsl1_pixel.glsl	2026-12-10 17:29:13 UTC				-200	80	0.9000,0.3000,0.4000
+/project1/hand_hud/glsl1_compute	text	glsl	project1/hand_hud/glsl1_compute.glsl	2026-12-10 17:29:13 UTC				-200	80	0.9000,0.3000,0.4000
+/project1/geo_engines/sky_meadow_keys	table	tsv	project1/geo_engines/sky_meadow_keys.tsv	2026-12-10 17:29:13 UTC				-200	-200	0.9000,0.3000,0.4000
+/project1/geo_engines/shd_test_vertex	text	py	project1/geo_engines/shd_test_vertex.py	2026-12-10 17:29:13 UTC				0	0	0.9000,0.3000,0.4000
+/project1/geo_engines/shd_test_pixel	text	py	project1/geo_engines/shd_test_pixel.py	2026-12-10 17:29:13 UTC				0	0	0.9000,0.3000,0.4000
+/project1/geo_engines/shd_mel_cel_vertex	text	py	project1/geo_engines/shd_mel_cel_vertex.py	2026-12-10 17:29:13 UTC				0	0	0.9000,0.3000,0.4000
+/project1/geo_engines/shd_mel_cel_pixel	text	py	project1/geo_engines/shd_mel_cel_pixel.py	2026-12-10 17:29:13 UTC				0	0	0.9000,0.3000,0.4000
+/project1/geo_engines/mat_test_red_vertex	text	glsl	project1/geo_engines/mat_test_red_vertex.glsl	2026-12-10 17:29:13 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/geo_engines/mat_test_red_pixel	text	glsl	project1/geo_engines/mat_test_red_pixel.glsl	2026-12-10 17:29:13 UTC				160	-120	0.9000,0.3000,0.4000
+/project1/geo_engines/mat_mel_cel_vertex	text	glsl	project1/geo_engines/mat_mel_cel_vertex.glsl	2026-12-10 17:29:13 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/geo_engines/mat_mel_cel_pixel	text	glsl	project1/geo_engines/mat_mel_cel_pixel.glsl	2026-12-10 17:29:13 UTC				160	-120	0.9000,0.3000,0.4000
+/project1/geo_engines/haze_horizon_keys	table	tsv	project1/geo_engines/haze_horizon_keys.tsv	2026-12-10 17:29:13 UTC				400	-520	0.9000,0.3000,0.4000
+/project1/geo_engines/geo_sheep_shadow/tex_shadow_radial_keys	table	tsv	project1/geo_engines/geo_sheep_shadow/tex_shadow_radial_keys.tsv	2026-12-10 17:29:13 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/geo_engines/geo_grassy_field/tex_grass_base_keys	table	tsv	project1/geo_engines/geo_grassy_field/tex_grass_base_keys.tsv	2026-12-10 17:29:13 UTC				-600	-320	0.9000,0.3000,0.4000
+/project1/geo_engines/geo_grass_tufts/mat_anime_grass_vertex	text	glsl	project1/geo_engines/geo_grass_tufts/mat_anime_grass_vertex.glsl	2026-12-10 17:29:13 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/geo_engines/geo_grass_tufts/mat_anime_grass_pixel	text	glsl	project1/geo_engines/geo_grass_tufts/mat_anime_grass_pixel.glsl	2026-12-10 17:29:13 UTC				160	-120	0.9000,0.3000,0.4000
+/project1/geo_engines/geo_grass_tufts/grass_vert	text	py	project1/geo_engines/geo_grass_tufts/grass_vert.py	2026-12-10 17:29:13 UTC				-200	50	0.9000,0.3000,0.4000
+/project1/geo_engines/geo_grass_tufts/grass_frag	text	py	project1/geo_engines/geo_grass_tufts/grass_frag.py	2026-12-10 17:29:13 UTC				-200	-50	0.9000,0.3000,0.4000
+/project1/geo_engines/geo_bowstring/sop_string_curve_callbacks	text	py	project1/geo_engines/geo_bowstring/sop_string_curve_callbacks.py	2026-12-10 17:29:13 UTC				0	140	0.9000,0.3000,0.4000
+/project1/geo_engines/geo_arrow/sop_fletching_callbacks	text	py	project1/geo_engines/geo_arrow/sop_fletching_callbacks.py	2026-12-10 17:29:13 UTC				0	-60	0.9000,0.3000,0.4000
+/project1/geo_engines/geo_arrow/sop_ballistic_wake_callbacks	text	py	project1/geo_engines/geo_arrow/sop_ballistic_wake_callbacks.py	2026-12-10 17:29:13 UTC				0	-260	0.9000,0.3000,0.4000
+/project1/geo_engines/geo_arrow/mat_arrow_crystal_vertex	text	glsl	project1/geo_engines/geo_arrow/mat_arrow_crystal_vertex.glsl	2026-12-10 17:29:13 UTC				200	-660	0.9000,0.3000,0.4000
+/project1/geo_engines/geo_arrow/mat_arrow_crystal_pixel	text	glsl	project1/geo_engines/geo_arrow/mat_arrow_crystal_pixel.glsl	2026-12-10 17:29:13 UTC				320	-660	0.9000,0.3000,0.4000
+/project1/geo_engines/geo_arrow/arrow_vert	text	py	project1/geo_engines/geo_arrow/arrow_vert.py	2026-12-10 17:29:13 UTC				-200	-600	0.9000,0.3000,0.4000
+/project1/geo_engines/geo_arrow/arrow_frag	text	py	project1/geo_engines/geo_arrow/arrow_frag.py	2026-12-10 17:29:13 UTC				0	-600	0.9000,0.3000,0.4000
+/project1/geo_engines/escher_sanctuary/script_instances_callbacks	text	py	project1/geo_engines/escher_sanctuary/script_instances_callbacks.py	2026-12-10 17:29:13 UTC				-400	0	0.9000,0.3000,0.4000
+/project1/geo_engines/escher_sanctuary/geo_wish_crystals/gen_crystal_instances	text	py	project1/geo_engines/escher_sanctuary/geo_wish_crystals/gen_crystal_instances.py	2026-12-10 17:29:13 UTC				0	200	0.9000,0.3000,0.4000
+/project1/geo_engines/escher_sanctuary/geo_wish_crystals/crys_instances_callbacks	text	py	project1/geo_engines/escher_sanctuary/geo_wish_crystals/crys_instances_callbacks.py	2026-12-10 17:29:13 UTC				0	-120	0.9000,0.3000,0.4000
+/project1/geo_engines/escher_sanctuary/gen_penrose_instances	text	py	project1/geo_engines/escher_sanctuary/gen_penrose_instances.py	2026-12-10 17:29:13 UTC				-600	200	0.9000,0.3000,0.4000
+/project1/geo_engines/chop_bow_conduction_callbacks	text	py	project1/geo_engines/chop_bow_conduction_callbacks.py	2026-12-10 17:29:14 UTC				200	880	0.9000,0.3000,0.4000
+/project1/film_grade_stack/shd_primary_cdl	text	py	project1/film_grade_stack/shd_primary_cdl.py	2026-12-10 17:29:14 UTC				-200	400	0.9000,0.3000,0.4000
+/project1/film_grade_stack/shd_lens_finish	text	py	project1/film_grade_stack/shd_lens_finish.py	2026-12-10 17:29:14 UTC				400	400	0.9000,0.3000,0.4000
+/project1/film_grade_stack/shd_false_color_ire	text	py	project1/film_grade_stack/shd_false_color_ire.py	2026-12-10 17:29:14 UTC				1000	-200	0.9000,0.3000,0.4000
+/project1/film_grade_stack/shd_dof_fog	text	py	project1/film_grade_stack/shd_dof_fog.py	2026-12-10 17:29:14 UTC				-400	400	0.9000,0.3000,0.4000
+/project1/film_grade_stack/shd_dailies_hud	text	py	project1/film_grade_stack/shd_dailies_hud.py	2026-12-10 17:29:14 UTC				1000	400	0.9000,0.3000,0.4000
+/project1/film_grade_stack/shd_bloom_halation	text	py	project1/film_grade_stack/shd_bloom_halation.py	2026-12-10 17:29:14 UTC				200	400	0.9000,0.3000,0.4000
+/project1/film_grade_stack/pass_primary_cdl_pixel	text	glsl	project1/film_grade_stack/pass_primary_cdl_pixel.glsl	2026-12-10 17:29:14 UTC				-200	80	0.9000,0.3000,0.4000
+/project1/film_grade_stack/pass_primary_cdl_compute	text	glsl	project1/film_grade_stack/pass_primary_cdl_compute.glsl	2026-12-10 17:29:14 UTC				-200	80	0.9000,0.3000,0.4000
+/project1/film_grade_stack/pass_lens_finish_pixel	text	glsl	project1/film_grade_stack/pass_lens_finish_pixel.glsl	2026-12-10 17:29:14 UTC				400	80	0.9000,0.3000,0.4000
+/project1/film_grade_stack/pass_lens_finish_compute	text	glsl	project1/film_grade_stack/pass_lens_finish_compute.glsl	2026-12-10 17:29:14 UTC				400	80	0.9000,0.3000,0.4000
+/project1/film_grade_stack/pass_false_color_pixel	text	glsl	project1/film_grade_stack/pass_false_color_pixel.glsl	2026-12-10 17:29:14 UTC				1000	-520	0.9000,0.3000,0.4000
+/project1/film_grade_stack/pass_false_color_compute	text	glsl	project1/film_grade_stack/pass_false_color_compute.glsl	2026-12-10 17:29:14 UTC				1000	-520	0.9000,0.3000,0.4000
+/project1/film_grade_stack/pass_dof_fog_pixel	text	glsl	project1/film_grade_stack/pass_dof_fog_pixel.glsl	2026-12-10 17:29:14 UTC				-400	80	0.9000,0.3000,0.4000
+/project1/film_grade_stack/pass_dof_fog_compute	text	glsl	project1/film_grade_stack/pass_dof_fog_compute.glsl	2026-12-10 17:29:14 UTC				-400	80	0.9000,0.3000,0.4000
+/project1/film_grade_stack/pass_dailies_hud_pixel	text	glsl	project1/film_grade_stack/pass_dailies_hud_pixel.glsl	2026-12-10 17:29:14 UTC				1000	80	0.9000,0.3000,0.4000
+/project1/film_grade_stack/pass_dailies_hud_compute	text	glsl	project1/film_grade_stack/pass_dailies_hud_compute.glsl	2026-12-10 17:29:14 UTC				1000	80	0.9000,0.3000,0.4000
+/project1/film_grade_stack/pass_bloom_halation_pixel	text	glsl	project1/film_grade_stack/pass_bloom_halation_pixel.glsl	2026-12-10 17:29:14 UTC				200	80	0.9000,0.3000,0.4000
+/project1/film_grade_stack/pass_bloom_halation_compute	text	glsl	project1/film_grade_stack/pass_bloom_halation_compute.glsl	2026-12-10 17:29:14 UTC				200	80	0.9000,0.3000,0.4000
+/project1/film304_suite/parexec_film304	parexec	py	project1/film304_suite/parexec_film304.py	2026-12-10 17:29:14 UTC				200	0	0.9000,0.3000,0.4000
+/project1/film304_suite/film304_control	text	py	project1/film304_suite/film304_control.py	2026-12-10 17:29:14 UTC				0	0	0.9000,0.3000,0.4000
+/project1/exec_preset_manager	parexec	py	project1/exec_preset_manager.py	2026-12-10 17:29:14 UTC				412	1227	0.9000,0.3000,0.4000
+/project1/exec_hand_tracker	parexec	py	project1/exec_hand_tracker.py	2026-12-10 17:29:14 UTC				0	1000	0.9000,0.3000,0.4000
+/project1/exec_blender_workspace	parexec	py	project1/exec_blender_workspace.py	2026-12-10 17:29:14 UTC				-200	1000	0.9000,0.3000,0.4000
+/project1/director/scene_manifest	table	tsv	project1/director/scene_manifest.tsv	2026-12-10 17:29:14 UTC				0	0	0.9000,0.3000,0.4000
+/project1/director/parexec_director	parexec	py	project1/director/parexec_director.py	2026-12-10 17:29:14 UTC				0	-200	0.9000,0.3000,0.4000
+/project1/cymatics_aaa_showcase/shd_cymatics_code	text	py	project1/cymatics_aaa_showcase/shd_cymatics_code.py	2026-12-10 17:29:14 UTC				200	200	0.9000,0.3000,0.4000
+/project1/cymatics_aaa_showcase/ramp_vignette_keys	table	tsv	project1/cymatics_aaa_showcase/ramp_vignette_keys.tsv	2026-12-10 17:29:14 UTC				2400	-100	0.9000,0.3000,0.4000
+/project1/cymatics_aaa_showcase/glsl_cymatics_hero_pixel	text	glsl	project1/cymatics_aaa_showcase/glsl_cymatics_hero_pixel.glsl	2026-12-10 17:29:14 UTC				400	80	0.9000,0.3000,0.4000
+/project1/cymatics_aaa_showcase/glsl_cymatics_hero_compute	text	glsl	project1/cymatics_aaa_showcase/glsl_cymatics_hero_compute.glsl	2026-12-10 17:29:14 UTC				250	80	0.9000,0.3000,0.4000
+/project1/conductor/synth_hands_callbacks	text	py	project1/conductor/synth_hands_callbacks.py	2026-12-10 17:29:14 UTC				200	600	0.9000,0.3000,0.4000
+/project1/concert_stage/spout_watchdog	execute	py	project1/concert_stage/spout_watchdog.py	2026-12-10 17:29:14 UTC				-600	-600	0.9000,0.3000,0.4000
+/project1/concert_stage/shd_stage_bg	text	py	project1/concert_stage/shd_stage_bg.py	2026-12-10 17:29:14 UTC				0	-400	0.9000,0.3000,0.4000
+/project1/concert_stage/kawaii_concert_bg_pixel	text	glsl	project1/concert_stage/kawaii_concert_bg_pixel.glsl	2026-12-10 17:29:14 UTC				550	0	0.9000,0.3000,0.4000
+/project1/concert_stage/kawaii_concert_bg_compute	text	glsl	project1/concert_stage/kawaii_concert_bg_compute.glsl	2026-12-10 17:29:14 UTC				395	-20	0.9000,0.3000,0.4000
+/project1/audio/fl_audio_status	text	py	project1/audio/fl_audio_status.py	2026-12-10 17:29:14 UTC				-400	-200	0.9000,0.3000,0.4000
+/project1/arcane_toon_stack/shd_kuwahara	text	py	project1/arcane_toon_stack/shd_kuwahara.py	2026-12-10 17:29:14 UTC				0	600	0.9000,0.3000,0.4000
+/project1/arcane_toon_stack/shd_cel_ink	text	py	project1/arcane_toon_stack/shd_cel_ink.py	2026-12-10 17:29:14 UTC				200	600	0.9000,0.3000,0.4000
+/project1/arcane_toon_stack/shd_bilateral	text	py	project1/arcane_toon_stack/shd_bilateral.py	2026-12-10 17:29:14 UTC				-175	750	0.9000,0.3000,0.4000
+/project1/arcane_toon_stack/pass_kuwahara_pixel	text	glsl	project1/arcane_toon_stack/pass_kuwahara_pixel.glsl	2026-12-10 17:29:14 UTC				0	280	0.9000,0.3000,0.4000
+/project1/arcane_toon_stack/pass_kuwahara_compute	text	glsl	project1/arcane_toon_stack/pass_kuwahara_compute.glsl	2026-12-10 17:29:14 UTC				0	280	0.9000,0.3000,0.4000
+/project1/arcane_toon_stack/pass_cel_ink_pixel	text	glsl	project1/arcane_toon_stack/pass_cel_ink_pixel.glsl	2026-12-10 17:29:14 UTC				200	280	0.9000,0.3000,0.4000
+/project1/arcane_toon_stack/pass_cel_ink_compute	text	glsl	project1/arcane_toon_stack/pass_cel_ink_compute.glsl	2026-12-10 17:29:15 UTC				200	280	0.9000,0.3000,0.4000
+/project1/arcane_toon_stack/pass_bilateral_pixel	text	glsl	project1/arcane_toon_stack/pass_bilateral_pixel.glsl	2026-12-10 17:29:15 UTC				-200	280	0.9000,0.3000,0.4000
+/project1/arcane_toon_stack/pass_bilateral_compute	text	glsl	project1/arcane_toon_stack/pass_bilateral_compute.glsl	2026-12-10 17:29:15 UTC				-200	280	0.9000,0.3000,0.4000
+/performance/scenes/chladni_fleece/shd_chladni_fleece	text	py	performance/scenes/chladni_fleece/shd_chladni_fleece.py	2026-12-10 17:29:15 UTC				600	-300	0.9000,0.3000,0.4000
+/performance/scenes/chladni_fleece/glsl_chladni_pixel	text	glsl	performance/scenes/chladni_fleece/glsl_chladni_pixel.glsl	2026-12-10 17:29:15 UTC				800	-120	0.9000,0.3000,0.4000
+/performance/scenes/chladni_fleece/glsl_chladni_compute	text	glsl	performance/scenes/chladni_fleece/glsl_chladni_compute.glsl	2026-12-10 17:29:15 UTC				650	-120	0.9000,0.3000,0.4000
+/key_window_toggle_exec	chopexec	py	key_window_toggle_exec.py	2026-12-10 17:29:15 UTC				1350	0	0.9000,0.3000,0.4000

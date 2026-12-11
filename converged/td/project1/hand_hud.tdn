@@ -1,0 +1,227 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:28Z'
+network_path: /project1/hand_hud
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  textDAT:
+    parameters:
+      syncfile: true
+    flags:
+    - viewer
+    size: [130, 90]
+    color: [0.9, 0.3, 0.4]
+type: baseCOMP
+custom_pars:
+  Fixes:
+  - name: Videflipx
+    style: Toggle
+    label: Flip Video Horizontally
+  - name: Videflipy
+    style: Toggle
+    label: Flip Video Vertically
+  - name: Hudaura
+    style: Toggle
+    label: Chladni Finger Wave Overlay
+    default: true
+  - name: Hudauramix
+    style: Float
+    label: Magic Aura Intensity
+    default: 0.75
+    clampMin: true
+    clampMax: true
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+comment: CAMERA INGEST & TEAMS HUD - Spout 'MelodiaHandCam' + OSC :7001 + Chladni Finger Wave GLSL
+operators:
+- name: win
+  type: windowCOMP
+  parameters:
+    winop: /project1/hand_hud/out1
+    title: MELODIA Teams Hand Tracking HUD
+    justifyh: right
+    justifyv: top
+    winoffsetx: 120
+    winoffsety: 120
+    size: custom
+    winw: 960
+    winh: 540
+  position: [200, 200]
+  size: [160, 130]
+  color: [0.3, 0.5, 0.9]
+  tags:
+  - tdn
+  tdn_ref: project1/hand_hud/win.tdn
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+    outputresolution: custom
+    resolutionw: 1280
+    resolutionh: 720
+  flags:
+  - display
+  - viewer
+  position: [0, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - glsl1
+- name: flip1
+  type: flipTOP
+  position: [-400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - spout1
+- name: glsl1
+  type: glslTOP
+  parameters:
+    pixeldat: glsl1_pixel
+    outputresolution: custom
+    resolutionw: 1280
+    resolutionh: 720
+  sequences:
+    vec:
+    - name: uFix
+      valuex: =1.0 if me.parent().par.Videflipx.eval() else 0.0
+      valuey: =1.0 if me.parent().par.Videflipy.eval() else 0.0
+      valuez: =float(me.parent().par.Hudauramix.eval()) if int(me.parent().par.Hudaura.eval()) else 0.0
+      valuew: =absTime.seconds
+    - name: uCamReady
+      valuex: =1.0 if op('spout1').width > 256 else 0.0
+      valuey: =1280.0 / 720.0
+    array:
+    - name: uJoints
+      chop: /project1/hand_hud/joints
+  position: [-200, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - videofix
+- name: fit_hd
+  type: fitTOP
+  parameters:
+    resolutionw: 1280
+    resolutionh: 720
+  position: [-600, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - flip1
+- name: joints
+  type: scriptCHOP
+  parameters:
+    callbacks: joints_callbacks
+    autoexportroot: =parent()
+  custom_pars:
+    Custom:
+    - name: Valuea
+      style: Float
+      label: Value A
+    - name: Valueb
+      style: Float
+      label: Value B
+  position: [-600, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: spout1
+  type: syphonspoutinTOP
+  parameters:
+    sendername: MelodiaHandCam
+  position: [-800, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: videofix
+  type: transformTOP
+  parameters:
+    sx: =-1 if me.parent().par.Videflipx.eval() else 1
+    sy: =-1 if me.parent().par.Videflipy.eval() else 1
+  position: [-400, 0]
+  size: [130, 90]
+  color: [0.45, 0.45, 0.92]
+  inputs:
+  - fit_hd
+- name: glsl1_info
+  type: infoDAT
+  parameters:
+    op: glsl1
+  flags:
+  - viewer
+  position: [-200, 80]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  dock: glsl1
+- name: glsl1_pixel
+  type: textDAT
+  parameters:
+    file: project1/hand_hud/glsl1_pixel.glsl
+    language: glsl
+    extension: frag
+  position: [-200, 80]
+  tags:
+  - glsl
+  dock: glsl1
+- name: joint_select
+  type: selectCHOP
+  parameters:
+    chops: /project1/hand_osc
+    channames: hand/0/wrist1 hand/0/wrist2 hand/0/index1 hand/0/index2 hand/0/thumb1 hand/0/thumb2 hand/1/wrist1 hand/1/wrist2 hand/1/index1 hand/1/index2 hand/1/thumb1 hand/1/thumb2
+    autoexportroot: =parent()
+  position: [-400, -200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+- name: glsl1_compute
+  type: textDAT
+  parameters:
+    file: project1/hand_hud/glsl1_compute.glsl
+    language: glsl
+  position: [-200, 80]
+  tags:
+  - glsl
+  dock: glsl1
+- name: joints_callbacks
+  type: textDAT
+  parameters:
+    file: project1/hand_hud/joints_callbacks.py
+    language: python
+  position: [-600, -320]
+  tags:
+  - py
+  dock: joints
+annotations:
+- name: annotate1
+  mode: annotate
+  title: CAMERA INGEST & GLSL HAND SKELETON OVERLAY (Streams -> TD_Teams_HandCam)
+  text: Spout 'MelodiaHandCam' -> 1280x720 Fit -> Aspect-Corrected Skeleton + Chladni Finger Waves
+  position: [-850, 0]
+  size: [1230, 380]
+  color: [0.45, 0.45, 0.45]
+- name: annotate2
+  mode: annotate
+  title: OSC LANDMARKS CHOP
+  text: 34-sample array uniform from /project1/hand_osc :7001
+  position: [-650, -400]
+  size: [320, 320]
+  color: [0.45, 0.45, 0.45]
+- name: annotate3
+  mode: annotate
+  title: CAMERA INGEST & GLSL HAND SKELETON OVERLAY (Streams -> TD_Teams_HandCam)
+  text: Spout 'MelodiaHandCam' -> 1280x720 Fit -> Aspect-Corrected Skeleton + Chladni Finger Waves
+  position: [-850, 0]
+  size: [1230, 380]
+  color: [0.45, 0.45, 0.45]
+- name: annotate4
+  mode: annotate
+  title: OSC LANDMARKS CHOP
+  text: 34-sample array uniform from /project1/hand_osc :7001
+  position: [-650, -400]
+  size: [320, 320]
+  color: [0.45, 0.45, 0.45]

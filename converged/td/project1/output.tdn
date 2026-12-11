@@ -1,0 +1,87 @@
+format: tdn
+version: '2.0'
+build: 4
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:24Z'
+network_path: /project1/output
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  inTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  outTOP:
+    parameters:
+      label: =me.name
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+  nullTOP:
+    size: [130, 90]
+    color: [0.72, 0.67, 0.85]
+type: baseCOMP
+color: [0.42, 0.32, 0.14]
+tags:
+- universe_foundry
+- tdn
+comment: Master Output COMP with stable named channels OUT_SHOW_MAIN, OUT_SHOW_FIELD, OUT_SHOW_DEBUG.
+operators:
+- name: in1
+  type: inTOP
+  position: [-200, 0]
+- name: out1
+  type: outTOP
+  position: [200, 0]
+  inputs:
+  - OUT_SHOW_MAIN
+- name: in_debug
+  type: inTOP
+  position: [-200, -200]
+- name: in_field
+  type: inTOP
+  position: [-200, 200]
+- name: OUT_SHOW_MAIN
+  type: nullTOP
+  inputs:
+  - in1
+- name: OUT_SHOW_DEBUG
+  type: nullTOP
+  position: [0, -200]
+  inputs:
+  - in_debug
+- name: OUT_SHOW_FIELD
+  type: nullTOP
+  position: [0, 200]
+  inputs:
+  - in_field
+- name: out_show_debug
+  type: outTOP
+  position: [200, -200]
+  inputs:
+  - OUT_SHOW_DEBUG
+- name: out_show_field
+  type: outTOP
+  position: [200, 200]
+  inputs:
+  - OUT_SHOW_FIELD
+- name: spout_show_field
+  type: syphonspoutoutTOP
+  parameters:
+    sendername: TD_Faraway_WorldField
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
+  inputs:
+  - OUT_SHOW_FIELD
+annotations:
+- name: annotate_output
+  mode: annotate
+  title: STABLE SHOW OUTPUTS
+  text: Stable show outputs per MELODIA_SHOW_SYSTEM_ARCHITECTURE and Universe Foundry contract.
+  position: [-300, -300]
+  size: [600, 600]
+  color: [0.4, 0.45, 0.55]

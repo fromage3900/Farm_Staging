@@ -1,0 +1,189 @@
+format: tdn
+version: '2.0'
+build: 2
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:28Z'
+network_path: /project1/scenes
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  baseCOMP:
+    size: [160, 130]
+    color: [0.3, 0.5, 0.9]
+    tags:
+    - tdn
+  selectTOP:
+    size: [130, 90]
+    color: [0.67, 0.67, 0.67]
+type: baseCOMP
+custom_pars:
+  Scene Manager:
+  - name: Activescene
+    style: Menu
+    label: Active Scene
+    default: '0'
+    menuNames:
+    - '0'
+    menuLabels:
+    - scene01
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: out1
+  type: outTOP
+  parameters:
+    label: =me.name
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  flags:
+  - display
+  position: [600, 200]
+  size: [160, 90]
+  color: [0.15, 0.85, 0.7]
+  comment: the single output of the whole scene system
+  inputs:
+  - scene_switch
+- name: scene01
+  type: baseCOMP
+  custom_pars:
+    Scene:
+    - name: Spin
+      style: Toggle
+    - name: Speed
+      style: Float
+      label: Spin Speed
+      default: 1
+      normMax: 5.0
+    - name: Scale
+      style: Float
+      label: Object Scale
+      default: 1
+      normMin: 0.1
+      normMax: 4.0
+    - name: Lightdim
+      style: Float
+      label: Light Intensity
+      default: 1
+      normMax: 3.0
+    - name: Bgr
+      style: Float
+      label: Background R
+      default: 0.02
+    - name: Bgg
+      style: Float
+      label: Background G
+      default: 0.02
+    - name: Bbb
+      style: Float
+      label: Background B
+      default: 0.06
+  tdn_ref: project1/scenes/scene01.tdn
+- name: scene_list
+  type: tableDAT
+  parameters:
+    file: project1/scenes/scene_list.tsv
+    syncfile: true
+  position: [200, 400]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - tsv
+- name: scene_switch
+  type: switchTOP
+  parameters:
+    index: =op('/project1').par.Activescene.menuIndex if hasattr(op('/project1').par, 'Activescene') else 0
+    outputresolution: custom
+    resolutionw: 1920
+    resolutionh: 1080
+  position: [400, 200]
+  size: [130, 90]
+  color: [0.9, 0.6, 0.2]
+  comment: picks which scene reaches the output
+  inputs:
+  - in_rack_scene01
+  - sel_cymatics_showcase
+  - in_rack_sailormoon_henshin
+  - in_rack_poitou_dawn_template
+- name: scene_composer
+  type: textDAT
+  parameters:
+    file: project1/scenes/scene_composer.py
+    syncfile: true
+    language: python
+  position: [-200, 400]
+  size: [130, 90]
+  color: [0.9, 0.3, 0.4]
+  tags:
+  - py
+- name: in_rack_scene01
+  type: selectTOP
+  parameters:
+    top: /project1/scenes/scene01/out1
+  position: [200, 0]
+- name: sailormoon_henshin
+  type: baseCOMP
+  custom_pars:
+    HenshinScene:
+    - name: Ribbonsglow
+      style: Float
+      label: Helical Ribbon Boost
+      startSection: true
+      default: 0.35
+      max: 2.0
+      clampMin: true
+      normMax: 1.5
+      help: Additive screen intensity for procedural Sailor Moon double-helix ribbons and golden astrolabe rings.
+    - name: Playloop
+      style: Toggle
+      label: Loop 216f Sequence
+      default: true
+      help: Play the 216-frame (9.0s @ 24fps) full-textured Melusina V3 Sailor Moon Henshin master in a continuous loop.
+  position: [0, -400]
+  comment: Melusina V3 Hand-Keyed Sailor Moon x Madoka 6-Beat Henshin Scene (24fps)
+  tdn_ref: project1/scenes/sailormoon_henshin.tdn
+- name: poitou_dawn_template
+  type: baseCOMP
+  position: [0, -600]
+  comment: Modular Melodia Scene (poitou_dawn_template) -- Edit inside and wire into out1
+  tdn_ref: project1/scenes/poitou_dawn_template.tdn
+- name: sel_cymatics_showcase
+  type: selectTOP
+  parameters:
+    top: /project1/cymatics_aaa_showcase/FINAL_SHOWCASE_OUT
+  position: [0, -200]
+- name: in_rack_sailormoon_henshin
+  type: selectTOP
+  parameters:
+    top: /project1/scenes/sailormoon_henshin/out1
+  position: [200, -400]
+- name: in_rack_poitou_dawn_template
+  type: selectTOP
+  parameters:
+    top: /project1/scenes/poitou_dawn_template/out1
+  position: [200, -600]
+annotations:
+- name: annotate_scene_system
+  mode: annotate
+  title: SCENE SYSTEM  -  how scenes work
+  text: |-
+    A SCENE IS A DELIVERABLE.
+    -------------------------------------------------------------
+    1. NEW SCENE: copy scene01 -> /project1/scenes/sceneNN
+    2. Keep ONE out TOP (named out1) and turn its display flag ON
+    3. Tune it on its 'Scene' page - do NOT dive inside the network
+    4. Rewire scene_switch (next input index) <- sceneNN/out1
+    5. Add a matching row to scene_list
+    6. Pick it on the 'Scene Manager' page of THIS base COMP
+    7. export_mp4 writes the MP4 -> and the MP4 means DONE
+    -------------------------------------------------------------
+    /project1/scenes/out1 is the single output of this system.
+    Everything you experiment with belongs in /project1/library.
+  position: [-200, -300]
+  size: [1030, 1192]
+  color: [0.2, 0.16, 0.35]
+  opacity: 0.9

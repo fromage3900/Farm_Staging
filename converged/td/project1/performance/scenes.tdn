@@ -1,0 +1,39 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.2.toe
+exported_at: '2026-12-10T22:35:22Z'
+network_path: /project1/performance/scenes
+options:
+  include_dat_content: false
+  include_storage: true
+type_defaults:
+  baseCOMP:
+    size: [160, 130]
+type: baseCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: world_field
+  type: baseCOMP
+  position: [200, 0]
+  color: [0.38, 0.52, 0.78]
+  comment: Faraway Mother P1 Resonance World Field scene. Interprets Chladni 3,5 static substrate via live Conductor telemetry.
+  tags:
+  - faraway_mother
+  - universe_foundry
+  - world_field
+  - tdn
+  tdn_ref: project1/performance/scenes/world_field.tdn
+- name: chladni_fleece
+  type: baseCOMP
+  color: [0.58, 0.42, 0.72]
+  comment: SOURCE-BUILT ROOT_C Chladni Fleece generator. Import/verify live before claiming runtime completion.
+  tags:
+  - capstone
+  - choral_sheep
+  - tdn
+  tdn_ref: project1/performance/scenes/chladni_fleece.tdn

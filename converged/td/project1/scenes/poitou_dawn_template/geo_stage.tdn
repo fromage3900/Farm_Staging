@@ -1,0 +1,28 @@
+format: tdn
+version: '2.0'
+build: 1
+generator: Embody/6.0.126
+td_build: 099.2025.32460
+source_file: Film304_Compositor.1.toe
+exported_at: '2026-12-10T21:12:45Z'
+network_path: /project1/scenes/poitou_dawn_template/geo_stage
+options:
+  include_dat_content: false
+  include_storage: true
+type: geometryCOMP
+color: [0.3, 0.5, 0.9]
+tags:
+- tdn
+operators:
+- name: crystal_seed
+  type: sphereSOP
+  parameters:
+    type: poly
+    radx: 0.85
+    rady: 0.85
+    radz: 0.85
+  flags:
+  - display
+  - render
+  size: [130, 90]
+  color: [0.67, 0.67, 0.67]
