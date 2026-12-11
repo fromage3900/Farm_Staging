@@ -1,0 +1,10 @@
+shot_id,render_mode,bg_path,chr_path,exr_path,start_frame,end_frame,step,is_locked_cam,is_glass_split
+C_Scene26_AC,single_pass,,,C_Scene26_AC/C_Scene26_AC.####.exr,0,24,2,false,false
+C_Scene35_PMB_002,single_pass,,,C_Scene35_PMB_002/C_Scene35_PMB_002.####.exr,1,79,2,false,false
+C_Scene38_PMB_003,single_pass,,,C_Scene38_PMB_003/C_Scene38_PMB_003.####.exr,169,203,2,false,false
+C_Scene41_PMB,single_pass,,,C_Scene41_PMB/C_Scene41_PMB.####.exr,328,370,2,false,false
+R_Scene12_ENR,single_pass,,,R_Scene12_ENR/R_Scene12_ENR.####.exr,1,87,2,false,false
+S_Scene21_YJJ,single_pass,,,S_Scene21_YJJ/S_Scene21_YJJ.####.exr,0,76,2,false,false
+S_Scene43_YJJ,single_pass,,,S_Scene43_YJJ/S_Scene43_YJJ.####.exr,1,71,2,false,false
+S_Scene55_YJJ,single_pass,,,S_Scene55_YJJ/S_Scene55_YJJ.####.exr,0,34,2,false,false
+S_Scene63_CRP_Revised,single_pass,,,S_Scene63_CRP_Revised/S_Scene63_CRP_Revised.####.exr,0,80,2,false,false

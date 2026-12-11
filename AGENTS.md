@@ -1,0 +1,13 @@
+# Film 304 render staging: notes for agents
+
+- Source of truth for scenes, sets and textures is the team OneDrive zip (`Render_Farm_Proyect`), mirrored in `converged/`. Do not pull sets or shots from other drives.
+- Team workflow is `converged/docs/onedrive_vfx_postproduction/Render Layer Settings + READ ME.pdf` (GPU, contour filter, Merge AOVs). The backup lane in `converged/pipeline/` is additive.
+- Render a shot: `python converged/pipeline/backup_fast_render.py --shots <shot_id> --preset emergency540 --execute` (presets `emergency540`, `backup720`, `team1080`; no `--execute` is a dry run).
+- GPU + contour filter + Cryptomatte in one Arnold render crashes (Arnold 7.5.2). `render_shot_gpu.py` renders two GPU passes and merges them into the 23-channel EXR. Do not re-enable Cryptomatte in the contour pass.
+- Render.exe can exit 0 with no image (licence hiccup, crash). Only count frames that exist on disk and pass the channel check.
+- Batch renders need `MAYA_APP_DIR=X:/Farm_Staging/render_profile`; `render_shot_gpu.py` sets it.
+- Which renders are current, and which folders are stale: `converged/td/RENDER_HANDOFF.md`. TD loads only shots listed in an `exr_manifest.csv` written by `render_shot_gpu.py`.
+- Sets, characters and props in `converged/scenes/Refrences` are the aiToon-converted versions (swapped in 2026-12-10; originals in `converged/_pre_toon_swap_20261210`). See-through materials (Breakroom/Office window glass, Office cubicle glass, lenses, corneas) keep the team's original shader on purpose: aiToon has no opacity and its transmission goes dark at ray depth 3. `toonify_asset.py` skips them.
+- Live Maya GUI: launch `maya.exe -proj X:\Farm_Staging\converged` with the normal user prefs (command port :7001). Drive it with `python tools/maya_send.py "<python>"` or `python tools/maya_send.py tools/live/<script>.py`; `f304_gui.open_shot("<shot_id>")` opens a shot with the GPU ink settings. `tools/live/render_view.py` renders the current frame to the Render View and saves a JPG (linear; the PNG writer multiplies by the ink-only alpha and looks blank).
+- Per-shot set fixes live in `converged/pipeline/shot_overrides.json` (`"<scene name>": {"hide": ["<node pattern>"]}`). They are applied at render time by `prerender/f304_repath.py` and by `f304_gui.open_shot`; the log line `F304_REPATH ... hidden=N` shows how many nodes were hidden. Rejected renders go to `images_backup/<preset>/_rejected` and are removed from the manifest.
+- `python tools/vfx_queue.py [shot ids]` renders the high-VFX shots in priority order at 1080p and writes a contact sheet per shot to `images_backup/team1080/_sheets`. Look at the sheet before trusting a shot: frames can pass the channel check and still be blocked by set dressing.

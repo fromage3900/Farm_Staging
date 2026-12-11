@@ -1,0 +1,6 @@
+shot_id,render_mode,bg_path,chr_path,exr_path,start_frame,end_frame,step,is_locked_cam,is_glass_split
+C_Scene35_PMB_002,single_pass,,,C_Scene35_PMB_002/C_Scene35_PMB_002.####.exr,1,79,2,false,false
+C_Scene36_B_PMB,single_pass,,,C_Scene36_B_PMB/C_Scene36_B_PMB.####.exr,111,131,2,false,false
+C_Scene38_PMB_003,single_pass,,,C_Scene38_PMB_003/C_Scene38_PMB_003.####.exr,169,203,2,false,false
+scene65_crypto_motion,single_pass,,,scene65_crypto_motion/scene65_crypto_motion.####.exr,48,84,1,false,false
+scene65_greenscreen_motion,single_pass,,,scene65_greenscreen_motion/scene65_greenscreen_motion.####.exr,48,84,1,false,false
