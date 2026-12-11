@@ -1,0 +1,36 @@
+Error: Couldn't add operator type melodia::CopNet/cop_probe::1.0
+SC067_VALIDATION_JSON X:/Farm_Staging/converged/fx/shot67_sprinkler\sprinkler_validation.json
+SC067_VALIDATION_PASSED True
+SC067_CHECK PASS water_131_empty
+SC067_CHECK PASS water_151_nonempty
+SC067_CHECK PASS water_171_nonempty
+SC067_CHECK PASS water_151_171_distinct
+SC067_CHECK PASS water_151_scrub_identical
+SC067_CHECK PASS water_time_dependent
+SC067_CHECK PASS splash_131_empty
+SC067_CHECK PASS splash_151_nonempty
+SC067_CHECK PASS splash_171_nonempty
+SC067_CHECK PASS splash_151_171_distinct
+SC067_CHECK PASS splash_151_scrub_identical
+SC067_CHECK PASS splash_time_dependent
+SC067_CHECK PASS wet_131_empty
+SC067_CHECK PASS wet_151_nonempty
+SC067_CHECK PASS wet_171_nonempty
+SC067_CHECK PASS wet_151_171_distinct
+SC067_CHECK PASS wet_151_scrub_identical
+SC067_CHECK PASS wet_time_dependent
+SC067_CHECK PASS normal_rate_parameter_recook
+SC067_CHECK PASS floor_clearance
+SC067_CHECK PASS stream_node_errors
+SC067_REC f131 water pts=0 prims=0 miny=None sig=5a295f8d9efd
+SC067_REC f131 splash pts=0 prims=0 miny=None sig=5a295f8d9efd
+SC067_REC f131 wet pts=0 prims=0 miny=None sig=5a295f8d9efd
+SC067_REC f151 water pts=144 prims=72 miny=0.022221388295292854 sig=7a07f73702c1
+SC067_REC f151 splash pts=14 prims=7 miny=0.0010000000474974513 sig=0be08b77c45c
+SC067_REC f151 wet pts=41 prims=0 miny=0.0010000000474974513 sig=1353d09fbed1
+SC067_REC f171 water pts=144 prims=72 miny=0.01647176966071129 sig=4a55f845d6ad
+SC067_REC f171 splash pts=10 prims=5 miny=0.0010000000474974513 sig=3ccd3e3818b3
+SC067_REC f171 wet pts=106 prims=0 miny=0.0010000000474974513 sig=98a5c8163734
+SC067_REC f151 water pts=144 prims=72 miny=0.022221388295292854 sig=7a07f73702c1
+SC067_REC f151 splash pts=14 prims=7 miny=0.0010000000474974513 sig=0be08b77c45c
+SC067_REC f151 wet pts=41 prims=0 miny=0.0010000000474974513 sig=1353d09fbed1

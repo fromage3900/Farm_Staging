@@ -1,0 +1,15 @@
+Error: Couldn't add operator type melodia::CopNet/cop_probe::1.0
+SC067_SPRINKLER_HIP X:/Farm_Staging/converged/fx/shot67_sprinkler/Film304_SC067_Sprinkler_v001.hiplc
+SC067_SPRINKLER_LICENSE licenseCategoryType.Indie
+SC067_SPRINKLER_FRAME_RANGE 131 171 fps=24 saved_frame=151
+SC067_PARM startframe=131
+SC067_PARM rate=135.0
+SC067_PARM seed=67
+SC067_PARM headx=0.0
+SC067_PARM heady=2.7
+SC067_PARM headz=0.0
+SC067_PARM floory=0.0
+SC067_PARM speed=4.1
+SC067_PARM spread=57.0
+SC067_PARM shutter=0.013
+SC067_PARM wetlife=0.8

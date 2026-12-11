@@ -1,0 +1,17 @@
+Error: Couldn't add operator type melodia::CopNet/cop_probe::1.0
+SC067_AUDIT hipsave X:/Farm_Staging/converged/fx/shot67_sprinkler/Film304_SC067_Sprinkler_v001.hiplc
+SC067_AUDIT fps 24.0 frange [131, 171] prange [131, 171] frame 151.0
+SC067_AUDIT_PARM startframe value 131 label Start Frame type Int minmax (0, 1000) help True
+SC067_AUDIT_PARM rate value 135.0 label Drop Rate type Float minmax (0.0, 2000.0) help True
+SC067_AUDIT_PARM seed value 67 label Random Seed type Int minmax (0, 999999) help True
+SC067_AUDIT_PARM headx value 0.0 label Head X type Float minmax (-20.0, 20.0) help True
+SC067_AUDIT_PARM heady value 2.7 label Head Y type Float minmax (0.0, 20.0) help True
+SC067_AUDIT_PARM headz value 0.0 label Head Z type Float minmax (-20.0, 20.0) help True
+SC067_AUDIT_PARM floory value 0.0 label Floor Y type Float minmax (-20.0, 20.0) help True
+SC067_AUDIT_PARM speed value 4.1 label Exit Speed type Float minmax (0.0, 50.0) help True
+SC067_AUDIT_PARM spread value 57.0 label Max Spread type Float minmax (0.0, 85.0) help True
+SC067_AUDIT_PARM shutter value 0.013 label Trail Shutter type Float minmax (0.0, 0.2) help True
+SC067_AUDIT_PARM wetlife value 0.8 label Wet Contact Life type Float minmax (0.0, 5.0) help True
+SC067_AUDIT_BRANCH water_solver OUT_WATER_STREAKS python_code_len 3697 embedded_build True external_read False display True render True inputs /obj/SC067_SPRINKLER/water_solver/python
+SC067_AUDIT_BRANCH contact_solver OUT_SPLASH_ARCS python_code_len 3698 embedded_build True external_read False display False render True inputs /obj/SC067_SPRINKLER/contact_solver/python
+SC067_AUDIT_BRANCH wet_solver OUT_WET_CONTACTS python_code_len 3695 embedded_build True external_read False display False render True inputs /obj/SC067_SPRINKLER/wet_solver/python

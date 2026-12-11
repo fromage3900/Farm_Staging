@@ -1,0 +1,2 @@
+Error: Couldn't add operator type melodia::CopNet/cop_probe::1.0
+Refusing to overwrite existing HIP: X:/Farm_Staging/converged/fx/shot67_sprinkler\Film304_SC067_Sprinkler_v001.hiplc
