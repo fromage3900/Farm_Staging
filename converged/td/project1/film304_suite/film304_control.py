@@ -638,6 +638,15 @@ def _seq_export_step():
                     cr = op('/project1/source_ingest/in_chroma_fg')
                     if cr and hasattr(cr.par, 'reloadpulse'):
                         cr.par.reloadpulse.pulse()
+            # film304_batch effects hook -- deterministic per-frame modulation.
+            # No-op when the batch module DAT is absent; never fatal.
+            try:
+                batch_op = op('/project1/film304_suite/film304_batch')
+                if batch_op:
+                    st['pending_fx'] = batch_op.module.apply_frame_effects(
+                        _SHOT_STATE.get('shot_id') or '', st['frame_files'][i][0])
+            except Exception:
+                pass
             for opath in ('/project1/source_ingest/in_plate_beauty', '/project1/portfolio_delivery/in_final', '/project1/out1'):
                 oo = op(opath)
                 if oo:
@@ -669,6 +678,7 @@ def _seq_export_step():
                 'sha256': hashlib.sha256(data).hexdigest() if data else '',
                 'mean': stats.get('mean'), 'width': stats.get('width'), 'height': stats.get('height'),
                 'retries': st['retries'],
+                'fx': st.pop('pending_fx', None),
             }
             if stale:
                 rec['unchanged_after_retries'] = True
@@ -1034,8 +1044,26 @@ def sync_shot_menu():
 
 
 def _calibrate_ev_once(target):
-    """Cook target, compute p95-based EV, store in _SHOT_STATE, apply to both EVs."""
+    """Schedule the p95-based EV calibration two frames out and return immediately.
+
+    The readback must not run inside the script that wired the readers:
+    numpyArray() blocks on a GPU texture upload that itself needs the main
+    thread, which deadlocks TouchDesigner when the EXR is still decoding.
+    Deferring lets the cook loop service the async decode first.
+    """
+    if target:
+        _SHOT_STATE['pending_ev_target'] = target.path
+        run("op('/project1/film304_suite/film304_control').module._deferred_ev_calibration()", delayFrames=2)
+    ev = _SHOT_STATE.get('locked_ev')
+    ev = float(ev) if ev is not None else 0.0
+    return ev, {'deferred': True}
+
+
+def _deferred_ev_calibration():
+    """Runs 2 frames after load/scrub: cook target, read back stats, lock EV."""
     p1 = op('/project1')
+    path = _SHOT_STATE.pop('pending_ev_target', '')
+    target = op(path) if path else None
     stats = {}
     if target:
         try:
@@ -1049,6 +1077,12 @@ def _calibrate_ev_once(target):
         p1.par.Plateev.val = ev
     if hasattr(p1.par, 'Chromaev'):
         p1.par.Chromaev.val = ev
+    # the loader writes its status line before the deferred EV exists; refresh it
+    if hasattr(p1.par, 'Film304status'):
+        cur = str(p1.par.Film304status.eval())
+        if '[EV ' in cur:
+            import re as _re
+            p1.par.Film304status.val = _re.sub(r'\[EV [^\]]+\]', '[EV {:+.2f}]'.format(ev), cur)
     return ev, stats
 
 

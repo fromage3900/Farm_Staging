@@ -105,3 +105,10 @@ python F:/film-304-toon-spine/Tools/td_film304/setup_priority1_td.py
   `Plateplay == 1`.
 - Live-FX hero export example: `exports/portfolio/SC012_Shot12_HeroFX/`
   (ProRes 422 HQ + review mp4, 24 fps, 6 unique source frames x2 on-2s hold).
+
+## team1080 playback notes (2026-12-11)
+
+- Point the `EXR Manifest CSV` parameter at `converged/images_backup/team1080/exr_manifest.csv`, pulse Refresh Shot Menu, pick a shot, pulse Load & Unpack Shot.
+- First load of a shot unpacks Z/N/crypto per frame; that is slow and blocks the UI. Run `python converged/td/prewarm_aov_cache.py` once after any new render batch -- it warms the cache outside TD with 4 parallel workers, and every load after that is seconds.
+- EV calibration is deferred two frames after load on purpose: an immediate numpyArray readback before the first texture upload deadlocks TouchDesigner's main thread. The status line refreshes with the calibrated EV when it lands.
+- Recompiling the film304_control DAT (or pushing new text into it) resets the loaded-shot state. Reload the shot afterwards -- the warm cache makes it cheap.
